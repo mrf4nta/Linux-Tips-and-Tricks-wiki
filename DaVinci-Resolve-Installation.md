@@ -29,17 +29,29 @@ Fedora 43 has switched from using the `zlib` library to `zlib-ng-compat` librari
 
 **Step 1: Install Required Dependencies**
 
-For Fedora 43, the required packages are slightly different:
+For Fedora 43, the required packages are slightly different. **Important:** This command requires the `--allowerasing` flag because some packages may conflict with existing packages on your system:
 
 ```bash
-sudo dnf install libxcrypt-compat libcurl libcurl-devel apr fuse-libs
+sudo dnf install --allowerasing libxcrypt-compat libcurl libcurl-devel apr fuse-libs
 ```
+
+**What each part means:**
+- `sudo`: Runs the command with administrator privileges
+- `dnf`: The package manager for Fedora (Dandified YUM)
+- `install`: Tells dnf to install the specified packages
+- `--allowerasing`: Allows dnf to remove conflicting packages if necessary
+  - This flag is needed because some of these packages may conflict with newer versions already installed on Fedora 43
+  - Without this flag, dnf will refuse to install packages that would require removing other packages
+  - **Note:** This is safe to use - dnf will show you what it plans to do before making changes
 
 **What each package does:**
 - `libxcrypt-compat`: Compatibility library for older encryption methods
 - `libcurl` and `libcurl-devel`: Networking libraries
 - `apr`: Apache Portable Runtime library
 - `fuse-libs`: Filesystem in Userspace libraries (needed for mounting and file operations)
+
+**What this does:**
+This installs all the libraries and compatibility packages needed for DaVinci Resolve to work properly on Fedora 43. The `--allowerasing` flag ensures that any package conflicts are resolved automatically.
 
 **Step 2: Load NVIDIA Kernel Module (if using NVIDIA graphics)**
 
@@ -112,11 +124,15 @@ The nano editor will open and display the contents of the desktop file. You'll s
 
 **Step 4: Find and Edit the Exec Line**
 
-Use the arrow keys on your keyboard to navigate through the file. Look for a line that starts with `Exec=`. It will look something like:
+Use the arrow keys on your keyboard to navigate through the file. Look for a line that starts with `Exec=`. 
 
+**What you might see:**
+The original line might look like:
 ```
 Exec=/opt/resolve/bin/resolve %u
 ```
+
+Or it might already have some modifications. 
 
 **What to change:**
 Replace the entire `Exec=` line with:
@@ -139,9 +155,12 @@ Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
 2. Delete the old line (you can use the Delete or Backspace key)
 3. Type the new line exactly as shown above
 
-**Step 5: Add the StartupWMClass Line**
+**Step 5: Check and Add the StartupWMClass Line (if not already present)**
 
-Scroll down to the bottom of the file using the arrow keys. Add this new line at the end:
+Scroll down to the bottom of the file using the arrow keys. Check if there's already a line that says `StartupWMClass=resolve`. 
+
+**If it's not there, add it:**
+Add this new line at the end:
 
 ```
 StartupWMClass=resolve
@@ -155,10 +174,12 @@ StartupWMClass=resolve
   - Window grouping
   - Application switching
 
-**How to add it:**
+**How to add it (if needed):**
 1. Move your cursor to the end of the file (after the last line)
 2. Press Enter to create a new line
 3. Type: `StartupWMClass=resolve`
+
+**Note:** If `StartupWMClass=resolve` is already present in the file, you don't need to add it again. Just make sure the `Exec=` line is updated correctly.
 
 **Step 6: Save and Exit nano**
 
@@ -174,18 +195,29 @@ After making your changes:
 
 **Complete Example of What the File Should Look Like:**
 
-After editing, your desktop file should have sections that look like this (you may have other lines too):
+After editing, your desktop file should look like this (this is the complete file):
 
 ```
 [Desktop Entry]
 Version=1.0
 Type=Application
 Name=DaVinci Resolve
-...
+GenericName=DaVinci Resolve
+Comment=Revolutionary new tools for editing, visual effects, motion graphics, color correction and professional audio post production
+Path=/opt/resolve/
 Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
-...
+Terminal=false
+MimeType=application/x-resolveproj;
+Icon=/opt/resolve/graphics/DV_Resolve.png
+StartupNotify=true
+Name[en_US]=DaVinci Resolve
 StartupWMClass=resolve
 ```
+
+**Key points to verify:**
+- The `Exec=` line must include `env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0` before `/opt/resolve/bin/resolve`
+- The `StartupWMClass=resolve` line should be present at the end
+- All other lines should remain as they were
 
 **Step 7: Verify the Changes**
 
