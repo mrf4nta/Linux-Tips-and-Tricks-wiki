@@ -5,8 +5,8 @@
 This guide will help you install DaVinci Resolve on various Linux distributions. DaVinci Resolve is a professional video editing software developed by Blackmagic Design.
 
 **Important Notes:** 
-- Recent versions of Fedora (40 and 41) have switched from using the standard `zlib` library to `zlib-ng-compat` libraries. This change can cause compatibility issues when installing DaVinci Resolve, but there are workarounds available.
-- Fedora 43 ships with Python 3.14, but DaVinci Resolve requires Python 3.11. Special configuration is needed to make Resolve work on Fedora 43.
+- Fedora 43 has switched from using the standard `zlib` library to `zlib-ng-compat` libraries. This change can cause compatibility issues when installing DaVinci Resolve, but there are workarounds available.
+- Fedora 43 ships with Python 3.14, but DaVinci Resolve requires Python 3.11. Special configuration is needed to make Resolve work on Fedora 43 (see the Fedora 43 Python Configuration section below).
 
 ### What is zlib and why does it matter?
 
@@ -19,46 +19,17 @@ This guide will help you install DaVinci Resolve on various Linux distributions.
 
 ## Things Change: Understanding the Compatibility Issue
 
-Fedora 40 and Fedora 41 have switched from using the `zlib` library to `zlib-ng-compat` libraries. This change affects DaVinci Resolve installation because the software expects the older library format. However, there are workarounds to get it working. Here's what you can do:
+Fedora 43 has switched from using the `zlib` library to `zlib-ng-compat` libraries. This change affects DaVinci Resolve installation because the software expects the older library format. However, there are workarounds to get it working. Here's what you can do:
 
 ---
 
 ## Installation Steps by Distribution
 
-### Fedora 40
+### Fedora 43
 
 **Step 1: Install Required Dependencies**
 
-Open your terminal and run the following command. This will install all the necessary compatibility libraries and development tools that DaVinci Resolve needs to function properly.
-
-```bash
-sudo dnf install libxcrypt-compat libcurl libcurl-devel apr apr-utils mesa-libGLU
-```
-
-**What each package does:**
-- `libxcrypt-compat`: Provides compatibility for older password encryption methods
-- `libcurl` and `libcurl-devel`: Networking library and development files (needed for online features)
-- `apr` and `apr-utils`: Apache Portable Runtime libraries (used by Resolve for system operations)
-- `mesa-libGLU`: OpenGL utility library (needed for graphics rendering)
-
-**Step 2: Enter your password when prompted**
-
-The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
-
-**Example output:**
-```
-[sudo] password for yourusername: 
-```
-
-Type your password and press Enter.
-
----
-
-### Fedora 41
-
-**Step 1: Install Required Dependencies**
-
-For Fedora 41, the required packages are slightly different:
+For Fedora 43, the required packages are slightly different:
 
 ```bash
 sudo dnf install libxcrypt-compat libcurl libcurl-devel apr fuse-libs
@@ -87,7 +58,7 @@ sudo modprobe nvidia
 
 ---
 
-### Fedora 43
+### Fedora 43: Python Configuration (Additional Step)
 
 **Understanding the Python Compatibility Issue:**
 
@@ -622,7 +593,7 @@ If Resolve launches successfully, the installation is complete! If you encounter
 ## Summary
 
 This guide covered:
-1. Understanding the zlib-ng compatibility issue (Fedora 40/41)
+1. Understanding the zlib-ng compatibility issue (Fedora 43)
 2. Understanding the Python compatibility issue (Fedora 43)
 3. Installing dependencies for different Linux distributions
 4. Downloading DaVinci Resolve
