@@ -4,7 +4,9 @@
 
 This guide will help you install DaVinci Resolve on various Linux distributions. DaVinci Resolve is a professional video editing software developed by Blackmagic Design.
 
-**Important Note:** Recent versions of Fedora (40 and 41) have switched from using the standard `zlib` library to `zlib-ng-compat` libraries. This change can cause compatibility issues when installing DaVinci Resolve, but there are workarounds available.
+**Important Notes:** 
+- Recent versions of Fedora (40 and 41) have switched from using the standard `zlib` library to `zlib-ng-compat` libraries. This change can cause compatibility issues when installing DaVinci Resolve, but there are workarounds available.
+- Fedora 43 ships with Python 3.14, but DaVinci Resolve requires Python 3.11. Special configuration is needed to make Resolve work on Fedora 43.
 
 ### What is zlib and why does it matter?
 
@@ -444,12 +446,14 @@ If Resolve launches successfully, the installation is complete! If you encounter
 ## Summary
 
 This guide covered:
-1. Understanding the zlib-ng compatibility issue
-2. Installing dependencies for different Linux distributions
-3. Downloading DaVinci Resolve
-4. Running the installer (including bypass method)
-5. Post-installation optimization steps
-6. Verification and troubleshooting
+1. Understanding the zlib-ng compatibility issue (Fedora 40/41)
+2. Understanding the Python compatibility issue (Fedora 43)
+3. Installing dependencies for different Linux distributions
+4. Downloading DaVinci Resolve
+5. Running the installer (including bypass method)
+6. Post-installation optimization steps
+7. Configuring desktop files for Python compatibility (Fedora 43)
+8. Verification and troubleshooting
 
 If you encounter any issues not covered here, please check the official Blackmagic Design support forums or create an issue in this repository's issue tracker.
 
