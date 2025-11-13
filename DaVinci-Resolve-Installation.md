@@ -265,6 +265,182 @@ You'll be asked for your password to confirm the installation.
 
 ---
 
+### Arch Linux (AMD GPU)
+
+**Understanding Arch Linux and AMD GPU Requirements:**
+
+Arch Linux is a lightweight, flexible Linux distribution that gives you full control over your system. If you're using an AMD graphics card (GPU), DaVinci Resolve needs specific OpenCL libraries to utilize your GPU's processing power for video rendering and effects.
+
+**What is OpenCL?**
+- **OpenCL** (Open Computing Language) is a framework for writing programs that execute across different computing platforms (like CPUs and GPUs)
+- DaVinci Resolve uses OpenCL to accelerate video processing on AMD GPUs
+- Without the proper OpenCL libraries, Resolve may run slowly or not utilize your GPU at all
+
+**Step 1: Install Required Dependencies**
+
+Open your terminal and run the following command to install all necessary packages:
+
+```bash
+sudo pacman -S opencl-amd apr apr-util libxcrypt-compat
+```
+
+**What each package does:**
+- `opencl-amd`: OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration
+- `apr`: Apache Portable Runtime library - provides system-level functions that Resolve needs
+- `apr-util`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+
+**What this does:**
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Arch Linux with an AMD GPU. The OpenCL package is particularly important as it enables GPU acceleration.
+
+**Step 2: Enter your password when prompted**
+
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Example output:**
+```
+[sudo] password for yourusername: 
+```
+
+Type your password and press Enter.
+
+**Step 3: Download DaVinci Resolve**
+
+Before proceeding, make sure you've downloaded the DaVinci Resolve installer from the official website:
+https://www.blackmagicdesign.com/event/davinciresolvedownload
+
+The installer file will typically be in your `~/Downloads` folder and will have a `.run` extension, like:
+- `DaVinci_Resolve_20.0.1_Linux.run` (free version)
+- `DaVinci_Resolve_Studio_20.0.1_Linux.run` (Studio version)
+
+**Step 4: Navigate to the Download Directory**
+
+Open your terminal and change to the directory where you downloaded the installer:
+
+```bash
+cd ~/Downloads
+```
+
+**What this does:**
+- `cd` means "change directory"
+- `~/Downloads` is the path to your Downloads folder (the `~` symbol represents your home directory)
+
+**Step 5: Make the Installer Executable**
+
+Before running the installer, you need to make it executable (give it permission to run as a program):
+
+```bash
+chmod +x DaVinci_Resolve_Studio_20.0.1_Linux.run
+```
+
+**What this does:**
+- `chmod` changes file permissions
+- `+x` adds execute permission (allows the file to be run as a program)
+- Replace `DaVinci_Resolve_Studio_20.0.1_Linux.run` with the actual name of your downloaded file
+
+**Important:** If your file has a different name (like the free version), replace the filename accordingly.
+
+**Step 6: Run the Installer with Package Check Bypass**
+
+Run the installer with the `SKIP_PACKAGE_CHECK` environment variable set. This tells the installer to skip checking for required packages (since we've already installed them):
+
+```bash
+sudo SKIP_PACKAGE_CHECK=1 ./DaVinci_Resolve_Studio_20.0.1_Linux.run
+```
+
+**What each part means:**
+- `sudo`: Runs the command with administrator privileges (needed for installation)
+- `SKIP_PACKAGE_CHECK=1`: Sets an environment variable that tells the installer to skip checking for required packages
+  - Environment variables are settings that programs can read
+  - Setting this to `1` (which means "true") bypasses the package dependency check
+- `./`: Means "run the file in the current directory"
+- `DaVinci_Resolve_Studio_20.0.1_Linux.run`: The installer file (replace with your actual filename)
+
+**What this does:**
+This runs the DaVinci Resolve installer. The `SKIP_PACKAGE_CHECK=1` is necessary because the installer might not recognize all the Arch Linux packages we installed, even though they're compatible.
+
+**Note:** Replace `DaVinci_Resolve_Studio_20.0.1_Linux.run` with the actual name of your downloaded installer file.
+
+**Step 7: Follow the Installation Wizard**
+
+The installer will launch a graphical or text-based installation wizard. Follow the on-screen instructions:
+- Accept the license agreement
+- Choose installation location (default is usually `/opt/resolve`)
+- Wait for the installation to complete
+
+**Step 8: Post-Installation Library Configuration**
+
+After the installation completes, you need to move some problematic libraries to prevent conflicts. These libraries are bundled with Resolve but may conflict with your system's versions.
+
+Run the following command:
+
+```bash
+cd /opt/resolve/libs && sudo mkdir disabled-libraries && sudo mv libglib* libgio* libgmodule* disabled-libraries
+```
+
+**Breaking down this command:**
+
+This is actually three commands combined with `&&` (which means "run the next command only if the previous one succeeded"):
+
+1. **`cd /opt/resolve/libs`**
+   - Changes directory to where Resolve stores its library files
+   - `/opt/resolve/libs` is the standard location for Resolve's libraries
+   - `/opt` is a directory for optional/third-party software
+
+2. **`sudo mkdir disabled-libraries`**
+   - Creates a new directory called `disabled-libraries`
+   - `mkdir` means "make directory"
+   - `sudo` is needed because `/opt/resolve` requires administrator privileges
+   - This folder will store the libraries we want to disable
+
+3. **`sudo mv libglib* libgio* libgmodule* disabled-libraries`**
+   - Moves problematic libraries to the disabled folder
+   - `mv` is the move command
+   - `libglib*` matches all files starting with "libglib" (the `*` is a wildcard that matches any characters)
+   - `libgio*` matches all files starting with "libgio"
+   - `libgmodule*` matches all files starting with "libgmodule"
+   - These files are moved to `disabled-libraries` so Resolve will use your system's compatible versions instead
+
+**What this does:**
+These libraries (GLib, GIO, GModule) are part of the GNOME/GTK system libraries. The versions bundled with Resolve may conflict with the versions on your Arch Linux system. Moving them forces Resolve to use your system's compatible versions, which prevents crashes and compatibility issues.
+
+**Why this is necessary:**
+- Resolve bundles its own versions of these libraries
+- Your Arch Linux system has newer, more compatible versions
+- Using the system versions ensures better compatibility and stability
+
+**Step 9: Verify Installation**
+
+You can verify the installation by trying to launch DaVinci Resolve:
+
+**From the application menu:**
+- Look for "DaVinci Resolve" in your application launcher/menu
+- Click on it to launch
+
+**From the terminal:**
+```bash
+resolve
+```
+
+**What to expect:**
+- Resolve should launch and display the project selection screen
+- If you see errors, check that all steps were completed correctly
+- Make sure your AMD GPU drivers are properly installed (usually handled automatically by Arch Linux)
+
+**Troubleshooting:**
+
+**Issue: "Command not found" when running resolve**
+- **Solution:** Make sure the installation completed successfully. Try launching from the application menu instead.
+
+**Issue: OpenCL/GPU not detected**
+- **Solution:** Verify that `opencl-amd` is installed: `pacman -Q opencl-amd`
+- Make sure your AMD GPU drivers are installed: `pacman -Q xf86-video-amdgpu` or `pacman -Q mesa`
+
+**Issue: Libraries not found errors**
+- **Solution:** Verify that the post-installation library move was completed: `ls /opt/resolve/libs/disabled-libraries`
+
+---
+
 ### PikaOS 4
 
 **Step 1: Install FUSE Library**
