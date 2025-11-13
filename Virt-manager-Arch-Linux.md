@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This guide will help you install and configure virt-manager on Fedora (and Fedora-based distributions like Nobara), Arch Linux (and Arch-based distributions like [CachyOS](https://www.cachyos.org/)), [Debian](https://www.debian.org/), and [PikaOS](https://pikaos.org/). Virt-manager (Virtual Machine Manager) is a graphical application for managing virtual machines using libvirt. It provides an easy-to-use interface for creating, configuring, and managing virtual machines.
+This guide will help you install and configure virt-manager on Fedora (and Fedora-based distributions like Nobara), Arch Linux (and Arch-based distributions like [CachyOS](https://www.cachyos.org/)), [Debian](https://www.debian.org/), and [PikaOS](https://wiki.pika-os.com/en/home). Virt-manager (Virtual Machine Manager) is a graphical application for managing virtual machines using libvirt. It provides an easy-to-use interface for creating, configuring, and managing virtual machines.
 
 **Distribution Links:**
 - [Fedora](https://fedoraproject.org/) - The base distribution
@@ -10,7 +10,7 @@ This guide will help you install and configure virt-manager on Fedora (and Fedor
 - [Arch Linux](https://archlinux.org/) - The base distribution
 - [CachyOS](https://www.cachyos.org/) - Arch-based distribution with performance optimizations
 - [Debian](https://www.debian.org/) - Stable, universal operating system
-- [PikaOS](https://pikaos.org/) - Debian-based distribution
+- [PikaOS](https://wiki.pika-os.com/en/home) - Debian-based gaming/optimization-focused distribution
 
 ### What is virt-manager?
 
@@ -388,7 +388,13 @@ When you start iptables after libvirtd is already running, libvirtd may not auto
 
 ### PikaOS 4 Installation
 
-[PikaOS](https://pikaos.org/) 4 is a Debian-based distribution, so it uses the `apt` package manager and standard Debian package names. The installation process is similar to Ubuntu and Debian.
+[PikaOS](https://wiki.pika-os.com/en/home) 4 is a Debian-based gaming and optimization-focused distribution. It uses the `apt` package manager and standard Debian package names. The installation process is similar to Ubuntu and Debian.
+
+**About PikaOS:**
+- Built on Debian base with custom compiled packages for stability and up-to-date software
+- Gaming-focused setup with excellent performance optimizations
+- High compatibility with broad software and hardware support
+- Performance-tuned with custom-tweaked kernel and optimized packages
 
 #### Step 1: Install virt-manager and QEMU
 
