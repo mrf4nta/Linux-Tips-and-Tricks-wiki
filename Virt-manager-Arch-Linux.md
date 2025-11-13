@@ -77,6 +77,39 @@ After the packages are installed, you need to start the libvirtd service. This s
 - libvirtd manages your virtual machines and provides the connection between virt-manager and QEMU
 - It must be running for virt-manager to work
 
+**Method 1: Combined Command (Recommended - Quick and Easy)**
+
+The easiest way is to use a single command that both enables and starts the service:
+
+```bash
+sudo systemctl enable --now libvirtd
+```
+
+**What each part means:**
+- `sudo`: Runs the command with administrator privileges (needed to manage system services)
+- `systemctl`: System control command - used to manage systemd services
+- `enable`: Enables the service to start automatically at boot
+  - This means libvirtd will start every time you boot your computer
+  - You won't have to manually start it each time
+- `--now`: Starts the service immediately (in addition to enabling it)
+  - Without `--now`, the service would only be enabled but not started until the next reboot
+  - This flag ensures the service starts right away
+
+**What this does:**
+This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
+
+**Expected output:**
+You should see a message like:
+```
+Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service → /usr/lib/systemd/system/libvirtd.service.
+```
+
+This confirms that the service has been enabled and started.
+
+**Method 2: Separate Commands (For Learning)**
+
+If you want to understand what each step does, you can run the commands separately:
+
 **Step 2.1: Start the libvirtd service**
 
 ```bash
@@ -111,6 +144,8 @@ Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service →
 ```
 
 This confirms that the service has been enabled.
+
+**Note:** Both methods achieve the same result. Use Method 1 for convenience, or Method 2 if you want to understand each step individually.
 
 #### Step 3: Verify Installation
 
@@ -207,14 +242,16 @@ After installing the packages, you need to enable and start the libvirtd service
 - libvirtd manages your virtual machines and provides the connection between virt-manager and QEMU
 - It must be running for virt-manager to work
 
-Run the following command:
+**Method 1: Combined Command (Recommended - Quick and Easy)**
+
+The easiest way is to use a single command that both enables and starts the service:
 
 ```bash
 sudo systemctl enable --now libvirtd
 ```
 
 **What each part means:**
-- `sudo`: Administrator privileges (needed to manage system services)
+- `sudo`: Runs the command with administrator privileges (needed to manage system services)
 - `systemctl`: System control command - used to manage systemd services
 - `enable`: Enables the service to start automatically at boot
   - This means libvirtd will start every time you boot your computer
@@ -224,7 +261,7 @@ sudo systemctl enable --now libvirtd
   - This flag ensures the service starts right away
 
 **What this does:**
-This command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
+This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
 
 **Expected output:**
 You should see a message like:
@@ -233,6 +270,47 @@ Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service →
 ```
 
 This confirms that the service has been enabled and started.
+
+**Method 2: Separate Commands (For Learning)**
+
+If you want to understand what each step does, you can run the commands separately:
+
+**Step 2.1: Start the libvirtd service**
+
+```bash
+sudo systemctl start libvirtd
+```
+
+**What this does:**
+- `systemctl`: System control command - used to manage systemd services
+- `start`: Starts the libvirtd service immediately
+- This makes libvirtd active right now so you can use virt-manager
+
+**Step 2.2: Enable the libvirtd service**
+
+```bash
+sudo systemctl enable libvirtd
+```
+
+**What this does:**
+- `enable`: Configures the service to start automatically at boot
+- This ensures libvirtd will start every time you boot your computer
+- Without this, you'd have to manually start libvirtd after each reboot
+
+**Why both commands?**
+- `start` makes it run now
+- `enable` makes it run automatically in the future
+- You need both to have libvirtd working immediately AND after reboots
+
+**Expected output:**
+After running `enable`, you should see:
+```
+Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service → /usr/lib/systemd/system/libvirtd.service.
+```
+
+This confirms that the service has been enabled.
+
+**Note:** Both methods achieve the same result. Use Method 1 for convenience, or Method 2 if you want to understand each step individually.
 
 ---
 
