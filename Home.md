@@ -15,7 +15,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [PS Process Management & Troubleshooting](PS-Process-Management) - Guide to using ps for viewing processes, finding resource hogs, understanding process trees, and managing running processes
 - [Free & Top System Resource Monitoring](Free-Top-Resource-Monitoring) - Guide to monitoring system resources with free and top, including memory usage, CPU monitoring, and real-time process management
 
-### Network Troubleshooting
+### Network Configuration & Analysis
 - [SS Network Troubleshooting Guide](SS-Network-Troubleshooting) - Modern guide to using ss (Socket Statistics) for network troubleshooting, including viewing connections, finding processes using ports, and filtering network activity
 - [IP Network Interface Troubleshooting](IP-Network-Interface) - Guide to using the ip command for network interface management, including viewing interfaces, configuring IP addresses, and managing routing tables
 
@@ -23,6 +23,13 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [DF & DU Disk Space Troubleshooting](DF-DU-Disk-Space) - Guide to managing disk space with df and du, including finding large files, checking filesystem usage, and troubleshooting disk space issues
 - [DMESG Kernel Messages Guide](Dmesg-Kernel-Messages) - Guide to viewing kernel messages with dmesg, including hardware detection, driver issues, and boot-time troubleshooting
 - [LSOF List Open Files Guide](LSOF-List-Open-Files) - Guide to using lsof to find which processes are using files, ports, and directories, essential for troubleshooting "file in use" errors
+
+### File & Text Operations
+- [Find Command Guide](Find-Command-Guide) - Comprehensive guide to using find for locating files and directories by name, size, type, permissions, date, and more
+- [Grep Command Guide](Grep-Command-Guide) - Complete guide to using grep for searching text patterns in files, filtering command output, and extracting information with context options
+
+### Network Troubleshooting
+- [Ping & Traceroute Network Testing](Ping-Traceroute-Network-Testing) - Guide to using ping and traceroute for testing network connectivity, measuring latency, finding network bottlenecks, and troubleshooting network issues
 
 ---
 
