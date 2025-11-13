@@ -32,7 +32,7 @@ Fedora 43 has switched from using the `zlib` library to `zlib-ng-compat` librari
 For Fedora 43, the required packages are slightly different. **Important:** This command requires the `--allowerasing` flag because some packages may conflict with existing packages on your system:
 
 ```bash
-sudo dnf install --allowerasing libxcrypt-compat libcurl libcurl-devel apr fuse-libs
+sudo dnf install --allowerasing libxcrypt-compat libcurl libcurl-devel apr fuse fuse-libs
 ```
 
 **What each part means:**
@@ -48,7 +48,8 @@ sudo dnf install --allowerasing libxcrypt-compat libcurl libcurl-devel apr fuse-
 - `libxcrypt-compat`: Compatibility library for older encryption methods
 - `libcurl` and `libcurl-devel`: Networking libraries
 - `apr`: Apache Portable Runtime library
-- `fuse-libs`: Filesystem in Userspace libraries (needed for mounting and file operations)
+- `fuse`: Filesystem in Userspace core package (needed for mounting and file operations)
+- `fuse-libs`: Filesystem in Userspace library files (needed for applications to use FUSE)
 
 **What this does:**
 This installs all the libraries and compatibility packages needed for DaVinci Resolve to work properly on Fedora 43. The `--allowerasing` flag ensures that any package conflicts are resolved automatically.
