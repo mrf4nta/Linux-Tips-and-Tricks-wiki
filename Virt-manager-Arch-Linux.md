@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This guide will help you install and configure virt-manager on Arch Linux and Fedora. Virt-manager (Virtual Machine Manager) is a graphical application for managing virtual machines using libvirt. It provides an easy-to-use interface for creating, configuring, and managing virtual machines.
+This guide will help you install and configure virt-manager on Fedora, Arch Linux, and PikaOS 4. Virt-manager (Virtual Machine Manager) is a graphical application for managing virtual machines using libvirt. It provides an easy-to-use interface for creating, configuring, and managing virtual machines.
 
 ### What is virt-manager?
 
@@ -14,7 +14,7 @@ This guide will help you install and configure virt-manager on Arch Linux and Fe
 
 ### What you'll need:
 
-- Arch Linux or Fedora installed and running
+- Fedora, Arch Linux, or PikaOS 4 installed and running
 - Administrator (root) access via `sudo`
 - An internet connection to download packages
 
@@ -371,6 +371,175 @@ sudo systemctl restart libvirtd.service
 
 **Why restart libvirtd?**
 When you start iptables after libvirtd is already running, libvirtd may not automatically detect it. Restarting libvirtd ensures it properly connects to iptables for managing virtual machine networks.
+
+---
+
+### PikaOS 4 Installation
+
+PikaOS 4 is a Debian-based distribution, so it uses the `apt` package manager and standard Debian package names. The installation process is similar to Ubuntu and Debian.
+
+#### Step 1: Install virt-manager and QEMU
+
+Open your terminal and run the following command to install virt-manager and QEMU:
+
+```bash
+sudo apt install virt-manager qemu-kvm libvirt-daemon-system libvirt-clients
+```
+
+**What each part means:**
+- `sudo`: Runs the command with administrator privileges (needed to install software)
+- `apt`: The Advanced Package Tool, the package manager for Debian-based systems
+- `install`: Tells apt to install the specified packages
+- `virt-manager`: The Virtual Machine Manager graphical application
+- `qemu-kvm`: QEMU with KVM acceleration support
+  - QEMU is a generic and open source machine emulator and virtualizer
+  - KVM (Kernel-based Virtual Machine) provides hardware acceleration
+  - This package includes the core QEMU functionality needed for virtualization
+- `libvirt-daemon-system`: The libvirt system daemon and systemd service files
+  - This provides the libvirtd service that manages virtualization
+- `libvirt-clients`: Client libraries and utilities for libvirt
+  - Includes command-line tools for managing virtual machines
+
+**What this does:**
+This command installs virt-manager (the GUI), QEMU with KVM support (the virtualization engine), and all the libvirt components needed to manage virtual machines.
+
+**Step 1.1: Enter your password when prompted**
+
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Example output:**
+```
+[sudo] password for yourusername: 
+```
+
+Type your password and press Enter.
+
+**Step 1.2: Confirm installation**
+
+Apt will show you a list of packages to be installed and ask for confirmation. You'll see something like:
+
+```
+The following NEW packages will be installed:
+  virt-manager
+  qemu-kvm
+  libvirt-daemon-system
+  libvirt-clients
+  ... (dependencies will be listed here)
+
+Do you want to continue? [Y/n]
+```
+
+Type `Y` and press Enter to proceed with the installation.
+
+#### Step 2: Enable and Start libvirtd Service
+
+After installing the packages, you need to enable and start the libvirtd service. This service manages virtualization on your system.
+
+**What is libvirtd?**
+- **libvirtd** is the libvirt daemon (background service)
+- A daemon is a program that runs in the background and performs system tasks
+- libvirtd manages your virtual machines and provides the connection between virt-manager and QEMU
+- It must be running for virt-manager to work
+
+**Method 1: Combined Command (Recommended - Quick and Easy)**
+
+The easiest way is to use a single command that both enables and starts the service:
+
+```bash
+sudo systemctl enable --now libvirtd
+```
+
+**What each part means:**
+- `sudo`: Runs the command with administrator privileges (needed to manage system services)
+- `systemctl`: System control command - used to manage systemd services
+- `enable`: Enables the service to start automatically at boot
+  - This means libvirtd will start every time you boot your computer
+  - You won't have to manually start it each time
+- `--now`: Starts the service immediately (in addition to enabling it)
+  - Without `--now`, the service would only be enabled but not started until the next reboot
+  - This flag ensures the service starts right away
+
+**What this does:**
+This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
+
+**Expected output:**
+You should see a message like:
+```
+Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service → /lib/systemd/system/libvirtd.service.
+```
+
+This confirms that the service has been enabled and started.
+
+**Method 2: Separate Commands (For Learning)**
+
+If you want to understand what each step does, you can run the commands separately:
+
+**Step 2.1: Start the libvirtd service**
+
+```bash
+sudo systemctl start libvirtd
+```
+
+**What this does:**
+- `systemctl`: System control command - used to manage systemd services
+- `start`: Starts the libvirtd service immediately
+- This makes libvirtd active right now so you can use virt-manager
+
+**Step 2.2: Enable the libvirtd service**
+
+```bash
+sudo systemctl enable libvirtd
+```
+
+**What this does:**
+- `enable`: Configures the service to start automatically at boot
+- This ensures libvirtd will start every time you boot your computer
+- Without this, you'd have to manually start libvirtd after each reboot
+
+**Why both commands?**
+- `start` makes it run now
+- `enable` makes it run automatically in the future
+- You need both to have libvirtd working immediately AND after reboots
+
+**Expected output:**
+After running `enable`, you should see:
+```
+Created symlink /etc/systemd/system/multi-user.target.wants/libvirtd.service → /lib/systemd/system/libvirtd.service.
+```
+
+This confirms that the service has been enabled.
+
+**Note:** Both methods achieve the same result. Use Method 1 for convenience, or Method 2 if you want to understand each step individually.
+
+#### Step 3: Verify Installation
+
+You can verify that everything is working:
+
+**Check libvirtd status:**
+```bash
+sudo systemctl status libvirtd
+```
+
+**What to look for:**
+You should see `Active: active (running)` in green. Press `q` to exit the status view.
+
+**Launch virt-manager:**
+You can now launch virt-manager from:
+- Your application menu (look for "Virtual Machine Manager" or "virt-manager")
+- Or from the terminal:
+
+```bash
+virt-manager
+```
+
+**What you should see:**
+- The virt-manager window should open
+- You should see "QEMU/KVM" listed as a connection (usually `localhost (system)`)
+- If you see the connection, everything is set up correctly!
+
+**That's it!** On PikaOS 4, virt-manager should now be fully working. You can proceed to the [Advanced Configuration](#advanced-configuration-gpu-acceleration-nvidia) section if you want to set up GPU acceleration or NVMe passthrough, or start creating virtual machines right away.
+
+**Note:** PikaOS 4, being Debian-based, typically doesn't require iptables configuration like Arch Linux. The libvirt networking should work automatically with the default configuration.
 
 ---
 
@@ -1239,7 +1408,7 @@ sudo systemctl status iptables
 ## Summary
 
 This guide covered:
-1. Installing virt-manager on Fedora (using the @virtualization package group) and Arch Linux (individual packages)
+1. Installing virt-manager on Fedora (using the @virtualization package group), Arch Linux (qemu-full package), and PikaOS 4 (Debian-based packages)
 2. Enabling and starting the libvirtd service
 3. Starting and enabling the iptables service (Arch Linux only)
 4. Restarting libvirtd to recognize iptables (Arch Linux only)
@@ -1248,5 +1417,5 @@ This guide covered:
 7. Advanced NVMe passthrough configuration (including kernel parameters, bootloader configuration, and VFIO binding)
 8. Troubleshooting common issues (including NVMe passthrough-specific problems)
 
-After completing these steps, you should have a fully functional virt-manager installation on Fedora or Arch Linux, ready to create and manage virtual machines with advanced features like GPU acceleration and NVMe passthrough!
+After completing these steps, you should have a fully functional virt-manager installation on Fedora, Arch Linux, or PikaOS 4, ready to create and manage virtual machines with advanced features like GPU acceleration and NVMe passthrough!
 
