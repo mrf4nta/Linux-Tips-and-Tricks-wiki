@@ -85,6 +85,163 @@ sudo modprobe nvidia
 
 ---
 
+### Fedora 43
+
+**Understanding the Python Compatibility Issue:**
+
+Fedora 43 ships with Python 3.14, but DaVinci Resolve requires Python 3.11 to function properly. Python is a programming language that many applications use, and different versions can be incompatible with each other. We need to install Python 3.11 and configure Resolve to use it instead of the default Python 3.14.
+
+**Step 1: Install Python 3.11 and Required Libraries**
+
+Open your terminal and run the following command:
+
+```bash
+sudo dnf -y install python3.11 python3.11-libs
+```
+
+**What each part does:**
+- `sudo`: Runs the command with administrator privileges
+- `dnf`: The package manager for Fedora (Dandified YUM)
+- `-y`: Automatically answers "yes" to all prompts (saves you from having to confirm each package)
+- `python3.11`: Installs Python version 3.11
+- `python3.11-libs`: Installs the Python 3.11 library files that applications need to run
+
+**What this does:**
+This installs Python 3.11 alongside Python 3.14, so both versions will be available on your system. DaVinci Resolve will use Python 3.11, while other applications can continue using Python 3.14.
+
+**Step 2: Navigate to the Applications Directory**
+
+The desktop file (which tells your system how to launch applications) is stored in a specific directory. Change to that directory:
+
+```bash
+cd /usr/share/applications
+```
+
+**What this does:**
+- `cd` means "change directory"
+- `/usr/share/applications` is where Linux stores desktop files (files that define how applications appear in your application menu and how they launch)
+
+**Step 3: Open the DaVinci Resolve Desktop File for Editing**
+
+We need to edit the desktop file to tell Resolve to use Python 3.11. We'll use `nano`, which is a beginner-friendly text editor:
+
+```bash
+sudo nano com.blackmagicdesign.resolve.desktop
+```
+
+**What this does:**
+- `sudo`: Needed because this file is in a system directory
+- `nano`: A simple, user-friendly text editor
+- `com.blackmagicdesign.resolve.desktop`: The desktop file for DaVinci Resolve
+
+**What you'll see:**
+The nano editor will open and display the contents of the desktop file. You'll see text at the bottom of the screen showing keyboard shortcuts (like `^X` for exit, `^O` for save, etc. - the `^` symbol means the Ctrl key).
+
+**Step 4: Find and Edit the Exec Line**
+
+Use the arrow keys on your keyboard to navigate through the file. Look for a line that starts with `Exec=`. It will look something like:
+
+```
+Exec=/opt/resolve/bin/resolve %u
+```
+
+**What to change:**
+Replace the entire `Exec=` line with:
+
+```
+Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
+```
+
+**What each part means:**
+- `Exec=`: This line tells Linux what command to run when you launch the application
+- `env`: Sets environment variables for the command
+- `LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0`: Forces the application to load Python 3.11 library before any other Python libraries
+  - `LD_PRELOAD` is a Linux feature that lets you load specific libraries before the default ones
+  - `/usr/lib64/libpython3.11.so.1.0` is the path to the Python 3.11 library file
+- `/opt/resolve/bin/resolve`: The actual Resolve executable (this stays the same)
+- `%u`: A placeholder for file URLs (if you open a file with Resolve)
+
+**How to edit:**
+1. Use the arrow keys to move your cursor to the `Exec=` line
+2. Delete the old line (you can use the Delete or Backspace key)
+3. Type the new line exactly as shown above
+
+**Step 5: Add the StartupWMClass Line**
+
+Scroll down to the bottom of the file using the arrow keys. Add this new line at the end:
+
+```
+StartupWMClass=resolve
+```
+
+**What this does:**
+- `StartupWMClass`: This tells your desktop environment (like GNOME or KDE) which window class Resolve uses
+- `resolve`: The window class name for DaVinci Resolve
+- This helps your system properly identify Resolve windows, which can fix issues with:
+  - Application icons in the taskbar/dock
+  - Window grouping
+  - Application switching
+
+**How to add it:**
+1. Move your cursor to the end of the file (after the last line)
+2. Press Enter to create a new line
+3. Type: `StartupWMClass=resolve`
+
+**Step 6: Save and Exit nano**
+
+After making your changes:
+
+1. **Save the file:** Press `Ctrl + S` (hold Ctrl and press S)
+   - You'll see a message at the bottom saying "File written" or similar
+   - The `^` symbol in nano's help text means the Ctrl key
+
+2. **Exit nano:** Press `Ctrl + X` (hold Ctrl and press X)
+   - If you haven't saved, nano will ask if you want to save - type `Y` for yes, then press Enter
+   - You'll return to the terminal prompt
+
+**Complete Example of What the File Should Look Like:**
+
+After editing, your desktop file should have sections that look like this (you may have other lines too):
+
+```
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=DaVinci Resolve
+...
+Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
+...
+StartupWMClass=resolve
+```
+
+**Step 7: Verify the Changes**
+
+You can verify the file was saved correctly by viewing it:
+
+```bash
+cat com.blackmagicdesign.resolve.desktop | grep -E "Exec=|StartupWMClass"
+```
+
+**What this does:**
+- `cat`: Displays file contents
+- `|`: Pipes the output to the next command
+- `grep`: Searches for specific text
+- `-E`: Enables extended regular expressions
+- This will show you just the lines you modified
+
+**You should see:**
+```
+Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
+StartupWMClass=resolve
+```
+
+**Important Notes:**
+- Make sure you've completed the standard installation steps first (installing dependencies, running the installer, post-installation library moves)
+- If you make a mistake in nano, you can exit without saving (Ctrl+X, then type N when asked to save) and start over
+- The desktop file changes will take effect immediately - you don't need to restart your computer
+
+---
+
 ### CachyOS
 
 **Step 1: Install FUSE Library**
