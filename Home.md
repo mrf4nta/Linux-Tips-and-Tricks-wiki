@@ -1,103 +1,152 @@
 # Welcome to the Linux-Tips-and-Tricks Wiki!
 
-This wiki contains helpful guides, tips, and tricks for using Linux. All guides are written for beginners and include detailed explanations and full examples.
+This wiki contains helpful guides, tips, and tricks for using Linux. All guides are written for beginners and include detailed explanations and full examples. Guides are organized by topic and work across multiple distributions (Arch Linux, CachyOS, Fedora, Debian, Ubuntu, and more).
 
 ## Available Guides
 
-### Installation & Configuration
-- [DaVinci Resolve Installation on Linux](DaVinci-Resolve-Installation) - Complete guide for installing DaVinci Resolve on various Linux distributions, including solutions for zlib-ng compatibility issues
-- [Virt-manager Installation Guide](Virt-manager-Arch-Linux) - Step-by-step guide for installing and configuring virt-manager (Virtual Machine Manager) on Fedora and Arch Linux, including service setup, network configuration, and GPU acceleration
-- [Secure Boot for CachyOS with Limine Loader](Secure-Boot-CachyOS-Limine) - Complete guide for setting up Secure Boot on CachyOS using sbctl with the Limine bootloader, including key creation, bootloader signing, and troubleshooting
-- [Automount Disks Guide](Automount-Disks-Guide) - Complete guide for configuring additional disks to automatically mount at system startup using GNOME Disk Utility (GUI method) or manual fstab editing, including troubleshooting and permission configuration
-- [OpenTabletDriver Setup Guide](OpenTabletDriver-Setup) - Complete guide for installing and configuring OpenTabletDriver on Linux, including kernel module blacklisting, udev permissions, service setup, and troubleshooting common issues for XP-Pen and Wacom tablets
-- [Switching Desktop Environments](Switching-Desktop-Environments) - Comprehensive guide for installing and switching between desktop environments and window managers on Linux, with focus on CachyOS and Arch-based distributions, including settings packages, configuration management, and troubleshooting
+### Installation & Setup
+- [DaVinci Resolve Installation on Linux](DaVinci-Resolve-Installation) - Complete guide for installing DaVinci Resolve on various Linux distributions
+- [Virt-manager Installation Guide](Virt-manager-Arch-Linux) - Step-by-step guide for installing and configuring virt-manager on Linux
+- [Secure Boot Setup](Secure-Boot-CachyOS-Limine) - Complete guide for setting up Secure Boot on Linux (CachyOS example with Limine)
+- [Automount Disks Guide](Automount-Disks-Guide) - Complete guide for configuring additional disks to automatically mount at system startup
+- [OpenTabletDriver Setup Guide](OpenTabletDriver-Setup) - Complete guide for installing and configuring OpenTabletDriver on Linux
+- [Switching Desktop Environments](Switching-Desktop-Environments) - Comprehensive guide for installing and switching between desktop environments and window managers
 
-### CachyOS
+### Distribution-Specific Guides
 
-**Getting Started & Installation:**
-- [Getting Started](CachyOS-Getting-Started) - Comprehensive introduction including what it is, why choose it, system requirements, pre-installation setup, downloading, and creating bootable media
-- [Installation Guide](CachyOS-Installation-Guide) - Complete step-by-step installation guide covering both GUI (Calamares) and CLI installation methods, partitioning, user setup, and post-installation configuration
-- [Post-Installation Guide](CachyOS-Post-Installation) - Essential steps after installation including system updates, graphics driver configuration, essential software installation, service configuration, and system optimization
-- [FAQ & Troubleshooting](CachyOS-FAQ-Troubleshooting) - Comprehensive FAQ answering common questions about installation, performance, hardware, software, and troubleshooting common issues
+**Arch Linux & CachyOS:**
+- [Arch Linux Getting Started](Arch-Linux-Getting-Started) - Comprehensive introduction to Arch Linux
+- [Arch Linux Installation Guide](Arch-Linux-Installation-Guide) - Complete step-by-step installation guide
+- [CachyOS Getting Started](CachyOS-Getting-Started) - Comprehensive introduction to CachyOS
+- [CachyOS Installation Guide](CachyOS-Installation-Guide) - Complete installation guide for CachyOS
+- [CachyOS Performance Guide](CachyOS-Performance-Guide) - Detailed explanation of CachyOS performance optimizations
+- [CachyOS Tools Guide](CachyOS-Tools-Guide) - Guide to CachyOS custom tools
+- [CachyOS FAQ & Troubleshooting](CachyOS-FAQ-Troubleshooting) - Comprehensive FAQ for CachyOS
 
-**System Configuration:**
-- [Package Management](CachyOS-Package-Management) - Complete guide to managing packages using pacman, AUR helpers (yay, paru), package repositories, troubleshooting, and best practices
-- [Repository Configuration](CachyOS-Repository-Configuration) - Complete guide to configuring package repositories including mirror selection, repository priorities, performance optimization, and troubleshooting
-- [Boot Manager Configuration](CachyOS-Boot-Manager-Configuration) - Complete guide to configuring GRUB, systemd-boot, rEFInd, and Limine boot managers, including customization, switching between boot managers, and troubleshooting
-- [Kernel Management](CachyOS-Kernel-Management) - Complete guide to managing kernels including installation, removal, switching, and configuration
-- [System Maintenance](CachyOS-System-Maintenance) - Complete guide to maintaining your system including updates, cleaning, disk space management, system health checks, and performance monitoring
-- [Security Configuration](CachyOS-Security-Configuration) - Complete guide to securing your system including firewall, user management, file permissions, encryption, SSH security, and best practices
-- [Backup and Restore](CachyOS-Backup-and-Restore) - Complete guide to backing up and restoring your system including file backups, system backups, automated backups, and restore procedures
+### Package Management
+- [Linux Package Management](Linux-Package-Management) - Complete guide to package management on Linux (Arch, CachyOS, Debian, Fedora, etc.)
+- [Repository Configuration](Linux-Repository-Configuration) - Guide to configuring package repositories
+- [Package Cleaning](Linux-Package-Cleaning) - Guide to cleaning packages and cache
+- [Arch Build System](Arch-Linux-Arch-Build-System) - Guide to building packages from source (Arch-based)
+- [Pacman Hooks](Arch-Linux-Pacman-Hooks) - Guide to pacman hooks (Arch-based)
 
-**Performance & Optimization:**
-- [Performance Guide](CachyOS-Performance-Guide) - Detailed explanation of performance optimizations including CPU instruction sets (x86-64-v3, v4, Zen4), BORE scheduler, LTO, PGO, BOLT, and custom kernel
-- [System Tweaks](CachyOS-System-Tweaks) - Comprehensive guide to system tweaks and optimizations including performance improvements, power management, network optimizations, file system tweaks, and desktop environment customizations
-- [Power Management](CachyOS-Power-Management) - Complete guide to power management including laptop battery optimization, CPU frequency scaling, and power saving
-- [sched-ext Tutorial](CachyOS-sched-ext-Tutorial) - Complete guide to sched-ext (extensible scheduler framework) including installation, configuration, and custom schedulers
+### System Configuration
+- [Post-Installation Guide](Linux-Post-Installation) - Complete guide to post-installation setup
+- [Bootloader Configuration](Linux-Bootloader-Configuration) - Complete guide to configuring GRUB, systemd-boot, rEFInd, and Limine
+- [Kernel Management](Linux-Kernel-Management) - Complete guide to managing kernels
+- [System Configuration](Linux-System-Configuration) - Complete guide to system configuration including systemd, services, and user management
+- [Boot Process](Arch-Linux-Boot-Process) - Complete guide to the boot process (Arch-specific)
+- [Initramfs](Arch-Linux-Initramfs) - Complete guide to initramfs configuration (Arch-specific)
+- [UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot) - Complete guide to UEFI and Secure Boot (Arch-specific)
+- [Process Management](Linux-Process-Management) - Complete guide to process management
+- [Log Management](Linux-Log-Management) - Complete guide to log management
+- [systemd Advanced](Linux-Systemd-Advanced) - Complete guide to advanced systemd usage
+- [User and Groups](Linux-User-Groups) - Complete guide to user and group management
+- [Shell Configuration](Linux-Shell-Configuration) - Complete guide to shell configuration
+- [Environment Variables](Linux-Environment-Variables) - Complete guide to environment variables
+- [Time Synchronization](Linux-Time-Synchronization) - Complete guide to time synchronization
+- [Locale and Language](Linux-Locale-and-Language) - Complete guide to locales and languages
 
-**Hardware Configuration:**
-- [Dual GPU Setup](CachyOS-Dual-GPU-Setup) - Guide for setting up systems with multiple graphics cards (NVIDIA+Intel, AMD+Intel, NVIDIA+AMD), switching between GPUs, and configuring applications to use specific GPUs
-- [Hardware Acceleration](CachyOS-Hardware-Acceleration) - Complete guide to hardware acceleration including VAAPI, VDPAU, GPU acceleration for video playback and encoding, browser acceleration, and video player configuration
-- [CHWD GPU Migration](CachyOS-CHWD-GPU-Migration) - Complete guide to using CHWD for GPU migration and driver management
-- [Printer Configuration](CachyOS-Printer-Configuration) - Complete guide to setting up and configuring printers including CUPS, USB printers, network printers, and troubleshooting
-- [Touchpad Configuration](CachyOS-Touchpad-Configuration) - Complete guide to configuring touchpads including gestures, sensitivity, and multi-touch settings
-- [Bluetooth Configuration](CachyOS-Bluetooth-Configuration) - Complete guide to configuring Bluetooth including device pairing, audio setup, and troubleshooting
-- [Laptop Configuration](CachyOS-Laptop-Configuration) - Complete guide to configuring on laptops including battery optimization, power management, touchpad, and function keys
+### Hardware Configuration
+- [Graphics Drivers](Linux-Graphics-Drivers) - Complete guide to installing and configuring graphics drivers for NVIDIA, AMD, and Intel GPUs
+- [Audio Configuration](Linux-Audio-Configuration) - Complete guide to audio configuration including PulseAudio, PipeWire, and ALSA
+- [Hardware Detection](Linux-Hardware-Detection) - Complete guide to hardware detection and driver installation
+- [Firmware](Linux-Firmware) - Complete guide to firmware installation and updates
+- [Hardware Acceleration](Linux-Hardware-Acceleration) - Complete guide to hardware acceleration (VAAPI, VDPAU)
+- [Multiple Monitors](Linux-Multiple-Monitors) - Complete guide to multiple monitor setup
+- [Input Devices](Linux-Input-Devices) - Complete guide to keyboard and mouse configuration
+- [Printer Configuration](Linux-Printer-Configuration) - Complete guide to printer setup
+- [Touchpad Configuration](Linux-Touchpad-Configuration) - Complete guide to touchpad configuration
+- [Bluetooth Configuration](Linux-Bluetooth-Configuration) - Complete guide to Bluetooth configuration
+- [Laptop Configuration](Linux-Laptop-Configuration) - Complete guide to laptop-specific configuration
+- [Scanner Configuration](Linux-Scanner-Configuration) - Complete guide to scanner setup
+- [Webcam Configuration](Linux-Webcam-Configuration) - Complete guide to webcam configuration
+- [Color Management](Linux-Color-Management) - Complete guide to color management and display calibration
+- [Microphone Configuration](Linux-Microphone-Configuration) - Complete guide to microphone setup
+- [Speakers and Headphones](Linux-Speakers-Headphones) - Complete guide to audio device setup
 
-**Software & Media:**
-- [Audio Configuration](CachyOS-Audio-Configuration) - Complete guide to audio configuration including PulseAudio, PipeWire, ALSA, device management, Bluetooth audio, and troubleshooting audio issues
-- [Multimedia Codecs](CachyOS-Multimedia-Codecs) - Complete guide to installing and configuring multimedia codecs for video and audio playback
-- [Gaming Configuration](CachyOS-Gaming-Configuration) - Complete gaming setup guide including Steam installation, Wine/Proton configuration, performance optimizations, gaming-specific tweaks, and troubleshooting gaming issues
-- [Development Environment](CachyOS-Development-Environment) - Complete guide to setting up development environments including programming languages, IDEs, build tools, and workflows
-- [Media Server Setup](CachyOS-Media-Server-Setup) - Complete guide to setting up media servers including Jellyfin, Plex, and other media server solutions
+### Desktop Environments & Window Managers
+- [Desktop Environments](Linux-Desktop-Environments) - Complete guide to installing and configuring desktop environments
+- [GNOME Guide](Linux-GNOME-Guide) - Complete guide to GNOME
+- [KDE Plasma Guide](Linux-KDE-Plasma-Guide) - Complete guide to KDE Plasma
+- [XFCE Guide](Linux-XFCE-Guide) - Complete guide to XFCE
+- [Window Managers](Linux-Window-Managers) - Complete guide to window managers (i3, Awesome, bspwm, Sway, etc.)
+- [Display Server Configuration](Linux-Display-Server-Configuration) - Complete guide to X11 vs Wayland
+- [Fonts and Themes](Linux-Fonts-and-Themes) - Complete guide to fonts and themes
 
-**Desktop Environments & Window Managers:**
-- [Desktop Environment Keybinds](CachyOS-Desktop-Environment-Keybinds) - Comprehensive guide to keyboard shortcuts for KDE Plasma, GNOME, XFCE, i3, Wayfire, and other desktop environments, including customization
-- [Display Server Configuration](CachyOS-Display-Server-Configuration) - Complete guide to display servers including X11 vs Wayland comparison, switching between them, desktop environment support, and troubleshooting
-- [KDE Plasma Guide](CachyOS-KDE-Plasma-Guide) - Complete guide to KDE Plasma including installation, configuration, customization, and KDE-specific features
-- [GNOME Guide](CachyOS-GNOME-Guide) - Complete guide to GNOME including installation, configuration, customization, and GNOME-specific features
-- [XFCE Guide](CachyOS-XFCE-Guide) - Complete guide to XFCE including installation, configuration, customization, and XFCE-specific features
-- [Window Managers Guide](CachyOS-Window-Managers-Guide) - Complete guide to window managers including i3, Wayfire, Qtile, Hyprland, Sway, and other tiling/compositing window managers
-- [Fonts and Themes](CachyOS-Fonts-and-Themes) - Complete guide to customizing fonts and themes including installation, configuration, and desktop customization
+### Networking & Security
+- [Networking](Linux-Networking) - Complete guide to network configuration
+- [Network Utilities](Linux-Network-Utilities) - Complete guide to network troubleshooting tools
+- [IP Routing](Linux-IP-Routing) - Complete guide to IP routing
+- [Network Bridges](Linux-Network-Bridges) - Complete guide to network bridges
+- [Network Bonding](Linux-Network-Bonding) - Complete guide to network bonding
+- [Security Configuration](Linux-Security-Configuration) - Complete guide to system security
+- [SSH Configuration](Linux-SSH-Configuration) - Complete guide to SSH setup
+- [System Hardening](Linux-System-Hardening) - Complete guide to system hardening
+- [SELinux and AppArmor](Linux-SELinux-AppArmor) - Complete guide to mandatory access control
+- [VPN Servers](Linux-VPN-Servers) - Complete guide to VPN servers
+- [Proxy Servers](Linux-Proxy-Servers) - Complete guide to proxy servers
+- [File Sharing](Linux-File-Sharing) - Complete guide to file sharing (Samba, NFS)
+- [Remote Desktop](Linux-Remote-Desktop) - Complete guide to remote desktop
+- [Screen Sharing](Linux-Screen-Sharing) - Complete guide to screen sharing
 
-**Networking & Remote Access:**
-- [Network Configuration](CachyOS-Network-Configuration) - Complete guide to network configuration including wired, wireless, VPN, DNS, NetworkManager, and troubleshooting
-- [File Sharing](CachyOS-File-Sharing) - Complete guide to file sharing including Samba (Windows file sharing), NFS, and network file sharing setup
-- [Remote Desktop](CachyOS-Remote-Desktop) - Complete guide to remote desktop including VNC, RDP, SSH X11 forwarding, and remote access setup
-- [Screen Sharing](CachyOS-Screen-Sharing) - Complete guide to screen sharing including Wayland screen sharing, X11 screen sharing, and application screen sharing
+### Applications & Software
+- [Gaming Configuration](Linux-Gaming-Configuration) - Complete gaming setup guide
+- [Development Environment](Linux-Development-Environment) - Complete guide to development environments
+- [Multimedia](Linux-Multimedia) - Complete guide to multimedia codecs and players
+- [Office Software](Linux-Office-Software) - Complete guide to office software
+- [Web Browsers](Linux-Web-Browsers) - Complete guide to web browsers
+- [Terminal Emulators](Linux-Terminal-Emulators) - Complete guide to terminal emulators
+- [File Managers](Linux-File-Managers) - Complete guide to file managers
+- [Text Editors](Linux-Text-Editors) - Complete guide to text editors
+- [Email Clients](Linux-Email-Clients) - Complete guide to email clients
+- [Image Editing](Linux-Image-Editing) - Complete guide to image editing
+- [Compression Tools](Linux-Compression-Tools) - Complete guide to compression tools
 
-**System Tools & Advanced:**
-- [Tools Guide](CachyOS-Tools-Guide) - Guide to custom tools including Hello, chwd (hardware detection), cachy-chroot, settings packages, package installer, and kernel manager
-- [Cachy Chroot Guide](CachyOS-Cachy-Chroot-Guide) - Complete guide to using cachy-chroot for system maintenance, recovery, and advanced operations
-- [Custom Applications](CachyOS-Custom-Applications) - Complete guide to custom applications including Hello, Package Installer, Browser, and other tools
-- [Virtualization Guide](CachyOS-Virtualization-Guide) - Complete guide to virtualization including QEMU/KVM, virt-manager, containers, GPU passthrough, and performance optimization
-- [Filesystem Management](CachyOS-Filesystem-Management) - Complete guide to filesystem management including ext4, btrfs, xfs, mounting, formatting, and optimization
-- [Time Synchronization](CachyOS-Time-Synchronization) - Complete guide to time synchronization including NTP, systemd-timesyncd, and timezone configuration
-- [Locale and Language](CachyOS-Locale-and-Language) - Complete guide to configuring locales and languages including language settings, input methods, and keyboard layouts
-- [Contributing](CachyOS-Contributing) - Complete guide to contributing including translations, documentation, bug reports, and community participation
+### System Management
+- [Filesystem Management](Linux-Filesystem-Management) - Complete guide to filesystem management
+- [Power Management](Linux-Power-Management) - Complete guide to power management
+- [Performance Tuning](Linux-Performance-Tuning) - Complete guide to performance tuning
+- [Backup and Restore](Linux-Backup-and-Restore) - Complete guide to backup and restore
+- [System Recovery](Linux-System-Recovery) - Complete guide to system recovery
+- [System Monitoring](Linux-System-Monitoring) - Complete guide to system monitoring
+- [Disk Utilities](Linux-Disk-Utilities) - Complete guide to disk utilities
+- [Package Signing](Linux-Package-Signing) - Complete guide to package signing
+
+### Storage & Advanced
+- [Disk Encryption](Linux-Disk-Encryption) - Complete guide to disk encryption
+- [LVM](Linux-LVM) - Complete guide to Logical Volume Management
+- [RAID](Linux-RAID) - Complete guide to RAID configuration
+- [Btrfs Guide](Linux-BTRFS-Guide) - Complete guide to Btrfs
+- [Snapshots](Linux-Snapshots) - Complete guide to system snapshots
+
+### Server Topics
+- [Web Servers](Linux-Web-Servers) - Complete guide to web servers (Apache, Nginx)
+- [Database Servers](Linux-Database-Servers) - Complete guide to database servers
+- [Mail Servers](Linux-Mail-Servers) - Complete guide to mail servers
+- [DNS Servers](Linux-DNS-Servers) - Complete guide to DNS servers
+
+### Advanced Topics
+- [Virtualization](Linux-Virtualization) - Complete guide to virtualization
+- [Container Orchestration](Linux-Container-Orchestration) - Complete guide to container orchestration
+- [Kernel Compilation](Linux-Kernel-Compilation) - Complete guide to kernel compilation
+- [Mirror Setup](Linux-Mirror-Setup) - Complete guide to mirror setup
+- [Custom Repositories](Linux-Custom-Repositories) - Complete guide to custom repositories
 
 ### System Troubleshooting & Monitoring
-- [Journalctl Troubleshooting for Beginners](Journalctl-Troubleshooting) - Comprehensive guide to using journalctl for viewing, filtering, and troubleshooting system logs on Linux systems
-- [Systemctl Troubleshooting Guide](Systemctl-Troubleshooting) - Complete guide to managing systemd services with systemctl, including service status, starting/stopping services, enabling at boot, and troubleshooting failed services
-- [PS Process Management & Troubleshooting](PS-Process-Management) - Guide to using ps for viewing processes, finding resource hogs, understanding process trees, and managing running processes
-- [Free & Top System Resource Monitoring](Free-Top-Resource-Monitoring) - Guide to monitoring system resources with free and top, including memory usage, CPU monitoring, and real-time process management
-
-### Network Configuration & Analysis
-- [SS Network Troubleshooting Guide](SS-Network-Troubleshooting) - Modern guide to using ss (Socket Statistics) for network troubleshooting, including viewing connections, finding processes using ports, and filtering network activity
-- [IP Network Interface Troubleshooting](IP-Network-Interface) - Guide to using the ip command for network interface management, including viewing interfaces, configuring IP addresses, and managing routing tables
-
-### System Diagnostics
-- [DF & DU Disk Space Troubleshooting](DF-DU-Disk-Space) - Guide to managing disk space with df and du, including finding large files, checking filesystem usage, and troubleshooting disk space issues
-- [DMESG Kernel Messages Guide](Dmesg-Kernel-Messages) - Guide to viewing kernel messages with dmesg, including hardware detection, driver issues, and boot-time troubleshooting
-- [LSOF List Open Files Guide](LSOF-List-Open-Files) - Guide to using lsof to find which processes are using files, ports, and directories, essential for troubleshooting "file in use" errors
-
-### File & Text Operations
-- [Find Command Guide](Find-Command-Guide) - Comprehensive guide to using find for locating files and directories by name, size, type, permissions, date, and more
-- [Grep Command Guide](Grep-Command-Guide) - Complete guide to using grep for searching text patterns in files, filtering command output, and extracting information with context options
-
-### Network Troubleshooting
-- [Ping & Traceroute Network Testing](Ping-Traceroute-Network-Testing) - Guide to using ping and traceroute for testing network connectivity, measuring latency, finding network bottlenecks, and troubleshooting network issues
+- [Journalctl Troubleshooting](Journalctl-Troubleshooting) - Comprehensive guide to using journalctl
+- [Systemctl Troubleshooting](Systemctl-Troubleshooting) - Complete guide to managing systemd services
+- [PS Process Management](PS-Process-Management) - Guide to using ps for process management
+- [Free & Top Resource Monitoring](Free-Top-Resource-Monitoring) - Guide to monitoring system resources
+- [SS Network Troubleshooting](SS-Network-Troubleshooting) - Guide to using ss for network troubleshooting
+- [IP Network Interface](IP-Network-Interface) - Guide to using the ip command
+- [DF & DU Disk Space](DF-DU-Disk-Space) - Guide to managing disk space
+- [DMESG Kernel Messages](Dmesg-Kernel-Messages) - Guide to viewing kernel messages
+- [LSOF List Open Files](LSOF-List-Open-Files) - Guide to using lsof
+- [Find Command Guide](Find-Command-Guide) - Comprehensive guide to using find
+- [Grep Command Guide](Grep-Command-Guide) - Complete guide to using grep
+- [Ping & Traceroute](Ping-Traceroute-Network-Testing) - Guide to network testing
 
 ---
 
-*All guides are written for beginners with detailed explanations and full examples.*
+*All guides are written for beginners with detailed explanations and full examples. Guides work across multiple Linux distributions unless otherwise specified.*
