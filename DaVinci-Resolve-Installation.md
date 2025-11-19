@@ -285,17 +285,21 @@ Arch Linux is a lightweight, flexible Linux distribution that gives you full con
 Open your terminal and run the following command to install all necessary packages:
 
 ```bash
-sudo pacman -S opencl-amd apr apr-util libxcrypt-compat
+sudo pacman -S rocm-opencl apr apr-util zlib libxcrypt-compat libcurl libcurl-devel mesa-libGLU
 ```
 
 **What each package does:**
-- `opencl-amd`: OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration
+- `rocm-opencl`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
 - `apr`: Apache Portable Runtime library - provides system-level functions that Resolve needs
 - `apr-util`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `zlib`: Data compression library - required for various file operations and data processing in Resolve
 - `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+- `libcurl`: Client-side URL transfer library - enables network functionality and downloading features in Resolve
+- `libcurl-devel`: Development files for libcurl - provides headers and libraries needed for building and running applications that use libcurl
+- `mesa-libGLU`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
 
 **What this does:**
-This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Arch Linux with an AMD GPU. The OpenCL package is particularly important as it enables GPU acceleration.
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Arch Linux with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
 
 **Step 2: Enter your password when prompted**
 
@@ -437,7 +441,7 @@ resolve
 - **Solution:** Make sure the installation completed successfully. Try launching from the application menu instead.
 
 **Issue: OpenCL/GPU not detected**
-- **Solution:** Verify that `opencl-amd` is installed: `pacman -Q opencl-amd`
+- **Solution:** Verify that `rocm-opencl` is installed: `pacman -Q rocm-opencl`
 - Make sure your AMD GPU drivers are installed: `pacman -Q xf86-video-amdgpu` or `pacman -Q mesa`
 
 **Issue: Libraries not found errors**
