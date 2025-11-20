@@ -28,6 +28,9 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Repository Configuration](Linux-Repository-Configuration) - Guide to configuring package repositories
 - [Package Cleaning](Linux-Package-Cleaning) - Guide to cleaning packages and cache
 - [Arch Build System](Arch-Linux-Arch-Build-System) - Guide to building packages from source (Arch-based)
+- [makepkg Guide](Linux-makepkg-Guide) - Building packages with makepkg
+- [yay Guide](Linux-yay-Guide) - yay AUR helper for Arch-based distributions
+- [paru Guide](Linux-paru-Guide) - paru AUR helper for Arch-based distributions
 - [Pacman Hooks](Arch-Linux-Pacman-Hooks) - Guide to pacman hooks (Arch-based)
 
 ### System Configuration
@@ -77,30 +80,95 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 ### Networking & Security
 - [Networking](Linux-Networking) - Complete guide to network configuration
 - [Network Utilities](Linux-Network-Utilities) - Complete guide to network troubleshooting tools
+- [nmcli Guide](Linux-nmcli-Guide) - NetworkManager command-line interface
+- [wget and curl Guide](Linux-wget-curl-Guide) - File downloads and HTTP requests
+- [nmap Guide](Linux-nmap-Guide) - Network scanning and port detection
+- [tcpdump Guide](Linux-tcpdump-Guide) - Network packet capture and analysis
+- [Wireshark Guide](Linux-Wireshark-Guide) - GUI network packet analyzer
+- [iperf3 Guide](Linux-iperf3-Guide) - Network performance testing
+- [netstat Guide](Linux-netstat-Guide) - Network connections and statistics
 - [IP Routing](Linux-IP-Routing) - Complete guide to IP routing
 - [Network Bridges](Linux-Network-Bridges) - Complete guide to network bridges
 - [Network Bonding](Linux-Network-Bonding) - Complete guide to network bonding
 - [Security Configuration](Linux-Security-Configuration) - Complete guide to system security
+- [Firewall Configuration](Linux-Firewall-Configuration) - UFW, firewalld, and firewall setup
+- [iptables Guide](Linux-iptables-Guide) - Advanced firewall configuration
 - [SSH Configuration](Linux-SSH-Configuration) - Complete guide to SSH setup
+- [SSH Tunneling](Linux-SSH-Tunneling) - Port forwarding and secure connections
 - [System Hardening](Linux-System-Hardening) - Complete guide to system hardening
 - [SELinux and AppArmor](Linux-SELinux-AppArmor) - Complete guide to mandatory access control
 - [VPN Servers](Linux-VPN-Servers) - Complete guide to VPN servers
 - [Proxy Servers](Linux-Proxy-Servers) - Complete guide to proxy servers
 - [File Sharing](Linux-File-Sharing) - Complete guide to file sharing (Samba, NFS)
+- [Samba Guide](Linux-Samba-Guide) - Windows-compatible file sharing
+- [NFS Guide](Linux-NFS-Guide) - Network File System setup
 - [Remote Desktop](Linux-Remote-Desktop) - Complete guide to remote desktop
 - [Screen Sharing](Linux-Screen-Sharing) - Complete guide to screen sharing
 
 ### Applications & Software
+
+**Gaming:**
 - [Gaming Configuration](Linux-Gaming-Configuration) - Complete gaming setup guide
+- [Steam Guide](Linux-Steam-Guide) - Complete Steam setup and configuration
+- [Wine and Proton](Linux-Wine-Proton-Guide) - Wine and Proton setup for Windows applications
+- [Lutris Guide](Linux-Lutris-Guide) - Gaming platform for managing games from multiple sources
+- [Game Controllers](Linux-Game-Controllers) - Complete guide to game controllers (Xbox, PlayStation, generic)
+- [OBS Studio Guide](Linux-OBS-Studio-Guide) - Streaming and recording setup
+
+**Communication & Media:**
+- [Discord Guide](Linux-Discord-Guide) - Discord installation and configuration
+- [Spotify Guide](Linux-Spotify-Guide) - Spotify music streaming setup
+
+**Development:**
 - [Development Environment](Linux-Development-Environment) - Complete guide to development environments
+- [VS Code Guide](Linux-VS-Code-Guide) - Visual Studio Code setup and configuration
+- [Git Guide](Linux-Git-Guide) - Version control with Git
+- [Python Guide](Linux-Python-Guide) - Python programming setup
+- [Node.js Guide](Linux-Node.js-Guide) - Node.js and npm setup
+- [Go Language Guide](Linux-Go-Language-Guide) - Go programming language setup
+- [Rust Guide](Linux-Rust-Guide) - Rust programming language setup
+- [Java Guide](Linux-Java-Guide) - Java and JDK setup
+- [Docker Guide](Linux-Docker-Guide) - Container platform setup
+- [Podman Guide](Linux-Podman-Guide) - Rootless container platform
+- [Android Development](Linux-Android-Development) - Android app development setup
+
+**Multimedia:**
 - [Multimedia](Linux-Multimedia) - Complete guide to multimedia codecs and players
+- [Video Editing Guide](Linux-Video-Editing-Guide) - Video editing software (Kdenlive, DaVinci Resolve, etc.)
+- [FFmpeg Guide](Linux-FFmpeg-Guide) - Video/audio conversion and encoding
+- [VLC Guide](Linux-VLC-Guide) - VLC Media Player setup
+- [MPV Guide](Linux-MPV-Guide) - MPV video player setup
+- [Audio Production:](Linux-DAW-Software-Guide) - Digital Audio Workstations (Ardour, Reaper, LMMS)
+- [JACK Audio Guide](Linux-JACK-Audio-Guide) - Low-latency audio server
+- [MIDI Configuration](Linux-MIDI-Configuration) - MIDI devices and software
+
+**Image & Graphics:**
+- [Image Editing](Linux-Image-Editing) - Complete guide to image editing
+- [GIMP Guide](Linux-GIMP-Guide) - GIMP image editor setup
+- [Inkscape Guide](Linux-Inkscape-Guide) - Vector graphics editor
+- [Krita Guide](Linux-Krita-Guide) - Digital painting and art creation
+- [Blender Guide](Linux-Blender-Guide) - 3D modeling, animation, and rendering
+
+**Office & Productivity:**
 - [Office Software](Linux-Office-Software) - Complete guide to office software
+- [LibreOffice Guide](Linux-LibreOffice-Guide) - LibreOffice suite setup
+- [Thunderbird Guide](Linux-Thunderbird-Guide) - Email client setup
+- [LaTeX Guide](Linux-LaTeX-Guide) - Document typesetting
+
+**Scientific Computing:**
+- [Scientific Computing](Linux-Scientific-Computing) - Python scientific libraries, R, MATLAB alternatives
+- [Jupyter Guide](Linux-Jupyter-Guide) - Jupyter notebooks for data science
+
+**General Applications:**
 - [Web Browsers](Linux-Web-Browsers) - Complete guide to web browsers
 - [Terminal Emulators](Linux-Terminal-Emulators) - Complete guide to terminal emulators
 - [File Managers](Linux-File-Managers) - Complete guide to file managers
 - [Text Editors](Linux-Text-Editors) - Complete guide to text editors
+- [nano Guide](Linux-nano-Guide) - nano text editor setup and usage
+- [Vim Guide](Linux-Vim-Guide) - Vim text editor complete guide
+- [Emacs Guide](Linux-Emacs-Guide) - Emacs text editor setup
+- [Neovim Guide](Linux-Neovim-Guide) - Modern Vim with Neovim
 - [Email Clients](Linux-Email-Clients) - Complete guide to email clients
-- [Image Editing](Linux-Image-Editing) - Complete guide to image editing
 - [Compression Tools](Linux-Compression-Tools) - Complete guide to compression tools
 
 ### System Management
@@ -108,10 +176,15 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Power Management](Linux-Power-Management) - Complete guide to power management
 - [Performance Tuning](Linux-Performance-Tuning) - Complete guide to performance tuning
 - [Backup and Restore](Linux-Backup-and-Restore) - Complete guide to backup and restore
+- [rsync Guide](Linux-rsync-Guide) - File synchronization and backup
+- [tar Guide](Linux-tar-Guide) - Creating and extracting archives
 - [System Recovery](Linux-System-Recovery) - Complete guide to system recovery
 - [System Monitoring](Linux-System-Monitoring) - Complete guide to system monitoring
+- [htop Guide](Linux-htop-Guide) - Interactive process monitor
 - [Disk Utilities](Linux-Disk-Utilities) - Complete guide to disk utilities
 - [Package Signing](Linux-Package-Signing) - Complete guide to package signing
+- [cron Guide](Linux-cron-Guide) - Scheduled task automation
+- [systemd Timers Guide](Linux-systemd-Timers-Guide) - Modern task scheduling with systemd
 
 ### Storage & Advanced
 - [Disk Encryption](Linux-Disk-Encryption) - Complete guide to disk encryption
@@ -122,7 +195,13 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 ### Server Topics
 - [Web Servers](Linux-Web-Servers) - Complete guide to web servers (Apache, Nginx)
+- [Apache Guide](Linux-Apache-Guide) - Apache HTTP Server setup and configuration
+- [Nginx Guide](Linux-Nginx-Guide) - Nginx web server setup and server blocks
+- [PHP Guide](Linux-PHP-Guide) - PHP installation and web server integration
 - [Database Servers](Linux-Database-Servers) - Complete guide to database servers
+- [PostgreSQL Guide](Linux-PostgreSQL-Guide) - PostgreSQL database setup
+- [MySQL/MariaDB Guide](Linux-MySQL-MariaDB-Guide) - MySQL and MariaDB setup
+- [MongoDB Guide](Linux-MongoDB-Guide) - MongoDB NoSQL database setup
 - [Mail Servers](Linux-Mail-Servers) - Complete guide to mail servers
 - [DNS Servers](Linux-DNS-Servers) - Complete guide to DNS servers
 
@@ -145,7 +224,78 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [LSOF List Open Files](LSOF-List-Open-Files) - Guide to using lsof
 - [Find Command Guide](Find-Command-Guide) - Comprehensive guide to using find
 - [Grep Command Guide](Grep-Command-Guide) - Complete guide to using grep
+- [sed and awk Guide](Linux-sed-awk-Guide) - Text processing with sed and awk
 - [Ping & Traceroute](Ping-Traceroute-Network-Testing) - Guide to network testing
+
+### Terminal & Scripting
+- [tmux and screen Guide](Linux-tmux-screen-Guide) - Terminal multiplexers for session management
+- [Bash Scripting Guide](Linux-Bash-Scripting-Guide) - Bash scripting and automation
+- [zsh Guide](Linux-zsh-Guide) - zsh shell with Oh My Zsh
+- [Fish Guide](Linux-Fish-Guide) - Fish shell setup and configuration
+
+### System Utilities
+- [udev Guide](Linux-udev-Guide) - Device management and udev rules
+- [sysctl Guide](Linux-sysctl-Guide) - Kernel parameters and system tuning
+- [logrotate Guide](Linux-logrotate-Guide) - Log rotation and management
+- [chmod and chown Guide](Linux-chmod-chown-Guide) - File permissions and ownership
+- [mount Guide](Linux-mount-Guide) - Mounting filesystems and devices
+- [umount Guide](Linux-umount-Guide) - Unmounting filesystems safely
+- [lsblk Guide](Linux-lsblk-Guide) - Listing block devices
+- [fdisk Guide](Linux-fdisk-Guide) - Disk partitioning with fdisk
+- [cfdisk Guide](Linux-cfdisk-Guide) - User-friendly disk partitioning
+- [parted Guide](Linux-parted-Guide) - Advanced disk partitioning
+- [mkfs Guide](Linux-mkfs-Guide) - Creating filesystems
+- [swap Guide](Linux-swap-Guide) - Swap files and partitions
+- [dd Guide](Linux-dd-Guide) - Disk cloning and image creation
+
+### User & Group Management
+- [sudo Guide](Linux-sudo-Guide) - sudo configuration and usage
+- [su Guide](Linux-su-Guide) - Switching users and becoming root
+- [passwd Guide](Linux-passwd-Guide) - Password management
+- [PAM Guide](Linux-PAM-Guide) - Pluggable Authentication Modules
+- [useradd Guide](Linux-useradd-Guide) - Creating user accounts
+- [usermod Guide](Linux-usermod-Guide) - Modifying user accounts
+- [userdel Guide](Linux-userdel-Guide) - Deleting user accounts
+- [groupadd Guide](Linux-groupadd-Guide) - Creating groups
+- [groupmod Guide](Linux-groupmod-Guide) - Modifying groups
+- [groupdel Guide](Linux-groupdel-Guide) - Deleting groups
+- [gpasswd Guide](Linux-gpasswd-Guide) - Group password and member management
+- [chage Guide](Linux-chage-Guide) - Password expiration and account aging
+- [whoami Guide](Linux-whoami-Guide) - Current user identification
+- [id Guide](Linux-id-Guide) - User and group ID information
+- [who Guide](Linux-who-Guide) - Logged in users
+- [w Guide](Linux-w-Guide) - User activity and system load
+- [last Guide](Linux-last-Guide) - Login history
+- [lastlog Guide](Linux-lastlog-Guide) - Last login information
+
+### Text Processing & File Utilities
+- [cut Guide](Linux-cut-Guide) - Extracting columns and fields
+- [sort Guide](Linux-sort-Guide) - Sorting text and data
+- [uniq Guide](Linux-uniq-Guide) - Removing duplicates
+- [wc Guide](Linux-wc-Guide) - Counting lines, words, characters
+- [head and tail Guide](Linux-head-tail-Guide) - Viewing file beginnings and endings
+- [less Guide](Linux-less-Guide) - Advanced file pager
+- [more Guide](Linux-more-Guide) - Basic file pager
+- [cat Guide](Linux-cat-Guide) - Displaying and concatenating files
+- [tac Guide](Linux-tac-Guide) - Reversing file output
+- [echo Guide](Linux-echo-Guide) - Text output
+- [printf Guide](Linux-printf-Guide) - Formatted output
+
+### File Operations
+- [ls Guide](Linux-ls-Guide) - Listing files and directories
+- [cd Guide](Linux-cd-Guide) - Changing directories
+- [pwd Guide](Linux-pwd-Guide) - Print working directory
+- [mkdir Guide](Linux-mkdir-Guide) - Creating directories
+- [rmdir Guide](Linux-rmdir-Guide) - Removing empty directories
+- [rm Guide](Linux-rm-Guide) - Removing files and directories
+- [cp Guide](Linux-cp-Guide) - Copying files and directories
+- [mv Guide](Linux-mv-Guide) - Moving and renaming files
+- [touch Guide](Linux-touch-Guide) - Creating files and updating timestamps
+- [ln Guide](Linux-ln-Guide) - Creating symbolic and hard links
+- [readlink Guide](Linux-readlink-Guide) - Reading symbolic link targets
+- [realpath Guide](Linux-realpath-Guide) - Resolving absolute canonical paths
+- [stat Guide](Linux-stat-Guide) - File statistics and information
+- [file Guide](Linux-file-Guide) - File type detection and identification
 
 ---
 
