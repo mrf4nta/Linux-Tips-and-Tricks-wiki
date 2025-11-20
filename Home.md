@@ -19,6 +19,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Arch Linux Installation Guide](Arch-Linux-Installation-Guide) - Complete step-by-step installation guide (Updated for 2025: Archinstall 3.0.12, Linux 6.17 kernel)
 - [Arch Linux General Recommendations](Arch-Linux-General-Recommendations) - Essential post-installation steps and best practices
 - [Arch Linux List of Applications](Arch-Linux-List-of-Applications) - Comprehensive list of applications by category
+- [Arch Linux Pacman Configuration](Arch-Linux-Pacman-Configuration) - Complete guide to configuring pacman.conf (Updated for Pacman 7.1, 2025)
 - [CachyOS Getting Started](CachyOS-Getting-Started) - Comprehensive introduction to CachyOS
 - [CachyOS Installation Guide](CachyOS-Installation-Guide) - Complete installation guide for CachyOS
 - [CachyOS Performance Guide](CachyOS-Performance-Guide) - Detailed explanation of CachyOS performance optimizations
@@ -27,6 +28,8 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 ### Package Management
 - [Linux Package Management](Linux-Package-Management) - Complete guide to package management on Linux (Arch, CachyOS, Debian, Fedora, etc.)
+- [Arch Linux Pacman Configuration](Arch-Linux-Pacman-Configuration) - Complete guide to configuring pacman.conf (Updated for Pacman 7.1, 2025)
+- [Arch Linux Pacman Tips & Troubleshooting](Arch-Linux-Pacman-Tips-Troubleshooting) - Tips, tricks, and troubleshooting for pacman
 - [Repository Configuration](Linux-Repository-Configuration) - Guide to configuring package repositories
 - [Package Cleaning](Linux-Package-Cleaning) - Guide to cleaning packages and cache
 - [Arch Build System](Arch-Linux-Arch-Build-System) - Guide to building packages from source (Arch-based)

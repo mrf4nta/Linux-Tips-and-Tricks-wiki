@@ -49,9 +49,8 @@ sudo apt install mongodb-org
 **Start MongoDB:**
 
 ```bash
-# Enable service
-sudo systemctl enable mongodb
-sudo systemctl start mongodb
+# Enable and start service (recommended method)
+sudo systemctl enable --now mongodb
 
 # Check status
 systemctl status mongodb

@@ -114,7 +114,11 @@ Server = https://example.com/repo/$arch
 **Update:**
 
 ```bash
-sudo pacman -Sy
+# Update database (use -Syu for full update)
+sudo pacman -Syu
+
+# Note: -Sy without -u can cause dependency issues
+# Only use -Sy when specifically checking package availability
 ```
 
 ---
