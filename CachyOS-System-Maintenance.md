@@ -48,23 +48,21 @@ Complete beginner-friendly guide to maintaining your CachyOS system, including u
 
 ### Updating System
 
-**Update package database:**
-```bash
-sudo pacman -Sy
-```
-
-**What this does:**
-- Downloads latest package information
-- Updates local package database
-- Required before installing new packages
-
-**Full system update:**
+**Update system (recommended method):**
 ```bash
 sudo pacman -Syu
 ```
 
 **What this does:**
-- Updates package database
+- `-S`: Synchronize (install/update packages)
+- `-y`: Download fresh package database from servers
+- `-u`: Upgrade installed packages to newer versions
+
+**Important:** Always use `-Syu` together. Using `-Sy` without `-u` can cause dependency issues.
+
+**What happens:**
+- Downloads latest package information
+- Updates local package database
 - Upgrades all installed packages
 - Keeps system current
 

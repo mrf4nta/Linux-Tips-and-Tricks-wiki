@@ -463,12 +463,9 @@ yay -S google-chrome
 
 ### How Do I Update My System?
 
-**Regular updates:**
+**Regular updates (recommended method):**
 ```bash
-# Update package database
-sudo pacman -Sy
-
-# Upgrade all packages
+# Update package database and upgrade (always use -Syu together)
 sudo pacman -Syu
 ```
 
@@ -656,9 +653,10 @@ sudo pacman -Syu
 
 **Solutions:**
 
-1. **Update package database:**
+1. **Update package database (use -Syu for full update):**
    ```bash
-   sudo pacman -Sy
+   # Always use -Syu together to avoid dependency issues
+   sudo pacman -Syu
    ```
 
 2. **Fix package database:**

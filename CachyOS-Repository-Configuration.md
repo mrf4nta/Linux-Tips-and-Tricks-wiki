@@ -373,9 +373,10 @@ Priority = 25
 
 ### Update Frequency
 
-**Update package database regularly:**
+**Update package database regularly (use -Syu for full update):**
 ```bash
-sudo pacman -Sy
+# Always use -Syu together to avoid dependency issues
+sudo pacman -Syu
 ```
 
 **What this does:**
@@ -496,9 +497,10 @@ sudo pacman-key --lsign-key repository-key-id
 - Verifies package signatures
 - Required for signed repositories
 
-**Update package database:**
+**Update package database (use -Syu for full update):**
 ```bash
-sudo pacman -Sy
+# Always use -Syu together to avoid dependency issues
+sudo pacman -Syu
 ```
 
 **What this does:**
@@ -517,9 +519,10 @@ SigLevel = Never
 
 **⚠️ Warning**: `SigLevel = Never` disables signature checking (less secure)
 
-**Update:**
+**Update (use -Syu for full update):**
 ```bash
-sudo pacman -Sy
+# Always use -Syu together to avoid dependency issues
+sudo pacman -Syu
 ```
 
 ---
@@ -534,9 +537,10 @@ error: failed retrieving file 'package.pkg.tar.zst' from mirror: The requested U
 ```
 
 **Solutions:**
-1. **Update package database:**
+1. **Update package database (use -Syu for full update):**
    ```bash
-   sudo pacman -Sy
+   # Always use -Syu together to avoid dependency issues
+   sudo pacman -Syu
    ```
 
 2. **Check mirror status:**

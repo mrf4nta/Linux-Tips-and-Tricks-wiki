@@ -376,10 +376,8 @@ sudo vim /etc/hosts
 **Update system:**
 
 ```bash
-# Update package database
-sudo pacman -Sy
-
-# Update all packages
+# Update package database and upgrade (recommended)
+# Note: Always use -Syu together to avoid dependency issues
 sudo pacman -Syu
 
 # Check for updates

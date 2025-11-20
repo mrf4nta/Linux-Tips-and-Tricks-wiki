@@ -17,6 +17,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 **Arch Linux & CachyOS:**
 - [Arch Linux Getting Started](Arch-Linux-Getting-Started) - Comprehensive introduction to Arch Linux
 - [Arch Linux Installation Guide](Arch-Linux-Installation-Guide) - Complete step-by-step installation guide (Updated for 2025: Archinstall 3.0.12, Linux 6.17 kernel)
+- [Arch Linux Archinstall Guide](Arch-Linux-Archinstall-Guide) - Complete guide to using Archinstall interactive installer (Updated for Archinstall 3.0.12, 2025)
 - [Arch Linux General Recommendations](Arch-Linux-General-Recommendations) - Essential post-installation steps and best practices
 - [Arch Linux List of Applications](Arch-Linux-List-of-Applications) - Comprehensive list of applications by category
 - [Arch Linux Pacman Configuration](Arch-Linux-Pacman-Configuration) - Complete guide to configuring pacman.conf (Updated for Pacman 7.1, 2025)

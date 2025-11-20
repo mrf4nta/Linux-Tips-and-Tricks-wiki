@@ -582,9 +582,9 @@ error: target not found: package-name
 ```
 
 **Solutions:**
-1. **Update package database:**
+1. **Update package database (use -Syu to avoid dependency issues):**
    ```bash
-   sudo pacman -Sy
+   sudo pacman -Syu
    ```
 
 2. **Check package name:**
@@ -632,9 +632,9 @@ error: failed to commit transaction (invalid or corrupted package)
    sudo pacman -Sc
    ```
 
-2. **Update package database:**
+2. **Update package database (use -Syu to avoid dependency issues):**
    ```bash
-   sudo pacman -Sy
+   sudo pacman -Syu
    ```
 
 3. **Reinstall package:**

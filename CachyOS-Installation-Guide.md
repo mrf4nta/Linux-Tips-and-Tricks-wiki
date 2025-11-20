@@ -967,10 +967,8 @@ fdisk -l
 **After logging in, update your system:**
 
 ```bash
-# Update package database
-sudo pacman -Sy
-
-# Upgrade all packages
+# Update package database and upgrade (recommended)
+# Note: Always use -Syu together to avoid dependency issues
 sudo pacman -Syu
 ```
 

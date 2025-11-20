@@ -723,8 +723,7 @@ reboot
 1. **Login** as root or your user
 2. **Enable NetworkManager** (if installed):
    ```bash
-   systemctl enable NetworkManager
-   systemctl start NetworkManager
+   sudo systemctl enable --now NetworkManager
    ```
 3. **Connect to network**:
    ```bash

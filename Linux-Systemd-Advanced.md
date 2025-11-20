@@ -78,11 +78,12 @@ WantedBy=multi-user.target
 # Reload systemd
 sudo systemctl daemon-reload
 
-# Enable service
-sudo systemctl enable myservice.service
+# Enable and start service (recommended method)
+sudo systemctl enable --now myservice.service
 
-# Start service
-sudo systemctl start myservice.service
+# Alternative method (for learning):
+# sudo systemctl enable myservice.service
+# sudo systemctl start myservice.service
 ```
 
 ---

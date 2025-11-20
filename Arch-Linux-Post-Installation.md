@@ -55,9 +55,8 @@ sudo pacman-key --refresh-keys
 **If NetworkManager was installed:**
 
 ```bash
-# Enable NetworkManager
-sudo systemctl enable NetworkManager
-sudo systemctl start NetworkManager
+# Enable and start NetworkManager (recommended method)
+sudo systemctl enable --now NetworkManager
 
 # Check status
 systemctl status NetworkManager

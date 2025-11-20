@@ -95,8 +95,9 @@ Server = file:///home/user/repo
 **Sync:**
 
 ```bash
-# Update database
-sudo pacman -Sy
+# Update database and upgrade (recommended)
+# Note: Use -Syu to avoid dependency issues
+sudo pacman -Syu
 
 # Install from custom repo
 sudo pacman -S package-name

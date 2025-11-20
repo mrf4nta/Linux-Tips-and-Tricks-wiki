@@ -31,21 +31,19 @@ This guide covers essential steps to take after installing CachyOS to optimize y
 
 ### How to Update
 
-**Step 1: Update package database**
+**Update system (recommended method):**
 ```bash
-sudo pacman -Sy
+sudo pacman -Syu
 ```
 
 **What this does:**
 - `sudo`: Runs with administrator privileges
 - `pacman`: Arch Linux package manager
-- `-S`: Synchronize (refresh package database)
+- `-S`: Synchronize (install/update packages)
 - `-y`: Download fresh package database from servers
+- `-u`: Upgrade installed packages to newer versions
 
-**Step 2: Upgrade all packages**
-```bash
-sudo pacman -Syu
-```
+**Important:** Always use `-Syu` together. Using `-Sy` without `-u` can cause dependency issues.
 
 **What this does:**
 - `-Syu`: Synchronize, update package database, and upgrade all packages
@@ -772,8 +770,8 @@ sudo ufw enable
 
 **Manual update check:**
 ```bash
-# Check for security updates
-sudo pacman -Sy
+# Check for security updates (use -Syu for full update)
+sudo pacman -Syu
 pacman -Qu
 ```
 

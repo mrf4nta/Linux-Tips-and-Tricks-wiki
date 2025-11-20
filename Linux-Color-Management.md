@@ -23,9 +23,8 @@ Complete beginner-friendly guide to color management on Linux, covering Arch Lin
 # Arch/CachyOS
 sudo pacman -S colord
 
-# Enable service
-sudo systemctl enable colord
-sudo systemctl start colord
+# Enable and start service (recommended method)
+sudo systemctl enable --now colord
 ```
 
 **Debian/Ubuntu:**

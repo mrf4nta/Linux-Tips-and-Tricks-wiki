@@ -231,8 +231,10 @@ Server = https://example.com/repo
 **Check repository:**
 
 ```bash
-# Check repository
-sudo pacman -Sy
+# Check repository (use -Syu for full update)
+# Note: -Sy without -u can cause dependency issues
+# Only use for quick repository connectivity check
+sudo pacman -Syu
 
 # Check mirrors
 curl -I https://mirror.example.com/repo
