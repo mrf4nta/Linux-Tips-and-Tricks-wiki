@@ -36,9 +36,12 @@ sudo pacman -S plasma-meta
 # Install SDDM
 sudo pacman -S sddm
 
-# Enable SDDM
-sudo systemctl enable sddm
-sudo systemctl start sddm
+# Enable and start SDDM (recommended method)
+sudo systemctl enable --now sddm
+
+# Alternative method (for learning):
+# sudo systemctl enable sddm
+# sudo systemctl start sddm
 ```
 
 ---

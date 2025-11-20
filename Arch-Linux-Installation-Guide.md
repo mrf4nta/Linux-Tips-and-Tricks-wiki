@@ -28,12 +28,26 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 
 **Before starting:**
 
-- [ ] Bootable USB drive with Arch Linux ISO
+- [ ] Bootable USB drive with Arch Linux ISO (November 2025 or later recommended)
 - [ ] Internet connection (wired recommended)
 - [ ] Backup of important data
 - [ ] Hardware specifications noted
 - [ ] At least 1-2 hours available
 - [ ] ArchWiki open for reference
+
+### Installation Methods
+
+**Two ways to install Arch Linux:**
+
+1. **Archinstall (Recommended for beginners)**
+   - Interactive installer (Archinstall 3.0.12 in November 2025 ISO)
+   - Guided setup process
+   - Easier for new users
+
+2. **Manual Installation (This guide)**
+   - Full control over installation
+   - Learn how Arch works
+   - More customization
 
 ### Important Notes
 
@@ -43,6 +57,7 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 - ⚠️ **Backup everything important**
 - ⚠️ **Have ArchWiki open**: https://wiki.archlinux.org/title/Installation_guide
 - ⚠️ **Take your time** - don't rush
+- 📅 **2025 Update**: November 2025 ISO includes Linux 6.17 kernel and Archinstall 3.0.12
 
 ---
 
@@ -66,6 +81,26 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 
 - **Arch Linux install medium (x86_64, UEFI)**
 - **Arch Linux install medium (x86_64, BIOS)**
+- **Archinstall** (if using November 2025+ ISO)
+
+### Using Archinstall (Easier Method)
+
+**For beginners, use Archinstall:**
+
+```bash
+# After booting, run:
+archinstall
+
+# Follow interactive prompts:
+# - Language
+# - Keyboard layout
+# - Disk partitioning
+# - Desktop environment
+# - User account
+# - Bootloader
+```
+
+**Note:** Archinstall 3.0.12 (November 2025) includes improved reliability and security features.
 
 **Choose based on your system:**
 - **UEFI**: Modern systems (2012+)

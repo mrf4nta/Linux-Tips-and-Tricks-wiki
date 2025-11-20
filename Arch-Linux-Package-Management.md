@@ -48,6 +48,12 @@ Complete beginner-friendly guide to managing packages on Arch Linux using pacman
 
 **pacman** is Arch Linux's package manager.
 
+**Current version (2025):**
+- **Pacman 7.1**: Latest version with security enhancements
+- Improved package verification
+- Better dependency resolution
+- Enhanced security features
+
 **Features:**
 - Install/remove packages
 - Update system
@@ -197,16 +203,17 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ```bash
 # Update package database
-sudo pacman -Sy
+# Update database and upgrade (recommended)
+sudo pacman -Syu
 
-# Update specific repository
-sudo pacman -Sy repository-name
+# Note: Using -Sy without -u can cause dependency issues
+# Always use -Syu for updates
 ```
 
-**Explanation:**
-- `-Sy`: Sync (refresh) package database
-- Downloads latest package lists
-- Doesn't install updates
+**Important Note:**
+- **Always use `-Syu` together** - Using `-Sy` without `-u` can cause dependency issues
+- `-Syu`: Sync database AND upgrade packages (recommended)
+- Only use `-Sy` when specifically needed (e.g., checking package availability)
 
 ### Upgrade System
 

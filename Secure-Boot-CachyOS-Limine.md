@@ -296,7 +296,7 @@ Before proceeding further, it's crucial to backup your Secure Boot variables. Th
 First, install the efitools package:
 
 ```bash
-sudo pacman -Sy efitools
+sudo pacman -S efitools
 ```
 
 **What this does:**

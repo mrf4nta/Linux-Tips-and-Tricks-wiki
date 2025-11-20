@@ -1,15 +1,15 @@
-# 📦 Linux rsync Guide
+# 🔄 Linux rsync Guide
 
-Complete beginner-friendly guide to rsync on Linux, covering Arch Linux, CachyOS, and other distributions including installation, file synchronization, and backup operations.
+Complete beginner-friendly guide to rsync on Linux, covering Arch Linux, CachyOS, and other distributions including file synchronization, backup strategies, and efficient file transfer.
 
 ---
 
 ## 📋 Table of Contents
 
 1. [rsync Installation](#rsync-installation)
-2. [Basic Usage](#basic-usage)
-3. [Advanced Options](#advanced-options)
-4. [Remote Synchronization](#remote-synchronization)
+2. [rsync Basics](#rsync-basics)
+3. [Synchronization](#synchronization)
+4. [Remote Sync](#remote-sync)
 5. [Troubleshooting](#troubleshooting)
 
 ---
@@ -23,8 +23,6 @@ Complete beginner-friendly guide to rsync on Linux, covering Arch Linux, CachyOS
 ```bash
 # Install rsync
 sudo pacman -S rsync
-
-# Usually pre-installed
 ```
 
 **Debian/Ubuntu:**
@@ -39,153 +37,129 @@ sudo apt install rsync
 sudo dnf install rsync
 ```
 
-### Verify Installation
-
-**Check rsync:**
-
-```bash
-# Check version
-rsync --version
-```
-
 ---
 
-## 📝 Basic Usage
+## 🔄 rsync Basics
 
 ### Copy Files
 
-**Basic copy:**
+**Basic usage:**
 
 ```bash
 # Copy files
-rsync -av source/ destination/
+rsync source/ destination/
 
-# Options:
-# -a: Archive mode (preserves permissions, timestamps)
-# -v: Verbose
+# Copies files from source to destination
 ```
 
-### Sync Directories
+### Dry Run
 
-**Synchronize:**
+**Test without copying:**
 
 ```bash
-# Sync directories
-rsync -av /source/ /destination/
+# Dry run (test)
+rsync -avn source/ destination/
 
-# Trailing slash matters:
-# source/ = contents of source
-# source = source directory itself
+# -a = archive mode
+# -v = verbose
+# -n = dry run (no actual copy)
 ```
 
 ---
 
-## ⚡ Advanced Options
+## 📊 Synchronization
+
+### Archive Mode
+
+**Preserve everything:**
+
+```bash
+# Archive mode
+rsync -av source/ destination/
+
+# -a = archive (preserves permissions, timestamps, etc.)
+# -v = verbose (shows progress)
+```
 
 ### Delete Extra Files
 
-**Mirror destination:**
+**Mirror source:**
 
 ```bash
-# Delete files in destination not in source
+# Delete files not in source
 rsync -av --delete source/ destination/
-```
 
-### Exclude Files
-
-**Exclude patterns:**
-
-```bash
-# Exclude files
-rsync -av --exclude '*.log' source/ destination/
-
-# Exclude multiple
-rsync -av --exclude '*.log' --exclude '*.tmp' source/ destination/
-```
-
-### Progress
-
-**Show progress:**
-
-```bash
-# Show progress
-rsync -av --progress source/ destination/
-
-# Human-readable
-rsync -avh source/ destination/
+# --delete = removes files not in source
 ```
 
 ---
 
-## 🌐 Remote Synchronization
+## 🌐 Remote Sync
 
-### Remote Sync
+### Over SSH
 
-**Sync to remote:**
+**Remote synchronization:**
 
 ```bash
 # Sync to remote server
-rsync -av source/ user@remote-server:/destination/
+rsync -av source/ user@server:/path/destination/
 
-# Sync from remote
-rsync -av user@remote-server:/source/ destination/
+# Uses SSH for transfer
 ```
 
-### SSH Options
+### From Remote
 
-**SSH configuration:**
+**Download from server:**
 
 ```bash
-# Use SSH
-rsync -av -e ssh source/ user@remote:/dest/
+# Sync from remote server
+rsync -av user@server:/path/source/ destination/
 
-# SSH options
-rsync -av -e "ssh -p 2222" source/ user@remote:/dest/
+# Downloads from remote
 ```
 
 ---
 
 ## 🔧 Troubleshooting
 
-### Permission Errors
+### rsync Not Found
 
-**Fix permissions:**
+**Check installation:**
 
 ```bash
-# Use sudo if needed
-sudo rsync -av source/ destination/
+# Check rsync
+which rsync
 
-# Or preserve ownership
-rsync -av --no-owner --no-group source/ destination/
+# Install if missing
+sudo pacman -S rsync
 ```
 
-### Connection Issues
+### Permission Denied
 
-**Check SSH:**
+**Check permissions:**
 
 ```bash
-# Test SSH connection
-ssh user@remote-server
+# Ensure read access to source
+ls -la source/
 
-# Check rsync
-rsync --version
+# Ensure write access to destination
 ```
 
 ---
 
 ## 📝 Summary
 
-This guide covered rsync installation, file synchronization, and remote backup for Arch Linux, CachyOS, and other distributions.
+This guide covered rsync usage, file synchronization, and backup strategies for Arch Linux, CachyOS, and other distributions.
 
 ---
 
 ## 🔗 Next Steps
 
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backup strategies
+- **[scp Guide](Linux-scp-Guide)** - Simple file copying
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup
-- **rsync Documentation**: https://rsync.samba.org/
+- **rsync Documentation**: `man rsync`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

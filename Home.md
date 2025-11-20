@@ -16,7 +16,9 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 **Arch Linux & CachyOS:**
 - [Arch Linux Getting Started](Arch-Linux-Getting-Started) - Comprehensive introduction to Arch Linux
-- [Arch Linux Installation Guide](Arch-Linux-Installation-Guide) - Complete step-by-step installation guide
+- [Arch Linux Installation Guide](Arch-Linux-Installation-Guide) - Complete step-by-step installation guide (Updated for 2025: Archinstall 3.0.12, Linux 6.17 kernel)
+- [Arch Linux General Recommendations](Arch-Linux-General-Recommendations) - Essential post-installation steps and best practices
+- [Arch Linux List of Applications](Arch-Linux-List-of-Applications) - Comprehensive list of applications by category
 - [CachyOS Getting Started](CachyOS-Getting-Started) - Comprehensive introduction to CachyOS
 - [CachyOS Installation Guide](CachyOS-Installation-Guide) - Complete installation guide for CachyOS
 - [CachyOS Performance Guide](CachyOS-Performance-Guide) - Detailed explanation of CachyOS performance optimizations
@@ -38,9 +40,26 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Bootloader Configuration](Linux-Bootloader-Configuration) - Complete guide to configuring GRUB, systemd-boot, rEFInd, and Limine
 - [Kernel Management](Linux-Kernel-Management) - Complete guide to managing kernels
 - [System Configuration](Linux-System-Configuration) - Complete guide to system configuration including systemd, services, and user management
+- [hostname Guide](Linux-hostname-Guide) - Setting and viewing system hostname
+- [hostnamectl Guide](Linux-hostnamectl-Guide) - Modern hostname management with systemd
+- [timedatectl Guide](Linux-timedatectl-Guide) - Time management and timezone configuration
+- [localectl Guide](Linux-localectl-Guide) - Locale and keyboard layout configuration
+- [loginctl Guide](Linux-loginctl-Guide) - User session management and login control
+- [machinectl Guide](Linux-machinectl-Guide) - systemd-nspawn container management
+- [systemd-analyze Guide](Linux-systemd-analyze-Guide) - Boot time analysis and system performance
+- [systemd-cgtop Guide](Linux-systemd-cgtop-Guide) - Control group monitoring and resource usage
+- [systemd-cgls Guide](Linux-systemd-cgls-Guide) - Control group listing and hierarchy
+- [systemd-delta Guide](Linux-systemd-delta-Guide) - Configuration file overrides and analysis
+- [systemd-nspawn Guide](Linux-systemd-nspawn-Guide) - Lightweight container creation
 - [Boot Process](Arch-Linux-Boot-Process) - Complete guide to the boot process (Arch-specific)
 - [Initramfs](Arch-Linux-Initramfs) - Complete guide to initramfs configuration (Arch-specific)
+- [mkinitcpio Guide](Linux-mkinitcpio-Guide) - Initramfs generation (Arch-specific)
+- [dracut Guide](Linux-dracut-Guide) - Initramfs generation (Fedora/RHEL)
 - [UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot) - Complete guide to UEFI and Secure Boot (Arch-specific)
+- [bootctl Guide](Linux-bootctl-Guide) - systemd-boot management
+- [efibootmgr Guide](Linux-efibootmgr-Guide) - EFI boot entry management
+- [efivar Guide](Linux-efivar-Guide) - EFI variable management
+- [grub-mkconfig Guide](Linux-grub-mkconfig-Guide) - GRUB configuration generation
 - [Process Management](Linux-Process-Management) - Complete guide to process management
 - [Log Management](Linux-Log-Management) - Complete guide to log management
 - [systemd Advanced](Linux-Systemd-Advanced) - Complete guide to advanced systemd usage
@@ -82,11 +101,22 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Network Utilities](Linux-Network-Utilities) - Complete guide to network troubleshooting tools
 - [nmcli Guide](Linux-nmcli-Guide) - NetworkManager command-line interface
 - [wget and curl Guide](Linux-wget-curl-Guide) - File downloads and HTTP requests
+- [curl Guide](Linux-curl-Guide) - HTTP requests and API interactions
+- [wget Guide](Linux-wget-Guide) - File downloads and recursive downloads
+- [whois Guide](Linux-whois-Guide) - Domain and IP information queries
 - [nmap Guide](Linux-nmap-Guide) - Network scanning and port detection
 - [tcpdump Guide](Linux-tcpdump-Guide) - Network packet capture and analysis
 - [Wireshark Guide](Linux-Wireshark-Guide) - GUI network packet analyzer
 - [iperf3 Guide](Linux-iperf3-Guide) - Network performance testing
 - [netstat Guide](Linux-netstat-Guide) - Network connections and statistics
+- [dig Guide](Linux-dig-Guide) - DNS queries and domain information
+- [host Guide](Linux-host-Guide) - DNS lookups and domain queries
+- [nslookup Guide](Linux-nslookup-Guide) - DNS queries and troubleshooting
+- [arp Guide](Linux-arp-Guide) - ARP table management and MAC address resolution
+- [route Guide](Linux-route-Guide) - Routing table management
+- [ifconfig Guide](Linux-ifconfig-Guide) - Network interface configuration (legacy)
+- [iwconfig Guide](Linux-iwconfig-Guide) - Wireless interface configuration (legacy)
+- [iw Guide](Linux-iw-Guide) - Modern wireless interface configuration
 - [IP Routing](Linux-IP-Routing) - Complete guide to IP routing
 - [Network Bridges](Linux-Network-Bridges) - Complete guide to network bridges
 - [Network Bonding](Linux-Network-Bonding) - Complete guide to network bonding
@@ -94,7 +124,14 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Firewall Configuration](Linux-Firewall-Configuration) - UFW, firewalld, and firewall setup
 - [iptables Guide](Linux-iptables-Guide) - Advanced firewall configuration
 - [SSH Configuration](Linux-SSH-Configuration) - Complete guide to SSH setup
+- [ssh-keygen Guide](Linux-ssh-keygen-Guide) - SSH key generation and key pair creation
+- [ssh-agent Guide](Linux-ssh-agent-Guide) - SSH key agent and passwordless authentication
+- [ssh-add Guide](Linux-ssh-add-Guide) - Adding SSH keys to agent
+- [ssh-copy-id Guide](Linux-ssh-copy-id-Guide) - Copying SSH keys to servers
+- [scp Guide](Linux-scp-Guide) - Secure file copying over SSH
+- [sftp Guide](Linux-sftp-Guide) - Secure file transfer protocol
 - [SSH Tunneling](Linux-SSH-Tunneling) - Port forwarding and secure connections
+- [gpg Guide](Linux-gpg-Guide) - Encryption, digital signatures, and key management
 - [System Hardening](Linux-System-Hardening) - Complete guide to system hardening
 - [SELinux and AppArmor](Linux-SELinux-AppArmor) - Complete guide to mandatory access control
 - [VPN Servers](Linux-VPN-Servers) - Complete guide to VPN servers
@@ -173,14 +210,23 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 ### System Management
 - [Filesystem Management](Linux-Filesystem-Management) - Complete guide to filesystem management
+- [resize2fs Guide](Linux-resize2fs-Guide) - Resizing ext filesystems
 - [Power Management](Linux-Power-Management) - Complete guide to power management
 - [Performance Tuning](Linux-Performance-Tuning) - Complete guide to performance tuning
 - [Backup and Restore](Linux-Backup-and-Restore) - Complete guide to backup and restore
 - [rsync Guide](Linux-rsync-Guide) - File synchronization and backup
+- [scp Guide](Linux-scp-Guide) - Secure file copying over SSH
 - [tar Guide](Linux-tar-Guide) - Creating and extracting archives
 - [System Recovery](Linux-System-Recovery) - Complete guide to system recovery
 - [System Monitoring](Linux-System-Monitoring) - Complete guide to system monitoring
 - [htop Guide](Linux-htop-Guide) - Interactive process monitor
+- [uname Guide](Linux-uname-Guide) - System information and kernel details
+- [lsb-release Guide](Linux-lsb-release-Guide) - Distribution information and release details
+- [uptime Guide](Linux-uptime-Guide) - System uptime and load averages
+- [time Guide](Linux-time-Guide) - Command timing and performance measurement
+- [nohup Guide](Linux-nohup-Guide) - Running processes in background
+- [strace Guide](Linux-strace-Guide) - System call tracing and debugging
+- [ltrace Guide](Linux-ltrace-Guide) - Library call tracing and debugging
 - [Disk Utilities](Linux-Disk-Utilities) - Complete guide to disk utilities
 - [Package Signing](Linux-Package-Signing) - Complete guide to package signing
 - [cron Guide](Linux-cron-Guide) - Scheduled task automation
@@ -229,7 +275,12 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 ### Terminal & Scripting
 - [tmux and screen Guide](Linux-tmux-screen-Guide) - Terminal multiplexers for session management
+- [tmux Guide](Linux-tmux-Guide) - Modern terminal multiplexer
+- [screen Guide](Linux-screen-Guide) - Terminal multiplexing and session management
 - [Bash Scripting Guide](Linux-Bash-Scripting-Guide) - Bash scripting and automation
+- [test Guide](Linux-test-Guide) - Conditional testing and script logic
+- [expr Guide](Linux-expr-Guide) - Arithmetic and string operations
+- [bc Guide](Linux-bc-Guide) - Calculator and mathematical operations
 - [zsh Guide](Linux-zsh-Guide) - zsh shell with Oh My Zsh
 - [Fish Guide](Linux-Fish-Guide) - Fish shell setup and configuration
 
@@ -287,6 +338,11 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [pwd Guide](Linux-pwd-Guide) - Print working directory
 - [mkdir Guide](Linux-mkdir-Guide) - Creating directories
 - [rmdir Guide](Linux-rmdir-Guide) - Removing empty directories
+- [install Guide](Linux-install-Guide) - File installation with permissions
+- [mktemp Guide](Linux-mktemp-Guide) - Temporary file creation
+- [tempfile Guide](Linux-tempfile-Guide) - Temporary file management
+- [chroot Guide](Linux-chroot-Guide) - Changing root directory and system recovery
+- [rmdir Guide](Linux-rmdir-Guide) - Removing empty directories
 - [rm Guide](Linux-rm-Guide) - Removing files and directories
 - [cp Guide](Linux-cp-Guide) - Copying files and directories
 - [mv Guide](Linux-mv-Guide) - Moving and renaming files
@@ -296,6 +352,49 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [realpath Guide](Linux-realpath-Guide) - Resolving absolute canonical paths
 - [stat Guide](Linux-stat-Guide) - File statistics and information
 - [file Guide](Linux-file-Guide) - File type detection and identification
+- [base64 Guide](Linux-base64-Guide) - Base64 encoding and decoding
+- [od Guide](Linux-od-Guide) - Octal dump and binary data analysis
+- [hexdump Guide](Linux-hexdump-Guide) - Hexadecimal dump and file analysis
+- [strings Guide](Linux-strings-Guide) - Extracting printable strings from files
+- [xxd Guide](Linux-xxd-Guide) - Hex dump and binary file editing
+- [factor Guide](Linux-factor-Guide) - Prime factorization and number decomposition
+- [seq Guide](Linux-seq-Guide) - Number sequences and range generation
+- [shuf Guide](Linux-shuf-Guide) - Random shuffling and random selection
+- [shred Guide](Linux-shred-Guide) - Secure file deletion and data overwriting
+- [cal Guide](Linux-cal-Guide) - Calendar display and date viewing
+- [date Guide](Linux-date-Guide) - Date display, formatting, and manipulation
+- [sleep Guide](Linux-sleep-Guide) - Delays and script pauses
+- [true and false Guide](Linux-true-false-Guide) - Boolean commands and exit codes
+- [yes Guide](Linux-yes-Guide) - Automatic yes responses and infinite output
+- [basename and dirname Guide](Linux-basename-dirname-Guide) - Path manipulation and filename extraction
+- [unlink Guide](Linux-unlink-Guide) - File deletion and link removal
+- [sync Guide](Linux-sync-Guide) - Flushing buffers and data synchronization
+- [expand Guide](Linux-expand-Guide) - Convert tabs to spaces
+- [unexpand Guide](Linux-unexpand-Guide) - Convert spaces to tabs
+- [fmt Guide](Linux-fmt-Guide) - Text formatting and line wrapping
+- [fold Guide](Linux-fold-Guide) - Line wrapping and text folding
+- [nl Guide](Linux-nl-Guide) - Line numbering and text numbering
+- [pr Guide](Linux-pr-Guide) - Text formatting and print preparation
+- [split Guide](Linux-split-Guide) - File splitting and chunk creation
+- [csplit Guide](Linux-csplit-Guide) - Context-based file splitting
+- [tac Guide](Linux-tac-Guide) - Reverse file output and line reversal
+- [rev Guide](Linux-rev-Guide) - Reverse characters and character order
+- [tsort Guide](Linux-tsort-Guide) - Topological sorting and dependency ordering
+- [printf Guide](Linux-printf-Guide) - Formatted output and string formatting
+- [readlink Guide](Linux-readlink-Guide) - Symbolic link resolution and link target reading
+- [realpath Guide](Linux-realpath-Guide) - Absolute path resolution and canonical paths
+- [pathchk Guide](Linux-pathchk-Guide) - Path validation and filename checking
+- [mknod Guide](Linux-mknod-Guide) - Device node creation and special files
+- [mkfifo Guide](Linux-mkfifo-Guide) - Named pipe creation and FIFO creation
+- [stat Guide](Linux-stat-Guide) - File statistics and detailed file metadata
+- [file Guide](Linux-file-Guide) - File type detection and MIME type identification
+- [runuser Guide](Linux-runuser-Guide) - Running commands as different users
+- [logname Guide](Linux-logname-Guide) - Login name display and user identification
+- [getent Guide](Linux-getent-Guide) - Database lookups and system database queries
+- [getopt Guide](Linux-getopt-Guide) - Command-line option parsing and argument parsing
+- [getopts Guide](Linux-getopts-Guide) - Built-in option parsing and shell option handling
+- [ulimit Guide](Linux-ulimit-Guide) - Resource limits and system constraints
+- [umask Guide](Linux-umask-Guide) - File permission masks and default permissions
 
 ---
 

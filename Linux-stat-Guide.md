@@ -1,126 +1,132 @@
 # 📊 Linux stat Guide
 
-Complete beginner-friendly guide to stat on Linux, covering Arch Linux, CachyOS, and other distributions including file information, file statistics, and detailed file properties.
+Complete beginner-friendly guide to stat on Linux, covering Arch Linux, CachyOS, and other distributions including file statistics, file information, and detailed file metadata.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding stat](#understanding-stat)
-2. [stat Basics](#stat-basics)
-3. [File Information](#file-information)
-4. [Format Options](#format-options)
+1. [stat Basics](#stat-basics)
+2. [File Information](#file-information)
+3. [Format Options](#format-options)
+4. [Multiple Files](#multiple-files)
 5. [Troubleshooting](#troubleshooting)
-
----
-
-## 🎯 Understanding stat
-
-### What is stat?
-
-**stat** displays file statistics.
-
-**Uses:**
-- **File info**: Get detailed file information
-- **Permissions**: See file permissions
-- **Timestamps**: View file times
-- **Inode info**: Get inode details
-
-**Why it matters:**
-- **File details**: Comprehensive file info
-- **Debugging**: Troubleshoot file issues
-- **Scripts**: Use in automation
 
 ---
 
 ## 📊 stat Basics
 
-### Display Statistics
+### File Statistics
 
 **Basic usage:**
 
 ```bash
-# Show file stats
+# File statistics
 stat file.txt
 
-# Shows:
-# - Size
-# - Blocks
-# - IO Block
-# - File type
-# - Device
-# - Inode
-# - Links
-# - Access
-# - Modify
-# - Change
-# - Birth
+# Shows detailed file information
 ```
 
-### Multiple Files
+### Directory Statistics
 
-**Show several:**
+**Directory info:**
 
 ```bash
-# Multiple files
-stat file1.txt file2.txt file3.txt
+# Directory statistics
+stat directory/
 
-# Stats for each
+# Shows directory information
 ```
 
 ---
 
 ## 📄 File Information
 
-### Specific Information
+### Detailed Output
 
-**Get specific data:**
+**Complete info:**
 
 ```bash
-# File size
-stat -c%s file.txt
+# Detailed information
+stat file.txt
 
-# File type
-stat -c%F file.txt
-
-# Permissions
-stat -c%a file.txt
+# Shows:
+# - Size
+# - Blocks
+# - IO Block
+# - Device
+# - Inode
+# - Links
+# - Access
+# - Modify
+# - Change times
 ```
 
-### Format Options
+### Follow Links
 
-**Custom format:**
+**Follow symlinks:**
 
 ```bash
-# Custom format
-stat -c "Size: %s bytes" file.txt
+# Follow symbolic links
+stat -L symlink
 
-# Formatted output
+# -L = follow (shows target file info)
 ```
 
 ---
 
-## ⚙️ Format Options
+## 🎨 Format Options
 
-### Common Formats
+### Custom Format
 
-**Format specifiers:**
+**Format string:**
 
 ```bash
-# File size
-stat -c%s file.txt
+# Custom format
+stat -c "%n %s" file.txt
 
-# Permissions (octal)
-stat -c%a file.txt
+# -c = format
+# %n = filename
+# %s = size
+```
 
-# Permissions (symbolic)
-stat -c%A file.txt
+### Format Specifiers
 
-# Owner
-stat -c%U file.txt
+**Common formats:**
 
-# Group
-stat -c%G file.txt
+```bash
+# %n = filename
+# %s = size
+# %U = user name
+# %G = group name
+# %a = access rights (octal)
+# %A = access rights (human)
+```
+
+---
+
+## 📚 Multiple Files
+
+### Multiple Files
+
+**Multiple stats:**
+
+```bash
+# Multiple files
+stat file1.txt file2.txt
+
+# Shows stats for each file
+```
+
+### From Input
+
+**Pipe input:**
+
+```bash
+# From input
+ls *.txt | xargs stat
+
+# Stats for all .txt files
 ```
 
 ---
@@ -132,12 +138,11 @@ stat -c%G file.txt
 **Check installation:**
 
 ```bash
+# stat is part of coreutils
+# Usually pre-installed
+
 # Check stat
 which stat
-
-# Usually in coreutils
-# Install if missing
-sudo pacman -S coreutils
 ```
 
 ---
@@ -150,12 +155,11 @@ This guide covered stat usage, file statistics, and file information for Arch Li
 
 ## 🔗 Next Steps
 
+- **[file Guide](Linux-file-Guide)** - File type detection
 - **[ls Guide](Linux-ls-Guide)** - List files
-- **[file Guide](Linux-file-Guide)** - File type
-- **[File Management](Linux-Filesystem-Management)** - Filesystem management
+- **[File Operations](Linux-File-Operations)** - File management
 - **stat Documentation**: `man stat`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

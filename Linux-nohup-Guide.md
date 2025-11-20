@@ -1,35 +1,16 @@
 # 🔄 Linux nohup Guide
 
-Complete beginner-friendly guide to nohup on Linux, covering Arch Linux, CachyOS, and other distributions including running detached processes, preventing hangup, and long-running jobs.
+Complete beginner-friendly guide to nohup on Linux, covering Arch Linux, CachyOS, and other distributions including running processes in background, preventing hangup, and long-running tasks.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding nohup](#understanding-nohup)
-2. [nohup Basics](#nohup-basics)
-3. [Running Detached](#running-detached)
-4. [Output Redirection](#output-redirection)
+1. [nohup Basics](#nohup-basics)
+2. [Running Commands](#running-commands)
+3. [Output Redirection](#output-redirection)
+4. [Background Processes](#background-processes)
 5. [Troubleshooting](#troubleshooting)
-
----
-
-## 🎯 Understanding nohup
-
-### What is nohup?
-
-**nohup** (no hangup) runs commands immune to hangups.
-
-**Uses:**
-- **Detached processes**: Run detached from terminal
-- **Long-running jobs**: Run long processes
-- **Prevent hangup**: Survive terminal closure
-- **Background jobs**: Run in background
-
-**Why it matters:**
-- **Long processes**: Run long jobs
-- **Terminal independence**: Survive logout
-- **Background tasks**: Run background tasks
 
 ---
 
@@ -40,10 +21,10 @@ Complete beginner-friendly guide to nohup on Linux, covering Arch Linux, CachyOS
 **Basic usage:**
 
 ```bash
-# Run with nohup
+# Run command with nohup
 nohup command &
 
-# Runs in background, survives logout
+# Continues running after logout
 ```
 
 ### Output File
@@ -54,13 +35,23 @@ nohup command &
 # Output goes to nohup.out
 nohup command &
 
-# Check output
-cat nohup.out
+# Creates nohup.out file
 ```
 
 ---
 
-## 🔀 Running Detached
+## 🚀 Running Commands
+
+### Long Running
+
+**Persistent process:**
+
+```bash
+# Long running command
+nohup ./long-script.sh &
+
+# Continues after terminal closes
+```
 
 ### Custom Output
 
@@ -70,8 +61,38 @@ cat nohup.out
 # Custom output file
 nohup command > output.log 2>&1 &
 
-# Redirects stdout and stderr
+# Redirects to output.log
 ```
+
+---
+
+## 📤 Output Redirection
+
+### Standard Output
+
+**Redirect stdout:**
+
+```bash
+# Redirect output
+nohup command > output.log &
+
+# Saves output to file
+```
+
+### Error Output
+
+**Include errors:**
+
+```bash
+# Include errors
+nohup command > output.log 2>&1 &
+
+# 2>&1 redirects stderr to stdout
+```
+
+---
+
+## 🔙 Background Processes
 
 ### Background Execution
 
@@ -79,69 +100,54 @@ nohup command > output.log 2>&1 &
 
 ```bash
 # Background with nohup
-nohup long-running-script.sh &
+nohup command &
 
-# Continues after logout
+# & runs in background
+# nohup prevents hangup
 ```
 
----
+### Check Process
 
-## 📄 Output Redirection
-
-### Separate Streams
-
-**Split streams:**
+**Verify running:**
 
 ```bash
-# Separate stdout and stderr
-nohup command > output.log 2> error.log &
+# Check process
+ps aux | grep command
 
-# Different files
-```
-
-### Append Mode
-
-**Append output:**
-
-```bash
-# Append to file
-nohup command >> output.log 2>&1 &
-
-# Appends instead of overwrites
+# Verify process is running
 ```
 
 ---
 
 ## 🔧 Troubleshooting
 
-### Process Still Running
+### nohup Not Found
 
-**Check process:**
+**Check installation:**
 
 ```bash
-# Check if running
-ps aux | grep command
+# nohup is part of coreutils
+# Usually pre-installed
 
-# Or
-pgrep command
+# Check nohup
+which nohup
 ```
 
 ---
 
 ## 📝 Summary
 
-This guide covered nohup usage, detached processes, and long-running jobs for Arch Linux, CachyOS, and other distributions.
+This guide covered nohup usage, background processes, and long-running tasks for Arch Linux, CachyOS, and other distributions.
 
 ---
 
 ## 🔗 Next Steps
 
+- **[jobs Guide](Linux-jobs-Guide)** - Job control
 - **[bg Guide](Linux-bg-Guide)** - Background jobs
-- **[disown Guide](Linux-disown-Guide)** - Disown jobs
 - **[Process Management](Linux-Process-Management)** - Process management
 - **nohup Documentation**: `man nohup`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

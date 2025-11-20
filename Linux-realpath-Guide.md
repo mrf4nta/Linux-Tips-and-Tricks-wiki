@@ -1,39 +1,20 @@
-# 📍 Linux realpath Guide
+# 🛤️ Linux realpath Guide
 
-Complete beginner-friendly guide to realpath on Linux, covering Arch Linux, CachyOS, and other distributions including resolving absolute paths, canonical paths, and path normalization.
+Complete beginner-friendly guide to realpath on Linux, covering Arch Linux, CachyOS, and other distributions including absolute path resolution, canonical paths, and path normalization.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding realpath](#understanding-realpath)
-2. [realpath Basics](#realpath-basics)
-3. [Path Resolution](#path-resolution)
-4. [Practical Examples](#practical-examples)
+1. [realpath Basics](#realpath-basics)
+2. [Path Resolution](#path-resolution)
+3. [Canonical Paths](#canonical-paths)
+4. [Multiple Paths](#multiple-paths)
 5. [Troubleshooting](#troubleshooting)
 
 ---
 
-## 🎯 Understanding realpath
-
-### What is realpath?
-
-**realpath** resolves absolute canonical paths.
-
-**Uses:**
-- **Absolute paths**: Get full path
-- **Resolve symlinks**: Follow all links
-- **Normalize paths**: Clean up paths
-- **Scripts**: Use in automation
-
-**Why it matters:**
-- **Path resolution**: Get real paths
-- **Symlink resolution**: Follow all links
-- **Scripting**: Reliable paths in scripts
-
----
-
-## 📍 realpath Basics
+## 🛤️ realpath Basics
 
 ### Resolve Path
 
@@ -43,103 +24,129 @@ Complete beginner-friendly guide to realpath on Linux, covering Arch Linux, Cach
 # Resolve path
 realpath file.txt
 
-# Shows absolute canonical path
+# Returns absolute canonical path
 ```
 
-### Relative Paths
+### Relative Path
 
-**Resolve relative:**
+**Relative to absolute:**
 
 ```bash
-# Resolve relative path
+# Relative path
 realpath ../file.txt
 
-# Converts to absolute
+# Converts to absolute path
 ```
 
 ---
 
-## 🔍 Path Resolution
+## 📍 Path Resolution
 
-### Follow Symlinks
+### Absolute Path
 
-**Resolve links:**
+**Get absolute:**
 
 ```bash
-# Follow all symlinks
-realpath link.txt
+# Absolute path
+realpath file.txt
 
-# Resolves entire chain
+# Output: /full/path/to/file.txt
 ```
 
-### Without Symlinks
+### Symbolic Links
 
-**Don't follow:**
+**Follow links:**
 
 ```bash
-# Don't resolve symlinks
-realpath -s file.txt
+# Follow symbolic links
+realpath symlink
 
-# -s = no symlinks
+# Resolves to real file path
 ```
 
 ---
 
-## 💡 Practical Examples
+## 🔗 Canonical Paths
 
-### In Scripts
+### Canonical Form
 
-**Use in scripts:**
+**Canonical path:**
 
 ```bash
-#!/bin/bash
-SCRIPT_DIR=$(realpath "$(dirname "$0")")
-echo "Script directory: $SCRIPT_DIR"
+# Canonical path
+realpath /path/to/file
+
+# Returns canonical absolute path
 ```
 
-### Path Normalization
+### Remove Components
 
-**Clean paths:**
+**Clean path:**
 
 ```bash
-# Normalize path
-realpath ./.././file.txt
+# Remove . and ..
+realpath /path/./to/../file
 
-# Removes . and ..
+# Output: /path/file
+```
+
+---
+
+## 📚 Multiple Paths
+
+### Multiple Files
+
+**Multiple paths:**
+
+```bash
+# Multiple paths
+realpath file1.txt file2.txt
+
+# Resolves each path
+```
+
+### From Input
+
+**Pipe input:**
+
+```bash
+# From input
+echo -e "file1.txt\nfile2.txt" | xargs realpath
+
+# Resolves each path
 ```
 
 ---
 
 ## 🔧 Troubleshooting
 
-### File Not Found
+### realpath Not Found
 
-**Check path:**
+**Check installation:**
 
 ```bash
-# Verify file exists
-ls -la file.txt
+# realpath is part of coreutils
+# Usually pre-installed
 
-# Check permissions
-stat file.txt
+# Check realpath
+which realpath
 ```
 
 ---
 
 ## 📝 Summary
 
-This guide covered realpath usage, path resolution, and canonical paths for Arch Linux, CachyOS, and other distributions.
+This guide covered realpath usage, absolute path resolution, and canonical paths for Arch Linux, CachyOS, and other distributions.
 
 ---
 
 ## 🔗 Next Steps
 
-- **[readlink Guide](Linux-readlink-Guide)** - Read link targets
-- **[pwd Guide](Linux-pwd-Guide)** - Current directory
+- **[readlink Guide](Linux-readlink-Guide)** - Symbolic link resolution
+- **[pwd Guide](Linux-pwd-Guide)** - Print working directory
 - **[cd Guide](Linux-cd-Guide)** - Change directory
 - **realpath Documentation**: `man realpath`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

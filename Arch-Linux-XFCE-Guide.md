@@ -36,9 +36,12 @@ sudo pacman -S xfce4
 # Install LightDM
 sudo pacman -S lightdm lightdm-gtk-greeter
 
-# Enable LightDM
-sudo systemctl enable lightdm
-sudo systemctl start lightdm
+# Enable and start LightDM (recommended method)
+sudo systemctl enable --now lightdm
+
+# Alternative method (for learning):
+# sudo systemctl enable lightdm
+# sudo systemctl start lightdm
 ```
 
 ---

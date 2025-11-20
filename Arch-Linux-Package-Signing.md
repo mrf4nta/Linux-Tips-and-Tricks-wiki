@@ -119,8 +119,8 @@ makepkg --sign
 # Refresh keys
 sudo pacman-key --refresh-keys
 
-# Update keyring
-sudo pacman -Sy archlinux-keyring
+# Update keyring (use -Syu to avoid dependency issues)
+sudo pacman -Syu archlinux-keyring
 ```
 
 ---

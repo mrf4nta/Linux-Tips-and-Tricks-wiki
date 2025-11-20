@@ -160,9 +160,11 @@ sudo pacman -Syu
 ```
 
 **What `-Syu` does:**
-- `-S`: Sync package database
-- `-y`: Refresh package database
-- `-u`: Upgrade installed packages
+- `-S`: Sync (install/update packages)
+- `-y`: Refresh package database (download latest package lists)
+- `-u`: Upgrade installed packages (update to newer versions)
+
+**Note:** Always use `-Syu` together. Using `-Sy` without `-u` can cause dependency issues.
 
 ### Check for Updates
 

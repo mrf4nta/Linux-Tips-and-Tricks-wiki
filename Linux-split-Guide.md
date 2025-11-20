@@ -1,35 +1,16 @@
 # ✂️ Linux split Guide
 
-Complete beginner-friendly guide to split on Linux, covering Arch Linux, CachyOS, and other distributions including splitting files, creating chunks, and file division.
+Complete beginner-friendly guide to split on Linux, covering Arch Linux, CachyOS, and other distributions including file splitting, chunk creation, and large file management.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding split](#understanding-split)
-2. [split Basics](#split-basics)
-3. [Splitting Files](#splitting-files)
-4. [Chunk Options](#chunk-options)
+1. [split Basics](#split-basics)
+2. [Splitting Files](#splitting-files)
+3. [Size-Based Splitting](#size-based-splitting)
+4. [Line-Based Splitting](#line-based-splitting)
 5. [Troubleshooting](#troubleshooting)
-
----
-
-## 🎯 Understanding split
-
-### What is split?
-
-**split** splits files into pieces.
-
-**Uses:**
-- **Split files**: Divide large files
-- **Create chunks**: Make file chunks
-- **File management**: Manage large files
-- **Transfer preparation**: Prepare for transfer
-
-**Why it matters:**
-- **Large files**: Handle big files
-- **File transfer**: Split for transfer
-- **File management**: Organize files
 
 ---
 
@@ -43,70 +24,100 @@ Complete beginner-friendly guide to split on Linux, covering Arch Linux, CachyOS
 # Split file
 split file.txt
 
-# Creates: xaa, xab, xac, etc.
+# Creates xaa, xab, xac, etc.
 ```
 
 ### Custom Prefix
 
-**Set prefix:**
+**Custom output:**
 
 ```bash
 # Custom prefix
 split file.txt output_
 
-# Creates: output_aa, output_ab, etc.
+# Creates output_aa, output_ab, etc.
 ```
 
 ---
 
-## 📄 Splitting Files
+## 📦 Splitting Files
 
-### By Size
+### Default Size
 
-**Split by size:**
+**1000 lines:**
 
 ```bash
-# Split by size (1MB chunks)
-split -b 1M largefile.txt
+# Default: 1000 lines per file
+split file.txt
 
-# -b = bytes
+# Creates files with 1000 lines each
 ```
 
-### By Lines
+### Custom Size
 
-**Split by lines:**
+**Set size:**
 
 ```bash
-# Split by lines (1000 lines)
+# Custom size (lines)
+split -l 500 file.txt
+
+# -l = lines (500 lines per file)
+```
+
+---
+
+## 📏 Size-Based Splitting
+
+### Byte Size
+
+**Split by bytes:**
+
+```bash
+# Split by bytes
+split -b 1M file.txt
+
+# -b = bytes (1MB per file)
+```
+
+### Size Units
+
+**Different units:**
+
+```bash
+# Kilobytes
+split -b 100K file.txt
+
+# Megabytes
+split -b 10M file.txt
+
+# Gigabytes
+split -b 1G file.txt
+```
+
+---
+
+## 📄 Line-Based Splitting
+
+### Lines per File
+
+**Line count:**
+
+```bash
+# Lines per file
 split -l 1000 file.txt
 
-# -l = lines
+# -l = lines (1000 lines per file)
 ```
 
----
+### Number of Files
 
-## 🔢 Chunk Options
-
-### Numeric Suffixes
-
-**Use numbers:**
+**Split into files:**
 
 ```bash
-# Numeric suffixes
-split -d file.txt output_
+# Number of files
+split -n 5 file.txt
 
-# -d = numeric (output_00, output_01)
-```
-
-### Custom Suffix Length
-
-**Suffix length:**
-
-```bash
-# Custom suffix length
-split -a 3 file.txt output_
-
-# -a = suffix length (3 chars)
+# -n = number (splits into 5 files)
 ```
 
 ---
@@ -118,12 +129,11 @@ split -a 3 file.txt output_
 **Check installation:**
 
 ```bash
+# split is part of coreutils
+# Usually pre-installed
+
 # Check split
 which split
-
-# Usually in coreutils
-# Install if missing
-sudo pacman -S coreutils
 ```
 
 ---
@@ -137,10 +147,9 @@ This guide covered split usage, file splitting, and chunk creation for Arch Linu
 ## 🔗 Next Steps
 
 - **[cat Guide](Linux-cat-Guide)** - Combine files
-- **[tar Guide](Linux-tar-Guide)** - Archives
+- **[File Operations](Linux-File-Operations)** - File management
 - **split Documentation**: `man split`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

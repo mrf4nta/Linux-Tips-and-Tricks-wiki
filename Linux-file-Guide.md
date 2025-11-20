@@ -1,112 +1,119 @@
 # 📄 Linux file Guide
 
-Complete beginner-friendly guide to file on Linux, covering Arch Linux, CachyOS, and other distributions including file type detection, file identification, and MIME types.
+Complete beginner-friendly guide to file on Linux, covering Arch Linux, CachyOS, and other distributions including file type detection, MIME type identification, and file classification.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding file](#understanding-file)
-2. [file Basics](#file-basics)
-3. [File Type Detection](#file-type-detection)
-4. [MIME Types](#mime-types)
+1. [file Basics](#file-basics)
+2. [File Type Detection](#file-type-detection)
+3. [MIME Types](#mime-types)
+4. [Multiple Files](#multiple-files)
 5. [Troubleshooting](#troubleshooting)
-
----
-
-## 🎯 Understanding file
-
-### What is file?
-
-**file** determines file type.
-
-**Uses:**
-- **File type**: Identify file type
-- **MIME type**: Get MIME type
-- **File identification**: Determine file format
-- **Debugging**: Troubleshoot file issues
-
-**Why it matters:**
-- **File identification**: Know file type
-- **Scripts**: Process files correctly
-- **Security**: Verify file types
 
 ---
 
 ## 📄 file Basics
 
-### Identify File
+### Detect File Type
 
 **Basic usage:**
 
 ```bash
-# Identify file type
+# Detect file type
 file file.txt
 
 # Output: file.txt: ASCII text
 ```
 
-### Multiple Files
+### Unknown File
 
-**Check several:**
+**Identify unknown:**
 
 ```bash
-# Multiple files
-file file1.txt file2.bin file3.jpg
+# Identify unknown file
+file unknown.bin
 
-# Type for each
+# Attempts to identify file type
 ```
 
 ---
 
 ## 🔍 File Type Detection
 
-### Detailed Information
+### Text Files
 
-**More details:**
+**Text detection:**
 
 ```bash
-# Brief description
-file -b file.txt
+# Text file
+file document.txt
 
-# -b = brief (no filename)
+# Output: ASCII text
 ```
 
-### MIME Type
+### Binary Files
 
-**Get MIME:**
+**Binary detection:**
 
 ```bash
-# MIME type
-file -i file.txt
+# Binary file
+file program.bin
 
-# Shows MIME type
+# Output: ELF 64-bit LSB executable
 ```
 
 ---
 
-## 📋 MIME Types
+## 🏷️ MIME Types
 
 ### MIME Output
 
-**MIME format:**
+**MIME type:**
 
 ```bash
-# MIME type only
+# MIME type
 file --mime-type file.txt
 
-# Or
-file -i file.txt
+# Output: text/plain
 ```
 
-### In Scripts
+### MIME Encoding
 
-**Use in scripts:**
+**MIME encoding:**
 
 ```bash
-#!/bin/bash
-MIME=$(file -i file.txt | cut -d: -f2)
-echo "MIME type: $MIME"
+# MIME encoding
+file --mime-encoding file.txt
+
+# Output: us-ascii
+```
+
+---
+
+## 📚 Multiple Files
+
+### Multiple Files
+
+**Multiple detection:**
+
+```bash
+# Multiple files
+file file1.txt file2.bin
+
+# Shows type for each file
+```
+
+### Recursive
+
+**Directory scan:**
+
+```bash
+# Recursive scan
+file -r directory/
+
+# -r = recursive (scans directory)
 ```
 
 ---
@@ -118,9 +125,7 @@ echo "MIME type: $MIME"
 **Check installation:**
 
 ```bash
-# Check file
-which file
-
+# file is usually pre-installed
 # Install if missing
 sudo pacman -S file
 ```
@@ -129,7 +134,7 @@ sudo pacman -S file
 
 ## 📝 Summary
 
-This guide covered file usage, file type detection, and MIME types for Arch Linux, CachyOS, and other distributions.
+This guide covered file usage, file type detection, and MIME type identification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
@@ -137,9 +142,9 @@ This guide covered file usage, file type detection, and MIME types for Arch Linu
 
 - **[stat Guide](Linux-stat-Guide)** - File statistics
 - **[ls Guide](Linux-ls-Guide)** - List files
+- **[File Operations](Linux-File-Operations)** - File management
 - **file Documentation**: `man file`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-

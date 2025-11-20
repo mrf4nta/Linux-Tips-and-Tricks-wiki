@@ -1,113 +1,119 @@
-# 📄 Linux tac Guide
+# 🔄 Linux tac Guide
 
-Complete beginner-friendly guide to tac on Linux, covering Arch Linux, CachyOS, and other distributions including reversing file output, displaying files backwards, and reverse file operations.
+Complete beginner-friendly guide to tac on Linux, covering Arch Linux, CachyOS, and other distributions including reversing file output, line reversal, and reverse file display.
 
 ---
 
 ## 📋 Table of Contents
 
-1. [Understanding tac](#understanding-tac)
-2. [tac Basics](#tac-basics)
-3. [Reversing Files](#reversing-files)
-4. [Practical Examples](#practical-examples)
+1. [tac Basics](#tac-basics)
+2. [Reversing Files](#reversing-files)
+3. [Separator Control](#separator-control)
+4. [Multiple Files](#multiple-files)
 5. [Troubleshooting](#troubleshooting)
 
 ---
 
-## 🎯 Understanding tac
-
-### What is tac?
-
-**tac** is cat backwards - displays files in reverse.
-
-**Uses:**
-- **Reverse output**: Show file backwards
-- **Last lines first**: See end of file first
-- **Log viewing**: View logs in reverse
-- **Data processing**: Reverse data order
-
-**Why it matters:**
-- **Log analysis**: See recent entries first
-- **Data processing**: Reverse order
-- **Troubleshooting**: View recent events
-
----
-
-## 📄 tac Basics
+## 🔄 tac Basics
 
 ### Reverse File
 
-**Display backwards:**
+**Basic usage:**
 
 ```bash
-# Show file in reverse
+# Reverse file
 tac file.txt
 
-# Last line first
+# Displays file in reverse order
+```
+
+### From Input
+
+**Pipe input:**
+
+```bash
+# Reverse from input
+cat file.txt | tac
+
+# Reverses piped input
+```
+
+---
+
+## 📄 Reversing Files
+
+### Line Reversal
+
+**Reverse lines:**
+
+```bash
+# Reverse lines
+tac file.txt
+
+# Last line first, first line last
 ```
 
 ### Multiple Files
 
-**Reverse several:**
+**Reverse multiple:**
 
 ```bash
-# Reverse multiple files
+# Multiple files
 tac file1.txt file2.txt
 
-# Each file reversed
+# Reverses each file
 ```
 
 ---
 
-## 🔄 Reversing Files
+## 🔀 Separator Control
 
-### Save Reversed
+### Custom Separator
 
-**Save output:**
+**Set separator:**
 
 ```bash
-# Save reversed file
-tac file.txt > reversed.txt
+# Custom separator
+tac -s "---" file.txt
 
-# Or
-tac file.txt | tee reversed.txt
+# -s = separator (splits on "---")
 ```
 
-### With Separator
+### Regex Separator
 
-**Custom separator:**
+**Regex pattern:**
 
 ```bash
-# Use separator
-tac -s separator file.txt
+# Regex separator
+tac -r -s "^Chapter" file.txt
 
-# Reverse by separator
+# -r = regex (treats separator as regex)
 ```
 
 ---
 
-## 💡 Practical Examples
+## 📚 Multiple Files
 
-### View Logs Backwards
+### Concatenate Reversed
 
-**Recent first:**
+**Multiple files:**
 
 ```bash
-# View log backwards
-tac /var/log/syslog
+# Multiple files
+tac file1.txt file2.txt
 
-# Recent entries first
+# Reverses each file separately
 ```
 
-### Reverse and Search
+### Combined Output
 
-**Find recent:**
+**All together:**
 
 ```bash
-# Reverse and search
-tac file.txt | grep pattern
+# Combined
+tac file1.txt file2.txt > output.txt
 
-# Find in reverse order
+# Reverses and combines
 ```
 
 ---
@@ -119,30 +125,28 @@ tac file.txt | grep pattern
 **Check installation:**
 
 ```bash
+# tac is part of coreutils
+# Usually pre-installed
+
 # Check tac
 which tac
-
-# Usually in coreutils
-# Install if missing
-sudo pacman -S coreutils
 ```
 
 ---
 
 ## 📝 Summary
 
-This guide covered tac usage, file reversal, and reverse file operations for Arch Linux, CachyOS, and other distributions.
+This guide covered tac usage, file reversal, and reverse file display for Arch Linux, CachyOS, and other distributions.
 
 ---
 
 ## 🔗 Next Steps
 
-- **[cat Guide](Linux-cat-Guide)** - File display
-- **[head and tail Guide](Linux-head-tail-Guide)** - File viewing
-- **[Log Management](Linux-Log-Management)** - System logs
+- **[cat Guide](Linux-cat-Guide)** - Display files
+- **[head Guide](Linux-head-tail-Guide)** - View file beginnings
+- **[tail Guide](Linux-head-tail-Guide)** - View file endings
 - **tac Documentation**: `man tac`
 
 ---
 
 *This guide covers Arch Linux, CachyOS, and other Linux distributions. For distribution-specific details, refer to your distribution's documentation.*
-
