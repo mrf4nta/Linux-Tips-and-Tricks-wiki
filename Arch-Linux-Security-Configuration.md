@@ -55,9 +55,8 @@ sudo ufw deny 8080/tcp
 # Install firewalld
 sudo pacman -S firewalld
 
-# Enable service
-sudo systemctl enable firewalld
-sudo systemctl start firewalld
+# Enable and start service (recommended method)
+sudo systemctl enable --now firewalld
 
 # Check status
 sudo firewall-cmd --state

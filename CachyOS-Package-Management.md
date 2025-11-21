@@ -58,10 +58,11 @@ Complete beginner-friendly guide to managing packages on CachyOS using pacman, A
 
 #### Update Package Database
 
-**Before installing packages, update the package database:**
+**Before installing packages, update the package database (use -Syu for full update):**
 
 ```bash
-sudo pacman -Sy
+# Always use -Syu together to avoid dependency issues
+sudo pacman -Syu
 ```
 
 **What this command does:**

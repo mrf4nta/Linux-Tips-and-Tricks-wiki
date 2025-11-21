@@ -142,8 +142,9 @@ sudo pacman -Syu
 **Fix errors:**
 
 ```bash
-# Update package database
-sudo pacman -Sy
+# Update package database and upgrade (recommended)
+# Note: Always use -Syu together to avoid dependency issues
+sudo pacman -Syu
 
 # Clear cache
 sudo pacman -Sc

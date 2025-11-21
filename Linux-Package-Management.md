@@ -152,10 +152,8 @@ sudo pacman -Rns $(pacman -Qdtq)
 **Refresh package list:**
 
 ```bash
-# Update database
-sudo pacman -Sy
-
-# Update and upgrade
+# Update database and upgrade (recommended method)
+# Note: Always use -Syu together to avoid dependency issues
 sudo pacman -Syu
 ```
 

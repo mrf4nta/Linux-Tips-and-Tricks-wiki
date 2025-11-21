@@ -90,6 +90,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Color Management](Linux-Color-Management) - Complete guide to color management and display calibration
 - [Microphone Configuration](Linux-Microphone-Configuration) - Complete guide to microphone setup
 - [Speakers and Headphones](Linux-Speakers-Headphones) - Complete guide to audio device setup
+- [Low-Latency Audio with PipeWire](Linux-Low-Latency-Audio-PipeWire) - Complete guide to achieving low-latency audio for professional audio work
 
 ### Desktop Environments & Window Managers
 - [Desktop Environments](Linux-Desktop-Environments) - Complete guide to installing and configuring desktop environments
