@@ -79,6 +79,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Hardware Detection](Linux-Hardware-Detection) - Complete guide to hardware detection and driver installation
 - [Firmware](Linux-Firmware) - Complete guide to firmware installation and updates
 - [Hardware Acceleration](Linux-Hardware-Acceleration) - Complete guide to hardware acceleration (VAAPI, VDPAU)
+- [Gigabyte B550 Sleep Fix](Linux-Gigabyte-B550-Sleep-Fix) - Fix for immediate wake-up sleep issue on Gigabyte B550 motherboards
 - [Multiple Monitors](Linux-Multiple-Monitors) - Complete guide to multiple monitor setup
 - [Input Devices](Linux-Input-Devices) - Complete guide to keyboard and mouse configuration
 - [Printer Configuration](Linux-Printer-Configuration) - Complete guide to printer setup
