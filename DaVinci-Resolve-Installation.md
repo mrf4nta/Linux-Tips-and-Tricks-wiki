@@ -1,5 +1,25 @@
 # DaVinci Resolve Installation on Linux
 
+## Table of Contents
+
+1. [Introduction](#introduction)
+2. [Things Change: Understanding the Compatibility Issue](#things-change-understanding-the-compatibility-issue)
+3. [Installation Steps by Distribution](#installation-steps-by-distribution)
+   - [Fedora 43](#fedora-43)
+   - [Fedora 43: Python Configuration (Additional Step)](#fedora-43-python-configuration-additional-step)
+   - [CachyOS](#cachyos)
+   - [Arch Linux (AMD GPU)](#arch-linux-amd-gpu)
+   - [PikaOS 4](#pikaos-4)
+4. [Downloading DaVinci Resolve](#downloading-davinci-resolve)
+5. [Alternative Installation Method](#alternative-installation-method)
+6. [Post-Installation Instructions](#post-installation-instructions)
+7. [Verification](#verification)
+8. [Troubleshooting](#troubleshooting)
+9. [Additional Resources](#additional-resources)
+10. [Summary](#summary)
+
+---
+
 ## Introduction
 
 This guide will help you install DaVinci Resolve on various Linux distributions. DaVinci Resolve is a professional video editing software developed by Blackmagic Design.
