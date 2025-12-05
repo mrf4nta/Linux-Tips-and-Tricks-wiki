@@ -1,10 +1,10 @@
-# 🔄 Linux tac Guide
+# Linux tac Guide
 
 Complete beginner-friendly guide to tac on Linux, covering Arch Linux, CachyOS, and other distributions including reversing file output, line reversal, and reverse file display.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tac Basics](#tac-basics)
 2. [Reversing Files](#reversing-files)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tac on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🔄 tac Basics
+## tac Basics
 
 ### Reverse File
 
@@ -40,7 +40,7 @@ cat file.txt | tac
 
 ---
 
-## 📄 Reversing Files
+## Reversing Files
 
 ### Line Reversal
 
@@ -66,7 +66,7 @@ tac file1.txt file2.txt
 
 ---
 
-## 🔀 Separator Control
+## Separator Control
 
 ### Custom Separator
 
@@ -92,7 +92,7 @@ tac -r -s "^Chapter" file.txt
 
 ---
 
-## 📚 Multiple Files
+## Multiple Files
 
 ### Concatenate Reversed
 
@@ -118,7 +118,7 @@ tac file1.txt file2.txt > output.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tac Not Found
 
@@ -134,13 +134,13 @@ which tac
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tac usage, file reversal, and reverse file display for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cat Guide](Linux-cat-Guide)** - Display files
 - **[head Guide](Linux-head-tail-Guide)** - View file beginnings

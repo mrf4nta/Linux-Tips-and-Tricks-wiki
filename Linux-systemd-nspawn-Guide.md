@@ -1,10 +1,10 @@
-# 📦 Linux systemd-nspawn Guide
+# Linux systemd-nspawn Guide
 
 Complete beginner-friendly guide to systemd-nspawn on Linux, covering Arch Linux, CachyOS, and other distributions including container creation, lightweight virtualization, and systemd containers.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd-nspawn](#understanding-systemd-nspawn)
 2. [systemd-nspawn Installation](#systemd-nspawn-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd-nspawn on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding systemd-nspawn
+## Understanding systemd-nspawn
 
 ### What is systemd-nspawn?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to systemd-nspawn on Linux, covering Arch Linux
 
 ---
 
-## 📦 systemd-nspawn Installation
+## systemd-nspawn Installation
 
 ### Install systemd
 
@@ -49,7 +49,7 @@ systemd-nspawn --version
 
 ---
 
-## 🔧 Creating Containers
+## Creating Containers
 
 ### Create Container
 
@@ -76,7 +76,7 @@ sudo systemd-nspawn -D /var/lib/machines/container
 
 ---
 
-## 🚀 Running Containers
+## Running Containers
 
 ### With Network
 
@@ -102,7 +102,7 @@ sudo systemd-nspawn -D /var/lib/machines/container --bind=/path/to/dir
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Container Not Starting
 
@@ -118,13 +118,13 @@ systemctl status systemd-nspawn@container.service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd-nspawn usage, container creation, and lightweight virtualization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[machinectl Guide](Linux-machinectl-Guide)** - Container management
 - **[Virtualization](Linux-Virtualization)** - Virtualization guide

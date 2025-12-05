@@ -1,10 +1,10 @@
-# 🔍 Linux strace Guide
+# Linux strace Guide
 
 Complete beginner-friendly guide to strace on Linux, covering Arch Linux, CachyOS, and other distributions including system call tracing, debugging, and process monitoring.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [strace Installation](#strace-installation)
 2. [strace Basics](#strace-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to strace on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 strace Installation
+## strace Installation
 
 ### Install strace
 
@@ -39,7 +39,7 @@ sudo dnf install strace
 
 ---
 
-## 🔍 strace Basics
+## strace Basics
 
 ### Trace Command
 
@@ -65,7 +65,7 @@ strace -p PID
 
 ---
 
-## 📊 Tracing System Calls
+## Tracing System Calls
 
 ### System Calls
 
@@ -96,7 +96,7 @@ strace -c ls
 
 ---
 
-## 🔎 Filtering
+## Filtering
 
 ### Filter Calls
 
@@ -122,7 +122,7 @@ strace -e open,read,write ls
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### strace Not Found
 
@@ -138,13 +138,13 @@ sudo pacman -S strace
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered strace usage, system call tracing, and debugging for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ltrace Guide](Linux-ltrace-Guide)** - Library call tracing
 - **[Process Management](Linux-Process-Management)** - Process monitoring

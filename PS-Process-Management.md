@@ -86,12 +86,12 @@ matt        2024 71.3  1.3 2587856 862828 tty2   S<l+ 07:34 333:08 qs
 - `T` - Stopped (by job control or debugger)
 - `I` - Idle kernel thread
 - Additional flags:
-  - `<` - High priority
-  - `N` - Low priority
-  - `L` - Pages locked in memory
-  - `s` - Session leader
-  - `l` - Multi-threaded
-  - `+` - Foreground process group
+- `<` - High priority
+- `N` - Low priority
+- `L` - Pages locked in memory
+- `s` - Session leader
+- `l` - Multi-threaded
+- `+` - Foreground process group
 
 ---
 
@@ -728,34 +728,34 @@ More user-friendly version of top.
 This guide covered:
 
 1. **Basic Commands:**
-   - `ps aux` - Most common format
-   - `ps -ef` - Unix format
-   - `ps -e` - Simple format
+- `ps aux` - Most common format
+- `ps -ef` - Unix format
+- `ps -e` - Simple format
 
 2. **Finding Processes:**
-   - By name (grep)
-   - By PID
-   - By user
-   - By command
+- By name (grep)
+- By PID
+- By user
+- By command
 
 3. **Process Trees:**
-   - Tree view with `--forest`
-   - Parent-child relationships
+- Tree view with `--forest`
+- Parent-child relationships
 
 4. **Sorting:**
-   - By CPU usage
-   - By memory usage
-   - By PID or start time
+- By CPU usage
+- By memory usage
+- By PID or start time
 
 5. **Custom Output:**
-   - Custom columns
-   - Full command lines
+- Custom columns
+- Full command lines
 
 6. **Troubleshooting Scenarios:**
-   - High CPU/memory usage
-   - Finding processes
-   - Process monitoring
-   - Process trees
+- High CPU/memory usage
+- Finding processes
+- Process monitoring
+- Process trees
 
 **Next Steps:**
 - Practice with `ps aux | grep` to find processes

@@ -4,7 +4,7 @@ This guide explains how CachyOS achieves its performance improvements, what opti
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding CachyOS Performance Optimizations](#understanding-cachyos-performance-optimizations)
 2. [CPU Instruction Set Optimizations](#cpu-instruction-set-optimizations)
@@ -19,7 +19,7 @@ This guide explains how CachyOS achieves its performance improvements, what opti
 
 ---
 
-## 🚀 Understanding CachyOS Performance Optimizations
+## Understanding CachyOS Performance Optimizations
 
 ### What Makes CachyOS Fast?
 
@@ -44,7 +44,7 @@ CachyOS achieves better performance through multiple optimization techniques:
 
 ---
 
-## 💻 CPU Instruction Set Optimizations
+## CPU Instruction Set Optimizations
 
 ### What Are CPU Instruction Sets?
 
@@ -64,13 +64,13 @@ CachyOS achieves better performance through multiple optimization techniques:
 
 **Real-world analogy:**
 - **Older CPUs**: Basic tools (hammer, screwdriver)
-  - Can build things, but takes longer
-  - More manual work required
-  - Slower but gets the job done
+- Can build things, but takes longer
+- More manual work required
+- Slower but gets the job done
 - **Newer CPUs**: Power tools (drill, impact driver)
-  - Can build the same things, but much faster
-  - Less manual work required
-  - Faster and more efficient
+- Can build the same things, but much faster
+- Less manual work required
+- Faster and more efficient
 
 **How CachyOS uses this:**
 - **Compiles software**: Uses advanced instructions if your CPU supports them
@@ -90,9 +90,9 @@ CachyOS compiles packages for different CPU generations:
 
 **Supported CPUs:**
 - **Intel**: Haswell (4th gen Core) or newer
-  - Examples: Core i5-4xxx, Core i7-4xxx, Xeon E3 v3+
+- Examples: Core i5-4xxx, Core i7-4xxx, Xeon E3 v3+
 - **AMD**: Excavator or newer
-  - Examples: FX-8xxx, Ryzen series, EPYC
+- Examples: FX-8xxx, Ryzen series, EPYC
 
 **Performance gain:**
 - 5-15% faster than generic x86-64
@@ -106,12 +106,12 @@ lscpu | grep "Flags" | grep -i "avx2"
 
 **What this command does:**
 - `lscpu`: Lists CPU information
-  - Shows CPU model, cores, architecture, and features
+- Shows CPU model, cores, architecture, and features
 - `| grep "Flags"`: Finds the line showing CPU feature flags
-  - **Flags**: CPU features/instructions your processor supports
+- **Flags**: CPU features/instructions your processor supports
 - `| grep -i "avx2"`: Searches for "avx2" (Advanced Vector Extensions 2)
-  - `-i`: Case-insensitive search
-  - **AVX2**: A CPU instruction set required for x86-64-v3
+- `-i`: Case-insensitive search
+- **AVX2**: A CPU instruction set required for x86-64-v3
 
 **Example output if supported:**
 ```
@@ -119,7 +119,7 @@ Flags: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 c
 ```
 
 **What to look for:**
-- If you see `avx2` in the output: Your CPU supports x86-64-v3 ✅
+- If you see `avx2` in the output: Your CPU supports x86-64-v3 
 - If you don't see `avx2`: Your CPU doesn't support v3 (use lower optimization level)
 
 **Example output if NOT supported:**
@@ -156,9 +156,9 @@ Model name:            Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 **Supported CPUs:**
 - **Intel**: Skylake (6th gen Core) or newer
-  - Examples: Core i5-6xxx, Core i7-6xxx, Xeon Scalable
+- Examples: Core i5-6xxx, Core i7-6xxx, Xeon Scalable
 - **AMD**: Zen (Ryzen 1000 series) or newer
-  - Examples: Ryzen 5 1600, Ryzen 7 1800X, EPYC
+- Examples: Ryzen 5 1600, Ryzen 7 1800X, EPYC
 
 **Performance gain:**
 - 10-20% faster than x86-64-v3
@@ -174,8 +174,8 @@ lscpu | grep "Flags" | grep -i "avx512"
 - `lscpu`: Lists CPU information
 - `| grep "Flags"`: Finds CPU feature flags
 - `| grep -i "avx512"`: Searches for "avx512" (Advanced Vector Extensions 512)
-  - **AVX-512**: A CPU instruction set required for x86-64-v4
-  - More advanced than AVX2 (used in v3)
+- **AVX-512**: A CPU instruction set required for x86-64-v4
+- More advanced than AVX2 (used in v3)
 
 **Example output if supported:**
 ```
@@ -183,7 +183,7 @@ Flags: ... avx2 avx512f avx512dq avx512cd avx512bw avx512vl ...
 ```
 
 **What to look for:**
-- If you see `avx512` (or `avx512f`, `avx512dq`, etc.): Your CPU supports x86-64-v4 ✅
+- If you see `avx512` (or `avx512f`, `avx512dq`, etc.): Your CPU supports x86-64-v4 
 - Multiple AVX-512 variants indicate full v4 support
 
 **Example output if NOT supported:**
@@ -209,8 +209,8 @@ Flags: ... avx2 ... (no avx512)
 
 **Supported CPUs:**
 - **AMD**: Ryzen 7000 series (Zen 4) or newer
-  - Examples: Ryzen 5 7600X, Ryzen 7 7700X, Ryzen 9 7900X
-  - EPYC 9004 series
+- Examples: Ryzen 5 7600X, Ryzen 7 7700X, Ryzen 9 7900X
+- EPYC 9004 series
 
 **Performance gain:**
 - Best performance on supported CPUs
@@ -239,7 +239,7 @@ lscpu | grep "Model name"
 
 ---
 
-## ⚡ BORE Scheduler
+## BORE Scheduler
 
 ### What is a CPU Scheduler?
 
@@ -256,28 +256,28 @@ lscpu | grep "Model name"
 
 **Why it matters:**
 - **Affects system responsiveness**: How quickly your system responds to you
-  - **Good scheduler**: System feels snappy and responsive
-  - **Bad scheduler**: System feels sluggish and laggy
+- **Good scheduler**: System feels snappy and responsive
+- **Bad scheduler**: System feels sluggish and laggy
 - **Determines input lag**: Delay between your action and system response
-  - **Example**: Moving mouse → cursor moves (lower lag = better)
-  - **Gaming**: Lower input lag = better gaming experience
+- **Example**: Moving mouse → cursor moves (lower lag = better)
+- **Gaming**: Lower input lag = better gaming experience
 - **Impacts gaming performance**: How smoothly games run
-  - **Good scheduler**: Games run smoothly, consistent frame times
-  - **Bad scheduler**: Games stutter, inconsistent performance
+- **Good scheduler**: Games run smoothly, consistent frame times
+- **Bad scheduler**: Games stutter, inconsistent performance
 - **Affects multitasking**: Running multiple programs at once
-  - **Good scheduler**: All programs run smoothly
-  - **Bad scheduler**: Some programs lag when others are running
+- **Good scheduler**: All programs run smoothly
+- **Bad scheduler**: Some programs lag when others are running
 
 **Real-world example:**
 - **Without good scheduler**: 
-  - You're playing a game, then open a browser
-  - Game stutters because browser gets too much CPU time
-  - System feels unresponsive
+- You're playing a game, then open a browser
+- Game stutters because browser gets too much CPU time
+- System feels unresponsive
 - **With good scheduler**:
-  - You're playing a game, then open a browser
-  - Game keeps running smoothly (gets priority)
-  - Browser still works, but doesn't interfere with game
-  - System stays responsive
+- You're playing a game, then open a browser
+- Game keeps running smoothly (gets priority)
+- Browser still works, but doesn't interfere with game
+- System stays responsive
 
 ### What is BORE?
 
@@ -290,15 +290,15 @@ lscpu | grep "Model name"
 
 **What it does:**
 - **Prioritizes interactive tasks**: Gives priority to things you're actively using
-  - **Interactive tasks**: Mouse movement, keyboard input, games, applications you're using
-  - **Background tasks**: File downloads, system updates, background processes
-  - **BORE's approach**: Interactive tasks get CPU time first
+- **Interactive tasks**: Mouse movement, keyboard input, games, applications you're using
+- **Background tasks**: File downloads, system updates, background processes
+- **BORE's approach**: Interactive tasks get CPU time first
 - **Reduces latency**: Makes things respond faster
-  - **Latency**: Delay between action and response
-  - **Example**: Click button → application responds (lower latency = faster response)
+- **Latency**: Delay between action and response
+- **Example**: Click button → application responds (lower latency = faster response)
 - **Improves responsiveness under load**: System stays responsive even when busy
-  - **Under load**: When CPU is busy (compiling, rendering, etc.)
-  - **BORE's benefit**: System still feels responsive even when CPU is working hard
+- **Under load**: When CPU is busy (compiling, rendering, etc.)
+- **BORE's benefit**: System still feels responsive even when CPU is working hard
 
 **Key features:**
 
@@ -324,113 +324,113 @@ lscpu | grep "Model name"
 
 **Gaming:**
 - **Lower input lag**: Delay between your action and game response is reduced
-  - **What it means**: Mouse movement, keyboard presses feel more immediate
-  - **Real-world impact**: Games feel more responsive, easier to aim, better control
-  - **Example**: Moving mouse in FPS game → crosshair moves almost instantly
+- **What it means**: Mouse movement, keyboard presses feel more immediate
+- **Real-world impact**: Games feel more responsive, easier to aim, better control
+- **Example**: Moving mouse in FPS game → crosshair moves almost instantly
 - **More consistent frame times**: Frame rendering times are more stable
-  - **What it means**: Each frame takes similar time to render
-  - **Real-world impact**: Smoother gameplay, less stuttering
-  - **Example**: Game runs at 60 FPS consistently instead of jumping between 50-70 FPS
+- **What it means**: Each frame takes similar time to render
+- **Real-world impact**: Smoother gameplay, less stuttering
+- **Example**: Game runs at 60 FPS consistently instead of jumping between 50-70 FPS
 - **Better performance in CPU-intensive games**: Games that need lots of CPU run better
-  - **What it means**: Games that heavily use CPU get better performance
-  - **Real-world impact**: Complex games run smoother, less lag
-  - **Example**: Strategy games, simulation games, games with many NPCs run better
+- **What it means**: Games that heavily use CPU get better performance
+- **Real-world impact**: Complex games run smoother, less lag
+- **Example**: Strategy games, simulation games, games with many NPCs run better
 
 **Desktop use:**
 - **Instant response to mouse/keyboard**: Input devices respond immediately
-  - **What it means**: Mouse cursor and keyboard input feel instant
-  - **Real-world impact**: System feels snappy and responsive
-  - **Example**: Moving mouse → cursor moves instantly, no delay
+- **What it means**: Mouse cursor and keyboard input feel instant
+- **Real-world impact**: System feels snappy and responsive
+- **Example**: Moving mouse → cursor moves instantly, no delay
 - **Smoother window animations**: Window transitions are fluid
-  - **What it means**: Opening, closing, resizing windows is smooth
-  - **Real-world impact**: Desktop feels polished and professional
-  - **Example**: Opening application → window animates smoothly, no stuttering
+- **What it means**: Opening, closing, resizing windows is smooth
+- **Real-world impact**: Desktop feels polished and professional
+- **Example**: Opening application → window animates smoothly, no stuttering
 - **No stuttering when background tasks run**: System stays smooth even when busy
-  - **What it means**: Background tasks don't cause visual stuttering
-  - **Real-world impact**: Can run updates, downloads, etc. without affecting desktop
-  - **Example**: Downloading large file → desktop still smooth, no lag
+- **What it means**: Background tasks don't cause visual stuttering
+- **Real-world impact**: Can run updates, downloads, etc. without affecting desktop
+- **Example**: Downloading large file → desktop still smooth, no lag
 
 **Multitasking:**
 - **Active applications stay responsive**: Programs you're using don't lag
-  - **What it means**: Applications you're actively using get priority
-  - **Real-world impact**: Can work with multiple programs without slowdown
-  - **Example**: Browser, text editor, music player all run smoothly together
+- **What it means**: Applications you're actively using get priority
+- **Real-world impact**: Can work with multiple programs without slowdown
+- **Example**: Browser, text editor, music player all run smoothly together
 - **Background tasks don't interrupt your work**: Background processes don't interfere
-  - **What it means**: System updates, downloads, etc. don't slow down active work
-  - **Real-world impact**: Can run background tasks without affecting productivity
-  - **Example**: System updating packages → your work continues smoothly
+- **What it means**: System updates, downloads, etc. don't slow down active work
+- **Real-world impact**: Can run background tasks without affecting productivity
+- **Example**: System updating packages → your work continues smoothly
 - **Better balance between foreground and background**: System balances priorities well
-  - **What it means**: Active tasks get priority, but background tasks still progress
-  - **Real-world impact**: Best of both worlds - responsive system and background progress
-  - **Example**: Your work is responsive, but downloads still complete
+- **What it means**: Active tasks get priority, but background tasks still progress
+- **Real-world impact**: Best of both worlds - responsive system and background progress
+- **Example**: Your work is responsive, but downloads still complete
 
 ### BORE vs Standard Scheduler
 
 **Standard Linux scheduler (CFS - Completely Fair Scheduler):**
 - **Fair distribution of CPU time**: All tasks get equal CPU time
-  - **What it means**: Every program gets the same amount of CPU time
-  - **Problem**: Doesn't prioritize what you're actively using
-  - **Result**: Background tasks can slow down active work
+- **What it means**: Every program gets the same amount of CPU time
+- **Problem**: Doesn't prioritize what you're actively using
+- **Result**: Background tasks can slow down active work
 - **All tasks treated equally**: No priority for interactive tasks
-  - **What it means**: Your active application gets same priority as background download
-  - **Problem**: System doesn't know what you're actively using
-  - **Result**: Can cause lag when background tasks are running
+- **What it means**: Your active application gets same priority as background download
+- **Problem**: System doesn't know what you're actively using
+- **Result**: Can cause lag when background tasks are running
 - **Can cause latency spikes**: Sometimes has delays
-  - **What it means**: System can occasionally feel unresponsive
-  - **Problem**: Fair scheduling can cause delays for interactive tasks
-  - **Result**: Mouse/keyboard input can feel laggy sometimes
+- **What it means**: System can occasionally feel unresponsive
+- **Problem**: Fair scheduling can cause delays for interactive tasks
+- **Result**: Mouse/keyboard input can feel laggy sometimes
 
 **BORE scheduler:**
 - **Prioritizes interactive tasks**: Gives priority to things you're using
-  - **What it means**: Active applications get more CPU time
-  - **Benefit**: System knows what you're using and prioritizes it
-  - **Result**: Active work stays responsive
+- **What it means**: Active applications get more CPU time
+- **Benefit**: System knows what you're using and prioritizes it
+- **Result**: Active work stays responsive
 - **Reduces latency for user actions**: Input responds faster
-  - **What it means**: Mouse/keyboard input gets immediate response
-  - **Benefit**: System feels more responsive
-  - **Result**: Lower input lag, faster response times
+- **What it means**: Mouse/keyboard input gets immediate response
+- **Benefit**: System feels more responsive
+- **Result**: Lower input lag, faster response times
 - **Better for desktop and gaming use**: Optimized for interactive use
-  - **What it means**: Designed for how people actually use computers
-  - **Benefit**: Better experience for desktop users and gamers
-  - **Result**: Smoother, more responsive system
+- **What it means**: Designed for how people actually use computers
+- **Benefit**: Better experience for desktop users and gamers
+- **Result**: Smoother, more responsive system
 
 **Real-world difference:**
 
 **Scenario 1: Playing a game while downloading files**
 - **With CFS (standard scheduler)**:
-  - Game stutters when download starts
-  - Input lag increases
-  - Frame rate drops
-  - **Why**: Download gets equal CPU time, interferes with game
+- Game stutters when download starts
+- Input lag increases
+- Frame rate drops
+- **Why**: Download gets equal CPU time, interferes with game
 - **With BORE**:
-  - Game continues running smoothly
-  - Input lag stays low
-  - Frame rate remains stable
-  - **Why**: Game gets priority, download runs in background
+- Game continues running smoothly
+- Input lag stays low
+- Frame rate remains stable
+- **Why**: Game gets priority, download runs in background
 
 **Scenario 2: Compiling code while browsing the web**
 - **With CFS (standard scheduler)**:
-  - Browser becomes laggy during compilation
-  - Scrolling stutters
-  - Page loading slows down
-  - **Why**: Compilation gets equal CPU time, slows down browser
+- Browser becomes laggy during compilation
+- Scrolling stutters
+- Page loading slows down
+- **Why**: Compilation gets equal CPU time, slows down browser
 - **With BORE**:
-  - Browser stays responsive
-  - Scrolling is smooth
-  - Page loading remains fast
-  - **Why**: Browser gets priority when you're using it
+- Browser stays responsive
+- Scrolling is smooth
+- Page loading remains fast
+- **Why**: Browser gets priority when you're using it
 
 **Scenario 3: System update while working**
 - **With CFS (standard scheduler)**:
-  - Active applications lag during update
-  - Mouse/keyboard feel unresponsive
-  - System feels sluggish
-  - **Why**: Update process competes equally with active work
+- Active applications lag during update
+- Mouse/keyboard feel unresponsive
+- System feels sluggish
+- **Why**: Update process competes equally with active work
 - **With BORE**:
-  - Active applications stay responsive
-  - Mouse/keyboard feel instant
-  - System feels snappy
-  - **Why**: Active work gets priority, update runs in background
+- Active applications stay responsive
+- Mouse/keyboard feel instant
+- System feels snappy
+- **Why**: Active work gets priority, update runs in background
 
 **Specific improvements:**
 - **Mouse movement**: Feels instant with BORE (no delay, immediate response)
@@ -439,7 +439,7 @@ lscpu | grep "Model name"
 
 ---
 
-## 🔄 Other Scheduler Options
+## Other Scheduler Options
 
 CachyOS offers multiple scheduler options for different use cases:
 
@@ -524,7 +524,7 @@ CachyOS offers multiple scheduler options for different use cases:
 
 ---
 
-## 🔗 Link Time Optimization (LTO)
+## Link Time Optimization (LTO)
 
 ### What is LTO?
 
@@ -538,61 +538,61 @@ CachyOS offers multiple scheduler options for different use cases:
 
 **How it works:**
 1. **Compiler analyzes entire program**
-   - Looks at all source files together (not separately)
-   - Understands how different files interact
-   - Sees relationships between code in different files
-   - **Benefit**: Can make better optimization decisions
+- Looks at all source files together (not separately)
+- Understands how different files interact
+- Sees relationships between code in different files
+- **Benefit**: Can make better optimization decisions
 
 2. **Optimizes across file boundaries**
-   - Can optimize code that spans multiple files
-   - Removes redundant code between files
-   - Better function inlining across files
-   - **Benefit**: More efficient code overall
+- Can optimize code that spans multiple files
+- Removes redundant code between files
+- Better function inlining across files
+- **Benefit**: More efficient code overall
 
 3. **Removes unused code**
-   - Identifies functions and code that's never called
-   - Removes dead code (code that can never execute)
-   - **Benefit**: Smaller programs, faster execution
+- Identifies functions and code that's never called
+- Removes dead code (code that can never execute)
+- **Benefit**: Smaller programs, faster execution
 
 4. **Inlines functions more aggressively**
-   - **Inlining**: Replaces function calls with the actual function code
-   - **Why it helps**: Eliminates function call overhead
-   - **LTO advantage**: Can inline functions even when they're in different files
-   - **Benefit**: Faster execution (no function call overhead)
+- **Inlining**: Replaces function calls with the actual function code
+- **Why it helps**: Eliminates function call overhead
+- **LTO advantage**: Can inline functions even when they're in different files
+- **Benefit**: Faster execution (no function call overhead)
 
 5. **Better register allocation**
-   - **Registers**: Fast storage inside the CPU (much faster than RAM)
-   - **Allocation**: Deciding which variables go in registers
-   - **LTO advantage**: Can make better decisions across entire program
-   - **Benefit**: More variables in fast registers = faster execution
+- **Registers**: Fast storage inside the CPU (much faster than RAM)
+- **Allocation**: Deciding which variables go in registers
+- **LTO advantage**: Can make better decisions across entire program
+- **Benefit**: More variables in fast registers = faster execution
 
 **Think of it like:**
 - **Without LTO**: Optimizing each room of a house separately
-  - Each room optimized independently
-  - Doesn't consider how rooms connect
-  - May miss optimization opportunities
-  - Example: Two rooms both have heating - could share one system
+- Each room optimized independently
+- Doesn't consider how rooms connect
+- May miss optimization opportunities
+- Example: Two rooms both have heating - could share one system
 - **With LTO**: Optimizing the entire house as a whole
-  - Considers entire house layout
-  - Optimizes connections between rooms
-  - Better overall optimization
-  - Example: One heating system for entire house (more efficient)
+- Considers entire house layout
+- Optimizes connections between rooms
+- Better overall optimization
+- Example: One heating system for entire house (more efficient)
 
 ### Benefits of LTO
 
 **Performance improvements:**
 - **5-15% faster execution**: Programs run noticeably faster
-  - **Real-world impact**: Applications feel more responsive
-  - **Example**: Web browser loads pages 10% faster
+- **Real-world impact**: Applications feel more responsive
+- **Example**: Web browser loads pages 10% faster
 - **Smaller binary sizes**: Compiled programs are smaller
-  - **Why**: Unused code is removed
-  - **Benefit**: Less disk space, faster loading from disk
+- **Why**: Unused code is removed
+- **Benefit**: Less disk space, faster loading from disk
 - **Better code optimization**: More efficient code generation
-  - **Why**: Compiler sees entire program
-  - **Benefit**: Better optimization decisions
+- **Why**: Compiler sees entire program
+- **Benefit**: Better optimization decisions
 - **More efficient memory usage**: Better memory access patterns
-  - **Why**: Optimized code layout
-  - **Benefit**: Better CPU cache usage
+- **Why**: Optimized code layout
+- **Benefit**: Better CPU cache usage
 
 **Real-world examples:**
 - **Application startup**: 10-20% faster launch times
@@ -602,17 +602,17 @@ CachyOS offers multiple scheduler options for different use cases:
 
 **Trade-offs:**
 - **Longer compilation time**: Takes more time to compile packages
-  - **Why**: Compiler does more analysis (looks at entire program)
-  - **Impact**: Only affects package builders, not end users
-  - **For you**: You don't notice this (packages are pre-compiled)
+- **Why**: Compiler does more analysis (looks at entire program)
+- **Impact**: Only affects package builders, not end users
+- **For you**: You don't notice this (packages are pre-compiled)
 - **More memory during compilation**: Needs more RAM when compiling
-  - **Why**: Analyzes entire program at once (needs more memory)
-  - **Impact**: Only affects package builders, not end users
-  - **For you**: No impact (you're not compiling packages)
+- **Why**: Analyzes entire program at once (needs more memory)
+- **Impact**: Only affects package builders, not end users
+- **For you**: No impact (you're not compiling packages)
 - **Slightly larger package repository**: LTO packages may be slightly larger
-  - **Why**: Contains optimization metadata
-  - **Impact**: Minimal (usually offset by smaller final binaries)
-  - **For you**: Negligible impact on disk space
+- **Why**: Contains optimization metadata
+- **Impact**: Minimal (usually offset by smaller final binaries)
+- **For you**: Negligible impact on disk space
 
 **Is LTO worth it?**
 - **For end users**: Absolutely! You get faster programs with no downsides
@@ -634,7 +634,7 @@ CachyOS offers multiple scheduler options for different use cases:
 
 ---
 
-## 📊 Profile-Guided Optimization (PGO)
+## Profile-Guided Optimization (PGO)
 
 ### What is PGO?
 
@@ -648,69 +648,69 @@ CachyOS offers multiple scheduler options for different use cases:
 
 **How it works:**
 1. **Package is compiled with profiling enabled**
-   - First compilation includes special profiling code
-   - Profiling code records execution information as program runs
-   - Creates "instrumented" binary (binary with tracking code built in)
-   - **Think of it**: Like adding sensors to a car to see how it's driven
+- First compilation includes special profiling code
+- Profiling code records execution information as program runs
+- Creates "instrumented" binary (binary with tracking code built in)
+- **Think of it**: Like adding sensors to a car to see how it's driven
 
 2. **Package is used in typical scenarios**
-   - Package is run in real-world situations
-   - People use it normally (browse web, edit documents, play games, etc.)
-   - Profiling code records what happens during use
-   - **Think of it**: Driving the car normally while sensors record data
+- Package is run in real-world situations
+- People use it normally (browse web, edit documents, play games, etc.)
+- Profiling code records what happens during use
+- **Think of it**: Driving the car normally while sensors record data
 
 3. **Profiling data is collected**
-   - System gathers information about:
-     - **Which functions are called most**: Most-used functions identified
-     - **Which code paths are taken**: Common execution paths found
-     - **How often operations occur**: Frequency of different operations
-     - **Execution time**: How long different parts take
-   - **Think of it**: Analyzing the sensor data to see driving patterns
+- System gathers information about:
+- **Which functions are called most**: Most-used functions identified
+- **Which code paths are taken**: Common execution paths found
+- **How often operations occur**: Frequency of different operations
+- **Execution time**: How long different parts take
+- **Think of it**: Analyzing the sensor data to see driving patterns
 
 4. **Package is recompiled using profiling data**
-   - Compiler reads the profiling data
-   - Understands how the program is actually used
-   - Optimizes based on real usage patterns (not guesses)
-   - Creates final optimized binary
-   - **Think of it**: Redesigning the car based on how it's actually driven
+- Compiler reads the profiling data
+- Understands how the program is actually used
+- Optimizes based on real usage patterns (not guesses)
+- Creates final optimized binary
+- **Think of it**: Redesigning the car based on how it's actually driven
 
 5. **Result: Optimized for actual usage patterns**
-   - Code is optimized for how it's really used
-   - Frequently used code is optimized more (gets more attention)
-   - Rarely used code is optimized less (saves compilation time)
-   - Better overall performance for real-world use
-   - **Think of it**: Car is now optimized for actual driving conditions
+- Code is optimized for how it's really used
+- Frequently used code is optimized more (gets more attention)
+- Rarely used code is optimized less (saves compilation time)
+- Better overall performance for real-world use
+- **Think of it**: Car is now optimized for actual driving conditions
 
 **Think of it like:**
 - **Without PGO**: Optimizing based on guesses
-  - Compiler guesses what's important
-  - May optimize wrong things (things rarely used)
-  - May miss optimization opportunities (things frequently used)
-  - **Example**: Optimizing a rarely-used feature instead of common one
+- Compiler guesses what's important
+- May optimize wrong things (things rarely used)
+- May miss optimization opportunities (things frequently used)
+- **Example**: Optimizing a rarely-used feature instead of common one
 - **With PGO**: Optimizing based on real usage data
-  - Compiler knows what's actually used
-  - Optimizes the right things (frequently used code)
-  - Better optimization decisions
-  - **Example**: Optimizing the feature people use most
+- Compiler knows what's actually used
+- Optimizes the right things (frequently used code)
+- Better optimization decisions
+- **Example**: Optimizing the feature people use most
 
 ### Benefits of PGO
 
 **Performance improvements:**
 - **10-30% faster for optimized packages**: Significant speedup
-  - **Real-world impact**: Noticeably faster applications
-  - **Example**: Web browser renders pages 20% faster
+- **Real-world impact**: Noticeably faster applications
+- **Example**: Web browser renders pages 20% faster
 - **Better branch prediction**: CPU predicts code paths better
-  - **Branch prediction**: CPU guessing which code path will be taken (if/else, loops)
-  - **Better prediction**: Less CPU stalls, faster execution
-  - **Why**: Code layout optimized based on actual paths taken
+- **Branch prediction**: CPU guessing which code path will be taken (if/else, loops)
+- **Better prediction**: Less CPU stalls, faster execution
+- **Why**: Code layout optimized based on actual paths taken
 - **More efficient code paths**: Frequently used paths optimized more
-  - **Code paths**: Different ways code can execute (different branches)
-  - **Optimization**: Common paths get more optimization
-  - **Benefit**: Most-used code runs fastest
+- **Code paths**: Different ways code can execute (different branches)
+- **Optimization**: Common paths get more optimization
+- **Benefit**: Most-used code runs fastest
 - **Optimized for common operations**: Common tasks run faster
-  - **Common operations**: Things people do most often
-  - **Optimization**: These get special attention
-  - **Benefit**: Everyday tasks are faster
+- **Common operations**: Things people do most often
+- **Optimization**: These get special attention
+- **Benefit**: Everyday tasks are faster
 
 **Real-world examples:**
 - **Web browsers**: Faster page loading, smoother scrolling, quicker JavaScript execution
@@ -721,13 +721,13 @@ CachyOS offers multiple scheduler options for different use cases:
 
 **What gets optimized:**
 - **Frequently used functions**: Functions called often are optimized more
-  - **Example**: In a web browser, page rendering function gets optimized
+- **Example**: In a web browser, page rendering function gets optimized
 - **Hot code paths**: Code paths taken frequently are optimized
-  - **Example**: Common user interactions get optimized
+- **Example**: Common user interactions get optimized
 - **Common operations**: Everyday operations run faster
-  - **Example**: Opening files, saving documents, scrolling
+- **Example**: Opening files, saving documents, scrolling
 - **Real-world usage patterns**: Optimized for how software is actually used
-  - **Example**: Optimized for typical user behavior, not edge cases
+- **Example**: Optimized for typical user behavior, not edge cases
 
 ### What Packages Use PGO?
 
@@ -744,7 +744,7 @@ CachyOS offers multiple scheduler options for different use cases:
 
 ---
 
-## ⚙️ BOLT Optimization
+## BOLT Optimization
 
 ### What is BOLT?
 
@@ -790,7 +790,7 @@ CachyOS offers multiple scheduler options for different use cases:
 
 ---
 
-## 🐧 Custom Kernel (linux-cachyos)
+## Custom Kernel (linux-cachyos)
 
 ### What is linux-cachyos?
 
@@ -835,7 +835,7 @@ uname -r
 
 ---
 
-## 💡 Performance Tips
+## Performance Tips
 
 ### 1. Use the Right CPU Optimization Level
 
@@ -932,7 +932,7 @@ top
 
 ---
 
-## 📈 Measuring Performance
+## Measuring Performance
 
 ### Benchmarking Tools
 
@@ -992,7 +992,7 @@ sysbench memory --threads=4 run
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[CachyOS Installation Guide](CachyOS-Installation-Guide)** - Installation instructions
@@ -1003,7 +1003,7 @@ sysbench memory --threads=4 run
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

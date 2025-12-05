@@ -1,10 +1,10 @@
-# 🎮 Linux Steam Guide
+# Linux Steam Guide
 
 Complete beginner-friendly guide to Steam on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, Proton setup, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Steam Installation](#steam-installation)
 2. [Steam Configuration](#steam-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Steam on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎮 Steam Installation
+## Steam Installation
 
 ### Install Steam
 
@@ -55,7 +55,7 @@ steam
 
 ---
 
-## ⚙️ Steam Configuration
+## Steam Configuration
 
 ### First Launch
 
@@ -76,7 +76,7 @@ steam
 
 ---
 
-## 🚀 Proton Setup
+## Proton Setup
 
 ### Enable Proton
 
@@ -102,7 +102,7 @@ steam
 
 ---
 
-## 🔧 Steam Runtime
+## Steam Runtime
 
 ### Runtime Options
 
@@ -117,7 +117,7 @@ steam
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Steam Not Launching
 
@@ -142,13 +142,13 @@ cat ~/steam-*.log
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Steam installation, configuration, Proton setup, and troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Gaming Configuration](Linux-Gaming-Configuration)** - Complete gaming setup
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU drivers

@@ -1,10 +1,10 @@
-# 📦 Linux mv Guide
+# Linux mv Guide
 
 Complete beginner-friendly guide to mv on Linux, covering Arch Linux, CachyOS, and other distributions including moving files, renaming files, and file operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mv](#understanding-mv)
 2. [mv Basics](#mv-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mv on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding mv
+## Understanding mv
 
 ### What is mv?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to mv on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📦 mv Basics
+## mv Basics
 
 ### Move File
 
@@ -60,7 +60,7 @@ mv file1.txt file2.txt file3.txt /destination/
 
 ---
 
-## 📄 Moving Files
+## Moving Files
 
 ### Interactive Mode
 
@@ -86,7 +86,7 @@ mv -v source.txt dest.txt
 
 ---
 
-## ✏️ Renaming Files
+## Renaming Files
 
 ### Rename File
 
@@ -112,7 +112,7 @@ mv old-dir/ new-dir/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -128,13 +128,13 @@ sudo mv source.txt /destination/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mv usage, file moving, and renaming for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cp Guide](Linux-cp-Guide)** - Copy files
 - **[rm Guide](Linux-rm-Guide)** - Remove files

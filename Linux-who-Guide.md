@@ -1,10 +1,10 @@
-# 👥 Linux who Guide
+# Linux who Guide
 
 Complete beginner-friendly guide to who on Linux, covering Arch Linux, CachyOS, and other distributions including viewing logged-in users, login information, and system activity.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding who](#understanding-who)
 2. [who Basics](#who-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to who on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding who
+## Understanding who
 
 ### What is who?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to who on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 👥 who Basics
+## who Basics
 
 ### List Users
 
@@ -61,7 +61,7 @@ who -H
 
 ---
 
-## 📊 Viewing Users
+## Viewing Users
 
 ### Current User
 
@@ -92,7 +92,7 @@ who -a
 
 ---
 
-## 📅 Login Information
+## Login Information
 
 ### Boot Time
 
@@ -119,7 +119,7 @@ lastlog
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### who Not Found
 
@@ -136,13 +136,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered who usage, user listing, and login information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[w Guide](Linux-w-Guide)** - User activity
 - **[whoami Guide](Linux-whoami-Guide)** - Current user

@@ -1,10 +1,10 @@
-# 🖨️ Arch Linux Printer Configuration Guide
+# Arch Linux Printer Configuration Guide
 
 Complete beginner-friendly guide to setting up and configuring printers on Arch Linux, including CUPS, USB printers, network printers, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing CUPS](#installing-cups)
 2. [USB Printer Setup](#usb-printer-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to setting up and configuring printers on Arch 
 
 ---
 
-## 🔧 Installing CUPS
+## Installing CUPS
 
 ### Install CUPS
 
@@ -53,7 +53,7 @@ sudo usermod -aG lp username
 
 ---
 
-## 🔌 USB Printer Setup
+## USB Printer Setup
 
 ### Connect Printer
 
@@ -91,7 +91,7 @@ lpadmin -p PrinterName -E -v usb://printer/uri -m driver
 
 ---
 
-## 🌐 Network Printer Setup
+## Network Printer Setup
 
 ### Network Printer Types
 
@@ -123,7 +123,7 @@ socket://192.168.1.100:9100
 
 ---
 
-## ⚙️ Printer Configuration
+## Printer Configuration
 
 ### Set Default Printer
 
@@ -161,7 +161,7 @@ lp -d PrinterName /usr/share/cups/data/testprint
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Printer Not Detected
 
@@ -210,7 +210,7 @@ yay -S samsung-unified-linux-driver
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -229,7 +229,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

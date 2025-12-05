@@ -1,10 +1,10 @@
-# 🖥️ CachyOS Remote Desktop Guide
+# CachyOS Remote Desktop Guide
 
 Complete beginner-friendly guide to remote desktop on CachyOS, including VNC, RDP, SSH X11 forwarding, and remote access setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Remote Desktop](#understanding-remote-desktop)
 2. [VNC Setup](#vnc-setup)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to remote desktop on CachyOS, including VNC, RD
 
 ---
 
-## 🎯 Understanding Remote Desktop
+## Understanding Remote Desktop
 
 ### What is Remote Desktop?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to remote desktop on CachyOS, including VNC, RD
 
 ---
 
-## 🖥️ VNC Setup
+## VNC Setup
 
 ### What is VNC?
 
@@ -108,7 +108,7 @@ vncserver -kill :1
 
 ---
 
-## 🖥️ RDP Setup
+## RDP Setup
 
 ### What is RDP?
 
@@ -158,7 +158,7 @@ sudo nano /etc/xrdp/xrdp.ini
 
 ---
 
-## 🔐 SSH X11 Forwarding
+## SSH X11 Forwarding
 
 ### What is X11 Forwarding?
 
@@ -204,7 +204,7 @@ firefox
 
 ---
 
-## 🔒 Remote Access Security
+## Remote Access Security
 
 ### Security Best Practices
 
@@ -235,7 +235,7 @@ ssh -L 5901:localhost:5901 user@server
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### VNC Not Connecting
 
@@ -295,7 +295,7 @@ sudo firewall-cmd --reload
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Network Configuration](CachyOS-Network-Configuration)** - Network setup
 - **[CachyOS Security Configuration](CachyOS-Security-Configuration)** - Security settings
@@ -304,7 +304,7 @@ sudo firewall-cmd --reload
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

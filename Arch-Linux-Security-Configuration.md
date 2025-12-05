@@ -1,10 +1,10 @@
-# 🔒 Arch Linux Security Configuration Guide
+# Arch Linux Security Configuration Guide
 
 Complete beginner-friendly guide to securing Arch Linux, including firewall setup, user management, encryption, and security best practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Firewall Setup](#firewall-setup)
 2. [User Management](#user-management)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to securing Arch Linux, including firewall setu
 
 ---
 
-## 🔥 Firewall Setup
+## Firewall Setup
 
 ### UFW (Uncomplicated Firewall)
 
@@ -96,7 +96,7 @@ sudo iptables-save > /etc/iptables/iptables.rules
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create Users
 
@@ -151,7 +151,7 @@ sudo passwd -u username
 
 ---
 
-## 📁 File Permissions
+## File Permissions
 
 ### Understanding Permissions
 
@@ -205,7 +205,7 @@ sudo chown -R user:group directory
 
 ---
 
-## 🔐 Disk Encryption
+## Disk Encryption
 
 ### LUKS Encryption
 
@@ -245,7 +245,7 @@ sudo swapon /dev/mapper/swap
 
 ---
 
-## 🔑 SSH Security
+## SSH Security
 
 ### Install SSH
 
@@ -305,7 +305,7 @@ ssh-copy-id user@server
 
 ---
 
-## 🔄 System Updates
+## System Updates
 
 ### Regular Updates
 
@@ -345,7 +345,7 @@ sudo vim /usr/local/bin/arch-update.sh
 
 ---
 
-## 🛡️ Security Best Practices
+## Security Best Practices
 
 ### General Security
 
@@ -357,8 +357,8 @@ sudo vim /usr/local/bin/arch-update.sh
    ```
 
 2. **Use strong passwords**
-   - Long, complex passwords
-   - Different passwords for different accounts
+- Long, complex passwords
+- Different passwords for different accounts
 
 3. **Enable firewall**
    ```bash
@@ -366,7 +366,7 @@ sudo vim /usr/local/bin/arch-update.sh
    ```
 
 4. **Limit sudo access**
-   - Only add trusted users to wheel
+- Only add trusted users to wheel
 
 5. **Disable unnecessary services**
    ```bash
@@ -401,7 +401,7 @@ sudo systemctl start auditd
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -423,7 +423,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

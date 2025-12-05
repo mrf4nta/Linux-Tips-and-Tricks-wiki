@@ -1,10 +1,10 @@
-# 🎨 Linux Image Editing Guide
+# Linux Image Editing Guide
 
 Complete beginner-friendly guide to image editing on Linux, covering Arch Linux, CachyOS, and other distributions including GIMP, Inkscape, Krita, and image manipulation tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Raster Image Editors](#raster-image-editors)
 2. [Vector Image Editors](#vector-image-editors)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to image editing on Linux, covering Arch Linux,
 
 ---
 
-## 🖼️ Raster Image Editors
+## Raster Image Editors
 
 ### GIMP
 
@@ -66,7 +66,7 @@ pinta
 
 ---
 
-## ✏️ Vector Image Editors
+## Vector Image Editors
 
 ### Inkscape
 
@@ -94,7 +94,7 @@ libreoffice --draw
 
 ---
 
-## 🖼️ Image Viewers
+## Image Viewers
 
 ### Image Viewers
 
@@ -113,7 +113,7 @@ sudo pacman -S ristretto
 
 ---
 
-## 🔄 Image Conversion
+## Image Conversion
 
 ### ImageMagick
 
@@ -129,7 +129,7 @@ convert input.jpg output.png
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Image Editor Not Working
 
@@ -145,13 +145,13 @@ sudo pacman -S gimp
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered image editing for Arch Linux, CachyOS, and other distributions, including raster, vector editors, and image tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Multimedia](Linux-Multimedia)** - Media applications
 - **[Office Software](Linux-Office-Software)** - Office tools

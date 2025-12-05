@@ -1,10 +1,10 @@
-# 🛡️ Arch Linux System Hardening Guide
+# Arch Linux System Hardening Guide
 
 Complete beginner-friendly guide to system hardening on Arch Linux, including security best practices, system lockdown, and security tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Security Best Practices](#security-best-practices)
 2. [Firewall Configuration](#firewall-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system hardening on Arch Linux, including se
 
 ---
 
-## 🔒 Security Best Practices
+## Security Best Practices
 
 ### User Management
 
@@ -43,7 +43,7 @@ sudo systemctl disable service-name
 
 ---
 
-## 🔥 Firewall Configuration
+## Firewall Configuration
 
 ### UFW
 
@@ -79,7 +79,7 @@ sudo firewall-cmd --set-default-zone public
 
 ---
 
-## ⚙️ Kernel Hardening
+## Kernel Hardening
 
 ### Hardened Kernel
 
@@ -110,7 +110,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="... apparmor=1 security=apparmor"
 
 ---
 
-## 🛠️ Security Tools
+## Security Tools
 
 ### fail2ban
 
@@ -142,7 +142,7 @@ sudo rkhunter --check
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Security Issues
 
@@ -158,13 +158,13 @@ sudo ufw status verbose
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered security best practices, firewall, kernel hardening, and security tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

@@ -4,7 +4,7 @@ This guide will help you understand how to install and switch between different 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Desktop Environments and Window Managers](#understanding-desktop-environments-and-window-managers)
 2. [Things to Consider Before Installing Another DE/WM](#things-to-consider-before-installing-another-dewm)
@@ -19,7 +19,7 @@ This guide will help you understand how to install and switch between different 
 
 ---
 
-## 🖥️ Understanding Desktop Environments and Window Managers
+## Understanding Desktop Environments and Window Managers
 
 ### What is a Desktop Environment?
 
@@ -55,26 +55,26 @@ A **Window Manager (WM)** is a simpler program that only handles:
 
 ---
 
-## ⚠️ Things to Consider Before Installing Another DE/WM
+## Things to Consider Before Installing Another DE/WM
 
 ### Potential Conflicts
 
 **Having multiple DEs/WMs installed can lead to conflicts**, especially with:
 
 1. **Settings Managers**
-   - Different DEs have their own settings applications
-   - Changing settings in one DE might affect another
-   - Example: Changing GTK theme in GNOME might affect GTK apps in KDE
+- Different DEs have their own settings applications
+- Changing settings in one DE might affect another
+- Example: Changing GTK theme in GNOME might affect GTK apps in KDE
 
 2. **Default Applications**
-   - Each DE sets its own default applications
-   - Installing a new DE might change your default file manager, text editor, etc.
-   - You may need to reconfigure defaults after switching
+- Each DE sets its own default applications
+- Installing a new DE might change your default file manager, text editor, etc.
+- You may need to reconfigure defaults after switching
 
 3. **Appearance Configurations**
-   - **GTK themes**: Used by GNOME, XFCE, and many applications
-   - **QT themes**: Used by KDE Plasma and QT-based applications
-   - Having both can cause inconsistent appearance across applications
+- **GTK themes**: Used by GNOME, XFCE, and many applications
+- **QT themes**: Used by KDE Plasma and QT-based applications
+- Having both can cause inconsistent appearance across applications
 
 ### The GNOME and KDE Conflict
 
@@ -112,7 +112,7 @@ A **Window Manager (WM)** is a simpler program that only handles:
 
 ---
 
-## 📦 Understanding Settings Packages
+## Understanding Settings Packages
 
 ### What are Settings Packages?
 
@@ -131,7 +131,7 @@ These packages typically include:
 - **Wallpapers**: Default wallpapers
 - **Configuration files**: Pre-configured settings for the DE/WM
 - **Additional applications**: Extra tools that complement the DE/WM
-  - Example: `cachyos-i3wm-settings` installs `rofi`, `dunst`, `picom`, `lxappearance`, and more
+- Example: `cachyos-i3wm-settings` installs `rofi`, `dunst`, `picom`, `lxappearance`, and more
 
 ### Where Are Settings Stored?
 
@@ -146,7 +146,7 @@ Settings packages place configuration files in `/etc/skel/`, which serves as a *
 
 ---
 
-## 📦 Available CachyOS Settings Packages
+## Available CachyOS Settings Packages
 
 CachyOS provides pre-configured settings packages for several desktop environments and window managers. Each package includes themes, icons, wallpapers, configuration files, and additional applications tailored to provide a polished experience.
 
@@ -154,7 +154,7 @@ CachyOS provides pre-configured settings packages for several desktop environmen
 
 #### KDE Plasma Settings
 
-**Package**: `cachyos-kde-settings`  
+**Package**: `cachyos-kde-settings` 
 **GitHub Repository**: [CachyOS/cachyos-kde-settings](https://github.com/CachyOS/cachyos-kde-settings)
 
 **What it includes:**
@@ -173,9 +173,9 @@ sudo pacman -Syu plasma-meta cachyos-kde-settings
 
 #### GNOME Settings
 
-**Package**: `cachyos-gnome-settings`  
-**GitHub Repository**: [CachyOS/cachyos-gnome-settings](https://github.com/CachyOS/cachyos-gnome-settings)  
-**Status**: ⚠️ **Archived** (as of June 30, 2024 - repository is read-only)
+**Package**: `cachyos-gnome-settings` 
+**GitHub Repository**: [CachyOS/cachyos-gnome-settings](https://github.com/CachyOS/cachyos-gnome-settings) 
+**Status**: **Archived** (as of June 30, 2024 - repository is read-only)
 
 **What it includes:**
 - Pre-configured GNOME desktop settings
@@ -194,7 +194,7 @@ sudo pacman -Syu gnome cachyos-gnome-settings
 
 #### i3 Window Manager Settings
 
-**Package**: `cachyos-i3wm-settings`  
+**Package**: `cachyos-i3wm-settings` 
 **GitHub Repository**: [CachyOS/cachyos-i3wm-settings](https://github.com/CachyOS/cachyos-i3wm-settings)
 
 **What it includes:**
@@ -218,7 +218,7 @@ sudo pacman -Syu i3wm cachyos-i3wm-settings
 
 #### Qtile Settings
 
-**Package**: `cachyos-qtile-settings`  
+**Package**: `cachyos-qtile-settings` 
 **GitHub Repository**: [CachyOS/cachyos-qtile-settings](https://github.com/CachyOS/cachyos-qtile-settings)
 
 **What it includes:**
@@ -237,7 +237,7 @@ sudo pacman -Syu qtile cachyos-qtile-settings
 
 #### Niri Settings
 
-**Package**: `cachyos-niri-settings`  
+**Package**: `cachyos-niri-settings` 
 **GitHub Repository**: [CachyOS/cachyos-niri-settings](https://github.com/CachyOS/cachyos-niri-settings)
 
 **What it includes:**
@@ -260,7 +260,7 @@ sudo pacman -Syu niri cachyos-niri-settings
 
 #### Wayfire Settings
 
-**Package**: `cachyos-wayfire-settings`  
+**Package**: `cachyos-wayfire-settings` 
 **GitHub Repository**: [CachyOS/cachyos-wayfire-settings](https://github.com/CachyOS/cachyos-wayfire-settings)
 
 **What it includes:**
@@ -306,7 +306,7 @@ pacman -Ql cachyos-i3wm-settings
 
 ---
 
-## 🚀 How to Install Another DE/WM
+## How to Install Another DE/WM
 
 ### Step 1: Create a Backup
 
@@ -325,12 +325,12 @@ cp -r ~/.local ~/config-backup/
 
 **What this does:**
 - `mkdir -p ~/config-backup`: Creates a backup directory in your home folder
-  - `-p` flag creates parent directories if needed and doesn't error if the directory already exists
+- `-p` flag creates parent directories if needed and doesn't error if the directory already exists
 - `cp -r ~/.config ~/config-backup/`: Copies your entire `.config` directory
-  - `-r` means "recursive" (copies directories and all their contents)
-  - `~/.config` contains most application and DE/WM configuration files
+- `-r` means "recursive" (copies directories and all their contents)
+- `~/.config` contains most application and DE/WM configuration files
 - `cp -r ~/.local ~/config-backup/`: Copies your `.local` directory
-  - Contains user-specific application data and some configuration files
+- Contains user-specific application data and some configuration files
 
 **Why backup?**
 - Configuration files are stored in hidden directories (starting with `.`)
@@ -386,9 +386,9 @@ sudo pacman -Syu gnome cachyos-gnome-settings
 **What each part means:**
 - `sudo`: Runs with administrator privileges (needed to install packages)
 - `pacman -Syu`: Synchronizes package database and upgrades system, then installs
-  - `-S`: Synchronize (install packages)
-  - `-y`: Refresh package database
-  - `-u`: Upgrade system packages
+- `-S`: Synchronize (install packages)
+- `-y`: Refresh package database
+- `-u`: Upgrade system packages
 - `i3wm`: The window manager package
 - `cachyos-i3wm-settings`: The pre-configured settings package
 
@@ -404,15 +404,15 @@ You can check what desktop environments and window managers are available:
 2. **Check the comprehensive list**: See the [Available CachyOS Settings Packages](#available-cachyos-settings-packages) section above for detailed information about each settings package, including GitHub repository links and what's included.
 
 3. **Check the CachyOS PKGBUILDs GitHub repository:**
-   - Visit: https://github.com/CachyOS/CachyOS-PKGBUILDs
-   - Look for packages with `-settings` suffix
+- Visit: https://github.com/CachyOS/CachyOS-PKGBUILDs
+- Look for packages with `-settings` suffix
 
 4. **Using your file manager:**
-   - Navigate to `/usr/share/applications/` or check your package manager GUI
+- Navigate to `/usr/share/applications/` or check your package manager GUI
 
 **Quick Reference - Available CachyOS Settings Packages:**
 - `cachyos-kde-settings` - KDE Plasma ([GitHub](https://github.com/CachyOS/cachyos-kde-settings))
-- `cachyos-gnome-settings` - GNOME ([GitHub](https://github.com/CachyOS/cachyos-gnome-settings)) ⚠️ Archived
+- `cachyos-gnome-settings` - GNOME ([GitHub](https://github.com/CachyOS/cachyos-gnome-settings)) Archived
 - `cachyos-i3wm-settings` - i3 window manager ([GitHub](https://github.com/CachyOS/cachyos-i3wm-settings))
 - `cachyos-qtile-settings` - Qtile window manager ([GitHub](https://github.com/CachyOS/cachyos-qtile-settings))
 - `cachyos-niri-settings` - Niri compositor ([GitHub](https://github.com/CachyOS/cachyos-niri-settings))
@@ -431,18 +431,18 @@ After installing the new DE/WM and settings package, you need to copy the config
 **If you only want specific configuration files** (e.g., just the i3wm config but keep your current GTK theme):
 
 1. **Navigate to `/etc/skel` in your file manager:**
-   - Open your file manager (Dolphin, Nautilus, Thunar, etc.)
-   - Press `Ctrl+L` to open the location bar
-   - Type: `/etc/skel` and press Enter
+- Open your file manager (Dolphin, Nautilus, Thunar, etc.)
+- Press `Ctrl+L` to open the location bar
+- Type: `/etc/skel` and press Enter
 
 2. **Enable viewing hidden files:**
-   - Press `Ctrl+H` (most file managers)
-   - Or via menu: `View` → `Show Hidden Files`
+- Press `Ctrl+H` (most file managers)
+- Or via menu: `View` → `Show Hidden Files`
 
 3. **Selectively copy files:**
-   - Browse the folders in `/etc/skel`
-   - Copy only the folders/files you want (e.g., `.config/i3`)
-   - Paste them into your home directory (`~` or `/home/yourusername`)
+- Browse the folders in `/etc/skel`
+- Copy only the folders/files you want (e.g., `.config/i3`)
+- Paste them into your home directory (`~` or `/home/yourusername`)
 
 **Example using terminal (for i3wm config only):**
 ```bash
@@ -459,30 +459,30 @@ cp -r /etc/skel/.config/i3 ~/.config/
 1. **Open your file manager** (Dolphin, Nautilus, Thunar, etc.)
 
 2. **Enable viewing hidden files:**
-   - Press `Ctrl+H` or go to `View` → `Show Hidden Files`
+- Press `Ctrl+H` or go to `View` → `Show Hidden Files`
 
 3. **Navigate to `/etc/skel`:**
-   - Press `Ctrl+L` to open location bar
-   - Type: `/etc/skel` and press Enter
+- Press `Ctrl+L` to open location bar
+- Type: `/etc/skel` and press Enter
 
 4. **Select all files and folders:**
-   - Press `Ctrl+A` (select all)
+- Press `Ctrl+A` (select all)
 
 5. **Copy them:**
-   - Press `Ctrl+C` (copy)
+- Press `Ctrl+C` (copy)
 
 6. **Navigate to your home directory:**
-   - Press `Ctrl+L`
-   - Type: `~` or `/home/yourusername` and press Enter
+- Press `Ctrl+L`
+- Type: `~` or `/home/yourusername` and press Enter
 
 7. **Paste the files:**
-   - Press `Ctrl+V` (paste)
+- Press `Ctrl+V` (paste)
 
 8. **When prompted about overwriting:**
-   - **For folders**: Choose **"Merge"** or **"Apply to All"**
-   - **For individual files**: Choose **"Replace"** for files you want to update
+- **For folders**: Choose **"Merge"** or **"Apply to All"**
+- **For individual files**: Choose **"Replace"** for files you want to update
 
-   **⚠️ Caution**: Be careful when replacing files. This will overwrite your current configurations!
+** Caution**: Be careful when replacing files. This will overwrite your current configurations!
 
 **Using Terminal:**
 
@@ -512,7 +512,7 @@ All of these will be copied to your home directory.
 
 ---
 
-## 🔄 Switching Between Desktop Environments
+## Switching Between Desktop Environments
 
 ### Step 1: Log Out
 
@@ -536,12 +536,12 @@ At the login screen (display manager), you'll see a session selector:
 **How to select a session:**
 
 1. **Look for a session selector** (usually an icon or menu):
-   - **GDM**: Click the gear/cog icon
-   - **SDDM**: Click the session button (usually shows current session name)
-   - **LightDM**: Click the session button
+- **GDM**: Click the gear/cog icon
+- **SDDM**: Click the session button (usually shows current session name)
+- **LightDM**: Click the session button
 
 2. **Select your new DE/WM** from the list:
-   - Examples: "i3", "KDE Plasma", "GNOME", "Hyprland", etc.
+- Examples: "i3", "KDE Plasma", "GNOME", "Hyprland", etc.
 
 3. **Enter your username and password** and log in
 
@@ -555,21 +555,21 @@ At the login screen (display manager), you'll see a session selector:
 After logging in, verify that everything is working:
 
 1. **Check if the DE/WM loaded correctly**
-   - You should see the new interface
-   - Windows should behave according to the new WM
+- You should see the new interface
+- Windows should behave according to the new WM
 
 2. **Test basic functionality:**
-   - Open a terminal
-   - Launch applications
-   - Check if keyboard shortcuts work (if applicable)
+- Open a terminal
+- Launch applications
+- Check if keyboard shortcuts work (if applicable)
 
 3. **Check for any errors:**
-   - Look for error messages in terminal
-   - Check system logs if something doesn't work: `journalctl -b` (for current boot)
+- Look for error messages in terminal
+- Check system logs if something doesn't work: `journalctl -b` (for current boot)
 
 ---
 
-## ↩️ Reverting to Previous Configuration
+## ↩ Reverting to Previous Configuration
 
 ### Restore from Backup
 
@@ -615,7 +615,7 @@ cp -r /etc/skel/. ~/
 
 ---
 
-## 🔄 Understanding Settings Package Updates
+## Understanding Settings Package Updates
 
 ### How Updates Work
 
@@ -638,8 +638,8 @@ When a `-settings` package updates:
    ```
 
 2. **Check what changed:**
-   - Visit the GitHub repository for the DE/WM
-   - Check the changelog or recent commits
+- Visit the GitHub repository for the DE/WM
+- Check the changelog or recent commits
 
 3. **Copy updated files:**
    ```bash
@@ -650,7 +650,7 @@ When a `-settings` package updates:
    cp -r /etc/skel/.config/i3 ~/.config/
    ```
 
-**⚠️ Warning**: Copying from `/etc/skel/` will overwrite your current configuration. Make sure you have a backup if you want to keep your customizations.
+** Warning**: Copying from `/etc/skel/` will overwrite your current configuration. Make sure you have a backup if you want to keep your customizations.
 
 ### Monitoring for Updates
 
@@ -666,7 +666,7 @@ Each settings package has its own dedicated GitHub repository where you can:
 
 **Direct Repository Links:**
 - **KDE Plasma**: [cachyos-kde-settings](https://github.com/CachyOS/cachyos-kde-settings)
-- **GNOME**: [cachyos-gnome-settings](https://github.com/CachyOS/cachyos-gnome-settings) ⚠️ Archived (read-only)
+- **GNOME**: [cachyos-gnome-settings](https://github.com/CachyOS/cachyos-gnome-settings) Archived (read-only)
 - **i3 Window Manager**: [cachyos-i3wm-settings](https://github.com/CachyOS/cachyos-i3wm-settings)
 - **Qtile**: [cachyos-qtile-settings](https://github.com/CachyOS/cachyos-qtile-settings)
 - **Niri**: [cachyos-niri-settings](https://github.com/CachyOS/cachyos-niri-settings)
@@ -683,7 +683,7 @@ Each settings package has its own dedicated GitHub repository where you can:
 
 ---
 
-## ❓ Frequently Asked Questions
+## Frequently Asked Questions
 
 ### Can I Keep Multiple DE/WM Settings Packages Installed?
 
@@ -739,8 +739,8 @@ sudo pacman -S i3wm
    ```
 
 2. **Check the package name pattern:**
-   - `cachyos-[de/wm-name]-settings`
-   - Example: `cachyos-i3wm-settings` for i3wm
+- `cachyos-[de/wm-name]-settings`
+- Example: `cachyos-i3wm-settings` for i3wm
 
 3. **If no settings package exists**, the DE/WM is "vanilla" (default configuration)
 
@@ -758,7 +758,7 @@ sudo pacman -S i3wm
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Issue: New DE/WM Doesn't Appear in Login Screen
 
@@ -788,9 +788,9 @@ sudo pacman -S i3wm
    ```
 
 3. **Check display manager configuration:**
-   - GDM: `/etc/gdm/custom.conf`
-   - SDDM: `/etc/sddm.conf.d/`
-   - LightDM: `/etc/lightdm/lightdm.conf`
+- GDM: `/etc/gdm/custom.conf`
+- SDDM: `/etc/sddm.conf.d/`
+- LightDM: `/etc/lightdm/lightdm.conf`
 
 4. **Reboot your system:**
    ```bash
@@ -851,8 +851,8 @@ sudo pacman -S i3wm
    ```
 
 3. **Use unified themes:**
-   - Install themes that work for both GTK and QT
-   - Example: `kvantum-theme-*` packages provide themes for both
+- Install themes that work for both GTK and QT
+- Example: `kvantum-theme-*` packages provide themes for both
 
 ### Issue: Settings Package Conflicts
 
@@ -901,7 +901,7 @@ pkill -KILL -u yourusername
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **Arch Wiki - Desktop Environment**: https://wiki.archlinux.org/title/Desktop_environment
 - **Arch Wiki - Window Manager**: https://wiki.archlinux.org/title/Window_manager
@@ -910,7 +910,7 @@ pkill -KILL -u yourusername
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

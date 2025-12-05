@@ -1,10 +1,10 @@
-# 🤝 Contributing to CachyOS Guide
+# Contributing to CachyOS Guide
 
 Complete beginner-friendly guide to contributing to CachyOS, including translations, documentation, bug reports, and community participation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Contributions](#understanding-contributions)
 2. [Ways to Contribute](#ways-to-contribute)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 🎯 Understanding Contributions
+## Understanding Contributions
 
 ### What is Contributing?
 
@@ -38,7 +38,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 🛠️ Ways to Contribute
+## Ways to Contribute
 
 ### Contribution Types
 
@@ -63,7 +63,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 🌍 Translations
+## Translations
 
 ### What are Translations?
 
@@ -98,7 +98,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 ### Contributing Documentation
 
@@ -122,7 +122,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 🐛 Bug Reports
+## Bug Reports
 
 ### Reporting Bugs
 
@@ -159,7 +159,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 💻 Code Contributions
+## Code Contributions
 
 ### Contributing Code
 
@@ -186,7 +186,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 👥 Community Participation
+## Community Participation
 
 ### Joining Community
 
@@ -221,7 +221,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **CachyOS GitHub**: https://github.com/CachyOS
 - **CachyOS Website**: https://cachyos.org/
@@ -230,7 +230,7 @@ Complete beginner-friendly guide to contributing to CachyOS, including translati
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

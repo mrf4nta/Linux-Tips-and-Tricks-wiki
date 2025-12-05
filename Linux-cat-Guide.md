@@ -1,10 +1,10 @@
-# 📄 Linux cat Guide
+# Linux cat Guide
 
 Complete beginner-friendly guide to cat on Linux, covering Arch Linux, CachyOS, and other distributions including displaying files, concatenating files, and file operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cat](#understanding-cat)
 2. [cat Basics](#cat-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cat on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding cat
+## Understanding cat
 
 ### What is cat?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to cat on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📄 cat Basics
+## cat Basics
 
 ### Display File
 
@@ -59,7 +59,7 @@ cat file1.txt file2.txt
 
 ---
 
-## 📖 Displaying Files
+## Displaying Files
 
 ### With Line Numbers
 
@@ -85,7 +85,7 @@ cat -E file.txt
 
 ---
 
-## 🔗 Concatenating Files
+## Concatenating Files
 
 ### Combine Files
 
@@ -114,7 +114,7 @@ cat > newfile.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### cat Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cat usage, file display, and concatenation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[head and tail Guide](Linux-head-tail-Guide)** - File viewing
 - **[less Guide](Linux-less-Guide)** - Pager

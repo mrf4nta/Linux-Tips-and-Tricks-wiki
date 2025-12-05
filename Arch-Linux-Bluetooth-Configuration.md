@@ -1,10 +1,10 @@
-# 📻 Arch Linux Bluetooth Configuration Guide
+# Arch Linux Bluetooth Configuration Guide
 
 Complete beginner-friendly guide to configuring Bluetooth on Arch Linux, including device pairing, audio setup, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing Bluetooth](#installing-bluetooth)
 2. [Pairing Devices](#pairing-devices)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to configuring Bluetooth on Arch Linux, includi
 
 ---
 
-## 🔧 Installing Bluetooth
+## Installing Bluetooth
 
 ### Install Bluetooth
 
@@ -42,7 +42,7 @@ blueman-manager
 
 ---
 
-## 🔗 Pairing Devices
+## Pairing Devices
 
 ### Using bluetoothctl
 
@@ -83,7 +83,7 @@ blueman-manager
 
 ---
 
-## 🎧 Bluetooth Audio
+## Bluetooth Audio
 
 ### PulseAudio
 
@@ -111,7 +111,7 @@ systemctl --user restart pipewire pipewire-pulse
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Device Not Found
 
@@ -141,13 +141,13 @@ bluetoothctl remove MAC-ADDRESS
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Bluetooth installation, pairing, audio setup, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware

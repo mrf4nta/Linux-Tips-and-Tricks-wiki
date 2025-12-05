@@ -1,10 +1,10 @@
-# 🎯 CachyOS Custom Applications Guide
+# CachyOS Custom Applications Guide
 
 Complete beginner-friendly guide to CachyOS custom applications including CachyOS Hello, CachyOS Package Installer, Cachy Browser, and other CachyOS-specific tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding CachyOS Applications](#understanding-cachyos-applications)
 2. [CachyOS Hello](#cachyos-hello)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to CachyOS custom applications including CachyO
 
 ---
 
-## 🎯 Understanding CachyOS Applications
+## Understanding CachyOS Applications
 
 ### What are CachyOS Applications?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to CachyOS custom applications including CachyO
 
 ---
 
-## 👋 CachyOS Hello
+## CachyOS Hello
 
 ### What is CachyOS Hello?
 
@@ -68,7 +68,7 @@ cachyos-hello
 
 ---
 
-## 📦 CachyOS Package Installer
+## CachyOS Package Installer
 
 ### What is CachyOS Package Installer?
 
@@ -105,7 +105,7 @@ cachyos-package-installer
 
 ---
 
-## 🌐 Cachy Browser
+## Cachy Browser
 
 ### What is Cachy Browser?
 
@@ -148,7 +148,7 @@ cachy-browser
 
 ---
 
-## 🛠️ Other CachyOS Tools
+## Other CachyOS Tools
 
 ### CachyOS Settings
 
@@ -186,7 +186,7 @@ cachyos-kernel-manager
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Application Not Found
 
@@ -234,7 +234,7 @@ journalctl -u cachyos-hello
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Tools Guide](CachyOS-Tools-Guide)** - System tools overview
 - **[CachyOS Package Management](CachyOS-Package-Management)** - Package management
@@ -242,7 +242,7 @@ journalctl -u cachyos-hello
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

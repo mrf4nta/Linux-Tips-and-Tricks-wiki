@@ -1,10 +1,10 @@
-# 🌉 Arch Linux Network Bridges Guide
+# Arch Linux Network Bridges Guide
 
 Complete beginner-friendly guide to network bridges on Arch Linux, including bridge creation, bridge configuration, and bridge management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Creating Bridges](#creating-bridges)
 2. [Bridge Configuration](#bridge-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to network bridges on Arch Linux, including bri
 
 ---
 
-## 🔨 Creating Bridges
+## Creating Bridges
 
 ### Create Bridge
 
@@ -32,7 +32,7 @@ sudo vim /etc/systemd/network/br0.netdev
 
 ---
 
-## ⚙️ Bridge Configuration
+## Bridge Configuration
 
 ### Configure Bridge
 
@@ -67,7 +67,7 @@ sudo vim /etc/systemd/network/eth0.network
 
 ---
 
-## 📊 Bridge Management
+## Bridge Management
 
 ### Bridge Status
 
@@ -83,7 +83,7 @@ bridge link show
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bridge Not Working
 
@@ -99,13 +99,13 @@ ip link show master br0
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bridge creation, configuration, management, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Virtualization](Arch-Linux-Virtualization)** - Virtualization

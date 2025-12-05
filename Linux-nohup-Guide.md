@@ -1,10 +1,10 @@
-# 🔄 Linux nohup Guide
+# Linux nohup Guide
 
 Complete beginner-friendly guide to nohup on Linux, covering Arch Linux, CachyOS, and other distributions including running processes in background, preventing hangup, and long-running tasks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nohup Basics](#nohup-basics)
 2. [Running Commands](#running-commands)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nohup on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔄 nohup Basics
+## nohup Basics
 
 ### Run Command
 
@@ -40,7 +40,7 @@ nohup command &
 
 ---
 
-## 🚀 Running Commands
+## Running Commands
 
 ### Long Running
 
@@ -66,7 +66,7 @@ nohup command > output.log 2>&1 &
 
 ---
 
-## 📤 Output Redirection
+## Output Redirection
 
 ### Standard Output
 
@@ -92,7 +92,7 @@ nohup command > output.log 2>&1 &
 
 ---
 
-## 🔙 Background Processes
+## Background Processes
 
 ### Background Execution
 
@@ -119,7 +119,7 @@ ps aux | grep command
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### nohup Not Found
 
@@ -135,13 +135,13 @@ which nohup
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nohup usage, background processes, and long-running tasks for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[jobs Guide](Linux-jobs-Guide)** - Job control
 - **[bg Guide](Linux-bg-Guide)** - Background jobs

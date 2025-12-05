@@ -1,10 +1,10 @@
-# 📦 Linux bzip2 Guide
+# Linux bzip2 Guide
 
 Complete beginner-friendly guide to bzip2 on Linux, covering Arch Linux, CachyOS, and other distributions including file compression, decompression, and archive management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding bzip2](#understanding-bzip2)
 2. [bzip2 Basics](#bzip2-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to bzip2 on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding bzip2
+## Understanding bzip2
 
 ### What is bzip2?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to bzip2 on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 bzip2 Basics
+## bzip2 Basics
 
 ### Compress File
 
@@ -60,7 +60,7 @@ bzip2 -k file.txt
 
 ---
 
-## 📥 Compressing Files
+## Compressing Files
 
 ### Compression Level
 
@@ -87,7 +87,7 @@ bzip2 -v file.txt
 
 ---
 
-## 📤 Decompressing Files
+## Decompressing Files
 
 ### Decompress
 
@@ -116,7 +116,7 @@ bzip2 -t file.txt.bz2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### bzip2 Not Found
 
@@ -132,13 +132,13 @@ sudo pacman -S bzip2
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bzip2 usage, file compression, and decompression for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[gzip Guide](Linux-gzip-Guide)** - gzip compression
 - **[xz Guide](Linux-xz-Guide)** - xz compression

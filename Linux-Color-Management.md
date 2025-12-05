@@ -1,10 +1,10 @@
-# 🎨 Linux Color Management Guide
+# Linux Color Management Guide
 
 Complete beginner-friendly guide to color management on Linux, covering Arch Linux, CachyOS, and other distributions including color profiles, display calibration, and color accuracy.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Color Profiles](#color-profiles)
 2. [Display Calibration](#display-calibration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to color management on Linux, covering Arch Lin
 
 ---
 
-## 🎨 Color Profiles
+## Color Profiles
 
 ### Install Color Management
 
@@ -53,7 +53,7 @@ sudo pacman -S icc-profiles
 
 ---
 
-## 🖥️ Display Calibration
+## Display Calibration
 
 ### DisplayCAL
 
@@ -81,7 +81,7 @@ dispcal -v -y l -d 1
 
 ---
 
-## 🛠️ Color Management Tools
+## Color Management Tools
 
 ### colord
 
@@ -97,7 +97,7 @@ colormgr get-profiles
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Profile Not Applied
 
@@ -113,13 +113,13 @@ colormgr get-profiles
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered color management for Arch Linux, CachyOS, and other distributions, including color profiles, display calibration, and color management tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - Display servers

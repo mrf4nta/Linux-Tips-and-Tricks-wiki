@@ -1,10 +1,10 @@
-# 🚀 Arch Linux Archinstall Guide
+# Arch Linux Archinstall Guide
 
 Complete beginner-friendly guide to using Archinstall, the interactive installer for Arch Linux, covering installation steps, configuration options, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [What is Archinstall?](#what-is-archinstall)
 2. [Prerequisites](#prerequisites)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to using Archinstall, the interactive installer
 
 ---
 
-## 🎯 What is Archinstall?
+## What is Archinstall?
 
 ### Overview
 
@@ -52,7 +52,7 @@ Complete beginner-friendly guide to using Archinstall, the interactive installer
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 ### What You Need
 
@@ -79,7 +79,7 @@ Complete beginner-friendly guide to using Archinstall, the interactive installer
 
 ---
 
-## 🚀 Starting Archinstall
+## Starting Archinstall
 
 ### Boot from USB
 
@@ -110,7 +110,7 @@ archinstall
 
 ---
 
-## 📝 Installation Steps
+## Installation Steps
 
 ### Step 1: Language Selection
 
@@ -152,7 +152,7 @@ Select disk:
 ```
 
 **Important:**
-- ⚠️ **This will erase the selected disk**
+- **This will erase the selected disk**
 - Choose the correct disk
 - Backup important data first
 
@@ -376,7 +376,7 @@ Proceed with installation? (y/n): y
 
 ---
 
-## ⚙️ Configuration Options
+## Configuration Options
 
 ### Advanced Options
 
@@ -405,7 +405,7 @@ sudo pacman -S package-name
 
 ---
 
-## 🔧 Post-Installation
+## Post-Installation
 
 ### First Boot
 
@@ -433,7 +433,7 @@ sudo pacman -S firefox vim git
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Installation Fails
 
@@ -474,7 +474,7 @@ nmtui
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered using Archinstall to install Arch Linux, including all steps from booting to first login.
 
@@ -487,7 +487,7 @@ This guide covered using Archinstall to install Arch Linux, including all steps 
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Post-Installation Guide](Arch-Linux-Post-Installation)** - Essential steps after installation
 - **[Package Management](Arch-Linux-Package-Management)** - Using pacman and AUR

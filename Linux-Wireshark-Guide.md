@@ -1,10 +1,10 @@
-# 📡 Linux Wireshark Guide
+# Linux Wireshark Guide
 
 Complete beginner-friendly guide to Wireshark on Linux, covering Arch Linux, CachyOS, and other distributions including network packet analysis, traffic inspection, and network debugging.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Wireshark Installation](#wireshark-installation)
 2. [Wireshark Basics](#wireshark-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Wireshark on Linux, covering Arch Linux, Cac
 
 ---
 
-## 📦 Wireshark Installation
+## Wireshark Installation
 
 ### Install Wireshark
 
@@ -53,7 +53,7 @@ sudo usermod -aG wireshark $USER
 
 ---
 
-## 🖥️ Wireshark Basics
+## Wireshark Basics
 
 ### Launch Wireshark
 
@@ -77,7 +77,7 @@ tshark
 
 ---
 
-## 📡 Capturing Packets
+## Capturing Packets
 
 ### Start Capture
 
@@ -98,7 +98,7 @@ tshark
 
 ---
 
-## 🔍 Analyzing Packets
+## Analyzing Packets
 
 ### Packet Details
 
@@ -125,7 +125,7 @@ http
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Capture
 
@@ -143,13 +143,13 @@ sudo wireshark
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Wireshark installation, packet capture, and network analysis for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[tcpdump Guide](Linux-tcpdump-Guide)** - Command-line capture
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools

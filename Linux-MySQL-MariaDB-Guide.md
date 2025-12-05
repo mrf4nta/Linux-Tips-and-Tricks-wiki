@@ -1,10 +1,10 @@
-# 🐬 Linux MySQL/MariaDB Guide
+# Linux MySQL/MariaDB Guide
 
 Complete beginner-friendly guide to MySQL and MariaDB on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and database management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [MySQL/MariaDB Installation](#mysqlmariadb-installation)
 2. [Initial Configuration](#initial-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to MySQL and MariaDB on Linux, covering Arch Li
 
 ---
 
-## 📦 MySQL/MariaDB Installation
+## MySQL/MariaDB Installation
 
 ### Install MariaDB
 
@@ -55,7 +55,7 @@ sudo mysql_secure_installation
 
 ---
 
-## ⚙️ Initial Configuration
+## Initial Configuration
 
 ### Connect to Database
 
@@ -84,7 +84,7 @@ FLUSH PRIVILEGES;
 
 ---
 
-## 💾 Database Management
+## Database Management
 
 ### Create Database
 
@@ -109,7 +109,7 @@ SELECT * FROM users;
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### MySQL Not Starting
 
@@ -128,13 +128,13 @@ ls -la /var/lib/mysql
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered MySQL/MariaDB installation, configuration, and database management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Database Servers](Linux-Database-Servers)** - Database setup
 - **[Development Environment](Linux-Development-Environment)** - Development

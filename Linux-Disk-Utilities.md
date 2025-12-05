@@ -1,10 +1,10 @@
-# 💿 Linux Disk Utilities Guide
+# Linux Disk Utilities Guide
 
 Complete beginner-friendly guide to disk utilities on Linux, covering Arch Linux, CachyOS, and other distributions including disk partitioning, formatting, disk health checks, and disk management tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Partitioning Tools](#partitioning-tools)
 2. [Formatting Tools](#formatting-tools)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to disk utilities on Linux, covering Arch Linux
 
 ---
 
-## 🔧 Partitioning Tools
+## Partitioning Tools
 
 ### fdisk
 
@@ -71,7 +71,7 @@ sudo gparted
 
 ---
 
-## 📝 Formatting Tools
+## Formatting Tools
 
 ### mkfs
 
@@ -90,7 +90,7 @@ sudo mkfs.xfs /dev/sda1
 
 ---
 
-## 🏥 Disk Health
+## Disk Health
 
 ### SMART
 
@@ -118,7 +118,7 @@ sudo badblocks -v /dev/sda
 
 ---
 
-## 💾 Disk Cloning
+## Disk Cloning
 
 ### dd
 
@@ -143,7 +143,7 @@ sudo dd if=/dev/sda of=/dev/sdb bs=4M status=progress
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Disk Not Detected
 
@@ -159,13 +159,13 @@ dmesg | grep -i disk
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered disk utilities for Arch Linux, CachyOS, and other distributions, including partitioning, formatting, and disk health.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backups

@@ -1,10 +1,10 @@
-# 📋 Linux cp Guide
+# Linux cp Guide
 
 Complete beginner-friendly guide to cp on Linux, covering Arch Linux, CachyOS, and other distributions including copying files, directories, and backup operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cp](#understanding-cp)
 2. [cp Basics](#cp-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cp on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding cp
+## Understanding cp
 
 ### What is cp?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to cp on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📋 cp Basics
+## cp Basics
 
 ### Copy File
 
@@ -60,7 +60,7 @@ cp file1.txt file2.txt file3.txt /destination/
 
 ---
 
-## 📄 Copying Files
+## Copying Files
 
 ### Preserve Attributes
 
@@ -89,7 +89,7 @@ cp -i source.txt dest.txt
 
 ---
 
-## 📁 Copying Directories
+## Copying Directories
 
 ### Recursive Copy
 
@@ -116,7 +116,7 @@ cp -a source/ destination/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -132,13 +132,13 @@ sudo cp source.txt /destination/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cp usage, file/directory copying, and backup operations for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mv Guide](Linux-mv-Guide)** - Move/rename files
 - **[rsync Guide](Linux-rsync-Guide)** - Advanced copying

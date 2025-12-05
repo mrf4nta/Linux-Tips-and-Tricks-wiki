@@ -1,10 +1,10 @@
-# 🎬 Linux Multimedia Guide
+# Linux Multimedia Guide
 
 Complete beginner-friendly guide to multimedia on Linux, covering Arch Linux, CachyOS, and other distributions including codecs, video/audio players, media editing, media servers, and streaming.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Codecs](#understanding-codecs)
 2. [Installing Codecs](#installing-codecs)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to multimedia on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding Codecs
+## Understanding Codecs
 
 ### What are Codecs?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to multimedia on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 Installing Codecs
+## Installing Codecs
 
 ### GStreamer Codecs
 
@@ -90,7 +90,7 @@ ffmpeg -codecs
 
 ---
 
-## 🎬 Video Players
+## Video Players
 
 ### VLC
 
@@ -155,7 +155,7 @@ sudo dnf install mplayer
 
 ---
 
-## 🎵 Audio Players
+## Audio Players
 
 ### VLC
 
@@ -197,7 +197,7 @@ sudo dnf install rhythmbox
 
 ---
 
-## ✂️ Media Editing
+## Media Editing
 
 ### Audacity
 
@@ -246,7 +246,7 @@ sudo dnf install kdenlive
 
 ---
 
-## 🖥️ Media Servers
+## Media Servers
 
 ### Jellyfin
 
@@ -290,7 +290,7 @@ sudo dnf install kodi
 
 ---
 
-## 📺 Streaming
+## Streaming
 
 ### OBS Studio
 
@@ -316,7 +316,7 @@ ffmpeg -i input.mp4 -f flv rtmp://server/live/stream
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Codec Not Working
 
@@ -346,13 +346,13 @@ vdpauinfo
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered multimedia for Arch Linux, CachyOS, and other distributions, including codecs, video/audio players, media editing, and media servers.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup

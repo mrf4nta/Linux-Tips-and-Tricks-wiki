@@ -1,10 +1,10 @@
-# 🎮 Linux Gaming Configuration Guide
+# Linux Gaming Configuration Guide
 
 Complete beginner-friendly guide to gaming on Linux, covering Arch Linux, CachyOS, and other distributions including Steam, Wine/Proton, gaming performance optimizations, and game-specific configurations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Why Linux for Gaming?](#why-linux-for-gaming)
 2. [Graphics Driver Setup](#graphics-driver-setup)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to gaming on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Why Linux for Gaming?
+## Why Linux for Gaming?
 
 ### Linux Gaming Today
 
@@ -46,7 +46,7 @@ Complete beginner-friendly guide to gaming on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🖥️ Graphics Driver Setup
+## Graphics Driver Setup
 
 ### NVIDIA Setup
 
@@ -96,7 +96,7 @@ sudo pacman -S mesa vulkan-intel lib32-mesa lib32-vulkan-intel
 
 ---
 
-## 🎮 Steam Installation
+## Steam Installation
 
 ### Install Steam
 
@@ -142,7 +142,7 @@ steam
 
 ---
 
-## 🍷 Wine and Proton Setup
+## Wine and Proton Setup
 
 ### Install Wine
 
@@ -196,7 +196,7 @@ sudo pacman -S wine-staging winetricks
 
 ---
 
-## ⚡ Performance Optimizations
+## Performance Optimizations
 
 ### GameMode
 
@@ -268,7 +268,7 @@ vm.vfs_cache_pressure=50
 
 ---
 
-## 🚀 CachyOS Gaming Benefits
+## CachyOS Gaming Benefits
 
 ### BORE Scheduler
 
@@ -300,7 +300,7 @@ vm.vfs_cache_pressure=50
 
 ---
 
-## 🎮 Gaming Applications
+## Gaming Applications
 
 ### Steam
 
@@ -337,7 +337,7 @@ yay -S heroic-games-launcher
 
 ---
 
-## 🎮 Game Controllers
+## Game Controllers
 
 ### Steam Input
 
@@ -362,7 +362,7 @@ jstest /dev/input/js0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Game Not Launching
 
@@ -400,13 +400,13 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered gaming configuration for Arch Linux, CachyOS, and other distributions, including Steam, Wine/Proton, performance optimizations, and CachyOS-specific gaming benefits.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU setup
 - **[Performance Tuning](Linux-Performance-Tuning)** - System performance

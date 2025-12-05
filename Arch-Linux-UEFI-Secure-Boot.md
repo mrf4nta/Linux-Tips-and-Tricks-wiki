@@ -1,10 +1,10 @@
-# 🔐 Arch Linux UEFI and Secure Boot Guide
+# Arch Linux UEFI and Secure Boot Guide
 
 Complete beginner-friendly guide to UEFI and Secure Boot on Arch Linux, including UEFI setup, Secure Boot configuration, and key management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [UEFI Basics](#uefi-basics)
 2. [Secure Boot Setup](#secure-boot-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to UEFI and Secure Boot on Arch Linux, includin
 
 ---
 
-## 🎯 UEFI Basics
+## UEFI Basics
 
 ### Check UEFI
 
@@ -41,7 +41,7 @@ efivar -n VariableName
 
 ---
 
-## 🔒 Secure Boot Setup
+## Secure Boot Setup
 
 ### Install sbctl
 
@@ -81,7 +81,7 @@ sudo sbctl sign -s /boot/initramfs-linux.img
 
 ---
 
-## 🔑 Key Management
+## Key Management
 
 ### Microsoft Keys
 
@@ -106,7 +106,7 @@ sudo sbctl enroll-keys
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Secure Boot Not Working
 
@@ -122,13 +122,13 @@ sudo sbctl verify
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered UEFI, Secure Boot setup, and key management.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

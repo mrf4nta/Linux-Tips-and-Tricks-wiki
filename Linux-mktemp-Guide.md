@@ -1,10 +1,10 @@
-# 📁 Linux mktemp Guide
+# Linux mktemp Guide
 
 Complete beginner-friendly guide to mktemp on Linux, covering Arch Linux, CachyOS, and other distributions including temporary file creation, secure temp files, and temporary directories.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [mktemp Basics](#mktemp-basics)
 2. [Temporary Files](#temporary-files)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mktemp on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📁 mktemp Basics
+## mktemp Basics
 
 ### Create Temp File
 
@@ -42,7 +42,7 @@ rm "$TEMP_FILE"
 
 ---
 
-## 📄 Temporary Files
+## Temporary Files
 
 ### Default Location
 
@@ -68,7 +68,7 @@ mktemp /tmp/myfile.XXXXXX
 
 ---
 
-## 📂 Temporary Directories
+## Temporary Directories
 
 ### Create Directory
 
@@ -96,7 +96,7 @@ rm -r "$TEMP_DIR"
 
 ---
 
-## 🎨 Template Format
+## Template Format
 
 ### Template Pattern
 
@@ -122,7 +122,7 @@ mktemp /tmp/file.XXXXXXXXXX
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### mktemp Not Found
 
@@ -138,13 +138,13 @@ which mktemp
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mktemp usage, temporary file creation, and secure temp files for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[File Operations](Linux-File-Operations)** - File management

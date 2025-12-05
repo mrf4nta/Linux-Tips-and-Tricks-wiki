@@ -1,10 +1,10 @@
-# 🖌️ Linux Krita Guide
+# Linux Krita Guide
 
 Complete beginner-friendly guide to Krita on Linux, covering Arch Linux, CachyOS, and other distributions including installation, digital painting, and art creation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Krita Installation](#krita-installation)
 2. [Krita Basics](#krita-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Krita on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 Krita Installation
+## Krita Installation
 
 ### Install Krita
 
@@ -50,7 +50,7 @@ krita
 
 ---
 
-## 🎨 Krita Basics
+## Krita Basics
 
 ### Interface
 
@@ -72,7 +72,7 @@ krita
 
 ---
 
-## 🖌️ Digital Painting
+## Digital Painting
 
 ### Brushes
 
@@ -93,7 +93,7 @@ krita
 
 ---
 
-## 🎨 Brushes and Tools
+## Brushes and Tools
 
 ### Brush Presets
 
@@ -113,7 +113,7 @@ krita
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Krita Not Starting
 
@@ -141,13 +141,13 @@ xinput list
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Krita installation, basic usage, and digital painting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Image Editing](Linux-Image-Editing)** - Image editing tools
 - **[OpenTabletDriver Setup](OpenTabletDriver-Setup)** - Tablet setup

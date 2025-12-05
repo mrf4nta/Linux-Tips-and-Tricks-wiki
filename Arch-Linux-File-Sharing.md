@@ -1,10 +1,10 @@
-# 📁 Arch Linux File Sharing Guide
+# Arch Linux File Sharing Guide
 
 Complete beginner-friendly guide to file sharing on Arch Linux, including Samba (Windows file sharing), NFS, and network file sharing setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Samba Setup](#samba-setup)
 2. [NFS Setup](#nfs-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to file sharing on Arch Linux, including Samba 
 
 ---
 
-## 🪟 Samba Setup
+## Samba Setup
 
 ### Install Samba
 
@@ -61,7 +61,7 @@ sudo smbpasswd -e username
 
 ---
 
-## 📂 NFS Setup
+## NFS Setup
 
 ### Install NFS
 
@@ -112,7 +112,7 @@ server:/home/user/share /mnt/nfs nfs defaults 0 0
 
 ---
 
-## 🔐 SSH File Sharing
+## SSH File Sharing
 
 ### SSHFS
 
@@ -131,7 +131,7 @@ fusermount -u /mnt/ssh
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Samba Not Accessible
 
@@ -153,13 +153,13 @@ showmount -e server
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Samba, NFS, and SSH file sharing setup.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

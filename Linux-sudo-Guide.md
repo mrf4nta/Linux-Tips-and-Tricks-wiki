@@ -1,10 +1,10 @@
-# 🔐 Linux sudo Guide
+# Linux sudo Guide
 
 Complete beginner-friendly guide to sudo on Linux, covering Arch Linux, CachyOS, and other distributions including sudo configuration, user permissions, and security settings.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sudo](#understanding-sudo)
 2. [sudo Installation](#sudo-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sudo on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding sudo
+## Understanding sudo
 
 ### What is sudo?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to sudo on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 sudo Installation
+## sudo Installation
 
 ### Install sudo
 
@@ -72,7 +72,7 @@ sudo -l
 
 ---
 
-## 🔧 Basic sudo Usage
+## Basic sudo Usage
 
 ### Run Command as Root
 
@@ -112,7 +112,7 @@ sudo -u www-data ls /var/www
 
 ---
 
-## ⚙️ sudo Configuration
+## sudo Configuration
 
 ### Edit sudoers
 
@@ -154,7 +154,7 @@ username hostname=(ALL) ALL
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -185,13 +185,13 @@ cat /var/log/auth.log
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sudo installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup

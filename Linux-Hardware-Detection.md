@@ -1,10 +1,10 @@
-# 🔍 Linux Hardware Detection Guide
+# Linux Hardware Detection Guide
 
 Complete beginner-friendly guide to hardware detection on Linux, covering Arch Linux, CachyOS, and other distributions including identifying hardware, installing drivers, and troubleshooting hardware issues.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Identifying Hardware](#identifying-hardware)
 2. [PCI Devices](#pci-devices)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to hardware detection on Linux, covering Arch L
 
 ---
 
-## 🔍 Identifying Hardware
+## Identifying Hardware
 
 ### List All Hardware
 
@@ -80,7 +80,7 @@ df -h
 
 ---
 
-## 🔌 PCI Devices
+## PCI Devices
 
 ### List PCI Devices
 
@@ -111,7 +111,7 @@ lspci -k | grep -A 2 VGA
 
 ---
 
-## 🔌 USB Devices
+## USB Devices
 
 ### List USB Devices
 
@@ -130,7 +130,7 @@ lsusb -t
 
 ---
 
-## 🛠️ Hardware Information Tools
+## Hardware Information Tools
 
 ### inxi
 
@@ -184,7 +184,7 @@ sudo hwinfo --gfxcard
 
 ---
 
-## 🔧 Driver Installation
+## Driver Installation
 
 ### Graphics Drivers
 
@@ -204,7 +204,7 @@ sudo pacman -S driver-package
 
 ---
 
-## 🛠️ CachyOS CHWD Tool
+## CachyOS CHWD Tool
 
 ### What is CHWD?
 
@@ -232,7 +232,7 @@ sudo chwd -h -a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Hardware Not Detected
 
@@ -260,13 +260,13 @@ sudo modprobe module-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hardware detection for Arch Linux, CachyOS, and other distributions, including identification, driver installation, and CachyOS-specific CHWD tool.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU setup
 - **[Firmware](Linux-Firmware)** - Firmware setup

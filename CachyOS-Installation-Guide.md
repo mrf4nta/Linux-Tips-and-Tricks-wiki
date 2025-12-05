@@ -4,7 +4,7 @@ This comprehensive guide will walk you through installing CachyOS on your system
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Before You Begin](#before-you-begin)
 2. [Booting from USB](#booting-from-usb)
@@ -15,18 +15,18 @@ This comprehensive guide will walk you through installing CachyOS on your system
 
 ---
 
-## ✅ Before You Begin
+## Before You Begin
 
 ### Prerequisites Checklist
 
 Before starting the installation, make sure you have:
 
-- ✅ **Read the [CachyOS Getting Started Guide](CachyOS-Getting-Started)** - Understand what CachyOS is and system requirements
-- ✅ **Created bootable USB drive** - See the Getting Started guide for instructions
-- ✅ **Backed up important data** - Installation will erase data on the target disk
-- ✅ **Verified system compatibility** - Check CPU, RAM, and storage requirements
-- ✅ **Configured BIOS/UEFI** - Set boot order and disable Secure Boot if needed
-- ✅ **Prepared disk space** - At least 20 GB free (40+ GB recommended)
+- **Read the [CachyOS Getting Started Guide](CachyOS-Getting-Started)** - Understand what CachyOS is and system requirements
+- **Created bootable USB drive** - See the Getting Started guide for instructions
+- **Backed up important data** - Installation will erase data on the target disk
+- **Verified system compatibility** - Check CPU, RAM, and storage requirements
+- **Configured BIOS/UEFI** - Set boot order and disable Secure Boot if needed
+- **Prepared disk space** - At least 20 GB free (40+ GB recommended)
 
 ### What You'll Need During Installation
 
@@ -37,7 +37,7 @@ Before starting the installation, make sure you have:
 
 ---
 
-## 🚀 Booting from USB
+## Booting from USB
 
 ### Step 1: Insert USB Drive
 
@@ -51,13 +51,13 @@ Before starting the installation, make sure you have:
 
 1. **Restart your computer**
 2. **Press the boot menu key** during startup (before OS loads)
-   - Common keys: **F12**, **F10**, **F8**, **Esc**
-   - Varies by manufacturer:
-     - **Dell**: F12
-     - **HP**: F9 or Esc
-     - **Lenovo**: F12
-     - **ASUS**: F8 or Esc
-     - **Acer**: F12
+- Common keys: **F12**, **F10**, **F8**, **Esc**
+- Varies by manufacturer:
+- **Dell**: F12
+- **HP**: F9 or Esc
+- **Lenovo**: F12
+- **ASUS**: F8 or Esc
+- **Acer**: F12
 3. **Select your USB drive** from the boot menu
 4. **Press Enter**
 
@@ -109,7 +109,7 @@ CachyOS Linux
 
 ---
 
-## 🖥️ GUI Installation (Calamares)
+## GUI Installation (Calamares)
 
 **Calamares** is the graphical installer used by CachyOS. It provides a user-friendly, step-by-step installation process.
 
@@ -182,14 +182,14 @@ sudo calamares
 
 #### Step 4: Partitioning (Disk Setup)
 
-**⚠️ Important**: This step will modify your disk. Be careful!
+** Important**: This step will modify your disk. Be careful!
 
 **What you'll see:**
 - Disk selection
 - Partitioning options:
-  - **Erase disk**: Wipes entire disk (for single OS)
-  - **Replace partition**: Replace a specific partition
-  - **Manual partitioning**: Advanced - create partitions yourself
+- **Erase disk**: Wipes entire disk (for single OS)
+- **Replace partition**: Replace a specific partition
+- **Manual partitioning**: Advanced - create partitions yourself
 
 **Option A: Erase Disk (Single OS Installation)**
 
@@ -199,15 +199,15 @@ sudo calamares
 1. **Select "Erase disk"**
 2. **Choose the disk** to install to (usually `/dev/sda` or `/dev/nvme0n1`)
 3. **Verify it's the correct disk** - check the size matches your target drive
-4. **⚠️ Warning**: All data on this disk will be erased!
+4. ** Warning**: All data on this disk will be erased!
 5. Click **"Next"**
 
 **What happens:**
 - Entire disk is wiped
 - Automatic partitioning is created:
-  - **EFI partition** (for UEFI boot) - ~512 MB
-  - **Root partition** (/) - Rest of disk
-  - **Swap partition** (optional) - For virtual memory
+- **EFI partition** (for UEFI boot) - ~512 MB
+- **Root partition** (/) - Rest of disk
+- **Swap partition** (optional) - For virtual memory
 
 **Option B: Replace Partition (Dual Boot)**
 
@@ -221,7 +221,7 @@ sudo calamares
 1. **Select "Replace partition"**
 2. **Choose the partition** to replace (the free space you created)
 3. **Verify the partition** is correct
-4. **⚠️ Warning**: This partition will be erased!
+4. ** Warning**: This partition will be erased!
 5. Click **"Next"**
 
 **What happens:**
@@ -237,20 +237,20 @@ sudo calamares
 1. **Select "Manual partitioning"**
 2. **Select your disk**
 3. **Create partitions**:
-   - **EFI partition** (if UEFI):
-     - Size: 512 MB - 1 GB
-     - Type: EFI System Partition
-     - Format: FAT32
-     - Mount point: `/boot/efi`
-   - **Root partition**:
-     - Size: 40+ GB (rest of space)
-     - Type: Linux filesystem
-     - Format: ext4 (recommended) or btrfs
-     - Mount point: `/`
-   - **Swap partition** (optional):
-     - Size: Equal to RAM or 2x RAM
-     - Type: Linux swap
-     - No mount point needed
+- **EFI partition** (if UEFI):
+- Size: 512 MB - 1 GB
+- Type: EFI System Partition
+- Format: FAT32
+- Mount point: `/boot/efi`
+- **Root partition**:
+- Size: 40+ GB (rest of space)
+- Type: Linux filesystem
+- Format: ext4 (recommended) or btrfs
+- Mount point: `/`
+- **Swap partition** (optional):
+- Size: Equal to RAM or 2x RAM
+- Type: Linux swap
+- No mount point needed
 4. Click **"Next"**
 
 **Partition recommendations:**
@@ -272,31 +272,31 @@ sudo calamares
 **What to fill in:**
 
 1. **Your full name** (optional, for display)
-   - Example: "John Doe"
+- Example: "John Doe"
 
 2. **Username** (required)
-   - Lowercase letters, numbers, and hyphens only
-   - Example: "johndoe" or "john-doe"
-   - **Cannot be changed easily later!**
+- Lowercase letters, numbers, and hyphens only
+- Example: "johndoe" or "john-doe"
+- **Cannot be changed easily later!**
 
 3. **Password** (required)
-   - Enter a strong password
-   - **Remember this password!** You'll need it to log in
-   - Minimum 8 characters recommended
-   - Mix of letters, numbers, and symbols
+- Enter a strong password
+- **Remember this password!** You'll need it to log in
+- Minimum 8 characters recommended
+- Mix of letters, numbers, and symbols
 
 4. **Confirm password**
-   - Re-enter the same password
+- Re-enter the same password
 
 5. **Hostname** (computer name)
-   - Name for your computer on the network
-   - Example: "cachyos-pc" or "my-laptop"
-   - Default is usually fine
+- Name for your computer on the network
+- Example: "cachyos-pc" or "my-laptop"
+- Default is usually fine
 
 6. **Root password** (optional)
-   - Password for administrator account
-   - If left empty, `sudo` will use your user password
-   - **Recommended**: Leave empty (use sudo instead)
+- Password for administrator account
+- If left empty, `sudo` will use your user password
+- **Recommended**: Leave empty (use sudo instead)
 
 **Security tips:**
 - Use a strong, unique password
@@ -308,10 +308,10 @@ sudo calamares
 
 **What you'll see:**
 - Summary of all your choices:
-  - Location/timezone
-  - Keyboard layout
-  - Disk partitioning
-  - User account information
+- Location/timezone
+- Keyboard layout
+- Disk partitioning
+- User account information
 
 **What to do:**
 1. **Review everything carefully**
@@ -320,7 +320,7 @@ sudo calamares
 4. **Make sure you're ready** - installation will begin
 5. Click **"Install"**
 
-**⚠️ Final Warning:**
+** Final Warning:**
 - Installation will begin and cannot be easily stopped
 - Your disk will be modified
 - Make sure everything is correct!
@@ -330,11 +330,11 @@ sudo calamares
 **What you'll see:**
 - Progress bar showing installation status
 - List of operations being performed:
-  - Partitioning disk
-  - Installing base system
-  - Installing packages
-  - Configuring system
-  - Setting up bootloader
+- Partitioning disk
+- Installing base system
+- Installing packages
+- Configuring system
+- Setting up bootloader
 
 **What's happening:**
 1. **Disk is partitioned** (if needed)
@@ -379,7 +379,7 @@ sudo calamares
 
 ---
 
-## ⌨️ CLI Installation (Command-Line)
+## ⌨ CLI Installation (Command-Line)
 
 **The CLI installer** is a text-based installation method for advanced users who prefer command-line interfaces or need more control.
 
@@ -446,7 +446,7 @@ archinstall
 3. **Type the number** for your disk
 4. **Press Enter**
 
-**⚠️ Warning**: Make sure you select the correct disk!
+** Warning**: Make sure you select the correct disk!
 
 **To verify disk:**
 ```bash
@@ -477,16 +477,16 @@ fdisk -l
 **Automatic partitioning:**
 1. Select "Automatic"
 2. Choose disk layout:
-   - **EFI + Root + Swap** (recommended)
-     - **EFI**: Boot partition (for UEFI systems)
-     - **Root**: Main system partition (where CachyOS installs)
-     - **Swap**: Virtual memory (when RAM is full)
-   - **EFI + Root** (no swap)
-     - No swap partition (uses swap file instead, or no swap)
-     - Good if you have lots of RAM (16GB+)
-   - **Root only** (no EFI, for legacy BIOS)
-     - For older computers with BIOS (not UEFI)
-     - No EFI partition needed
+- **EFI + Root + Swap** (recommended)
+- **EFI**: Boot partition (for UEFI systems)
+- **Root**: Main system partition (where CachyOS installs)
+- **Swap**: Virtual memory (when RAM is full)
+- **EFI + Root** (no swap)
+- No swap partition (uses swap file instead, or no swap)
+- Good if you have lots of RAM (16GB+)
+- **Root only** (no EFI, for legacy BIOS)
+- For older computers with BIOS (not UEFI)
+- No EFI partition needed
 3. Confirm partitioning
 
 **What automatic partitioning does:**
@@ -499,65 +499,65 @@ fdisk -l
 1. Select "Manual"
 2. Create partitions using `cfdisk` or `fdisk`:
 
-   **What are cfdisk and fdisk?**
-   - **fdisk**: Command-line disk partitioning tool
-   - **cfdisk**: Curses-based (text menu) version of fdisk (easier to use)
-   - Both let you create, delete, and modify partitions
+**What are cfdisk and fdisk?**
+- **fdisk**: Command-line disk partitioning tool
+- **cfdisk**: Curses-based (text menu) version of fdisk (easier to use)
+- Both let you create, delete, and modify partitions
 
-   **Using cfdisk (easier for beginners):**
+**Using cfdisk (easier for beginners):**
    ```bash
    # Launch cfdisk
    sudo cfdisk /dev/sda
    ```
 
-   **What you'll see:**
-   - A menu showing your disk
-   - Options: New, Delete, Write, Quit
-   - Use arrow keys to navigate
+**What you'll see:**
+- A menu showing your disk
+- Options: New, Delete, Write, Quit
+- Use arrow keys to navigate
 
-   **Create partitions:**
-   - **EFI partition** (if UEFI):
-     - Size: 512 MB - 1 GB
-     - Type: EFI System Partition
-     - **What it's for**: Stores boot files for UEFI systems
-   - **Root partition**:
-     - Size: 40+ GB (rest of space)
-     - Type: Linux filesystem
-     - **What it's for**: Where CachyOS and all your files go
-   - **Swap partition** (optional):
-     - Size: 4-8 GB (or equal to RAM)
-     - Type: Linux swap
-     - **What it's for**: Virtual memory when RAM is full
+**Create partitions:**
+- **EFI partition** (if UEFI):
+- Size: 512 MB - 1 GB
+- Type: EFI System Partition
+- **What it's for**: Stores boot files for UEFI systems
+- **Root partition**:
+- Size: 40+ GB (rest of space)
+- Type: Linux filesystem
+- **What it's for**: Where CachyOS and all your files go
+- **Swap partition** (optional):
+- Size: 4-8 GB (or equal to RAM)
+- Type: Linux swap
+- **What it's for**: Virtual memory when RAM is full
 
 3. Format partitions:
 
-   **What is formatting?**
-   - **Formatting**: Prepares a partition for use
-   - Creates a file system (like ext4) on the partition
-   - Erases any existing data
-   - Makes the partition ready to store files
+**What is formatting?**
+- **Formatting**: Prepares a partition for use
+- Creates a file system (like ext4) on the partition
+- Erases any existing data
+- Makes the partition ready to store files
 
    ```bash
    # Format EFI partition
    mkfs.fat -F32 /dev/sda1
    ```
 
-   **What this command does:**
-   - `mkfs.fat`: Creates a FAT32 file system
-   - `-F32`: FAT32 format (required for EFI partition)
-   - `/dev/sda1`: The partition to format (first partition on first disk)
-   - **⚠️ Warning**: This erases all data on the partition!
+**What this command does:**
+- `mkfs.fat`: Creates a FAT32 file system
+- `-F32`: FAT32 format (required for EFI partition)
+- `/dev/sda1`: The partition to format (first partition on first disk)
+- ** Warning**: This erases all data on the partition!
 
    ```bash
    # Format root partition
    mkfs.ext4 /dev/sda2
    ```
 
-   **What this command does:**
-   - `mkfs.ext4`: Creates an ext4 file system
-   - **ext4**: Linux file system (reliable, fast, widely used)
-   - `/dev/sda2`: The partition to format (second partition)
-   - **⚠️ Warning**: This erases all data on the partition!
+**What this command does:**
+- `mkfs.ext4`: Creates an ext4 file system
+- **ext4**: Linux file system (reliable, fast, widely used)
+- `/dev/sda2`: The partition to format (second partition)
+- ** Warning**: This erases all data on the partition!
 
    ```bash
    # Format swap
@@ -565,29 +565,29 @@ fdisk -l
    swapon /dev/sda3
    ```
 
-   **What these commands do:**
-   - `mkswap`: Creates a swap area on the partition
-   - `swapon`: Activates swap (makes it available for use)
-   - `/dev/sda3`: The swap partition (third partition)
-   - **Swap**: Used when RAM is full (slower than RAM, but prevents crashes)
+**What these commands do:**
+- `mkswap`: Creates a swap area on the partition
+- `swapon`: Activates swap (makes it available for use)
+- `/dev/sda3`: The swap partition (third partition)
+- **Swap**: Used when RAM is full (slower than RAM, but prevents crashes)
 
 4. Mount partitions:
 
-   **What is mounting?**
-   - **Mounting**: Making a partition accessible at a directory
-   - Like "plugging in" the partition so you can use it
-   - Partitions must be mounted before you can access them
+**What is mounting?**
+- **Mounting**: Making a partition accessible at a directory
+- Like "plugging in" the partition so you can use it
+- Partitions must be mounted before you can access them
 
    ```bash
    # Mount root
    mount /dev/sda2 /mnt
    ```
 
-   **What this command does:**
-   - `mount`: Mounts a partition
-   - `/dev/sda2`: The partition to mount (your root partition)
-   - `/mnt`: The mount point (directory where partition becomes accessible)
-   - **After this**: You can access root partition at `/mnt`
+**What this command does:**
+- `mount`: Mounts a partition
+- `/dev/sda2`: The partition to mount (your root partition)
+- `/mnt`: The mount point (directory where partition becomes accessible)
+- **After this**: You can access root partition at `/mnt`
 
    ```bash
    # Mount EFI
@@ -595,19 +595,19 @@ fdisk -l
    mount /dev/sda1 /mnt/boot/efi
    ```
 
-   **What these commands do:**
-   - `mkdir -p /mnt/boot/efi`: Creates directory for EFI mount point
-     - `-p`: Creates parent directories if needed
-     - `/mnt/boot/efi`: Where EFI partition will be mounted
-   - `mount /dev/sda1 /mnt/boot/efi`: Mounts EFI partition
-     - `/dev/sda1`: EFI partition
-     - `/mnt/boot/efi`: Mount point (inside the mounted root partition)
+**What these commands do:**
+- `mkdir -p /mnt/boot/efi`: Creates directory for EFI mount point
+- `-p`: Creates parent directories if needed
+- `/mnt/boot/efi`: Where EFI partition will be mounted
+- `mount /dev/sda1 /mnt/boot/efi`: Mounts EFI partition
+- `/dev/sda1`: EFI partition
+- `/mnt/boot/efi`: Mount point (inside the mounted root partition)
 
-   **Why mount EFI inside root?**
-   - Root is mounted at `/mnt`
-   - EFI needs to be at `/boot/efi` inside the root filesystem
-   - So we mount it at `/mnt/boot/efi`
-   - After installation, it will be at `/boot/efi` in the installed system
+**Why mount EFI inside root?**
+- Root is mounted at `/mnt`
+- EFI needs to be at `/boot/efi` inside the root filesystem
+- So we mount it at `/mnt/boot/efi`
+- After installation, it will be at `/boot/efi` in the installed system
 
 #### Step 5: Desktop Environment Selection
 
@@ -672,10 +672,10 @@ fdisk -l
 
 **What you'll see:**
 - List of boot managers:
-  - GRUB (most common)
-  - systemd-boot
-  - rEFInd
-  - Limine
+- GRUB (most common)
+- systemd-boot
+- rEFInd
+- Limine
 
 **What to do:**
 - Type the number for your preferred boot manager
@@ -732,10 +732,10 @@ fdisk -l
 
 **What you'll see:**
 - List of available kernels:
-  - linux-cachyos (BORE scheduler)
-  - linux-cachyos-eevdf
-  - linux-cachyos-sched-ext
-  - And more...
+- linux-cachyos (BORE scheduler)
+- linux-cachyos-eevdf
+- linux-cachyos-sched-ext
+- And more...
 
 **What to do:**
 - Type the number for your preferred kernel
@@ -755,7 +755,7 @@ fdisk -l
 - **Best for**: Desktop use, gaming, interactive tasks
 - **Features**: Lower latency, better responsiveness, optimized for desktop
 - **Performance**: Better for gaming and desktop use
-- **Recommendation**: ✅ Choose this if you're not sure
+- **Recommendation**: Choose this if you're not sure
 
 **linux-cachyos-eevdf:**
 - **Scheduler**: Uses EEVDF scheduler (Earliest Eligible Virtual Deadline First)
@@ -788,10 +788,10 @@ fdisk -l
 
 **What you'll see:**
 - Prompts asking for information:
-  - Username
-  - Password
-  - Hostname
-  - Root password (optional)
+- Username
+- Password
+- Hostname
+- Root password (optional)
 
 **What is a user account?**
 - **User account**: Your login identity on the system
@@ -803,108 +803,108 @@ fdisk -l
 
 1. **Enter username** (lowercase, no spaces)
 
-   **Username rules:**
-   - **Lowercase letters only**: a-z
-   - **Numbers allowed**: 0-9
-   - **Hyphens allowed**: - (but not at start or end)
-   - **No spaces**: Use hyphens instead
-   - **No special characters**: No @, #, $, etc.
+**Username rules:**
+- **Lowercase letters only**: a-z
+- **Numbers allowed**: 0-9
+- **Hyphens allowed**: - (but not at start or end)
+- **No spaces**: Use hyphens instead
+- **No special characters**: No @, #, $, etc.
 
-   **Good examples:**
-   - `john`
-   - `johndoe`
-   - `john-doe`
-   - `john123`
+**Good examples:**
+- `john`
+- `johndoe`
+- `john-doe`
+- `john123`
 
-   **Bad examples:**
-   - `John Doe` (has space)
-   - `JohnDoe` (has capital letters)
-   - `john@doe` (has special character)
-   - `-john` (starts with hyphen)
+**Bad examples:**
+- `John Doe` (has space)
+- `JohnDoe` (has capital letters)
+- `john@doe` (has special character)
+- `-john` (starts with hyphen)
 
-   **Why these rules?**
-   - Linux usernames are case-sensitive
-   - Some characters have special meaning in Linux
-   - Lowercase prevents confusion
-   - Simpler is better
+**Why these rules?**
+- Linux usernames are case-sensitive
+- Some characters have special meaning in Linux
+- Lowercase prevents confusion
+- Simpler is better
 
-   **⚠️ Important**: Username is hard to change later! Choose carefully.
+** Important**: Username is hard to change later! Choose carefully.
 
 2. **Enter password** (twice for confirmation)
 
-   **Password requirements:**
-   - **Minimum length**: 8 characters (recommended)
-   - **Can include**: Letters, numbers, symbols
-   - **Case-sensitive**: `Password` is different from `password`
+**Password requirements:**
+- **Minimum length**: 8 characters (recommended)
+- **Can include**: Letters, numbers, symbols
+- **Case-sensitive**: `Password` is different from `password`
 
-   **Strong password tips:**
-   - Use mix of uppercase and lowercase
-   - Include numbers
-   - Include symbols (!, @, #, etc.)
-   - Don't use dictionary words
-   - Don't use personal information
-   - Make it memorable but secure
+**Strong password tips:**
+- Use mix of uppercase and lowercase
+- Include numbers
+- Include symbols (!, @, #, etc.)
+- Don't use dictionary words
+- Don't use personal information
+- Make it memorable but secure
 
-   **Example strong password:**
-   - `MyP@ssw0rd!2024` (but don't use this exact one!)
+**Example strong password:**
+- `MyP@ssw0rd!2024` (but don't use this exact one!)
 
-   **Why enter twice?**
-   - Prevents typos
-   - Ensures you typed it correctly
-   - If they don't match, installer will ask again
+**Why enter twice?**
+- Prevents typos
+- Ensures you typed it correctly
+- If they don't match, installer will ask again
 
-   **⚠️ Important**: 
-   - **Remember this password!** You'll need it to log in
-   - Write it down securely if you might forget
-   - You can't recover it if lost (would need to reset)
+** Important**: 
+- **Remember this password!** You'll need it to log in
+- Write it down securely if you might forget
+- You can't recover it if lost (would need to reset)
 
 3. **Enter hostname** (computer name)
 
-   **What is a hostname?**
-   - **Hostname**: Name for your computer on the network
-   - Used to identify your computer
-   - Shows up in network lists
-   - Can be changed later
+**What is a hostname?**
+- **Hostname**: Name for your computer on the network
+- Used to identify your computer
+- Shows up in network lists
+- Can be changed later
 
-   **Hostname rules:**
-   - Similar to username rules
-   - Lowercase letters, numbers, hyphens
-   - No spaces or special characters
-   - Usually 1-63 characters
+**Hostname rules:**
+- Similar to username rules
+- Lowercase letters, numbers, hyphens
+- No spaces or special characters
+- Usually 1-63 characters
 
-   **Good examples:**
-   - `cachyos-pc`
-   - `my-laptop`
-   - `desktop-01`
-   - `johns-computer`
+**Good examples:**
+- `cachyos-pc`
+- `my-laptop`
+- `desktop-01`
+- `johns-computer`
 
-   **Default hostname:**
-   - Installer may suggest a default (like `cachyos`)
-   - You can use the default or change it
-   - Default is usually fine
+**Default hostname:**
+- Installer may suggest a default (like `cachyos`)
+- You can use the default or change it
+- Default is usually fine
 
 4. **Enter root password** (optional, can leave empty)
 
-   **What is root?**
-   - **Root**: Administrator account (superuser)
-   - Has full system access
-   - Can do anything on the system
-   - Dangerous if misused
+**What is root?**
+- **Root**: Administrator account (superuser)
+- Has full system access
+- Can do anything on the system
+- Dangerous if misused
 
-   **Root password options:**
-   - **Leave empty** (recommended): Use `sudo` instead
-     - `sudo` lets you run commands as root when needed
-     - More secure (requires your password each time)
-     - Prevents accidental system changes
-   - **Set password**: Creates root account with password
-     - Can log in as root directly
-     - Less secure (root access without your user password)
-     - Not recommended for beginners
+**Root password options:**
+- **Leave empty** (recommended): Use `sudo` instead
+- `sudo` lets you run commands as root when needed
+- More secure (requires your password each time)
+- Prevents accidental system changes
+- **Set password**: Creates root account with password
+- Can log in as root directly
+- Less secure (root access without your user password)
+- Not recommended for beginners
 
-   **Recommendation:**
-   - **Leave root password empty**
-   - Use `sudo` for administrative tasks
-   - Safer and more user-friendly
+**Recommendation:**
+- **Leave root password empty**
+- Use `sudo` for administrative tasks
+- Safer and more user-friendly
 
 #### Step 9: Installation Confirmation
 
@@ -946,7 +946,7 @@ fdisk -l
 
 ---
 
-## 🎉 Post-Installation Steps
+## Post-Installation Steps
 
 ### Step 1: First Boot
 
@@ -1039,7 +1039,7 @@ sudo systemctl enable --now ufw
 
 ---
 
-## 🔧 Troubleshooting Installation
+## Troubleshooting Installation
 
 ### Problem: USB Doesn't Boot
 
@@ -1051,22 +1051,22 @@ sudo systemctl enable --now ufw
 **Solutions:**
 
 1. **Check BIOS/UEFI settings:**
-   - Enable USB boot
-   - Set USB as first boot device
-   - Disable Secure Boot (temporarily)
+- Enable USB boot
+- Set USB as first boot device
+- Disable Secure Boot (temporarily)
 
 2. **Try different USB port:**
-   - Use USB 2.0 port if USB 3.0 doesn't work
-   - Try ports on different sides of computer
+- Use USB 2.0 port if USB 3.0 doesn't work
+- Try ports on different sides of computer
 
 3. **Recreate bootable USB:**
-   - Use different tool (Etcher, dd, Rufus)
-   - Try different USB drive
-   - Verify ISO download wasn't corrupted
+- Use different tool (Etcher, dd, Rufus)
+- Try different USB drive
+- Verify ISO download wasn't corrupted
 
 4. **Check USB drive:**
-   - Test USB on another computer
-   - Try different USB drive
+- Test USB on another computer
+- Try different USB drive
 
 ### Problem: Installation Fails or Freezes
 
@@ -1078,27 +1078,27 @@ sudo systemctl enable --now ufw
 **Solutions:**
 
 1. **Check internet connection:**
-   - Installation requires internet
-   - Verify connection is stable
-   - Try wired connection instead of WiFi
+- Installation requires internet
+- Verify connection is stable
+- Try wired connection instead of WiFi
 
 2. **Try different installation method:**
-   - If GUI fails, try CLI installer
-   - If CLI fails, try GUI installer
+- If GUI fails, try CLI installer
+- If CLI fails, try GUI installer
 
 3. **Check disk space:**
-   - Ensure enough free space (40+ GB)
-   - Free up space if needed
+- Ensure enough free space (40+ GB)
+- Free up space if needed
 
 4. **Try different boot options:**
-   - Boot with "safe graphics" option
-   - Boot with "nomodeset" option
-   - Try fallback initramfs
+- Boot with "safe graphics" option
+- Boot with "nomodeset" option
+- Try fallback initramfs
 
 5. **Check hardware compatibility:**
-   - Verify CPU is supported
-   - Check for known hardware issues
-   - Try on different computer if possible
+- Verify CPU is supported
+- Check for known hardware issues
+- Try on different computer if possible
 
 ### Problem: Graphics Issues During Installation
 
@@ -1110,16 +1110,16 @@ sudo systemctl enable --now ufw
 **Solutions:**
 
 1. **Boot with safe graphics:**
-   - Select "Boot CachyOS (safe graphics)" from boot menu
-   - Or add kernel parameter: `nomodeset`
+- Select "Boot CachyOS (safe graphics)" from boot menu
+- Or add kernel parameter: `nomodeset`
 
 2. **Try different graphics mode:**
-   - If using NVIDIA, try nouveau drivers
-   - If using AMD, try different driver version
+- If using NVIDIA, try nouveau drivers
+- If using AMD, try different driver version
 
 3. **Use different display:**
-   - Try different monitor
-   - Try different video port (HDMI, DisplayPort, etc.)
+- Try different monitor
+- Try different video port (HDMI, DisplayPort, etc.)
 
 ### Problem: Installation Completes But System Won't Boot
 
@@ -1131,38 +1131,38 @@ sudo systemctl enable --now ufw
 **Solutions:**
 
 1. **Check boot order:**
-   - Verify hard drive is first in boot order
-   - Remove USB drive
+- Verify hard drive is first in boot order
+- Remove USB drive
 
-   **How to check boot order:**
-   - Enter BIOS/UEFI settings (usually F2, F10, Del, or Esc during boot)
-   - Navigate to "Boot" or "Boot Order" section
-   - Verify your hard drive (not USB) is listed first
-   - Save changes and exit
+**How to check boot order:**
+- Enter BIOS/UEFI settings (usually F2, F10, Del, or Esc during boot)
+- Navigate to "Boot" or "Boot Order" section
+- Verify your hard drive (not USB) is listed first
+- Save changes and exit
 
-   **Why this matters:**
-   - If USB is first, computer tries to boot from USB every time
-   - Hard drive must be first to boot into installed system
-   - USB should only be first when installing
+**Why this matters:**
+- If USB is first, computer tries to boot from USB every time
+- Hard drive must be first to boot into installed system
+- USB should only be first when installing
 
 2. **Verify bootloader installation:**
-   - Boot from USB again
-   - Check if partitions were created correctly
-   - Reinstall bootloader if needed
+- Boot from USB again
+- Check if partitions were created correctly
+- Reinstall bootloader if needed
 
-   **How to verify partitions:**
+**How to verify partitions:**
    ```bash
    # Boot from USB/live environment
    # List partitions
    lsblk
    ```
 
-   **What to look for:**
-   - Your hard drive should show partitions
-   - Should see root partition (/) and EFI partition (if UEFI)
-   - Partitions should have correct sizes
+**What to look for:**
+- Your hard drive should show partitions
+- Should see root partition (/) and EFI partition (if UEFI)
+- Partitions should have correct sizes
 
-   **Example good output:**
+**Example good output:**
    ```
    NAME   SIZE TYPE MOUNTPOINT
    sda    500G disk
@@ -1171,24 +1171,24 @@ sudo systemctl enable --now ufw
    ```
 
 3. **Check UEFI/BIOS settings:**
-   - Enable UEFI boot (if UEFI installation)
-   - Disable Secure Boot (if causing issues)
-   - Check CSM/Legacy settings
+- Enable UEFI boot (if UEFI installation)
+- Disable Secure Boot (if causing issues)
+- Check CSM/Legacy settings
 
-   **UEFI vs Legacy BIOS:**
-   - **UEFI**: Modern boot system (used on computers from 2012+)
-   - **Legacy BIOS**: Older boot system (pre-2012 computers)
-   - **CSM**: Compatibility Support Module (allows Legacy boot on UEFI systems)
+**UEFI vs Legacy BIOS:**
+- **UEFI**: Modern boot system (used on computers from 2012+)
+- **Legacy BIOS**: Older boot system (pre-2012 computers)
+- **CSM**: Compatibility Support Module (allows Legacy boot on UEFI systems)
 
-   **How to check:**
-   - Enter BIOS/UEFI settings
-   - Look for "Boot Mode" or "UEFI/Legacy" setting
-   - Should match your installation type (UEFI or Legacy)
+**How to check:**
+- Enter BIOS/UEFI settings
+- Look for "Boot Mode" or "UEFI/Legacy" setting
+- Should match your installation type (UEFI or Legacy)
 
-   **Secure Boot:**
-   - **What it is**: Security feature that verifies boot software
-   - **Problem**: Can prevent Linux from booting
-   - **Solution**: Disable Secure Boot (can re-enable later if needed)
+**Secure Boot:**
+- **What it is**: Security feature that verifies boot software
+- **Problem**: Can prevent Linux from booting
+- **Solution**: Disable Secure Boot (can re-enable later if needed)
 
 4. **Reinstall bootloader:**
    ```bash
@@ -1197,13 +1197,13 @@ sudo systemctl enable --now ufw
    # Reinstall GRUB or other bootloader
    ```
 
-   **Step-by-step bootloader reinstall:**
+**Step-by-step bootloader reinstall:**
 
-   **Step 1: Boot from USB**
-   - Insert USB drive
-   - Boot from USB (use boot menu or BIOS)
+**Step 1: Boot from USB**
+- Insert USB drive
+- Boot from USB (use boot menu or BIOS)
 
-   **Step 2: Mount your installation**
+**Step 2: Mount your installation**
    ```bash
    # Find your root partition
    lsblk
@@ -1215,12 +1215,12 @@ sudo systemctl enable --now ufw
    sudo mount /dev/sda1 /mnt/boot/efi
    ```
 
-   **What this does:**
-   - Makes your installed system accessible
-   - `/mnt` is a temporary mount point
-   - Allows you to work on your installed system
+**What this does:**
+- Makes your installed system accessible
+- `/mnt` is a temporary mount point
+- Allows you to work on your installed system
 
-   **Step 3: Reinstall bootloader**
+**Step 3: Reinstall bootloader**
    ```bash
    # For GRUB
    sudo grub-install --root-directory=/mnt /dev/sda
@@ -1236,17 +1236,17 @@ sudo systemctl enable --now ufw
    sudo limine-install /dev/sda
    ```
 
-   **What this does:**
-   - Reinstalls bootloader to your hard drive
-   - Regenerates boot menu
-   - Fixes boot configuration
+**What this does:**
+- Reinstalls bootloader to your hard drive
+- Regenerates boot menu
+- Fixes boot configuration
 
-   **Step 4: Reboot**
+**Step 4: Reboot**
    ```bash
    sudo reboot
    ```
-   - Remove USB when prompted
-   - System should boot normally
+- Remove USB when prompted
+- System should boot normally
 
 ### Problem: Can't Connect to Internet During Installation
 
@@ -1258,9 +1258,9 @@ sudo systemctl enable --now ufw
 **Solutions:**
 
 1. **Check network connection:**
-   - Verify cable is connected (wired)
-   - Check WiFi password (wireless)
-   - Test connection in live environment
+- Verify cable is connected (wired)
+- Check WiFi password (wireless)
+- Test connection in live environment
 
 2. **Configure network manually:**
    ```bash
@@ -1273,9 +1273,9 @@ sudo systemctl enable --now ufw
    ```
 
 3. **Use different network:**
-   - Try different WiFi network
-   - Use mobile hotspot
-   - Use wired connection
+- Try different WiFi network
+- Use mobile hotspot
+- Use wired connection
 
 ### Problem: Partitioning Errors
 
@@ -1293,17 +1293,17 @@ sudo systemctl enable --now ufw
    ```
 
 2. **Try different partitioning method:**
-   - If automatic fails, try manual
-   - If manual fails, try automatic
+- If automatic fails, try manual
+- If manual fails, try automatic
 
 3. **Check disk is not in use:**
-   - Unmount all partitions
-   - Close any disk management tools
-   - Ensure no other OS is using the disk
+- Unmount all partitions
+- Close any disk management tools
+- Ensure no other OS is using the disk
 
 4. **Try different disk:**
-   - If possible, test with different drive
-   - Verify disk is not failing
+- If possible, test with different drive
+- Verify disk is not failing
 
 ### Getting More Help
 
@@ -1317,7 +1317,7 @@ sudo systemctl enable --now ufw
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System requirements and preparation
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Understanding optimizations
@@ -1328,7 +1328,7 @@ sudo systemctl enable --now ufw
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

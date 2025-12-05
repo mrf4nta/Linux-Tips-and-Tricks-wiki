@@ -154,25 +154,25 @@ gnome-disks
 **What to do in the "Edit Mount Options" dialog:**
 
 1. **Deselect "User Session Defaults"**
-   - This checkbox is usually selected by default
-   - **Uncheck it** to enable custom mount options
-   - This allows you to configure automounting
+- This checkbox is usually selected by default
+- **Uncheck it** to enable custom mount options
+- This allows you to configure automounting
 
 2. **Select "Mount at system startup"**
-   - Check this box
-   - This tells the system to mount the drive automatically when it boots
-   - This is the key setting for automounting
+- Check this box
+- This tells the system to mount the drive automatically when it boots
+- This is the key setting for automounting
 
 3. **Enter a display name (optional but recommended)**
-   - In the "Display Name" field, enter a friendly name
-   - Examples: "Games Drive", "Storage", "Backup Drive", "Media"
-   - This name will appear in your file manager and in applications like Steam
-   - Makes it easier to identify the drive
+- In the "Display Name" field, enter a friendly name
+- Examples: "Games Drive", "Storage", "Backup Drive", "Media"
+- This name will appear in your file manager and in applications like Steam
+- Makes it easier to identify the drive
 
 4. **Click "OK" to save**
-   - This applies your changes
-   - The system will update `/etc/fstab` automatically
-   - You may be prompted for your password again
+- This applies your changes
+- The system will update `/etc/fstab` automatically
+- You may be prompted for your password again
 
 **What each setting does:**
 
@@ -488,24 +488,24 @@ sudo reboot
 This guide covered:
 
 1. **Understanding Automounting:**
-   - What automounting is and why it's useful
-   - Why drives don't stay mounted without configuration
+- What automounting is and why it's useful
+- Why drives don't stay mounted without configuration
 
 2. **GUI Method (Recommended):**
-   - Installing GNOME Disk Utility
-   - Configuring automounting through the graphical interface
-   - Setting display names for drives
+- Installing GNOME Disk Utility
+- Configuring automounting through the graphical interface
+- Setting display names for drives
 
 3. **Advanced Method:**
-   - Understanding `/etc/fstab`
-   - Finding UUIDs
-   - Creating mount points
-   - Manually editing fstab
+- Understanding `/etc/fstab`
+- Finding UUIDs
+- Creating mount points
+- Manually editing fstab
 
 4. **Troubleshooting:**
-   - Common issues and solutions
-   - Permission problems
-   - Boot issues
+- Common issues and solutions
+- Permission problems
+- Boot issues
 
 **Key Takeaways:**
 - Use GNOME Disk Utility for easiest setup

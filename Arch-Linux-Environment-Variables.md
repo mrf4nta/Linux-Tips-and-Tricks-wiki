@@ -1,10 +1,10 @@
-# 🌍 Arch Linux Environment Variables Guide
+# Arch Linux Environment Variables Guide
 
 Complete beginner-friendly guide to environment variables on Arch Linux, including setting variables, PATH configuration, and environment management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Environment Variables](#understanding-environment-variables)
 2. [Setting Variables](#setting-variables)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to environment variables on Arch Linux, includi
 
 ---
 
-## 🎯 Understanding Environment Variables
+## Understanding Environment Variables
 
 ### What are Environment Variables?
 
@@ -28,7 +28,7 @@ Complete beginner-friendly guide to environment variables on Arch Linux, includi
 
 ---
 
-## ⚙️ Setting Variables
+## Setting Variables
 
 ### Temporary Setting
 
@@ -70,7 +70,7 @@ sudo vim /etc/environment
 
 ---
 
-## 🛤️ PATH Configuration
+## PATH Configuration
 
 ### Add to PATH
 
@@ -98,7 +98,7 @@ echo $PATH | tr ':' '\n'
 
 ---
 
-## 📝 Common Variables
+## Common Variables
 
 ### Language
 
@@ -132,7 +132,7 @@ export PATH=$PATH:$JAVA_HOME/bin
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Variable Not Set
 
@@ -148,13 +148,13 @@ source ~/.bashrc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered environment variables, PATH, common variables, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Shell Configuration](Arch-Linux-Shell-Configuration)** - Shell setup

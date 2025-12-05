@@ -1,10 +1,10 @@
-# 🔓 Linux disown Guide
+# Linux disown Guide
 
 Complete beginner-friendly guide to disown on Linux, covering Arch Linux, CachyOS, and other distributions including detaching jobs from shell, process disowning, and background process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding disown](#understanding-disown)
 2. [disown Basics](#disown-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to disown on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding disown
+## Understanding disown
 
 ### What is disown?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to disown on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔓 disown Basics
+## disown Basics
 
 ### Disown Job
 
@@ -62,7 +62,7 @@ disown 1
 
 ---
 
-## 🔄 Disowning Jobs
+## Disowning Jobs
 
 ### All Jobs
 
@@ -88,7 +88,7 @@ disown -r
 
 ---
 
-## 🔀 Process Detachment
+## Process Detachment
 
 ### With nohup
 
@@ -120,7 +120,7 @@ disown %1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Job Not Found
 
@@ -135,13 +135,13 @@ jobs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered disown usage, job detachment, and process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[nohup Guide](Linux-nohup-Guide)** - Detached processes
 - **[jobs Guide](Linux-jobs-Guide)** - List jobs

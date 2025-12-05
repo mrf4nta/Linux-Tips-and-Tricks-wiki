@@ -1,10 +1,10 @@
-# 📦 Linux Compression Tools Guide
+# Linux Compression Tools Guide
 
 Complete beginner-friendly guide to compression tools on Linux, covering Arch Linux, CachyOS, and other distributions including tar, zip, 7z, and compression utilities.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tar](#tar)
 2. [zip/unzip](#zipunzip)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to compression tools on Linux, covering Arch Li
 
 ---
 
-## 📦 tar
+## tar
 
 ### Create Archive
 
@@ -51,7 +51,7 @@ tar -tf archive.tar
 
 ---
 
-## 📁 zip/unzip
+## zip/unzip
 
 ### Create Zip
 
@@ -85,7 +85,7 @@ unzip archive.zip -d /path/to/directory
 
 ---
 
-## 🗜️ 7-Zip
+## 7-Zip
 
 ### Install 7z
 
@@ -116,7 +116,7 @@ sudo dnf install p7zip
 
 ---
 
-## 🛠️ Other Compression Tools
+## Other Compression Tools
 
 ### gzip
 
@@ -144,7 +144,7 @@ bunzip2 file.txt.bz2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Archive Errors
 
@@ -160,13 +160,13 @@ unzip -t archive.zip
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered compression tools for Arch Linux, CachyOS, and other distributions, including tar, zip, 7z, and other utilities.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backups
 - **[File Managers](Linux-File-Managers)** - File management

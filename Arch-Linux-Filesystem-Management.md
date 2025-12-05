@@ -1,10 +1,10 @@
-# 💾 Arch Linux Filesystem Management Guide
+# Arch Linux Filesystem Management Guide
 
 Complete beginner-friendly guide to managing filesystems on Arch Linux, including ext4, btrfs, xfs, mounting, formatting, and filesystem optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Filesystems](#understanding-filesystems)
 2. [Common Filesystems](#common-filesystems)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to managing filesystems on Arch Linux, includin
 
 ---
 
-## 🎯 Understanding Filesystems
+## Understanding Filesystems
 
 ### What is a Filesystem?
 
@@ -40,7 +40,7 @@ Complete beginner-friendly guide to managing filesystems on Arch Linux, includin
 
 ---
 
-## 📁 Common Filesystems
+## Common Filesystems
 
 ### ext4
 
@@ -85,7 +85,7 @@ Complete beginner-friendly guide to managing filesystems on Arch Linux, includin
 
 ---
 
-## 🔨 Creating Filesystems
+## Creating Filesystems
 
 ### Format ext4
 
@@ -144,7 +144,7 @@ sudo mkfs.fat -F32 /dev/sda1
 
 ---
 
-## 📂 Mounting Filesystems
+## Mounting Filesystems
 
 ### Mount Manually
 
@@ -190,7 +190,7 @@ sudo mount -o remount,rw /dev/sda1
 
 ---
 
-## 📋 fstab Configuration
+## fstab Configuration
 
 ### Edit fstab
 
@@ -248,7 +248,7 @@ blkid
 
 ---
 
-## 🔧 Filesystem Maintenance
+## Filesystem Maintenance
 
 ### Check Filesystem
 
@@ -305,7 +305,7 @@ du -h | sort -rh | head -20
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Filesystem Errors
 
@@ -351,7 +351,7 @@ sudo chmod -R 755 /mnt/mydata
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -372,7 +372,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

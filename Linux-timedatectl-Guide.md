@@ -1,10 +1,10 @@
-# 🕐 Linux timedatectl Guide
+# Linux timedatectl Guide
 
 Complete beginner-friendly guide to timedatectl on Linux, covering Arch Linux, CachyOS, and other distributions including time management, timezone configuration, and system time control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding timedatectl](#understanding-timedatectl)
 2. [timedatectl Basics](#timedatectl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to timedatectl on Linux, covering Arch Linux, C
 
 ---
 
-## 🎯 Understanding timedatectl
+## Understanding timedatectl
 
 ### What is timedatectl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to timedatectl on Linux, covering Arch Linux, C
 
 ---
 
-## 🕐 timedatectl Basics
+## timedatectl Basics
 
 ### View Status
 
@@ -90,7 +90,7 @@ sudo timedatectl set-ntp true
 
 ---
 
-## 🌍 Timezone Configuration
+## Timezone Configuration
 
 ### Set Timezone
 
@@ -116,7 +116,7 @@ timedatectl list-timezones
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### timedatectl Not Found
 
@@ -132,13 +132,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered timedatectl usage, time management, and timezone configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Time Synchronization](Linux-Time-Synchronization)** - Time sync guide
 - **[System Configuration](Linux-System-Configuration)** - System setup

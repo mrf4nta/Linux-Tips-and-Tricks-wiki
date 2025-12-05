@@ -1,10 +1,10 @@
-# ✅ Linux pathchk Guide
+# Linux pathchk Guide
 
 Complete beginner-friendly guide to pathchk on Linux, covering Arch Linux, CachyOS, and other distributions including path validation, filename checking, and path verification.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [pathchk Basics](#pathchk-basics)
 2. [Path Validation](#path-validation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to pathchk on Linux, covering Arch Linux, Cachy
 
 ---
 
-## ✅ pathchk Basics
+## pathchk Basics
 
 ### Check Path
 
@@ -40,7 +40,7 @@ pathchk "file with spaces.txt"
 
 ---
 
-## 🔍 Path Validation
+## Path Validation
 
 ### Valid Paths
 
@@ -66,7 +66,7 @@ pathchk "file*name.txt"
 
 ---
 
-## 📝 Filename Checking
+## Filename Checking
 
 ### Portable Names
 
@@ -92,7 +92,7 @@ pathchk -p -- file.txt
 
 ---
 
-## 🌐 Portability Checks
+## Portability Checks
 
 ### POSIX Portable
 
@@ -118,7 +118,7 @@ pathchk file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### pathchk Not Found
 
@@ -134,13 +134,13 @@ which pathchk
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pathchk usage, path validation, and filename checking for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[test Guide](Linux-test-Guide)** - File testing
 - **[File Operations](Linux-File-Operations)** - File management

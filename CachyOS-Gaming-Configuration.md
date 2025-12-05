@@ -4,7 +4,7 @@ This guide covers optimizing CachyOS for gaming, including Steam setup, Wine/Pro
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Why CachyOS for Gaming?](#why-cachyos-for-gaming)
 2. [Graphics Driver Setup](#graphics-driver-setup)
@@ -17,7 +17,7 @@ This guide covers optimizing CachyOS for gaming, including Steam setup, Wine/Pro
 
 ---
 
-## 🎮 Why CachyOS for Gaming?
+## Why CachyOS for Gaming?
 
 ### Performance Benefits
 
@@ -37,7 +37,7 @@ This guide covers optimizing CachyOS for gaming, including Steam setup, Wine/Pro
 
 ---
 
-## 🖥️ Graphics Driver Setup
+## Graphics Driver Setup
 
 ### NVIDIA Setup
 
@@ -130,7 +130,7 @@ glxinfo | grep "OpenGL renderer"
 
 **What this command does:**
 - `glxinfo`: Shows OpenGL graphics information
-  - **OpenGL**: A graphics API used by many games and applications
+- **OpenGL**: A graphics API used by many games and applications
 - `| grep "OpenGL renderer"`: Finds the line showing which GPU is used
 
 **Example output (NVIDIA):**
@@ -161,7 +161,7 @@ vulkaninfo | grep "deviceName"
 
 **What this command does:**
 - `vulkaninfo`: Shows Vulkan graphics API information
-  - **Vulkan**: A modern graphics API used by many games (alternative to OpenGL)
+- **Vulkan**: A modern graphics API used by many games (alternative to OpenGL)
 - `| grep "deviceName"`: Finds the GPU name in Vulkan output
 
 **Example output:**
@@ -187,7 +187,7 @@ sudo pacman -S vulkan-tools
 
 ---
 
-## 🎯 Steam Installation and Configuration
+## Steam Installation and Configuration
 
 ### Installing Steam
 
@@ -219,20 +219,20 @@ steam
 
 **First-time setup:**
 1. **Create or log in to Steam account**
-   - If you don't have an account: Click "Create account"
-   - If you have an account: Enter username and password
-   - **Why needed**: Steam requires an account to use
+- If you don't have an account: Click "Create account"
+- If you have an account: Enter username and password
+- **Why needed**: Steam requires an account to use
 
 2. **Complete Steam setup wizard**
-   - Steam may ask to install additional components
-   - May download Steam runtime (libraries Steam needs)
-   - Follow on-screen instructions
+- Steam may ask to install additional components
+- May download Steam runtime (libraries Steam needs)
+- Follow on-screen instructions
 
 3. **Install Steam runtime**
-   - **Steam runtime**: Libraries and dependencies Steam needs
-   - Usually installs automatically
-   - May take a few minutes to download
-   - Required for games to run
+- **Steam runtime**: Libraries and dependencies Steam needs
+- Usually installs automatically
+- May take a few minutes to download
+- Required for games to run
 
 **What is Steam runtime?**
 - Collection of libraries and dependencies
@@ -245,18 +245,18 @@ steam
 **Steam settings for performance:**
 
 1. **Steam → Settings → In-Game:**
-   - Enable "In-game overlay"
-   - Set FPS counter position
-   - Configure screenshot settings
+- Enable "In-game overlay"
+- Set FPS counter position
+- Configure screenshot settings
 
 2. **Steam → Settings → Downloads:**
-   - Set download region (closest to you)
-   - Limit bandwidth if needed
-   - Enable "Allow downloads during gameplay"
+- Set download region (closest to you)
+- Limit bandwidth if needed
+- Enable "Allow downloads during gameplay"
 
 3. **Steam → Settings → Interface:**
-   - Disable hardware acceleration (if causing issues)
-   - Adjust interface scaling
+- Disable hardware acceleration (if causing issues)
+- Adjust interface scaling
 
 ### Proton Setup
 
@@ -276,27 +276,27 @@ steam
 
 **Enable Proton:**
 1. **Open Steam Settings**
-   - Click "Steam" in top-left menu
-   - Select "Settings"
+- Click "Steam" in top-left menu
+- Select "Settings"
 
 2. **Navigate to Steam Play**
-   - Click "Steam Play" in left sidebar
-   - You'll see Proton options
+- Click "Steam Play" in left sidebar
+- You'll see Proton options
 
 3. **Enable "Enable Steam Play for supported titles"**
-   - **What this does**: Allows Steam to use Proton for games Valve has tested
-   - **Supported titles**: Games Valve has verified work with Proton
-   - Check this box ✅
+- **What this does**: Allows Steam to use Proton for games Valve has tested
+- **Supported titles**: Games Valve has verified work with Proton
+- Check this box 
 
 4. **Enable "Enable Steam Play for all other titles"**
-   - **What this does**: Allows Proton for ALL Windows games (not just tested ones)
-   - **Why enable**: Many untested games also work with Proton
-   - Check this box ✅ (recommended)
+- **What this does**: Allows Proton for ALL Windows games (not just tested ones)
+- **Why enable**: Many untested games also work with Proton
+- Check this box (recommended)
 
 5. **Select Proton version (latest recommended)**
-   - Dropdown menu shows available Proton versions
-   - **Recommended**: Latest stable version (e.g., "Proton 8.0")
-   - **Experimental**: Latest features but may be unstable
+- Dropdown menu shows available Proton versions
+- **Recommended**: Latest stable version (e.g., "Proton 8.0")
+- **Experimental**: Latest features but may be unstable
 
 **What happens when you enable Proton:**
 - Steam downloads Proton automatically
@@ -323,7 +323,7 @@ steam
 - **Features**: Well-tested, reliable
 - **Stability**: Stable and reliable
 - **Best for**: Most users, reliable gaming
-- **Recommended**: ✅ Use this for best experience
+- **Recommended**: Use this for best experience
 
 **Proton GE (GloriousEggroll):**
 - **What it is**: Community-maintained version
@@ -384,9 +384,9 @@ __GL_SYNC_TO_VBLANK=0 %command%
 
 **What this does:**
 - `__GL_SYNC_TO_VBLANK=0`: Disables VSync (vertical sync)
-  - **VSync**: Synchronizes frame rate with monitor refresh rate
-  - **Disabling**: Removes frame rate cap (can get higher FPS)
-  - **Trade-off**: May cause screen tearing (visual artifacts)
+- **VSync**: Synchronizes frame rate with monitor refresh rate
+- **Disabling**: Removes frame rate cap (can get higher FPS)
+- **Trade-off**: May cause screen tearing (visual artifacts)
 - `%command%`: Placeholder for the actual game command
 - **Benefit**: Higher frame rates, lower input lag
 
@@ -478,7 +478,7 @@ __GL_SYNC_TO_VBLANK=0 -vsync 0 -fullscreen %command%
 
 ---
 
-## 🍷 Wine and Proton Setup
+## Wine and Proton Setup
 
 ### Wine Installation
 
@@ -537,7 +537,7 @@ PROTON_NO_ESYNC=1 %command%
 
 ---
 
-## ⚡ Performance Optimizations
+## Performance Optimizations
 
 ### CPU Optimizations
 
@@ -615,7 +615,7 @@ sudo sysctl -p
 
 ---
 
-## 🎮 Gaming-Specific Tweaks
+## Gaming-Specific Tweaks
 
 ### Disable Compositor
 
@@ -697,7 +697,7 @@ compositor=off
 
 ---
 
-## 🎯 Lutris Setup
+## Lutris Setup
 
 ### Installing Lutris
 
@@ -716,10 +716,10 @@ sudo pacman -S wine-staging winetricks
 1. Launch Lutris
 2. Go to Preferences
 3. Configure:
-   - Wine versions
-   - DXVK versions
-   - Runners
-   - System options
+- Wine versions
+- DXVK versions
+- Runners
+- System options
 
 ### Adding Games to Lutris
 
@@ -738,7 +738,7 @@ sudo pacman -S wine-staging winetricks
 
 ---
 
-## 🔧 Troubleshooting Gaming Issues
+## Troubleshooting Gaming Issues
 
 ### Problem: Low FPS
 
@@ -814,12 +814,12 @@ sudo pacman -S wine-staging winetricks
    ```
 
 3. **Configure in Steam:**
-   - Steam → Settings → Controller
-   - Enable controller support
+- Steam → Settings → Controller
+- Enable controller support
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Performance optimizations
 - **[CachyOS Dual GPU Setup](CachyOS-Dual-GPU-Setup)** - Dual GPU configuration
@@ -829,7 +829,7 @@ sudo pacman -S wine-staging winetricks
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

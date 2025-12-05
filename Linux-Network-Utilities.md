@@ -1,10 +1,10 @@
-# 🌐 Linux Network Utilities Guide
+# Linux Network Utilities Guide
 
 Complete beginner-friendly guide to network utilities on Linux, covering Arch Linux, CachyOS, and other distributions including network testing, network analysis, and network troubleshooting tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Network Testing](#network-testing)
 2. [Network Analysis](#network-analysis)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to network utilities on Linux, covering Arch Li
 
 ---
 
-## 🧪 Network Testing
+## Network Testing
 
 ### ping
 
@@ -65,7 +65,7 @@ tracepath google.com
 
 ---
 
-## 🔍 Network Analysis
+## Network Analysis
 
 ### netstat
 
@@ -152,7 +152,7 @@ nmap -p 80 hostname
 
 ---
 
-## 🛠️ Network Tools
+## Network Tools
 
 ### wireshark
 
@@ -237,7 +237,7 @@ iperf3 -c server-ip -R
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Issues
 
@@ -292,13 +292,13 @@ nc -zv hostname 80
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered network utilities for Arch Linux, CachyOS, and other distributions, including testing, analysis, tools, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network configuration
 - **[SS Network Troubleshooting](SS-Network-Troubleshooting)** - More on ss

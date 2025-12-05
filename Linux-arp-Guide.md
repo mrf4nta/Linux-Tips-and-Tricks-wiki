@@ -1,10 +1,10 @@
-# 🌐 Linux arp Guide
+# Linux arp Guide
 
 Complete beginner-friendly guide to arp on Linux, covering Arch Linux, CachyOS, and other distributions including ARP table management, MAC address resolution, and network troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding arp](#understanding-arp)
 2. [arp Basics](#arp-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to arp on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding arp
+## Understanding arp
 
 ### What is arp?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to arp on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🌐 arp Basics
+## arp Basics
 
 ### View ARP Table
 
@@ -59,7 +59,7 @@ arp 192.168.1.1
 
 ---
 
-## 🔧 ARP Table Management
+## ARP Table Management
 
 ### Add Entry
 
@@ -85,7 +85,7 @@ sudo arp -d 192.168.1.1
 
 ---
 
-## 🔍 Network Troubleshooting
+## Network Troubleshooting
 
 ### Clear ARP Cache
 
@@ -101,7 +101,7 @@ sudo arp -d -a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### arp Not Found
 
@@ -118,13 +118,13 @@ sudo pacman -S net-tools
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered arp usage, ARP table management, and network troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ip Guide](IP-Network-Interface)** - Modern network tool
 - **[Networking](Linux-Networking)** - Network setup

@@ -1,10 +1,10 @@
-# 💡 Arch Linux Pacman Tips & Troubleshooting Guide
+# Arch Linux Pacman Tips & Troubleshooting Guide
 
 Complete beginner-friendly guide to pacman tips, tricks, and troubleshooting on Arch Linux, covering common issues, optimization, and advanced techniques.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Pacman Tips & Tricks](#pacman-tips--tricks)
 2. [Common Issues](#common-issues)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to pacman tips, tricks, and troubleshooting on 
 
 ---
 
-## 💡 Pacman Tips & Tricks
+## Pacman Tips & Tricks
 
 ### Useful Commands
 
@@ -71,7 +71,7 @@ pacman -Qm
 
 ---
 
-## 🔧 Common Issues
+## Common Issues
 
 ### Package Not Found
 
@@ -133,7 +133,7 @@ sudo pacman -Syu archlinux-keyring
 
 ---
 
-## 🔗 Dependency Problems
+## Dependency Problems
 
 ### Broken Dependencies
 
@@ -176,7 +176,7 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## ⚔️ Package Conflicts
+## Package Conflicts
 
 ### Conflicting Files
 
@@ -220,7 +220,7 @@ sudo pacman -R conflicting-package
 
 ---
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### Parallel Downloads
 
@@ -265,7 +265,7 @@ sudo reflector --country "United States" --latest 10 --sort rate --save /etc/pac
 
 ---
 
-## 🔍 Advanced Troubleshooting
+## Advanced Troubleshooting
 
 ### Database Corruption
 
@@ -310,7 +310,7 @@ sudo downgrade package-name
 
 ---
 
-## 🛡️ Prevention & Best Practices
+## Prevention & Best Practices
 
 ### Regular Updates
 
@@ -369,7 +369,7 @@ sudo pacman -Syu
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pacman tips, tricks, and troubleshooting techniques for Arch Linux.
 
@@ -382,7 +382,7 @@ This guide covered pacman tips, tricks, and troubleshooting techniques for Arch 
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Arch-Linux-Package-Management)** - Basic pacman usage
 - **[Pacman Configuration](Arch-Linux-Pacman-Configuration)** - Configuring pacman.conf

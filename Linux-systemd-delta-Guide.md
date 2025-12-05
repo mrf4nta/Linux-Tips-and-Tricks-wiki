@@ -1,10 +1,10 @@
-# 🔍 Linux systemd-delta Guide
+# Linux systemd-delta Guide
 
 Complete beginner-friendly guide to systemd-delta on Linux, covering Arch Linux, CachyOS, and other distributions including configuration file overrides, systemd file management, and configuration analysis.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd-delta](#understanding-systemd-delta)
 2. [systemd-delta Basics](#systemd-delta-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd-delta on Linux, covering Arch Linux,
 
 ---
 
-## 🎯 Understanding systemd-delta
+## Understanding systemd-delta
 
 ### What is systemd-delta?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to systemd-delta on Linux, covering Arch Linux,
 
 ---
 
-## 🔍 systemd-delta Basics
+## systemd-delta Basics
 
 ### Show Overrides
 
@@ -60,7 +60,7 @@ systemd-delta
 
 ---
 
-## 📄 Configuration Overrides
+## Configuration Overrides
 
 ### Masked Files
 
@@ -86,7 +86,7 @@ systemd-delta | grep extended
 
 ---
 
-## 🔎 File Analysis
+## File Analysis
 
 ### Specific Type
 
@@ -112,7 +112,7 @@ systemd-delta --diff=yes
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### systemd-delta Not Found
 
@@ -128,13 +128,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd-delta usage, configuration analysis, and override detection for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Configuration](Linux-System-Configuration)** - System setup
 - **[systemd Advanced](Linux-Systemd-Advanced)** - Advanced systemd

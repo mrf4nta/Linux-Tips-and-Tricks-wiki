@@ -1,10 +1,10 @@
-# 💿 Arch Linux RAID Guide
+# Arch Linux RAID Guide
 
 Complete beginner-friendly guide to RAID configuration on Arch Linux, including software RAID setup, RAID levels, and RAID management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding RAID](#understanding-raid)
 2. [RAID Setup](#raid-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to RAID configuration on Arch Linux, including 
 
 ---
 
-## 🎯 Understanding RAID
+## Understanding RAID
 
 ### RAID Levels
 
@@ -26,7 +26,7 @@ Complete beginner-friendly guide to RAID configuration on Arch Linux, including 
 
 ---
 
-## 🔨 RAID Setup
+## RAID Setup
 
 ### Install mdadm
 
@@ -66,7 +66,7 @@ sudo mount /dev/md0 /mnt/raid
 
 ---
 
-## 📊 RAID Management
+## RAID Management
 
 ### Monitor RAID
 
@@ -94,7 +94,7 @@ sudo mdadm --grow /dev/md0 --raid-devices=3
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Failed Disk
 
@@ -113,13 +113,13 @@ sudo mdadm --add /dev/md0 /dev/sdd1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered RAID setup, management, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Filesystem Management](Arch-Linux-Filesystem-Management)** - Filesystems
 - **[Arch Linux LVM](Arch-Linux-LVM)** - LVM

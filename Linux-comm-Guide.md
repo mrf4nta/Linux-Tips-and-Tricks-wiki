@@ -1,10 +1,10 @@
-# 📊 Linux comm Guide
+# Linux comm Guide
 
 Complete beginner-friendly guide to comm on Linux, covering Arch Linux, CachyOS, and other distributions including comparing sorted files, finding common lines, and file comparison.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding comm](#understanding-comm)
 2. [comm Basics](#comm-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to comm on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding comm
+## Understanding comm
 
 ### What is comm?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to comm on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📊 comm Basics
+## comm Basics
 
 ### Compare Files
 
@@ -58,7 +58,7 @@ comm file1.txt file2.txt
 
 ---
 
-## 📄 Comparing Files
+## Comparing Files
 
 ### Suppress Columns
 
@@ -88,7 +88,7 @@ comm -12 file1.txt file2.txt
 
 ---
 
-## 📊 Output Columns
+## Output Columns
 
 ### Unique Lines
 
@@ -114,7 +114,7 @@ comm -3 file1.txt file2.txt | tr -d '\t'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Files Not Sorted
 
@@ -129,13 +129,13 @@ comm file1.sorted.txt file2.sorted.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered comm usage, file comparison, and set operations for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[diff Guide](Linux-diff-Guide)** - File differences
 - **[sort Guide](Linux-sort-Guide)** - Sorting files

@@ -1,10 +1,10 @@
-# 🌐 Arch Linux Web Browsers Guide
+# Arch Linux Web Browsers Guide
 
 Complete beginner-friendly guide to web browsers on Arch Linux, including Firefox, Chromium, Chrome, and browser configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Firefox](#firefox)
 2. [Chromium](#chromium)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to web browsers on Arch Linux, including Firefo
 
 ---
 
-## 🦊 Firefox
+## Firefox
 
 ### Install Firefox
 
@@ -45,7 +45,7 @@ vim ~/.mozilla/firefox/profile.default/prefs.js
 
 ---
 
-## 🌐 Chromium
+## Chromium
 
 ### Install Chromium
 
@@ -86,7 +86,7 @@ google-chrome-stable
 
 ---
 
-## 🌍 Other Browsers
+## Other Browsers
 
 ### Brave
 
@@ -126,7 +126,7 @@ opera
 
 ---
 
-## ⚙️ Browser Configuration
+## Browser Configuration
 
 ### Hardware Acceleration
 
@@ -149,13 +149,13 @@ chromium --enable-features=VaapiVideoDecoder
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Firefox, Chromium, Chrome, other browsers, and browser configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Hardware Acceleration](Arch-Linux-Hardware-Acceleration)** - Acceleration
 - **[Arch Linux Multimedia](Arch-Linux-Multimedia)** - Multimedia

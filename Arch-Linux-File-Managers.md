@@ -1,10 +1,10 @@
-# 📁 Arch Linux File Managers Guide
+# Arch Linux File Managers Guide
 
 Complete beginner-friendly guide to file managers on Arch Linux, including Nautilus, Dolphin, Thunar, ranger, and file manager configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [GUI File Managers](#gui-file-managers)
 2. [Terminal File Managers](#terminal-file-managers)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to file managers on Arch Linux, including Nauti
 
 ---
 
-## 🖥️ GUI File Managers
+## GUI File Managers
 
 ### Nautilus (GNOME)
 
@@ -65,7 +65,7 @@ pcmanfm
 
 ---
 
-## ⌨️ Terminal File Managers
+## ⌨ Terminal File Managers
 
 ### ranger
 
@@ -117,7 +117,7 @@ nnn
 
 ---
 
-## ⚙️ File Manager Configuration
+## File Manager Configuration
 
 ### Nautilus Configuration
 
@@ -154,7 +154,7 @@ vim ~/.config/ranger/rc.conf
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### File Manager Not Opening
 
@@ -182,13 +182,13 @@ cat /etc/fstab
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered GUI and terminal file managers, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop setup
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

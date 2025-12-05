@@ -1,10 +1,10 @@
-# 🎉 Linux Post-Installation Guide
+# Linux Post-Installation Guide
 
 Complete beginner-friendly guide to essential steps after installing Linux, covering Arch Linux, CachyOS, and other distributions including system configuration, drivers, software installation, and optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Initial System Setup](#initial-system-setup)
 2. [Network Configuration](#network-configuration)
@@ -19,7 +19,7 @@ Complete beginner-friendly guide to essential steps after installing Linux, cove
 
 ---
 
-## 🚀 Initial System Setup
+## Initial System Setup
 
 ### First Boot
 
@@ -61,7 +61,7 @@ sudo dnf update
 
 ---
 
-## 🌐 Network Configuration
+## Network Configuration
 
 ### Enable NetworkManager
 
@@ -112,7 +112,7 @@ sudo pacman -S network-manager-applet
 
 ---
 
-## 🎮 Graphics Drivers
+## Graphics Drivers
 
 ### Detect Graphics Card
 
@@ -203,7 +203,7 @@ sudo pacman -S mesa vulkan-intel lib32-mesa lib32-vulkan-intel
 
 ---
 
-## 🔊 Audio Configuration
+## Audio Configuration
 
 ### PulseAudio
 
@@ -247,7 +247,7 @@ systemctl --user enable --now pipewire pipewire-pulse
 
 ---
 
-## 📦 Essential Software
+## Essential Software
 
 ### Text Editors
 
@@ -310,7 +310,7 @@ sudo pacman -S git base-devel python python-pip nodejs npm
 
 ---
 
-## 🖥️ Desktop Environment
+## Desktop Environment
 
 ### Install Desktop Environment
 
@@ -345,7 +345,7 @@ sudo systemctl enable --now lightdm
 
 ---
 
-## ⚙️ System Services
+## System Services
 
 ### Essential Services
 
@@ -369,7 +369,7 @@ sudo systemctl enable --now sshd
 
 ---
 
-## 👤 User Configuration
+## User Configuration
 
 ### Sudo Configuration
 
@@ -407,7 +407,7 @@ sudo usermod -aG wheel username
 
 ---
 
-## 🔧 System Maintenance
+## System Maintenance
 
 ### Regular Updates
 
@@ -451,7 +451,7 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## ⚡ CachyOS-Specific Optimizations
+## CachyOS-Specific Optimizations
 
 ### Using CachyOS Tools
 
@@ -483,7 +483,7 @@ sudo chwd -h -a nvidia
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -508,7 +508,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Linux-Package-Management)** - Package management
 - **[System Configuration](Linux-System-Configuration)** - Advanced configuration

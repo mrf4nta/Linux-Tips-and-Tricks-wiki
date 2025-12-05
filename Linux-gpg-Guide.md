@@ -1,10 +1,10 @@
-# 🔐 Linux gpg Guide
+# Linux gpg Guide
 
 Complete beginner-friendly guide to gpg on Linux, covering Arch Linux, CachyOS, and other distributions including encryption, digital signatures, key management, and secure communication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [gpg Installation](#gpg-installation)
 2. [gpg Basics](#gpg-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to gpg on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 gpg Installation
+## gpg Installation
 
 ### Install gpg
 
@@ -39,7 +39,7 @@ sudo dnf install gnupg
 
 ---
 
-## 🔐 gpg Basics
+## gpg Basics
 
 ### Generate Key
 
@@ -68,7 +68,7 @@ gpg --list-secret-keys
 
 ---
 
-## 🔑 Key Management
+## Key Management
 
 ### Export Key
 
@@ -94,7 +94,7 @@ gpg --import public.key
 
 ---
 
-## 🔒 Encryption and Signing
+## Encryption and Signing
 
 ### Encrypt File
 
@@ -121,7 +121,7 @@ gpg --sign file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### gpg Not Found
 
@@ -137,13 +137,13 @@ sudo pacman -S gnupg
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered gpg usage, encryption, signing, and key management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Signing](Linux-Package-Signing)** - Package verification
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup

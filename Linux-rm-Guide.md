@@ -1,10 +1,10 @@
-# 🗑️ Linux rm Guide
+# Linux rm Guide
 
 Complete beginner-friendly guide to rm on Linux, covering Arch Linux, CachyOS, and other distributions including removing files, directories, and safe deletion practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding rm](#understanding-rm)
 2. [rm Basics](#rm-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to rm on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding rm
+## Understanding rm
 
 ### What is rm?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to rm on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🗑️ rm Basics
+## rm Basics
 
 ### Remove File
 
@@ -61,7 +61,7 @@ rm -i file.txt
 
 ---
 
-## 📄 Removing Files
+## Removing Files
 
 ### Force Removal
 
@@ -87,7 +87,7 @@ rm -v file.txt
 
 ---
 
-## 📁 Removing Directories
+## Removing Directories
 
 ### Recursive Removal
 
@@ -114,7 +114,7 @@ rm -rf directory/
 
 ---
 
-## ⚠️ Safety Practices
+## Safety Practices
 
 ### Always Verify
 
@@ -141,7 +141,7 @@ alias rm='rm -i'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -157,13 +157,13 @@ sudo rm file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered rm usage, file/directory removal, and safety practices for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rmdir Guide](Linux-rmdir-Guide)** - Remove empty directories
 - **[ls Guide](Linux-ls-Guide)** - List files

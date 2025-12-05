@@ -1,10 +1,10 @@
-# ⏱️ Linux uptime Guide
+# ⏱ Linux uptime Guide
 
 Complete beginner-friendly guide to uptime on Linux, covering Arch Linux, CachyOS, and other distributions including system uptime, load averages, and system status.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [uptime Basics](#uptime-basics)
 2. [System Uptime](#system-uptime)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to uptime on Linux, covering Arch Linux, CachyO
 
 ---
 
-## ⏱️ uptime Basics
+## ⏱ uptime Basics
 
 ### Show Uptime
 
@@ -44,7 +44,7 @@ uptime -s
 
 ---
 
-## 📊 System Uptime
+## System Uptime
 
 ### Uptime Information
 
@@ -70,7 +70,7 @@ uptime -s
 
 ---
 
-## 📈 Load Averages
+## Load Averages
 
 ### Load Average
 
@@ -97,7 +97,7 @@ uptime
 
 ---
 
-## 📋 Additional Information
+## Additional Information
 
 ### Pretty Format
 
@@ -123,7 +123,7 @@ uptime -V
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### uptime Not Found
 
@@ -139,13 +139,13 @@ which uptime
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered uptime usage, system uptime, and load averages for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring
 - **[htop Guide](Linux-htop-Guide)** - Process monitoring

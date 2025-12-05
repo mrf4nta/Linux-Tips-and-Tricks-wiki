@@ -1,10 +1,10 @@
-# ⚙️ CachyOS Kernel Management Guide
+# CachyOS Kernel Management Guide
 
 Complete beginner-friendly guide to managing kernels on CachyOS, including installation, removal, switching, and kernel configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Kernels](#understanding-kernels)
 2. [Available Kernels](#available-kernels)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to managing kernels on CachyOS, including insta
 
 ---
 
-## 🎯 Understanding Kernels
+## Understanding Kernels
 
 ### What is a Kernel?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to managing kernels on CachyOS, including insta
 
 ---
 
-## 📦 Available Kernels
+## Available Kernels
 
 ### CachyOS Kernels
 
@@ -78,7 +78,7 @@ pacman -Q | grep linux
 
 ---
 
-## 📥 Installing Kernels
+## Installing Kernels
 
 ### Install Kernel
 
@@ -118,7 +118,7 @@ cachyos-kernel-manager
 
 ---
 
-## 🗑️ Removing Kernels
+## Removing Kernels
 
 ### Remove Kernel
 
@@ -132,7 +132,7 @@ sudo pacman -Rns linux-cachyos
 - `-Rns`: Removes with dependencies and configs
 - Frees disk space
 
-**⚠️ Keep at least 2 kernels!**
+** Keep at least 2 kernels!**
 
 **Why:**
 - Backup if one kernel fails
@@ -163,7 +163,7 @@ sudo pacman -Rns linux-cachyos-5.19.1-1
 
 ---
 
-## 🔄 Switching Kernels
+## Switching Kernels
 
 ### At Boot
 
@@ -207,7 +207,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚙️ Kernel Configuration
+## Kernel Configuration
 
 ### Kernel Parameters
 
@@ -265,7 +265,7 @@ echo "blacklist module-name" | sudo tee -a /etc/modprobe.d/blacklist.conf
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Kernel Won't Boot
 
@@ -309,7 +309,7 @@ sudo pacman -S linux-cachyos
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Kernel optimizations
 - **[CachyOS Tools Guide](CachyOS-Tools-Guide)** - Kernel manager
@@ -318,7 +318,7 @@ sudo pacman -S linux-cachyos
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

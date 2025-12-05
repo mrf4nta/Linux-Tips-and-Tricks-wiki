@@ -1,10 +1,10 @@
-# 🧹 Linux Package Cleaning Guide
+# Linux Package Cleaning Guide
 
 Complete beginner-friendly guide to cleaning packages on Linux, covering Arch Linux, CachyOS, and other distributions including cache cleaning, orphan removal, and package maintenance.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Package Cache](#package-cache)
 2. [Orphan Packages](#orphan-packages)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cleaning packages on Linux, covering Arch Li
 
 ---
 
-## 📦 Package Cache
+## Package Cache
 
 ### Clean Cache
 
@@ -60,7 +60,7 @@ Exec = /usr/bin/pacman -Sc --noconfirm
 
 ---
 
-## 🗑️ Orphan Packages
+## Orphan Packages
 
 ### Find Orphans
 
@@ -88,7 +88,7 @@ pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## 📦 Unused Packages
+## Unused Packages
 
 ### Find Unused
 
@@ -104,7 +104,7 @@ pacman -Qdt
 
 ---
 
-## 🔧 Package Maintenance
+## Package Maintenance
 
 ### Check Packages
 
@@ -135,7 +135,7 @@ pacman -Qkk
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cache Too Large
 
@@ -160,13 +160,13 @@ sudo pacman -Rns $(pacman -Qdtq) --noconfirm
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered package cleaning for Arch Linux, CachyOS, and other distributions, including cache cleaning, orphan removal, and maintenance.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Linux-Package-Management)** - Package management
 - **[System Maintenance](Linux-System-Maintenance)** - System maintenance

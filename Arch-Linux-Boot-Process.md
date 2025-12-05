@@ -1,10 +1,10 @@
-# 🚀 Arch Linux Boot Process Guide
+# Arch Linux Boot Process Guide
 
 Complete beginner-friendly guide to the boot process on Arch Linux, including boot stages, init systems, and boot troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Boot Stages](#boot-stages)
 2. [BIOS/UEFI Boot](#biosuefi-boot)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to the boot process on Arch Linux, including bo
 
 ---
 
-## 🎯 Boot Stages
+## Boot Stages
 
 ### Boot Sequence
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to the boot process on Arch Linux, including bo
 
 ---
 
-## 💻 BIOS/UEFI Boot
+## BIOS/UEFI Boot
 
 ### BIOS Boot
 
@@ -52,7 +52,7 @@ Complete beginner-friendly guide to the boot process on Arch Linux, including bo
 
 ---
 
-## 🔧 Bootloader
+## Bootloader
 
 ### GRUB Boot
 
@@ -74,7 +74,7 @@ Complete beginner-friendly guide to the boot process on Arch Linux, including bo
 
 ---
 
-## ⚙️ Kernel Loading
+## Kernel Loading
 
 ### Kernel Boot
 
@@ -97,7 +97,7 @@ Complete beginner-friendly guide to the boot process on Arch Linux, including bo
 
 ---
 
-## 🎬 Init System
+## Init System
 
 ### systemd
 
@@ -125,7 +125,7 @@ systemd-analyze critical-chain
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Boot Hangs
 
@@ -152,13 +152,13 @@ mkinitcpio -P
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered boot stages, BIOS/UEFI, bootloader, kernel, init system, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Kernel

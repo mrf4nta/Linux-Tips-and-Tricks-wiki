@@ -1,10 +1,10 @@
-# 🛡️ Linux System Hardening Guide
+# Linux System Hardening Guide
 
 Complete beginner-friendly guide to system hardening on Linux, covering Arch Linux, CachyOS, and other distributions including security best practices, system lockdown, and security tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Security Best Practices](#security-best-practices)
 2. [Firewall Configuration](#firewall-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system hardening on Linux, covering Arch Lin
 
 ---
 
-## 🔒 Security Best Practices
+## Security Best Practices
 
 ### User Management
 
@@ -43,7 +43,7 @@ sudo systemctl disable service-name
 
 ---
 
-## 🔥 Firewall Configuration
+## Firewall Configuration
 
 ### UFW
 
@@ -80,7 +80,7 @@ sudo firewall-cmd --set-default-zone public
 
 ---
 
-## 🛡️ Kernel Hardening
+## Kernel Hardening
 
 ### Kernel Parameters
 
@@ -105,7 +105,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🛠️ Security Tools
+## Security Tools
 
 ### fail2ban
 
@@ -137,7 +137,7 @@ sudo rkhunter --check
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Security Issues
 
@@ -153,13 +153,13 @@ systemctl list-unit-files --type=service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered system hardening for Arch Linux, CachyOS, and other distributions, including security practices, firewall, and security tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[SELinux and AppArmor](Linux-SELinux-AppArmor)** - MAC setup

@@ -1,10 +1,10 @@
-# 🎤 Linux Microphone Configuration Guide
+# Linux Microphone Configuration Guide
 
 Complete beginner-friendly guide to microphone configuration on Linux, covering Arch Linux, CachyOS, and other distributions including microphone setup, testing, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Microphone Detection](#microphone-detection)
 2. [Microphone Setup](#microphone-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to microphone configuration on Linux, covering 
 
 ---
 
-## 🔍 Microphone Detection
+## Microphone Detection
 
 ### Check Microphone
 
@@ -32,7 +32,7 @@ cat /proc/asound/cards
 
 ---
 
-## ⚙️ Microphone Setup
+## Microphone Setup
 
 ### PulseAudio
 
@@ -63,7 +63,7 @@ pactl set-default-source source-name
 
 ---
 
-## 🧪 Testing Microphone
+## Testing Microphone
 
 ### Record Audio
 
@@ -94,7 +94,7 @@ audacity
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Microphone Not Working
 
@@ -125,13 +125,13 @@ pavucontrol
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered microphone configuration for Arch Linux, CachyOS, and other distributions, including detection, setup, and testing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Speakers and Headphones](Linux-Speakers-Headphones)** - Audio devices

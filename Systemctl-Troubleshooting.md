@@ -951,47 +951,47 @@ sudo systemctl reset-failed                   # Reset all failed
 This guide covered:
 
 1. **Basic Commands:**
-   - Getting help with `--help`
-   - Checking overall system status
-   - Viewing service status
+- Getting help with `--help`
+- Checking overall system status
+- Viewing service status
 
 2. **Status Checking:**
-   - `status` - Detailed service status
-   - `is-active` - Quick active check
-   - `is-enabled` - Quick enabled check
-   - `is-failed` - Quick failed check
+- `status` - Detailed service status
+- `is-active` - Quick active check
+- `is-enabled` - Quick enabled check
+- `is-failed` - Quick failed check
 
 3. **Listing Services:**
-   - Running services
-   - Failed services
-   - Enabled services
-   - All services
+- Running services
+- Failed services
+- Enabled services
+- All services
 
 4. **Controlling Services:**
-   - Start, stop, restart, reload
-   - Try-restart and reload-or-restart
-   - Enable and disable at boot
-   - Mask and unmask services
+- Start, stop, restart, reload
+- Try-restart and reload-or-restart
+- Enable and disable at boot
+- Mask and unmask services
 
 5. **Service Information:**
-   - Viewing service properties
-   - Checking dependencies
-   - Viewing configuration files
-   - Viewing service logs
+- Viewing service properties
+- Checking dependencies
+- Viewing configuration files
+- Viewing service logs
 
 6. **Timers:**
-   - Listing scheduled tasks
-   - Understanding timer output
+- Listing scheduled tasks
+- Understanding timer output
 
 7. **Troubleshooting:**
-   - Finding failed services
-   - Resetting failed state
-   - Reloading systemd configuration
-   - Common troubleshooting scenarios
+- Finding failed services
+- Resetting failed state
+- Reloading systemd configuration
+- Common troubleshooting scenarios
 
 8. **Service File Locations:**
-   - Where service files are stored
-   - Drop-in files and overrides
+- Where service files are stored
+- Drop-in files and overrides
 
 **Next Steps:**
 - Practice with services on your system

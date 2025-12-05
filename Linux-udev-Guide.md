@@ -1,10 +1,10 @@
-# 🔌 Linux udev Guide
+# Linux udev Guide
 
 Complete beginner-friendly guide to udev on Linux, covering Arch Linux, CachyOS, and other distributions including device management, udev rules, and hardware configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding udev](#understanding-udev)
 2. [udev Basics](#udev-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to udev on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding udev
+## Understanding udev
 
 ### What is udev?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to udev on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🔧 udev Basics
+## udev Basics
 
 ### Check udev
 
@@ -65,7 +65,7 @@ lsblk
 
 ---
 
-## 📋 udev Rules
+## udev Rules
 
 ### Rule Locations
 
@@ -95,7 +95,7 @@ ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="1234", ATTR{idProduct}=="5678"
 
 ---
 
-## ✏️ Creating Rules
+## Creating Rules
 
 ### Get Device Info
 
@@ -127,7 +127,7 @@ ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="1234", ATTR{idProduct}=="5678"
 
 ---
 
-## 💡 Common Examples
+## Common Examples
 
 ### USB Device Permissions
 
@@ -158,7 +158,7 @@ ACTION=="add", SUBSYSTEM=="usb", RUN+="/usr/local/bin/my-script.sh"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Rule Not Working
 
@@ -189,13 +189,13 @@ udevadm monitor
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered udev basics, rule creation, and device management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[System Configuration](Linux-System-Configuration)** - System setup

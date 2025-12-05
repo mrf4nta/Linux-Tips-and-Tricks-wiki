@@ -1,10 +1,10 @@
-# 🌐 Linux nmcli Guide
+# Linux nmcli Guide
 
 Complete beginner-friendly guide to nmcli on Linux, covering Arch Linux, CachyOS, and other distributions including network management, connection configuration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nmcli Basics](#nmcli-basics)
 2. [Connection Management](#connection-management)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nmcli on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 nmcli Basics
+## nmcli Basics
 
 ### What is nmcli?
 
@@ -28,7 +28,7 @@ Complete beginner-friendly guide to nmcli on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📡 Connection Management
+## Connection Management
 
 ### List Connections
 
@@ -62,7 +62,7 @@ nmcli connection delete "Connection Name"
 
 ---
 
-## 📶 Wi-Fi Configuration
+## Wi-Fi Configuration
 
 ### Scan Networks
 
@@ -90,7 +90,7 @@ nmcli device wifi connect "Network-Name" password "password" hidden yes
 
 ---
 
-## ⚙️ Advanced Configuration
+## Advanced Configuration
 
 ### Static IP
 
@@ -111,7 +111,7 @@ quit
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Issues
 
@@ -130,13 +130,13 @@ sudo systemctl restart NetworkManager
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nmcli usage, connection management, and Wi-Fi configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools

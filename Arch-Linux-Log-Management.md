@@ -1,10 +1,10 @@
-# 📋 Arch Linux Log Management Guide
+# Arch Linux Log Management Guide
 
 Complete beginner-friendly guide to log management on Arch Linux, including journalctl, log rotation, log analysis, and log maintenance.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [systemd Journal](#systemd-journal)
 2. [journalctl Usage](#journalctl-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to log management on Arch Linux, including jour
 
 ---
 
-## 📝 systemd Journal
+## systemd Journal
 
 ### Journal Location
 
@@ -48,7 +48,7 @@ SystemKeepFree=2G
 
 ---
 
-## 🔍 journalctl Usage
+## journalctl Usage
 
 ### View Logs
 
@@ -86,7 +86,7 @@ journalctl --since "2024-01-15 10:00:00"
 
 ---
 
-## 🔄 Log Rotation
+## Log Rotation
 
 ### Journal Rotation
 
@@ -120,7 +120,7 @@ sudo journalctl --vacuum-size=1G
 
 ---
 
-## 📊 Log Analysis
+## Log Analysis
 
 ### Search Logs
 
@@ -151,7 +151,7 @@ journalctl -u service-name > service-logs.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Logs Too Large
 
@@ -179,13 +179,13 @@ systemctl status systemd-journald
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd journal, journalctl usage, log rotation, log analysis, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Journalctl Troubleshooting](Journalctl-Troubleshooting)** - More on journalctl
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

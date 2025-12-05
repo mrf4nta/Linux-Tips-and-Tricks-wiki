@@ -1,10 +1,10 @@
-# 💻 CachyOS Laptop Configuration Guide
+# CachyOS Laptop Configuration Guide
 
 Complete beginner-friendly guide to configuring CachyOS on laptops, including battery optimization, power management, touchpad, function keys, and laptop-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Laptop Configuration](#understanding-laptop-configuration)
 2. [Battery Optimization](#battery-optimization)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring CachyOS on laptops, including ba
 
 ---
 
-## 🎯 Understanding Laptop Configuration
+## Understanding Laptop Configuration
 
 ### Laptop-Specific Needs
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to configuring CachyOS on laptops, including ba
 
 ---
 
-## 🔋 Battery Optimization
+## Battery Optimization
 
 ### Check Battery
 
@@ -85,7 +85,7 @@ sudo systemctl enable --now tlp.service
 
 ---
 
-## ⚡ Power Management
+## Power Management
 
 ### CPU Frequency Scaling
 
@@ -145,7 +145,7 @@ powerprofilesctl set performance
 
 ---
 
-## 🖱️ Touchpad Configuration
+## Touchpad Configuration
 
 ### Basic Touchpad Setup
 
@@ -177,7 +177,7 @@ xinput enable "Touchpad Name"
 
 ---
 
-## ⌨️ Function Keys
+## ⌨ Function Keys
 
 ### Function Key Configuration
 
@@ -237,7 +237,7 @@ pactl set-sink-volume @DEFAULT_SINK@ 50%
 
 ---
 
-## 🔧 Laptop-Specific Hardware
+## Laptop-Specific Hardware
 
 ### Webcam
 
@@ -308,7 +308,7 @@ echo 1 | sudo tee /sys/class/leds/*::kbd_backlight/brightness
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Battery Not Detected
 
@@ -361,7 +361,7 @@ sudo systemctl enable --now acpid.service
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Power Management](CachyOS-Power-Management)** - Detailed power management
 - **[CachyOS Touchpad Configuration](CachyOS-Touchpad-Configuration)** - Touchpad setup
@@ -370,7 +370,7 @@ sudo systemctl enable --now acpid.service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

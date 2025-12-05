@@ -1,10 +1,10 @@
-# 💀 Linux kill Guide
+# Linux kill Guide
 
 Complete beginner-friendly guide to kill on Linux, covering Arch Linux, CachyOS, and other distributions including terminating processes, sending signals, and process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding kill](#understanding-kill)
 2. [kill Basics](#kill-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to kill on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding kill
+## Understanding kill
 
 ### What is kill?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to kill on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 💀 kill Basics
+## kill Basics
 
 ### Kill Process
 
@@ -60,7 +60,7 @@ killall process-name
 
 ---
 
-## 📡 Sending Signals
+## Sending Signals
 
 ### Common Signals
 
@@ -96,7 +96,7 @@ kill -l
 
 ---
 
-## 🔄 Process Termination
+## Process Termination
 
 ### Force Kill
 
@@ -124,7 +124,7 @@ kill -9 1234
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -140,13 +140,13 @@ sudo kill -9 1234
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered kill usage, signal sending, and process termination for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[pkill Guide](Linux-pkill-Guide)** - Kill by name
 - **[killall Guide](Linux-killall-Guide)** - Kill all processes

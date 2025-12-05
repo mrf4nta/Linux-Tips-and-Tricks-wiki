@@ -1,10 +1,10 @@
-# 🔧 Linux grub-mkconfig Guide
+# Linux grub-mkconfig Guide
 
 Complete beginner-friendly guide to grub-mkconfig on Linux, covering Arch Linux, CachyOS, and other distributions including GRUB configuration generation, boot menu creation, and GRUB setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding grub-mkconfig](#understanding-grub-mkconfig)
 2. [grub-mkconfig Basics](#grub-mkconfig-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to grub-mkconfig on Linux, covering Arch Linux,
 
 ---
 
-## 🎯 Understanding grub-mkconfig
+## Understanding grub-mkconfig
 
 ### What is grub-mkconfig?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to grub-mkconfig on Linux, covering Arch Linux,
 
 ---
 
-## 🔧 grub-mkconfig Basics
+## grub-mkconfig Basics
 
 ### Generate Config
 
@@ -59,7 +59,7 @@ sudo grub-mkconfig
 
 ---
 
-## 📝 Generating Configuration
+## Generating Configuration
 
 ### Standard Location
 
@@ -89,7 +89,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚙️ GRUB Configuration
+## GRUB Configuration
 
 ### Configuration Files
 
@@ -115,7 +115,7 @@ sudo vim /etc/grub.d/40_custom
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### grub-mkconfig Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S grub
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered grub-mkconfig usage, GRUB configuration generation, and boot menu creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader guide
 - **[GRUB Guide](Linux-GRUB-Guide)** - GRUB setup

@@ -40,9 +40,9 @@ sudo dnf install --allowerasing libxcrypt-compat libcurl libcurl-devel apr fuse 
 - `dnf`: The package manager for Fedora (Dandified YUM)
 - `install`: Tells dnf to install the specified packages
 - `--allowerasing`: Allows dnf to remove conflicting packages if necessary
-  - This flag is needed because some of these packages may conflict with newer versions already installed on Fedora 43
-  - Without this flag, dnf will refuse to install packages that would require removing other packages
-  - **Note:** This is safe to use - dnf will show you what it plans to do before making changes
+- This flag is needed because some of these packages may conflict with newer versions already installed on Fedora 43
+- Without this flag, dnf will refuse to install packages that would require removing other packages
+- **Note:** This is safe to use - dnf will show you what it plans to do before making changes
 
 **What each package does:**
 - `libxcrypt-compat`: Compatibility library for older encryption methods
@@ -146,8 +146,8 @@ Exec=env LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0 /opt/resolve/bin/resolve %u
 - `Exec=`: This line tells Linux what command to run when you launch the application
 - `env`: Sets environment variables for the command
 - `LD_PRELOAD=/usr/lib64/libpython3.11.so.1.0`: Forces the application to load Python 3.11 library before any other Python libraries
-  - `LD_PRELOAD` is a Linux feature that lets you load specific libraries before the default ones
-  - `/usr/lib64/libpython3.11.so.1.0` is the path to the Python 3.11 library file
+- `LD_PRELOAD` is a Linux feature that lets you load specific libraries before the default ones
+- `/usr/lib64/libpython3.11.so.1.0` is the path to the Python 3.11 library file
 - `/opt/resolve/bin/resolve`: The actual Resolve executable (this stays the same)
 - `%u`: A placeholder for file URLs (if you open a file with Resolve)
 
@@ -171,9 +171,9 @@ StartupWMClass=resolve
 - `StartupWMClass`: This tells your desktop environment (like GNOME or KDE) which window class Resolve uses
 - `resolve`: The window class name for DaVinci Resolve
 - This helps your system properly identify Resolve windows, which can fix issues with:
-  - Application icons in the taskbar/dock
-  - Window grouping
-  - Application switching
+- Application icons in the taskbar/dock
+- Window grouping
+- Application switching
 
 **How to add it (if needed):**
 1. Move your cursor to the end of the file (after the last line)
@@ -187,12 +187,12 @@ StartupWMClass=resolve
 After making your changes:
 
 1. **Save the file:** Press `Ctrl + S` (hold Ctrl and press S)
-   - You'll see a message at the bottom saying "File written" or similar
-   - The `^` symbol in nano's help text means the Ctrl key
+- You'll see a message at the bottom saying "File written" or similar
+- The `^` symbol in nano's help text means the Ctrl key
 
 2. **Exit nano:** Press `Ctrl + X` (hold Ctrl and press X)
-   - If you haven't saved, nano will ask if you want to save - type `Y` for yes, then press Enter
-   - You'll return to the terminal prompt
+- If you haven't saved, nano will ask if you want to save - type `Y` for yes, then press Enter
+- You'll return to the terminal prompt
 
 **Complete Example of What the File Should Look Like:**
 
@@ -359,8 +359,8 @@ sudo SKIP_PACKAGE_CHECK=1 ./DaVinci_Resolve_Studio_20.0.1_Linux.run
 **What each part means:**
 - `sudo`: Runs the command with administrator privileges (needed for installation)
 - `SKIP_PACKAGE_CHECK=1`: Sets an environment variable that tells the installer to skip checking for required packages
-  - Environment variables are settings that programs can read
-  - Setting this to `1` (which means "true") bypasses the package dependency check
+- Environment variables are settings that programs can read
+- Setting this to `1` (which means "true") bypasses the package dependency check
 - `./`: Means "run the file in the current directory"
 - `DaVinci_Resolve_Studio_20.0.1_Linux.run`: The installer file (replace with your actual filename)
 
@@ -391,23 +391,23 @@ cd /opt/resolve/libs && sudo mkdir disabled-libraries && sudo mv libglib* libgio
 This is actually three commands combined with `&&` (which means "run the next command only if the previous one succeeded"):
 
 1. **`cd /opt/resolve/libs`**
-   - Changes directory to where Resolve stores its library files
-   - `/opt/resolve/libs` is the standard location for Resolve's libraries
-   - `/opt` is a directory for optional/third-party software
+- Changes directory to where Resolve stores its library files
+- `/opt/resolve/libs` is the standard location for Resolve's libraries
+- `/opt` is a directory for optional/third-party software
 
 2. **`sudo mkdir disabled-libraries`**
-   - Creates a new directory called `disabled-libraries`
-   - `mkdir` means "make directory"
-   - `sudo` is needed because `/opt/resolve` requires administrator privileges
-   - This folder will store the libraries we want to disable
+- Creates a new directory called `disabled-libraries`
+- `mkdir` means "make directory"
+- `sudo` is needed because `/opt/resolve` requires administrator privileges
+- This folder will store the libraries we want to disable
 
 3. **`sudo mv libglib* libgio* libgmodule* disabled-libraries`**
-   - Moves problematic libraries to the disabled folder
-   - `mv` is the move command
-   - `libglib*` matches all files starting with "libglib" (the `*` is a wildcard that matches any characters)
-   - `libgio*` matches all files starting with "libgio"
-   - `libgmodule*` matches all files starting with "libgmodule"
-   - These files are moved to `disabled-libraries` so Resolve will use your system's compatible versions instead
+- Moves problematic libraries to the disabled folder
+- `mv` is the move command
+- `libglib*` matches all files starting with "libglib" (the `*` is a wildcard that matches any characters)
+- `libgio*` matches all files starting with "libgio"
+- `libgmodule*` matches all files starting with "libgmodule"
+- These files are moved to `disabled-libraries` so Resolve will use your system's compatible versions instead
 
 **What this does:**
 These libraries (GLib, GIO, GModule) are part of the GNOME/GTK system libraries. The versions bundled with Resolve may conflict with the versions on your Arch Linux system. Moving them forces Resolve to use your system's compatible versions, which prevents crashes and compatibility issues.

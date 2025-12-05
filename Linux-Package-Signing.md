@@ -1,10 +1,10 @@
-# 🔐 Linux Package Signing Guide
+# Linux Package Signing Guide
 
 Complete beginner-friendly guide to package signing on Linux, covering Arch Linux, CachyOS, and other distributions including GPG keys, package verification, and signing configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Package Signing](#understanding-package-signing)
 2. [GPG Key Setup](#gpg-key-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to package signing on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Package Signing
+## Understanding Package Signing
 
 ### What is Package Signing?
 
@@ -27,7 +27,7 @@ Complete beginner-friendly guide to package signing on Linux, covering Arch Linu
 
 ---
 
-## 🔑 GPG Key Setup
+## GPG Key Setup
 
 ### Initialize GPG
 
@@ -56,7 +56,7 @@ sudo pacman-key --populate archlinux
 
 ---
 
-## ✅ Package Verification
+## Package Verification
 
 ### Verify Packages
 
@@ -84,7 +84,7 @@ sudo pacman-key --refresh-keys
 
 ---
 
-## ✍️ Signing Packages
+## Signing Packages
 
 ### Sign Package
 
@@ -97,7 +97,7 @@ gpg --detach-sign package.pkg.tar.zst
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Key Errors
 
@@ -113,13 +113,13 @@ sudo pacman-key --update
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered package signing for Arch Linux, CachyOS, and other distributions, including GPG keys, verification, and signing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Linux-Package-Management)** - Package management
 - **[Security Configuration](Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# 💻 Linux VS Code Guide
+# Linux VS Code Guide
 
 Complete beginner-friendly guide to Visual Studio Code on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, extensions, and development setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [VS Code Installation](#vs-code-installation)
 2. [VS Code Configuration](#vs-code-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Visual Studio Code on Linux, covering Arch L
 
 ---
 
-## 📦 VS Code Installation
+## VS Code Installation
 
 ### Install VS Code
 
@@ -57,7 +57,7 @@ code
 
 ---
 
-## ⚙️ VS Code Configuration
+## VS Code Configuration
 
 ### Settings
 
@@ -78,7 +78,7 @@ code
 
 ---
 
-## 🔌 Extensions
+## Extensions
 
 ### Install Extensions
 
@@ -99,7 +99,7 @@ code
 
 ---
 
-## 💻 Development Setup
+## Development Setup
 
 ### Python Development
 
@@ -120,7 +120,7 @@ code
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VS Code Not Starting
 
@@ -147,13 +147,13 @@ code --disable-extensions
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered VS Code installation, configuration, and development setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[Text Editors](Linux-Text-Editors)** - Text editors

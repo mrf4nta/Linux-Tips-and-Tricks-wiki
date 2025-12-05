@@ -1,10 +1,10 @@
-# ⏱️ Linux time Guide
+# ⏱ Linux time Guide
 
 Complete beginner-friendly guide to time on Linux, covering Arch Linux, CachyOS, and other distributions including command timing, performance measurement, and execution time.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [time Basics](#time-basics)
 2. [Timing Commands](#timing-commands)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to time on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## ⏱️ time Basics
+## ⏱ time Basics
 
 ### Time Command
 
@@ -69,7 +69,7 @@ time sleep 5
 
 ---
 
-## 📊 Detailed Timing
+## Detailed Timing
 
 ### Verbose Output
 
@@ -99,7 +99,7 @@ time sleep 5
 
 ---
 
-## 🎨 Formatting
+## Formatting
 
 ### Custom Format
 
@@ -125,7 +125,7 @@ time sleep 5
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### time Not Found
 
@@ -142,13 +142,13 @@ which /usr/bin/time
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered time usage, command timing, and performance measurement for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Performance Tuning](Linux-Performance-Tuning)** - Performance optimization
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring

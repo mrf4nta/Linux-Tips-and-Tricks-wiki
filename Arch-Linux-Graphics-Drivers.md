@@ -1,10 +1,10 @@
-# 🎮 Arch Linux Graphics Drivers Guide
+# Arch Linux Graphics Drivers Guide
 
 Complete beginner-friendly guide to installing and configuring graphics drivers on Arch Linux for NVIDIA, AMD, and Intel GPUs.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Detecting Your GPU](#detecting-your-gpu)
 2. [NVIDIA Drivers](#nvidia-drivers)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to installing and configuring graphics drivers 
 
 ---
 
-## 🔍 Detecting Your GPU
+## Detecting Your GPU
 
 ### Identify Graphics Card
 
@@ -149,7 +149,7 @@ sudo prime-select nvidia
 
 ---
 
-## 🔴 AMD Drivers
+## AMD Drivers
 
 ### Install AMD Drivers
 
@@ -198,11 +198,11 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 yay -S amdgpu-pro-libgl
 ```
 
-**⚠️ Usually not needed** - open-source drivers work well.
+** Usually not needed** - open-source drivers work well.
 
 ---
 
-## 🔵 Intel Graphics
+## Intel Graphics
 
 ### Install Intel Drivers
 
@@ -232,7 +232,7 @@ intel_gpu_top
 
 ---
 
-## 🔀 Hybrid Graphics
+## Hybrid Graphics
 
 ### NVIDIA + Intel
 
@@ -277,7 +277,7 @@ DRI_PRIME=1 application
 
 ---
 
-## ✅ Verifying Installation
+## Verifying Installation
 
 ### Check NVIDIA
 
@@ -341,7 +341,7 @@ sudo pacman -S mesa-utils
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Black Screen After Install
 
@@ -407,7 +407,7 @@ sudo mkinitcpio -P
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -428,7 +428,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware

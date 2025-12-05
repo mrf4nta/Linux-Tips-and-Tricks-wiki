@@ -1,10 +1,10 @@
-# 🪟 CachyOS Window Managers Guide
+# CachyOS Window Managers Guide
 
 Complete beginner-friendly guide to window managers on CachyOS, including i3, Wayfire, Qtile, Hyprland, Sway, and other tiling and compositing window managers.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Window Managers](#understanding-window-managers)
 2. [i3 Window Manager](#i3-window-manager)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to window managers on CachyOS, including i3, Wa
 
 ---
 
-## 🎯 Understanding Window Managers
+## Understanding Window Managers
 
 ### What is a Window Manager?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to window managers on CachyOS, including i3, Wa
 
 ---
 
-## 🪟 i3 Window Manager
+## i3 Window Manager
 
 ### What is i3?
 
@@ -97,7 +97,7 @@ Super + Shift + R
 
 ---
 
-## 🎨 Wayfire Compositor
+## Wayfire Compositor
 
 ### What is Wayfire?
 
@@ -147,7 +147,7 @@ nano ~/.config/wayfire.ini
 
 ---
 
-## 🧩 Qtile Window Manager
+## Qtile Window Manager
 
 ### What is Qtile?
 
@@ -204,7 +204,7 @@ Super + Ctrl + R
 
 ---
 
-## 🌊 Hyprland Compositor
+## Hyprland Compositor
 
 ### What is Hyprland?
 
@@ -251,7 +251,7 @@ Super + Shift + R
 
 ---
 
-## 🌊 Sway Window Manager
+## Sway Window Manager
 
 ### What is Sway?
 
@@ -300,7 +300,7 @@ Super + Shift + C
 
 ---
 
-## 🪟 Other Window Managers
+## Other Window Managers
 
 ### Niri
 
@@ -346,7 +346,7 @@ sudo pacman -S window-manager-name
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Window Manager Not Starting
 
@@ -388,7 +388,7 @@ sway -C ~/.config/sway/config
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE/WM switching
 - **[CachyOS Desktop Environment Keybinds](CachyOS-Desktop-Environment-Keybinds)** - Window manager shortcuts
@@ -399,7 +399,7 @@ sway -C ~/.config/sway/config
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

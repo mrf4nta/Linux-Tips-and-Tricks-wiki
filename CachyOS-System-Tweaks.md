@@ -4,7 +4,7 @@ This guide covers various system tweaks and optimizations for CachyOS, including
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Performance Tweaks](#performance-tweaks)
 2. [Power Management](#power-management)
@@ -17,7 +17,7 @@ This guide covers various system tweaks and optimizations for CachyOS, including
 
 ---
 
-## ⚡ Performance Tweaks
+## Performance Tweaks
 
 ### CPU Governor
 
@@ -47,8 +47,8 @@ sudo cpupower frequency-set -g performance
 - `sudo`: Administrator privileges (needed to change CPU settings)
 - `cpupower frequency-set`: Changes CPU frequency settings
 - `-g performance`: Sets the governor to "performance"
-  - **Governor**: A policy that controls CPU speed
-  - **Performance**: CPU runs at maximum speed all the time
+- **Governor**: A policy that controls CPU speed
+- **Performance**: CPU runs at maximum speed all the time
 
 **What happens:**
 - Your CPU will run at its maximum speed
@@ -163,9 +163,9 @@ echo mq-deadline | sudo tee /sys/block/sda/queue/scheduler
 - **Swappiness**: How aggressively Linux uses swap (virtual memory on disk)
 - **Swap**: Disk space used as virtual RAM when physical RAM is full
 - **Swappiness value**: 0-100 (how likely system is to use swap)
-  - **0**: Never use swap unless absolutely necessary
-  - **60**: Default (moderate swap usage)
-  - **100**: Aggressively use swap
+- **0**: Never use swap unless absolutely necessary
+- **60**: Default (moderate swap usage)
+- **100**: Aggressively use swap
 
 **Why reduce swappiness?**
 - **Swap is slow**: Disk is much slower than RAM (100-1000x slower)
@@ -202,9 +202,9 @@ echo 'vm.swappiness=10' | sudo tee -a /etc/sysctl.conf
 - `echo 'vm.swappiness=10'`: Creates the text "vm.swappiness=10"
 - `|`: Pipes output to next command
 - `sudo tee -a /etc/sysctl.conf`: Appends to system configuration file
-  - `tee`: Writes to file
-  - `-a`: Append (add to end of file, don't overwrite)
-  - `/etc/sysctl.conf`: System configuration file for kernel parameters
+- `tee`: Writes to file
+- `-a`: Append (add to end of file, don't overwrite)
+- `/etc/sysctl.conf`: System configuration file for kernel parameters
 
 **What this setting does:**
 - Sets swappiness to 10 (instead of default 60)
@@ -326,7 +326,7 @@ echo 'SUBSYSTEM=="memory", ATTR{transparent_hugepage/enabled}="madvise"' | sudo 
 
 ---
 
-## 🔋 Power Management
+## Power Management
 
 ### Laptop Power Saving
 
@@ -393,7 +393,7 @@ echo high | sudo tee /sys/class/drm/card*/device/power_dpm_force_performance_lev
 
 ---
 
-## ⚙️ System Configuration
+## System Configuration
 
 ### System Limits
 
@@ -466,7 +466,7 @@ sudo systemctl stop service-name
 
 ---
 
-## 🌐 Network Optimizations
+## Network Optimizations
 
 ### TCP Optimizations
 
@@ -635,11 +635,11 @@ FallbackDNS=1.0.0.1 8.8.4.4
 
 **What each setting does:**
 - **DNS=**: Primary DNS servers (used first)
-  - **1.1.1.1**: Cloudflare DNS (primary)
-  - **8.8.8.8**: Google DNS (secondary)
+- **1.1.1.1**: Cloudflare DNS (primary)
+- **8.8.8.8**: Google DNS (secondary)
 - **FallbackDNS=**: Backup DNS servers (used if primary fails)
-  - **1.0.0.1**: Cloudflare backup
-  - **8.8.4.4**: Google backup
+- **1.0.0.1**: Cloudflare backup
+- **8.8.4.4**: Google backup
 
 **Why have multiple DNS servers?**
 - **Redundancy**: If one fails, others are used
@@ -680,7 +680,7 @@ Address: 142.250.191.14
 **What this tells you:**
 - **Server**: DNS server being used (1.1.1.1 = Cloudflare)
 - **Address**: IP address of google.com (DNS lookup worked)
-- DNS is configured correctly ✅
+- DNS is configured correctly 
 
 **Alternative: Use NetworkManager (GUI method)**
 - Open NetworkManager settings
@@ -716,7 +716,7 @@ sudo systemctl restart NetworkManager
 
 ---
 
-## 💾 File System Optimizations
+## File System Optimizations
 
 ### Mount Options
 
@@ -730,9 +730,9 @@ sudo nano /etc/fstab
 - `sudo`: Administrator privileges (needed to edit system files)
 - `nano`: Text editor (beginner-friendly)
 - `/etc/fstab`: File system table - tells Linux how to mount disks
-  - **fstab**: File System TABle
-  - Contains information about all disks and how to mount them
-  - Read by system during boot
+- **fstab**: File System TABle
+- Contains information about all disks and how to mount them
+- Read by system during boot
 
 **What you'll see:**
 - A file with lines like:
@@ -758,14 +758,14 @@ UUID=xxxx-xxxx / ext4 defaults,noatime,discard 0 1
 
 **What each part means:**
 - `UUID=xxxx-xxxx`: Your disk's unique identifier
-  - **UUID**: Universally Unique Identifier
-  - Find with: `lsblk -f` or `blkid`
+- **UUID**: Universally Unique Identifier
+- Find with: `lsblk -f` or `blkid`
 - `/`: Mount point (root filesystem)
 - `ext4`: File system type
 - `defaults,noatime,discard`: Mount options
-  - `defaults`: Standard options (read-write, etc.)
-  - `noatime`: Don't update access times (faster, less disk writes)
-  - `discard`: Enable TRIM for SSDs (keeps SSD fast)
+- `defaults`: Standard options (read-write, etc.)
+- `noatime`: Don't update access times (faster, less disk writes)
+- `discard`: Enable TRIM for SSDs (keeps SSD fast)
 - `0`: Don't backup with dump
 - `1`: Check this filesystem first during boot
 
@@ -786,30 +786,30 @@ UUID=xxxx-xxxx / btrfs defaults,noatime,compress=zstd 0 1
 **What's different:**
 - `btrfs`: Btrfs file system (instead of ext4)
 - `compress=zstd`: Enable compression using zstd algorithm
-  - **Compression**: Reduces file size, saves disk space
-  - **zstd**: Fast compression algorithm
-  - **Benefit**: More storage space, slightly slower writes
+- **Compression**: Reduces file size, saves disk space
+- **zstd**: Fast compression algorithm
+- **Benefit**: More storage space, slightly slower writes
 
 **Options explained in detail:**
 - `noatime`: Don't update access times
-  - **What it means**: Linux normally updates a timestamp every time you access a file
-  - **With noatime**: Skips this update
-  - **Benefit**: Faster file access, less disk writes
-  - **Trade-off**: Can't see when files were last accessed (usually not important)
+- **What it means**: Linux normally updates a timestamp every time you access a file
+- **With noatime**: Skips this update
+- **Benefit**: Faster file access, less disk writes
+- **Trade-off**: Can't see when files were last accessed (usually not important)
 
 - `discard`: TRIM for SSDs
-  - **What it means**: Tells SSD which blocks are no longer used
-  - **Why needed**: SSDs need to know what space is free to maintain performance
-  - **Benefit**: Keeps SSD fast over time
-  - **Only for**: SSDs (don't use on HDDs)
+- **What it means**: Tells SSD which blocks are no longer used
+- **Why needed**: SSDs need to know what space is free to maintain performance
+- **Benefit**: Keeps SSD fast over time
+- **Only for**: SSDs (don't use on HDDs)
 
 - `compress=zstd`: Compression for btrfs
-  - **What it means**: Files are compressed before being written to disk
-  - **Benefit**: Saves disk space (often 20-50% space savings)
-  - **Trade-off**: Slightly slower writes, faster reads (compressed data is smaller)
-  - **Best for**: Files that compress well (text, code, some media)
+- **What it means**: Files are compressed before being written to disk
+- **Benefit**: Saves disk space (often 20-50% space savings)
+- **Trade-off**: Slightly slower writes, faster reads (compressed data is smaller)
+- **Best for**: Files that compress well (text, code, some media)
 
-**⚠️ Important warnings:**
+** Important warnings:**
 - **Backup fstab before editing**: `sudo cp /etc/fstab /etc/fstab.backup`
 - **One mistake can prevent boot**: Be very careful with syntax
 - **Test changes**: After editing, test with: `sudo mount -a` (mounts all filesystems)
@@ -858,7 +858,7 @@ ionice -c 2 -n 4 command  # Best-effort, low priority
 
 ---
 
-## 🎨 Desktop Environment Tweaks
+## Desktop Environment Tweaks
 
 ### KDE Plasma
 
@@ -906,7 +906,7 @@ gaps outer 5
 
 ---
 
-## 🛠️ Useful Customizations
+## Useful Customizations
 
 ### Shell Configuration
 
@@ -968,7 +968,7 @@ sudo cachyos-rate-mirrors
 
 ---
 
-## 🔧 Troubleshooting Tweaks
+## Troubleshooting Tweaks
 
 ### Fix Slow Boot
 
@@ -1031,7 +1031,7 @@ top  # Look for %wa (wait)
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Performance optimizations
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - Post-install setup
@@ -1041,7 +1041,7 @@ top  # Look for %wa (wait)
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

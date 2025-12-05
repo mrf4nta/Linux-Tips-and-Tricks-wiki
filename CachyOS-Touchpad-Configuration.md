@@ -1,10 +1,10 @@
-# 🖱️ CachyOS Touchpad Configuration Guide
+# CachyOS Touchpad Configuration Guide
 
 Complete beginner-friendly guide to configuring touchpads on CachyOS, including gestures, sensitivity, and multi-touch settings.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Touchpads](#understanding-touchpads)
 2. [Basic Touchpad Configuration](#basic-touchpad-configuration)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring touchpads on CachyOS, including 
 
 ---
 
-## 🎯 Understanding Touchpads
+## Understanding Touchpads
 
 ### What is a Touchpad?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to configuring touchpads on CachyOS, including 
 
 ---
 
-## ⚙️ Basic Touchpad Configuration
+## Basic Touchpad Configuration
 
 ### Check Touchpad
 
@@ -88,7 +88,7 @@ xinput enable "Touchpad Name"
 
 ---
 
-## 🎨 GNOME Touchpad Settings
+## GNOME Touchpad Settings
 
 ### GNOME Settings
 
@@ -118,7 +118,7 @@ sudo pacman -S gnome-tweaks
 
 ---
 
-## 🎨 KDE Plasma Touchpad Settings
+## KDE Plasma Touchpad Settings
 
 ### KDE Settings
 
@@ -151,7 +151,7 @@ sudo pacman -S gnome-tweaks
 
 ---
 
-## 🎨 XFCE Touchpad Settings
+## XFCE Touchpad Settings
 
 ### XFCE Settings
 
@@ -186,7 +186,7 @@ nano ~/.config/libinput-gestures.conf
 
 ---
 
-## 🔧 Advanced Configuration
+## Advanced Configuration
 
 ### libinput Configuration
 
@@ -250,7 +250,7 @@ gesture pinch out     xdotool key ctrl+plus
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Touchpad Not Working
 
@@ -320,7 +320,7 @@ libinput list-devices
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE configuration
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - System customization
@@ -328,7 +328,7 @@ libinput list-devices
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

@@ -1,10 +1,10 @@
-# 🔧 Linux modprobe Guide
+# Linux modprobe Guide
 
 Complete beginner-friendly guide to modprobe on Linux, covering Arch Linux, CachyOS, and other distributions including loading modules, removing modules, and kernel module management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding modprobe](#understanding-modprobe)
 2. [modprobe Basics](#modprobe-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to modprobe on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding modprobe
+## Understanding modprobe
 
 ### What is modprobe?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to modprobe on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🔧 modprobe Basics
+## modprobe Basics
 
 ### Load Module
 
@@ -59,7 +59,7 @@ sudo modprobe -r module-name
 
 ---
 
-## 📥 Loading Modules
+## Loading Modules
 
 ### With Options
 
@@ -85,7 +85,7 @@ sudo modprobe -v module-name
 
 ---
 
-## 📤 Removing Modules
+## Removing Modules
 
 ### Force Remove
 
@@ -111,7 +111,7 @@ sudo modprobe -r module-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Module Not Found
 
@@ -127,13 +127,13 @@ find /lib/modules -name "module-name.ko"
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered modprobe usage, module loading, and removal for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[lsmod Guide](Linux-lsmod-Guide)** - List modules
 - **[modinfo Guide](Linux-modinfo-Guide)** - Module information

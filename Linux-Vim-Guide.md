@@ -1,10 +1,10 @@
-# 📝 Linux Vim Guide
+# Linux Vim Guide
 
 Complete beginner-friendly guide to Vim text editor on Linux, covering Arch Linux, CachyOS, and other distributions including installation, modes, commands, and configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Vim Installation](#vim-installation)
 2. [Vim Modes](#vim-modes)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Vim text editor on Linux, covering Arch Linu
 
 ---
 
-## 📦 Vim Installation
+## Vim Installation
 
 ### Install Vim
 
@@ -55,7 +55,7 @@ vi filename.txt
 
 ---
 
-## 🎯 Vim Modes
+## Vim Modes
 
 ### Normal Mode
 
@@ -83,7 +83,7 @@ vi filename.txt
 
 ---
 
-## ⌨️ Basic Commands
+## ⌨ Basic Commands
 
 ### Navigation
 
@@ -117,7 +117,7 @@ vi filename.txt
 
 ---
 
-## ⚡ Advanced Commands
+## Advanced Commands
 
 ### Search and Replace
 
@@ -144,7 +144,7 @@ vi filename.txt
 
 ---
 
-## ⚙️ Vim Configuration
+## Vim Configuration
 
 ### Configuration File
 
@@ -179,7 +179,7 @@ set mouse=a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Vim Not Starting
 
@@ -207,13 +207,13 @@ sudo pacman -S vim
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Vim installation, modes, commands, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Text Editors](Linux-Text-Editors)** - Text editors
 - **[nano Guide](Linux-nano-Guide)** - nano editor

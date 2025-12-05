@@ -1,10 +1,10 @@
-# 🐟 Linux Fish Guide
+# Linux Fish Guide
 
 Complete beginner-friendly guide to Fish shell on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and Fish-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Fish Installation](#fish-installation)
 2. [Fish Configuration](#fish-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Fish shell on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 Fish Installation
+## Fish Installation
 
 ### Install Fish
 
@@ -54,7 +54,7 @@ fish
 
 ---
 
-## ⚙️ Fish Configuration
+## Fish Configuration
 
 ### Configuration File
 
@@ -86,7 +86,7 @@ end
 
 ---
 
-## 🎯 Fish Features
+## Fish Features
 
 ### Auto-completion
 
@@ -106,7 +106,7 @@ end
 
 ---
 
-## 🔧 Fish Functions
+## Fish Functions
 
 ### Create Functions
 
@@ -130,7 +130,7 @@ greet "World"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Fish Not Working
 
@@ -147,13 +147,13 @@ sudo pacman -S fish
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Fish installation, configuration, and features for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[zsh Guide](Linux-zsh-Guide)** - zsh shell

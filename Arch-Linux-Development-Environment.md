@@ -1,10 +1,10 @@
-# 💻 Arch Linux Development Environment Guide
+# Arch Linux Development Environment Guide
 
 Complete beginner-friendly guide to setting up development environments on Arch Linux, including programming languages, IDEs, build tools, and development workflows.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Programming Languages](#programming-languages)
 2. [IDEs and Editors](#ides-and-editors)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to setting up development environments on Arch 
 
 ---
 
-## 🐍 Programming Languages
+## Programming Languages
 
 ### Python
 
@@ -92,7 +92,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ---
 
-## 📝 IDEs and Editors
+## IDEs and Editors
 
 ### Visual Studio Code
 
@@ -152,7 +152,7 @@ emacs ~/.emacs.d/init.el
 
 ---
 
-## 🔨 Build Tools
+## Build Tools
 
 ### CMake
 
@@ -207,7 +207,7 @@ gradle build
 
 ---
 
-## 📦 Version Control
+## Version Control
 
 ### Git
 
@@ -245,7 +245,7 @@ yay -S glab
 
 ---
 
-## 🛠️ Development Tools
+## Development Tools
 
 ### Docker
 
@@ -295,7 +295,7 @@ sudo pacman -S sqlite
 
 ---
 
-## 🐳 Container Development
+## Container Development
 
 ### Podman
 
@@ -323,7 +323,7 @@ buildah bud -t myimage .
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -343,7 +343,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux Virtualization](Arch-Linux-Virtualization)** - Virtualization

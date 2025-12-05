@@ -1,10 +1,10 @@
-# 💻 Linux Laptop Configuration Guide
+# Linux Laptop Configuration Guide
 
 Complete beginner-friendly guide to configuring Linux on laptops, covering Arch Linux, CachyOS, and other distributions including battery optimization, power management, touchpad, function keys, and laptop-specific settings.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Laptop Configuration](#understanding-laptop-configuration)
 2. [Battery Optimization](#battery-optimization)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to configuring Linux on laptops, covering Arch 
 
 ---
 
-## 🎯 Understanding Laptop Configuration
+## Understanding Laptop Configuration
 
 ### Laptop-Specific Needs
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to configuring Linux on laptops, covering Arch 
 
 ---
 
-## 🔋 Battery Optimization
+## Battery Optimization
 
 ### Check Battery Status
 
@@ -105,7 +105,7 @@ WIFI_PWR_ON_BAT=on
 
 ---
 
-## ⚡ Power Management
+## Power Management
 
 ### Power Profiles
 
@@ -146,7 +146,7 @@ sudo cpupower frequency-set -g performance  # For AC
 
 ---
 
-## ⌨️ Function Keys
+## ⌨ Function Keys
 
 ### Function Key Configuration
 
@@ -203,7 +203,7 @@ pactl set-sink-mute @DEFAULT_SINK@ toggle
 
 ---
 
-## 🖱️ Touchpad Configuration
+## Touchpad Configuration
 
 **See [Touchpad Configuration](Linux-Touchpad-Configuration)** for detailed guide.
 
@@ -219,7 +219,7 @@ xinput set-prop "Touchpad Name" "libinput Tapping Enabled" 1
 
 ---
 
-## 🌡️ Thermal Management
+## Thermal Management
 
 ### Install thermald
 
@@ -260,7 +260,7 @@ sensors
 
 ---
 
-## 💻 Laptop-Specific Hardware
+## Laptop-Specific Hardware
 
 ### Webcam
 
@@ -288,7 +288,7 @@ echo 50 | sudo tee /sys/class/leds/input*::kbd_backlight/brightness
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Battery Not Detected
 
@@ -316,13 +316,13 @@ acpi_listen
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered laptop configuration for Arch Linux, CachyOS, and other distributions, including battery optimization, power management, function keys, and laptop-specific hardware.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Power Management](Linux-Power-Management)** - Power management
 - **[Touchpad Configuration](Linux-Touchpad-Configuration)** - Touchpad setup

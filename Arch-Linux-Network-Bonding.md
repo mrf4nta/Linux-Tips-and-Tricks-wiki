@@ -1,10 +1,10 @@
-# 🔗 Arch Linux Network Bonding Guide
+# Arch Linux Network Bonding Guide
 
 Complete beginner-friendly guide to network bonding on Arch Linux, including bond creation, bond modes, and bond configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Creating Bonds](#creating-bonds)
 2. [Bond Modes](#bond-modes)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to network bonding on Arch Linux, including bon
 
 ---
 
-## 🔨 Creating Bonds
+## Creating Bonds
 
 ### Load Bonding Module
 
@@ -41,7 +41,7 @@ sudo vim /etc/systemd/network/bond0.netdev
 
 ---
 
-## ⚙️ Bond Modes
+## Bond Modes
 
 ### Bond Mode Options
 
@@ -66,7 +66,7 @@ sudo vim /etc/systemd/network/bond0.netdev
 
 ---
 
-## 🔧 Bond Configuration
+## Bond Configuration
 
 ### Add Interfaces
 
@@ -83,7 +83,7 @@ sudo vim /etc/systemd/network/eth0.network
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bond Issues
 
@@ -99,13 +99,13 @@ ip link show master bond0
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bond creation, modes, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Network Bridges](Arch-Linux-Network-Bridges)** - Bridges

@@ -1,10 +1,10 @@
-# 🔐 Linux sha512sum Guide
+# Linux sha512sum Guide
 
 Complete beginner-friendly guide to sha512sum on Linux, covering Arch Linux, CachyOS, and other distributions including SHA512 checksums, file integrity verification, and secure hashing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sha512sum](#understanding-sha512sum)
 2. [sha512sum Basics](#sha512sum-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sha512sum on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding sha512sum
+## Understanding sha512sum
 
 ### What is sha512sum?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to sha512sum on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🔐 sha512sum Basics
+## sha512sum Basics
 
 ### Generate Checksum
 
@@ -59,7 +59,7 @@ sha512sum file1.txt file2.txt file3.txt
 
 ---
 
-## 📝 Generating Checksums
+## Generating Checksums
 
 ### Save to File
 
@@ -86,7 +86,7 @@ sha512sum -c checksums.sha512
 
 ---
 
-## ✅ Verifying Checksums
+## Verifying Checksums
 
 ### Verify File
 
@@ -101,7 +101,7 @@ sha512sum -c checksums.sha512
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### sha512sum Not Found
 
@@ -118,13 +118,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sha512sum usage, checksum generation, and file verification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[md5sum Guide](Linux-md5sum-Guide)** - MD5 checksums
 - **[sha256sum Guide](Linux-sha256sum-Guide)** - SHA256 checksums

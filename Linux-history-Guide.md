@@ -1,10 +1,10 @@
-# 📜 Linux history Guide
+# Linux history Guide
 
 Complete beginner-friendly guide to history on Linux, covering Arch Linux, CachyOS, and other distributions including command history, history navigation, and history management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding history](#understanding-history)
 2. [history Basics](#history-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to history on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding history
+## Understanding history
 
 ### What is history?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to history on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📜 history Basics
+## history Basics
 
 ### View History
 
@@ -60,7 +60,7 @@ history | tail -10
 
 ---
 
-## 🧭 History Navigation
+## History Navigation
 
 ### Search History
 
@@ -87,7 +87,7 @@ history | grep command
 
 ---
 
-## 🔧 History Management
+## History Management
 
 ### Clear History
 
@@ -113,7 +113,7 @@ HISTFILESIZE=20000
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### History Not Saving
 
@@ -129,13 +129,13 @@ echo $HISTSIZE
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered history usage, command history, and history management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting

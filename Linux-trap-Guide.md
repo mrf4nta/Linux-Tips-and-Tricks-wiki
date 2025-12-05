@@ -1,10 +1,10 @@
-# 🪤 Linux trap Guide
+# Linux trap Guide
 
 Complete beginner-friendly guide to trap on Linux, covering Arch Linux, CachyOS, and other distributions including signal handling, cleanup on exit, and script error handling.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding trap](#understanding-trap)
 2. [trap Basics](#trap-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to trap on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding trap
+## Understanding trap
 
 ### What is trap?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to trap on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🪤 trap Basics
+## trap Basics
 
 ### Trap Signal
 
@@ -63,7 +63,7 @@ trap 'cleanup' TERM
 
 ---
 
-## 📡 Signal Handling
+## Signal Handling
 
 ### Multiple Signals
 
@@ -89,7 +89,7 @@ trap '' INT
 
 ---
 
-## 🧹 Cleanup on Exit
+## Cleanup on Exit
 
 ### Cleanup Function
 
@@ -110,7 +110,7 @@ trap cleanup EXIT
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### trap Not Working
 
@@ -125,13 +125,13 @@ trap -p
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered trap usage, signal handling, and cleanup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting
 - **[kill Guide](Linux-kill-Guide)** - Send signals

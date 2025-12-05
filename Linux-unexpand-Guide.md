@@ -1,10 +1,10 @@
-# 🔄 Linux unexpand Guide
+# Linux unexpand Guide
 
 Complete beginner-friendly guide to unexpand on Linux, covering Arch Linux, CachyOS, and other distributions including converting spaces to tabs, text formatting, and whitespace conversion.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [unexpand Basics](#unexpand-basics)
 2. [Space to Tab Conversion](#space-to-tab-conversion)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to unexpand on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🔄 unexpand Basics
+## unexpand Basics
 
 ### Convert Spaces
 
@@ -40,7 +40,7 @@ unexpand file.txt
 
 ---
 
-## 🔢 Space to Tab Conversion
+## Space to Tab Conversion
 
 ### All Spaces
 
@@ -66,7 +66,7 @@ unexpand file.txt
 
 ---
 
-## 📏 Tab Stops
+## Tab Stops
 
 ### Custom Tab Stops
 
@@ -92,7 +92,7 @@ unexpand -t 4,8,12 file.txt
 
 ---
 
-## 📄 File Processing
+## File Processing
 
 ### In Place
 
@@ -120,7 +120,7 @@ unexpand -a file.txt > output.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### unexpand Not Found
 
@@ -136,13 +136,13 @@ which unexpand
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered unexpand usage, space-to-tab conversion, and text formatting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[expand Guide](Linux-expand-Guide)** - Convert tabs to spaces
 - **[sed Guide](Linux-sed-awk-Guide)** - Text processing

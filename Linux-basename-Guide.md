@@ -1,10 +1,10 @@
-# 📝 Linux basename Guide
+# Linux basename Guide
 
 Complete beginner-friendly guide to basename on Linux, covering Arch Linux, CachyOS, and other distributions including extracting filenames, removing paths, and path manipulation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding basename](#understanding-basename)
 2. [basename Basics](#basename-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to basename on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding basename
+## Understanding basename
 
 ### What is basename?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to basename on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📝 basename Basics
+## basename Basics
 
 ### Extract Filename
 
@@ -59,7 +59,7 @@ basename /path/to/file1.txt /path/to/file2.txt
 
 ---
 
-## 📄 Extracting Filenames
+## Extracting Filenames
 
 ### From Variable
 
@@ -85,7 +85,7 @@ find . -name "*.txt" | xargs -I {} basename {}
 
 ---
 
-## ✂️ Removing Suffixes
+## Removing Suffixes
 
 ### Remove Extension
 
@@ -111,7 +111,7 @@ basename filename.backup .backup
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### basename Not Found
 
@@ -128,13 +128,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered basename usage, filename extraction, and path manipulation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[dirname Guide](Linux-dirname-Guide)** - Extract directory path
 - **[realpath Guide](Linux-realpath-Guide)** - Resolve paths

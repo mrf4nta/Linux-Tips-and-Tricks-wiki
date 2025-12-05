@@ -1,10 +1,10 @@
-# 📦 Arch Linux Package Management Guide
+# Arch Linux Package Management Guide
 
 Complete beginner-friendly guide to managing packages on Arch Linux using pacman, AUR helpers, and package repositories.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Package Management](#understanding-package-management)
 2. [Pacman Basics](#pacman-basics)
@@ -20,7 +20,7 @@ Complete beginner-friendly guide to managing packages on Arch Linux using pacman
 
 ---
 
-## 🎯 Understanding Package Management
+## Understanding Package Management
 
 ### What is Package Management?
 
@@ -42,7 +42,7 @@ Complete beginner-friendly guide to managing packages on Arch Linux using pacman
 
 ---
 
-## 🔧 Pacman Basics
+## Pacman Basics
 
 ### What is Pacman?
 
@@ -78,7 +78,7 @@ pacman [options] [package(s)]
 
 ---
 
-## 📥 Installing Packages
+## Installing Packages
 
 ### Install Single Package
 
@@ -145,7 +145,7 @@ sudo pacman -S package-name
 
 ---
 
-## 🗑️ Removing Packages
+## Removing Packages
 
 ### Remove Package
 
@@ -195,7 +195,7 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## 🔄 Updating System
+## Updating System
 
 ### Update Package Database
 
@@ -252,7 +252,7 @@ linux 6.6.0 -> 6.7.0
 
 ---
 
-## 🔍 Searching Packages
+## Searching Packages
 
 ### Search Official Repositories
 
@@ -302,7 +302,7 @@ local/firefox 121.0-1
 
 ---
 
-## 📊 Package Information
+## Package Information
 
 ### Package Details
 
@@ -365,7 +365,7 @@ pacman -Qo /usr/bin/firefox
 
 ---
 
-## 🌟 Arch User Repository (AUR)
+## Arch User Repository (AUR)
 
 ### What is AUR?
 
@@ -406,8 +406,8 @@ makepkg -si
 - `git clone`: Downloads package source
 - `PKGBUILD`: Build script
 - `makepkg -si`: Builds and installs package
-  - `-s`: Install dependencies
-  - `-i`: Install package
+- `-s`: Install dependencies
+- `-i`: Install package
 
 ### AUR Package Structure
 
@@ -422,7 +422,7 @@ package-name/
 
 ---
 
-## 🛠️ AUR Helpers
+## AUR Helpers
 
 ### What are AUR Helpers?
 
@@ -501,7 +501,7 @@ paru -Sua
 
 ---
 
-## 🌍 Mirrors Configuration
+## Mirrors Configuration
 
 ### What are Mirrors?
 
@@ -560,7 +560,7 @@ Server = http://mirror.example.com/archlinux/$repo/os/$arch
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -616,7 +616,7 @@ sudo pacman -Scc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -640,7 +640,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Post-Installation](Arch-Linux-Post-Installation)** - Essential steps

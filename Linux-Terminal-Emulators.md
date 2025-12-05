@@ -1,10 +1,10 @@
-# 💻 Linux Terminal Emulators Guide
+# Linux Terminal Emulators Guide
 
 Complete beginner-friendly guide to terminal emulators on Linux, covering Arch Linux, CachyOS, and other distributions including popular terminals, configuration, and terminal customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Popular Terminals](#popular-terminals)
 2. [Terminal Configuration](#terminal-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to terminal emulators on Linux, covering Arch L
 
 ---
 
-## 🖥️ Popular Terminals
+## Popular Terminals
 
 ### GNOME Terminal
 
@@ -78,7 +78,7 @@ terminator
 
 ---
 
-## ⚙️ Terminal Configuration
+## Terminal Configuration
 
 ### GNOME Terminal
 
@@ -112,13 +112,13 @@ vim ~/.config/kitty/kitty.conf
 
 ---
 
-## 🐚 Shell Configuration
+## Shell Configuration
 
 **See [Shell Configuration](Linux-Shell-Configuration)** for detailed guide.
 
 ---
 
-## 📺 Terminal Multiplexers
+## Terminal Multiplexers
 
 ### tmux
 
@@ -146,7 +146,7 @@ screen
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Terminal Not Starting
 
@@ -162,13 +162,13 @@ sudo pacman -S gnome-terminal
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered terminal emulators for Arch Linux, CachyOS, and other distributions, including popular terminals, configuration, and multiplexers.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[Text Editors](Linux-Text-Editors)** - Text editors

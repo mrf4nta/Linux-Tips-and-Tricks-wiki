@@ -1,10 +1,10 @@
-# 🪟 Arch Linux XFCE Guide
+# Arch Linux XFCE Guide
 
 Complete beginner-friendly guide to XFCE on Arch Linux, including installation, configuration, customization, and XFCE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing XFCE](#installing-xfce)
 2. [XFCE Configuration](#xfce-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to XFCE on Arch Linux, including installation, 
 
 ---
 
-## 📦 Installing XFCE
+## Installing XFCE
 
 ### Install XFCE
 
@@ -46,7 +46,7 @@ sudo systemctl enable --now lightdm
 
 ---
 
-## ⚙️ XFCE Configuration
+## XFCE Configuration
 
 ### XFCE Settings
 
@@ -72,7 +72,7 @@ xfce4-panel --preferences
 
 ---
 
-## 🎨 XFCE Customization
+## XFCE Customization
 
 ### Themes
 
@@ -95,7 +95,7 @@ sudo pacman -S papirus-icon-theme
 
 ---
 
-## 📱 XFCE Applications
+## XFCE Applications
 
 ### XFCE Apps
 
@@ -111,7 +111,7 @@ sudo pacman -S thunar ristretto xfce4-terminal
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Panel Issues
 
@@ -127,13 +127,13 @@ xfce4-panel --restart
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered XFCE installation, configuration, customization, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop environments
 - **[Arch Linux Fonts and Themes](Arch-Linux-Fonts-and-Themes)** - Themes

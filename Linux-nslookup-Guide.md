@@ -1,10 +1,10 @@
-# 🔍 Linux nslookup Guide
+# Linux nslookup Guide
 
 Complete beginner-friendly guide to nslookup on Linux, covering Arch Linux, CachyOS, and other distributions including DNS queries, domain lookups, and network troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nslookup Installation](#nslookup-installation)
 2. [nslookup Basics](#nslookup-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nslookup on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 nslookup Installation
+## nslookup Installation
 
 ### Install nslookup
 
@@ -39,7 +39,7 @@ sudo dnf install bind-utils
 
 ---
 
-## 🔍 nslookup Basics
+## nslookup Basics
 
 ### Lookup Domain
 
@@ -65,7 +65,7 @@ nslookup 8.8.8.8
 
 ---
 
-## 📡 DNS Queries
+## DNS Queries
 
 ### Query Type
 
@@ -92,7 +92,7 @@ nslookup example.com 8.8.8.8
 
 ---
 
-## 💻 Interactive Mode
+## Interactive Mode
 
 ### Start Interactive
 
@@ -123,7 +123,7 @@ nslookup
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### nslookup Not Found
 
@@ -139,13 +139,13 @@ sudo pacman -S bind
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nslookup usage, DNS queries, and network troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[dig Guide](Linux-dig-Guide)** - Advanced DNS queries
 - **[host Guide](Linux-host-Guide)** - DNS lookup

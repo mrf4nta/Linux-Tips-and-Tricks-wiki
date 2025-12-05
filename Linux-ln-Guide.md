@@ -1,10 +1,10 @@
-# 🔗 Linux ln Guide
+# Linux ln Guide
 
 Complete beginner-friendly guide to ln on Linux, covering Arch Linux, CachyOS, and other distributions including creating symbolic links, hard links, and link management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ln](#understanding-ln)
 2. [Symbolic Links](#symbolic-links)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ln on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding ln
+## Understanding ln
 
 ### What is ln?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to ln on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🔗 Symbolic Links
+## Symbolic Links
 
 ### Create Symlink
 
@@ -59,7 +59,7 @@ ln -s ../target.txt link.txt
 
 ---
 
-## 🔗 Hard Links
+## Hard Links
 
 ### Create Hard Link
 
@@ -83,7 +83,7 @@ ln target.txt link.txt
 
 ---
 
-## 🔧 Link Management
+## Link Management
 
 ### List Links
 
@@ -110,7 +110,7 @@ rm link.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Broken Links
 
@@ -126,13 +126,13 @@ find . -type l ! -exec test -e {} \; -delete
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ln usage, symbolic/hard links, and link management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ls Guide](Linux-ls-Guide)** - List files and links
 - **[readlink Guide](Linux-readlink-Guide)** - Read link targets

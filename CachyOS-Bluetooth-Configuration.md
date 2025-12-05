@@ -1,10 +1,10 @@
-# 📶 CachyOS Bluetooth Configuration Guide
+# CachyOS Bluetooth Configuration Guide
 
 Complete beginner-friendly guide to configuring Bluetooth on CachyOS, including device pairing, audio setup, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bluetooth](#understanding-bluetooth)
 2. [Installing Bluetooth](#installing-bluetooth)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring Bluetooth on CachyOS, including 
 
 ---
 
-## 🎯 Understanding Bluetooth
+## Understanding Bluetooth
 
 ### What is Bluetooth?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to configuring Bluetooth on CachyOS, including 
 
 ---
 
-## 📦 Installing Bluetooth
+## Installing Bluetooth
 
 ### Install Bluetooth Stack
 
@@ -70,7 +70,7 @@ sudo systemctl status bluetooth
 
 ---
 
-## 🔗 Pairing Devices
+## Pairing Devices
 
 ### Using bluetoothctl
 
@@ -189,7 +189,7 @@ exit
 
 ---
 
-## 🎵 Bluetooth Audio
+## Bluetooth Audio
 
 ### Audio Setup
 
@@ -253,7 +253,7 @@ pactl set-default-sink "Bluetooth Device Name"
 
 ---
 
-## 🔍 Bluetooth Troubleshooting
+## Bluetooth Troubleshooting
 
 ### Bluetooth Not Working
 
@@ -350,7 +350,7 @@ pactl set-card-profile [card number] a2dp_sink
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Audio Configuration](CachyOS-Audio-Configuration)** - Audio setup
 - **[CachyOS Network Configuration](CachyOS-Network-Configuration)** - Network setup
@@ -358,7 +358,7 @@ pactl set-card-profile [card number] a2dp_sink
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

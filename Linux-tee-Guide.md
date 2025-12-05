@@ -1,10 +1,10 @@
-# 📋 Linux tee Guide
+# Linux tee Guide
 
 Complete beginner-friendly guide to tee on Linux, covering Arch Linux, CachyOS, and other distributions including duplicating output, logging, and output redirection.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding tee](#understanding-tee)
 2. [tee Basics](#tee-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tee on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding tee
+## Understanding tee
 
 ### What is tee?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to tee on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📋 tee Basics
+## tee Basics
 
 ### Basic Usage
 
@@ -59,7 +59,7 @@ ls -l | tee -a output.txt
 
 ---
 
-## 📄 Output Duplication
+## Output Duplication
 
 ### Multiple Files
 
@@ -85,7 +85,7 @@ ls -l | sudo tee /root/output.txt
 
 ---
 
-## 📝 Logging
+## Logging
 
 ### Command Logging
 
@@ -112,7 +112,7 @@ command | tee log.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tee Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tee usage, output duplication, and logging for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[echo Guide](Linux-echo-Guide)** - Text output
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting

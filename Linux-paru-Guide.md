@@ -1,10 +1,10 @@
-# 📦 Linux paru Guide
+# Linux paru Guide
 
 Complete beginner-friendly guide to paru AUR helper on Linux, covering Arch Linux, CachyOS, and other distributions including installation, usage, and AUR package management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [paru Installation](#paru-installation)
 2. [paru Basics](#paru-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to paru AUR helper on Linux, covering Arch Linu
 
 ---
 
-## 📦 paru Installation
+## paru Installation
 
 ### Install paru
 
@@ -46,7 +46,7 @@ paru --help
 
 ---
 
-## 🔧 paru Basics
+## paru Basics
 
 ### Search Packages
 
@@ -74,7 +74,7 @@ paru -S package-name --noconfirm
 
 ---
 
-## 📥 AUR Packages
+## AUR Packages
 
 ### Update Packages
 
@@ -102,7 +102,7 @@ paru -Rs package-name
 
 ---
 
-## ⚙️ paru Configuration
+## paru Configuration
 
 ### Configuration File
 
@@ -130,7 +130,7 @@ EDITOR=vim
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### paru Not Working
 
@@ -148,13 +148,13 @@ makepkg -si
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered paru installation, AUR package management, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[yay Guide](Linux-yay-Guide)** - yay AUR helper
 - **[Package Management](Linux-Package-Management)** - Package management

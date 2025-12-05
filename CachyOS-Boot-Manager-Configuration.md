@@ -4,7 +4,7 @@ This guide covers configuring different boot managers available in CachyOS: GRUB
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Boot Managers](#understanding-boot-managers)
 2. [GRUB Configuration](#grub-configuration)
@@ -16,7 +16,7 @@ This guide covers configuring different boot managers available in CachyOS: GRUB
 
 ---
 
-## 🚀 Understanding Boot Managers
+## Understanding Boot Managers
 
 ### What is a Boot Manager?
 
@@ -38,32 +38,32 @@ This guide covers configuring different boot managers available in CachyOS: GRUB
 ### Which Boot Manager Should You Use?
 
 **GRUB:**
-- ✅ Works with BIOS and UEFI
-- ✅ Most compatible
-- ✅ Highly customizable
-- ✅ Supports all features
-- ❌ More complex configuration
+- Works with BIOS and UEFI
+- Most compatible
+- Highly customizable
+- Supports all features
+- More complex configuration
 
 **systemd-boot:**
-- ✅ Simple and fast
-- ✅ UEFI only
-- ✅ Integrated with systemd
-- ✅ Easy to configure
-- ❌ Less customizable than GRUB
+- Simple and fast
+- UEFI only
+- Integrated with systemd
+- Easy to configure
+- Less customizable than GRUB
 
 **rEFInd:**
-- ✅ Beautiful graphical interface
-- ✅ UEFI only
-- ✅ Auto-detects operating systems
-- ✅ Easy to use
-- ❌ Less control over boot process
+- Beautiful graphical interface
+- UEFI only
+- Auto-detects operating systems
+- Easy to use
+- Less control over boot process
 
 **Limine:**
-- ✅ Modern and fast
-- ✅ Supports Secure Boot
-- ✅ Simple configuration
-- ✅ Good for CachyOS
-- ❌ Less common (fewer resources)
+- Modern and fast
+- Supports Secure Boot
+- Simple configuration
+- Good for CachyOS
+- Less common (fewer resources)
 
 **Recommendations:**
 - **Most users**: GRUB (most compatible)
@@ -73,7 +73,7 @@ This guide covers configuring different boot managers available in CachyOS: GRUB
 
 ---
 
-## 🔧 GRUB Configuration
+## GRUB Configuration
 
 ### What is GRUB?
 
@@ -115,16 +115,16 @@ sudo nano /etc/default/grub
 **What this command does:**
 - `sudo`: Administrator privileges (needed to edit system files)
 - `nano`: A simple text editor (beginner-friendly)
-  - **Alternative editors**: You can use `vim` or `gedit` if you prefer
+- **Alternative editors**: You can use `vim` or `gedit` if you prefer
 - `/etc/default/grub`: The file we want to edit
 
 **What you'll see:**
 - The nano text editor will open
 - You'll see the GRUB configuration file contents
 - At the bottom, you'll see keyboard shortcuts:
-  - `^X` means Ctrl+X (to exit)
-  - `^O` means Ctrl+O (to save)
-  - `^` means the Ctrl key
+- `^X` means Ctrl+X (to exit)
+- `^O` means Ctrl+O (to save)
+- `^` means the Ctrl key
 
 **How to edit:**
 1. Use arrow keys to navigate
@@ -177,7 +177,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 **What this command does:**
 - `sudo`: Administrator privileges (needed to write to boot directory)
 - `grub-mkconfig`: GRUB's configuration generator tool
-  - **What it does**: Creates the actual boot menu from your settings
+- **What it does**: Creates the actual boot menu from your settings
 - `-o`: Output flag (tells where to save the file)
 - `/boot/grub/grub.cfg`: The output file (the actual boot menu GRUB uses)
 
@@ -268,7 +268,7 @@ menuentry "Custom Boot" {
 
 ---
 
-## ⚙️ systemd-boot Configuration
+## systemd-boot Configuration
 
 ### What is systemd-boot?
 
@@ -372,12 +372,12 @@ sudo bootctl update
    ```
 
 3. Check UEFI boot order:
-   - Enter UEFI settings
-   - Set systemd-boot as first
+- Enter UEFI settings
+- Set systemd-boot as first
 
 ---
 
-## 🎨 rEFInd Configuration
+## rEFInd Configuration
 
 ### What is rEFInd?
 
@@ -476,12 +476,12 @@ menuentry "CachyOS" {
    ```
 
 3. Check UEFI settings:
-   - Enable UEFI boot
-   - Set rEFInd as first
+- Enable UEFI boot
+- Set rEFInd as first
 
 ---
 
-## 🚀 Limine Configuration
+## Limine Configuration
 
 ### What is Limine?
 
@@ -568,7 +568,7 @@ sudo nano /boot/limine/limine.cfg
 
 ---
 
-## 🔄 Switching Boot Managers
+## Switching Boot Managers
 
 ### Why Switch?
 
@@ -605,7 +605,7 @@ sudo pacman -R grub
 
 ### Important Notes
 
-**⚠️ Warning:**
+** Warning:**
 - Always have a backup boot method (USB)
 - Test new boot manager before removing old
 - Keep old boot manager until new one works
@@ -613,7 +613,7 @@ sudo pacman -R grub
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### General Boot Issues
 
@@ -627,10 +627,10 @@ sudo pacman -R grub
    sudo mount /dev/sda1 /mnt/boot/efi  # EFI partition (if UEFI)
    ```
 3. **Reinstall boot manager:**
-   - GRUB: `sudo grub-install --root-directory=/mnt /dev/sda`
-   - systemd-boot: `sudo bootctl --root=/mnt install`
-   - rEFInd: `sudo refind-install --root /mnt`
-   - Limine: `sudo limine-install /dev/sda`
+- GRUB: `sudo grub-install --root-directory=/mnt /dev/sda`
+- systemd-boot: `sudo bootctl --root=/mnt install`
+- rEFInd: `sudo refind-install --root /mnt`
+- Limine: `sudo limine-install /dev/sda`
 
 **Problem: Boot menu doesn't appear**
 
@@ -658,7 +658,7 @@ sudo pacman -R grub
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[CachyOS Installation Guide](CachyOS-Installation-Guide)** - Installation instructions
@@ -670,7 +670,7 @@ sudo pacman -R grub
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

@@ -4,7 +4,7 @@ Complete beginner-friendly guide to time synchronization on Arch Linux, includin
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [systemd-timesyncd](#systemd-timesyncd)
 2. [NTP Configuration](#ntp-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to time synchronization on Arch Linux, includin
 
 ---
 
-## ⏱️ systemd-timesyncd
+## ⏱ systemd-timesyncd
 
 ### Enable timesyncd
 
@@ -48,7 +48,7 @@ FallbackNTP=0.pool.ntp.org 1.pool.ntp.org
 
 ---
 
-## 🌐 NTP Configuration
+## NTP Configuration
 
 ### Install NTP
 
@@ -82,7 +82,7 @@ server 2.arch.pool.ntp.org
 
 ---
 
-## 🕐 Time Zone
+## Time Zone
 
 ### Set Time Zone
 
@@ -101,7 +101,7 @@ timedatectl
 
 ---
 
-## 🕰️ Hardware Clock
+## Hardware Clock
 
 ### Configure RTC
 
@@ -120,7 +120,7 @@ sudo hwclock --systohc
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Time Not Syncing
 
@@ -151,13 +151,13 @@ sudo ntpdate -s time.nist.gov
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered time synchronization, NTP, timezone, and hardware clock configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

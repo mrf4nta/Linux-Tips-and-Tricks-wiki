@@ -1,10 +1,10 @@
-# 🎮 Arch Linux Gaming Configuration Guide
+# Arch Linux Gaming Configuration Guide
 
 Complete beginner-friendly guide to gaming on Arch Linux, including Steam, Wine/Proton, gaming performance optimizations, and game-specific configurations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Steam Installation](#steam-installation)
 2. [Wine and Proton Setup](#wine-and-proton-setup)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to gaming on Arch Linux, including Steam, Wine/
 
 ---
 
-## 🎮 Steam Installation
+## Steam Installation
 
 ### Install Steam
 
@@ -49,7 +49,7 @@ steam
 
 ---
 
-## 🍷 Wine and Proton Setup
+## Wine and Proton Setup
 
 ### Install Wine
 
@@ -103,7 +103,7 @@ sudo pacman -S wine-staging
 
 ---
 
-## ⚡ Gaming Performance
+## Gaming Performance
 
 ### Graphics Drivers
 
@@ -159,7 +159,7 @@ yay -S gamemode
 
 ---
 
-## 🎮 Game Controllers
+## Game Controllers
 
 ### Xbox Controller
 
@@ -198,7 +198,7 @@ jstest /dev/input/js0
 
 ---
 
-## 🎯 Gaming Applications
+## Gaming Applications
 
 ### GOG Games
 
@@ -243,7 +243,7 @@ yay -S rpcs3-git
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Games Won't Launch
 
@@ -287,7 +287,7 @@ sudo usermod -aG input username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -307,7 +307,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup
 - **[Arch Linux Performance Tuning](Arch-Linux-Performance-Tuning)** - System optimization

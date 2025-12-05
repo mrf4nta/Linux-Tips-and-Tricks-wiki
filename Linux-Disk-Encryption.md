@@ -1,10 +1,10 @@
-# 🔒 Linux Disk Encryption Guide
+# Linux Disk Encryption Guide
 
 Complete beginner-friendly guide to disk encryption on Linux, covering Arch Linux, CachyOS, and other distributions including LUKS encryption, encrypted swap, and encrypted installation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [LUKS Encryption](#luks-encryption)
 2. [Encrypting Partitions](#encrypting-partitions)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to disk encryption on Linux, covering Arch Linu
 
 ---
 
-## 🔐 LUKS Encryption
+## LUKS Encryption
 
 ### Install cryptsetup
 
@@ -42,7 +42,7 @@ cryptsetup --version
 
 ---
 
-## 💾 Encrypting Partitions
+## Encrypting Partitions
 
 ### Encrypt Partition
 
@@ -72,7 +72,7 @@ sudo mount /dev/mapper/cryptroot /mnt
 
 ---
 
-## 🔄 Encrypted Swap
+## Encrypted Swap
 
 ### Encrypt Swap
 
@@ -106,7 +106,7 @@ sudo vim /etc/fstab
 
 ---
 
-## 📂 Mounting Encrypted Disks
+## Mounting Encrypted Disks
 
 ### Manual Mount
 
@@ -137,7 +137,7 @@ sudo vim /etc/fstab
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Open Encrypted Disk
 
@@ -153,13 +153,13 @@ sudo cryptsetup luksDump /dev/sda2
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered disk encryption for Arch Linux, CachyOS, and other distributions, including LUKS, encrypted swap, and mounting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backups

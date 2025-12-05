@@ -1,10 +1,10 @@
-# 📅 Linux date Guide
+# Linux date Guide
 
 Complete beginner-friendly guide to date on Linux, covering Arch Linux, CachyOS, and other distributions including date display, date formatting, and date manipulation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [date Basics](#date-basics)
 2. [Date Display](#date-display)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to date on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📅 date Basics
+## date Basics
 
 ### Current Date
 
@@ -40,7 +40,7 @@ date +"%Y-%m-%d"
 
 ---
 
-## 📊 Date Display
+## Date Display
 
 ### ISO Format
 
@@ -66,7 +66,7 @@ date -R
 
 ---
 
-## 🎨 Date Formatting
+## Date Formatting
 
 ### Format String
 
@@ -126,7 +126,7 @@ date -d "5 days ago"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### date Not Found
 
@@ -142,13 +142,13 @@ which date
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered date usage, date formatting, and date manipulation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cal Guide](Linux-cal-Guide)** - Calendar display
 - **[timedatectl Guide](Linux-timedatectl-Guide)** - Time management

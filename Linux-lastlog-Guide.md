@@ -1,10 +1,10 @@
-# 📋 Linux lastlog Guide
+# Linux lastlog Guide
 
 Complete beginner-friendly guide to lastlog on Linux, covering Arch Linux, CachyOS, and other distributions including last login information, user login tracking, and account activity.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lastlog](#understanding-lastlog)
 2. [lastlog Basics](#lastlog-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lastlog on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding lastlog
+## Understanding lastlog
 
 ### What is lastlog?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lastlog on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📋 lastlog Basics
+## lastlog Basics
 
 ### View All Users
 
@@ -64,7 +64,7 @@ sudo lastlog -u root
 
 ---
 
-## 📅 Viewing Last Logins
+## Viewing Last Logins
 
 ### Recent Logins
 
@@ -88,7 +88,7 @@ sudo lastlog | grep "**Never logged in**"
 
 ---
 
-## 👤 User Information
+## User Information
 
 ### User Range
 
@@ -115,7 +115,7 @@ sudo lastlog -F
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### lastlog Not Found
 
@@ -143,13 +143,13 @@ ls -la /var/log/lastlog
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lastlog usage, last login tracking, and user activity for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[last Guide](Linux-last-Guide)** - Login history
 - **[who Guide](Linux-who-Guide)** - Current users

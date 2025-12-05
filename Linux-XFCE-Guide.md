@@ -1,10 +1,10 @@
-# 🪟 Linux XFCE Guide
+# Linux XFCE Guide
 
 Complete beginner-friendly guide to XFCE on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, customization, and XFCE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding XFCE](#understanding-xfce)
 2. [Installing XFCE](#installing-xfce)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to XFCE on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding XFCE
+## Understanding XFCE
 
 ### What is XFCE?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to XFCE on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 Installing XFCE
+## Installing XFCE
 
 ### Install XFCE
 
@@ -86,7 +86,7 @@ sudo systemctl enable --now lightdm.service
 
 ---
 
-## ⚙️ XFCE Configuration
+## XFCE Configuration
 
 ### XFCE Settings
 
@@ -112,7 +112,7 @@ xfce4-panel --preferences
 
 ---
 
-## 🎨 XFCE Customization
+## XFCE Customization
 
 ### Themes
 
@@ -135,7 +135,7 @@ sudo pacman -S papirus-icon-theme
 
 ---
 
-## 🎯 CachyOS XFCE Settings
+## CachyOS XFCE Settings
 
 ### CachyOS Settings Package
 
@@ -155,7 +155,7 @@ sudo pacman -S xfce4 cachyos-xfce-settings
 
 ---
 
-## 📱 XFCE Applications
+## XFCE Applications
 
 ### XFCE Apps
 
@@ -171,7 +171,7 @@ sudo pacman -S thunar mousepad ristretto
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### XFCE Not Starting
 
@@ -196,13 +196,13 @@ cat ~/.xsession-errors
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered XFCE for Arch Linux, CachyOS, and other distributions, including installation, configuration, customization, and CachyOS-specific settings.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - X11 vs Wayland

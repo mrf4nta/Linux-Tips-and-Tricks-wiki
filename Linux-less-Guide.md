@@ -1,10 +1,10 @@
-# 📖 Linux less Guide
+# Linux less Guide
 
 Complete beginner-friendly guide to less on Linux, covering Arch Linux, CachyOS, and other distributions including file viewing, text navigation, and pager usage.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding less](#understanding-less)
 2. [less Basics](#less-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to less on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding less
+## Understanding less
 
 ### What is less?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to less on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📖 less Basics
+## less Basics
 
 ### View File
 
@@ -57,7 +57,7 @@ command | less
 
 ---
 
-## 🧭 less Navigation
+## less Navigation
 
 ### Basic Movement
 
@@ -81,7 +81,7 @@ command | less
 
 ---
 
-## 🔍 less Features
+## less Features
 
 ### Search
 
@@ -113,7 +113,7 @@ less -N file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### less Not Found
 
@@ -130,13 +130,13 @@ sudo pacman -S less
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered less usage, file viewing, and navigation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[head and tail Guide](Linux-head-tail-Guide)** - File viewing
 - **[cat Guide](Linux-cat-Guide)** - File display

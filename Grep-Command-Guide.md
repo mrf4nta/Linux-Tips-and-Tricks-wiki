@@ -543,33 +543,33 @@ grep "pattern" file | wc -l       # Count matches
 This guide covered:
 
 1. **Basic Usage:**
-   - Searching in files
-   - Multiple files
-   - Recursive search
+- Searching in files
+- Multiple files
+- Recursive search
 
 2. **Output Options:**
-   - Line numbers
-   - Filenames
-   - Invert match
-   - Count matches
+- Line numbers
+- Filenames
+- Invert match
+- Count matches
 
 3. **Context Options:**
-   - Lines before/after
-   - Context around matches
+- Lines before/after
+- Context around matches
 
 4. **Advanced Options:**
-   - Whole words/lines
-   - Limit matches
-   - Extended regex
+- Whole words/lines
+- Limit matches
+- Extended regex
 
 5. **Using with Pipes:**
-   - Filtering command output
-   - Combining commands
+- Filtering command output
+- Combining commands
 
 6. **Troubleshooting Scenarios:**
-   - Finding errors
-   - Searching multiple files
-   - Filtering output
+- Finding errors
+- Searching multiple files
+- Filtering output
 
 **Next Steps:**
 - Practice with log files

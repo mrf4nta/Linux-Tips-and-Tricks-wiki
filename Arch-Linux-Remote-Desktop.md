@@ -1,10 +1,10 @@
-# 🖥️ Arch Linux Remote Desktop Guide
+# Arch Linux Remote Desktop Guide
 
 Complete beginner-friendly guide to remote desktop on Arch Linux, including VNC, RDP, SSH X11 forwarding, and remote access setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [VNC Setup](#vnc-setup)
 2. [RDP Setup](#rdp-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to remote desktop on Arch Linux, including VNC,
 
 ---
 
-## 🖼️ VNC Setup
+## VNC Setup
 
 ### Install VNC
 
@@ -57,7 +57,7 @@ vncviewer server:5901
 
 ---
 
-## 🖥️ RDP Setup
+## RDP Setup
 
 ### Install RDP
 
@@ -83,7 +83,7 @@ mstsc
 
 ---
 
-## 🔐 SSH X11 Forwarding
+## SSH X11 Forwarding
 
 ### Enable X11 Forwarding
 
@@ -121,7 +121,7 @@ firefox
 
 ---
 
-## 💻 NoMachine
+## NoMachine
 
 ### Install NoMachine
 
@@ -145,7 +145,7 @@ sudo /usr/NX/bin/nxserver --restart
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VNC Not Working
 
@@ -170,13 +170,13 @@ xeyes
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered VNC, RDP, SSH X11 forwarding, and NoMachine remote desktop setup.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

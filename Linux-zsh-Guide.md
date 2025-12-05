@@ -1,10 +1,10 @@
-# 🐚 Linux zsh Guide
+# Linux zsh Guide
 
 Complete beginner-friendly guide to zsh shell on Linux, covering Arch Linux, CachyOS, and other distributions including installation, Oh My Zsh, and shell customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [zsh Installation](#zsh-installation)
 2. [zsh Configuration](#zsh-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to zsh shell on Linux, covering Arch Linux, Cac
 
 ---
 
-## 📦 zsh Installation
+## zsh Installation
 
 ### Install zsh
 
@@ -56,7 +56,7 @@ chsh -s /bin/zsh
 
 ---
 
-## ⚙️ zsh Configuration
+## zsh Configuration
 
 ### Configuration File
 
@@ -87,7 +87,7 @@ autoload -U colors && colors
 
 ---
 
-## 🎨 Oh My Zsh
+## Oh My Zsh
 
 ### Install Oh My Zsh
 
@@ -112,7 +112,7 @@ ZSH_THEME="robbyrussell"
 
 ---
 
-## 🔌 zsh Plugins
+## zsh Plugins
 
 ### Enable Plugins
 
@@ -142,7 +142,7 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### zsh Not Working
 
@@ -159,13 +159,13 @@ sudo pacman -S zsh
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered zsh installation, configuration, and Oh My Zsh setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting

@@ -1,10 +1,10 @@
-# 📦 Arch Linux Compression Tools Guide
+# Arch Linux Compression Tools Guide
 
 Complete beginner-friendly guide to compression tools on Arch Linux, including tar, zip, 7z, and compression utilities.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tar](#tar)
 2. [zip/unzip](#zipunzip)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to compression tools on Arch Linux, including t
 
 ---
 
-## 📦 tar
+## tar
 
 ### Create Archive
 
@@ -51,7 +51,7 @@ tar -tf archive.tar
 
 ---
 
-## 📁 zip/unzip
+## zip/unzip
 
 ### Create Zip
 
@@ -85,7 +85,7 @@ unzip archive.zip -d /path/to/directory
 
 ---
 
-## 🗜️ 7-Zip
+## 7-Zip
 
 ### Install 7-Zip
 
@@ -104,7 +104,7 @@ sudo pacman -S p7zip
 
 ---
 
-## 🛠️ Other Compression Tools
+## Other Compression Tools
 
 ### gzip
 
@@ -144,7 +144,7 @@ unxz file.txt.xz
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Archive Corrupted
 
@@ -169,13 +169,13 @@ tar -xpf archive.tar
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tar, zip, 7-Zip, and other compression tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Find Command Guide](Find-Command-Guide)** - File searching
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

@@ -1,10 +1,10 @@
-# 🎵 Linux Low-Latency Audio with PipeWire Guide
+# Linux Low-Latency Audio with PipeWire Guide
 
 Complete beginner-friendly guide to achieving low-latency audio in Linux using PipeWire, including detailed step-by-step instructions, explanations of every command, expected outputs, and troubleshooting for common beginner mistakes.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Low-Latency Audio](#understanding-low-latency-audio)
 2. [Checking Your Current Setup](#checking-your-current-setup)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to achieving low-latency audio in Linux using P
 
 ---
 
-## 🎯 Understanding Low-Latency Audio
+## Understanding Low-Latency Audio
 
 ### What is Low-Latency Audio?
 
@@ -77,7 +77,7 @@ Complete beginner-friendly guide to achieving low-latency audio in Linux using P
 
 ---
 
-## 🔍 Checking Your Current Setup
+## Checking Your Current Setup
 
 ### Step 1: Open a Terminal
 
@@ -121,7 +121,7 @@ systemctl --user status pipewire
 ```
 
 **What this means:**
-- `Active: active (running)`: PipeWire is running ✅
+- `Active: active (running)`: PipeWire is running 
 - You can skip installation and go to configuration
 
 **If PipeWire is not running:**
@@ -132,7 +132,7 @@ systemctl --user status pipewire
 ```
 
 **What this means:**
-- `Active: inactive (dead)`: PipeWire is not running ❌
+- `Active: inactive (dead)`: PipeWire is not running 
 - You'll need to install it (see next section)
 
 **If you see an error like "command not found":**
@@ -198,7 +198,7 @@ Server Name: PulseAudio (on PipeWire)
 **What this means:**
 - PipeWire is running
 - It's providing PulseAudio compatibility
-- Everything is working correctly ✅
+- Everything is working correctly 
 
 **If you see:**
 ```
@@ -232,7 +232,7 @@ speaker-test -t wav -c 2
 
 ---
 
-## 📦 Installing PipeWire (If Needed)
+## Installing PipeWire (If Needed)
 
 ### When Do You Need to Install?
 
@@ -302,7 +302,7 @@ pacman -Q pipewire
 ```
 pipewire 1.0.0-1
 ```
-- PipeWire is already installed ✅
+- PipeWire is already installed 
 - Skip to "Enable PipeWire" section
 
 **If you see:**
@@ -399,7 +399,7 @@ systemctl --user status pipewire
      Active: active (running)
 ```
 
-**If you see this, PipeWire is installed and running! ✅**
+**If you see this, PipeWire is installed and running! **
 
 ### Step 3: Install PipeWire (Ubuntu / Debian)
 
@@ -417,7 +417,7 @@ dpkg -l | grep pipewire
 - `grep pipewire`: Search for pipewire
 
 **If you see packages listed:**
-- PipeWire is already installed ✅
+- PipeWire is already installed 
 - Skip to "Enable PipeWire" section
 
 **If you see nothing:**
@@ -474,7 +474,7 @@ systemctl --user enable --now pipewire pipewire-pulse wireplumber
 systemctl --user status pipewire
 ```
 
-**You should see "active (running)" ✅**
+**You should see "active (running)" **
 
 ### Step 4: Install PipeWire (Fedora)
 
@@ -487,7 +487,7 @@ rpm -q pipewire
 ```
 
 **If you see a version number:**
-- PipeWire is installed ✅
+- PipeWire is installed 
 - Skip to "Enable PipeWire" section
 
 **If you see "package pipewire is not installed":**
@@ -522,7 +522,7 @@ systemctl --user enable --now pipewire pipewire-pulse wireplumber
 systemctl --user status pipewire
 ```
 
-**You should see "active (running)" ✅**
+**You should see "active (running)" **
 
 ### Step 5: Restart Your Session
 
@@ -541,7 +541,7 @@ systemctl --user status pipewire
 
 ---
 
-## ⚡ Enabling Real-Time Scheduling
+## Enabling Real-Time Scheduling
 
 ### What is Real-Time Scheduling?
 
@@ -585,7 +585,7 @@ username audio video wheel
 ```
 
 **If you see `audio` in the list:**
-- You're already in the audio group ✅
+- You're already in the audio group 
 - Skip to Step 2
 
 **If you don't see `audio`:**
@@ -642,7 +642,7 @@ username audio video wheel
 groups
 ```
 
-**You should now see `audio` in the list ✅**
+**You should now see `audio` in the list **
 
 ### Step 2: Configure Real-Time Priority Limits
 
@@ -701,7 +701,7 @@ cat /etc/security/limits.d/99-audio.conf
 @audio   -  memlock    unlimited
 ```
 
-**If you see this, the file is correct ✅**
+**If you see this, the file is correct **
 
 **Step 2d: Log out and log back in:**
 
@@ -732,7 +732,7 @@ ulimit -r
 ```
 
 **This means:**
-- Real-time priority is working ✅
+- Real-time priority is working 
 - You can use priority up to 95
 - Everything is configured correctly
 
@@ -742,7 +742,7 @@ ulimit -r
 ```
 
 **This means:**
-- Real-time priority is NOT enabled ❌
+- Real-time priority is NOT enabled 
 - Something went wrong
 
 **Troubleshooting if you see -1:**
@@ -751,33 +751,33 @@ ulimit -r
    ```bash
    groups | grep audio
    ```
-   - If you see `audio`, you're in the group ✅
-   - If you see nothing, you're not in the group ❌
-   - Solution: Re-add yourself (see Step 1b) and log out/in again
+- If you see `audio`, you're in the group 
+- If you see nothing, you're not in the group 
+- Solution: Re-add yourself (see Step 1b) and log out/in again
 
 2. **Check if the limits file exists:**
    ```bash
    cat /etc/security/limits.d/99-audio.conf
    ```
-   - If you see the content, file exists ✅
-   - If you see "No such file", file doesn't exist ❌
-   - Solution: Create it again (see Step 2)
+- If you see the content, file exists 
+- If you see "No such file", file doesn't exist 
+- Solution: Create it again (see Step 2)
 
 3. **Make sure you logged out and back in:**
-   - Limits only apply after new login
-   - Try logging out and back in again
+- Limits only apply after new login
+- Try logging out and back in again
 
 4. **Check PAM configuration:**
    ```bash
    grep -r "pam_limits" /etc/pam.d/
    ```
-   - If you see output, PAM is configured ✅
-   - If you see nothing, PAM might not be using limits
-   - This is rare - usually not the problem
+- If you see output, PAM is configured 
+- If you see nothing, PAM might not be using limits
+- This is rare - usually not the problem
 
 ---
 
-## 🎛️ Configuring PipeWire for Low Latency
+## Configuring PipeWire for Low Latency
 
 ### Understanding Buffer Settings
 
@@ -786,22 +786,22 @@ ulimit -r
 **Key concepts:**
 
 1. **Sample Rate**: How many times per second audio is sampled
-   - **48000 Hz**: Standard (48,000 samples per second)
-   - **44100 Hz**: CD quality (44,100 samples per second)
-   - **96000 Hz**: High quality (96,000 samples per second)
-   - **Higher = better quality, but more CPU usage**
+- **48000 Hz**: Standard (48,000 samples per second)
+- **44100 Hz**: CD quality (44,100 samples per second)
+- **96000 Hz**: High quality (96,000 samples per second)
+- **Higher = better quality, but more CPU usage**
 
 2. **Quantum (Buffer Size)**: How many samples are processed at once
-   - **64 frames**: Very low latency (requires powerful CPU)
-   - **128 frames**: Low latency (recommended for most)
-   - **256 frames**: Medium latency (more stable)
-   - **512 frames**: Higher latency (very stable)
-   - **Lower = lower latency, but higher CPU usage**
+- **64 frames**: Very low latency (requires powerful CPU)
+- **128 frames**: Low latency (recommended for most)
+- **256 frames**: Medium latency (more stable)
+- **512 frames**: Higher latency (very stable)
+- **Lower = lower latency, but higher CPU usage**
 
 3. **The Trade-off:**
-   - **Smaller buffer = lower latency BUT more CPU usage**
-   - **Larger buffer = higher latency BUT less CPU usage**
-   - **You need to find the balance for your system**
+- **Smaller buffer = lower latency BUT more CPU usage**
+- **Larger buffer = higher latency BUT less CPU usage**
+- **You need to find the balance for your system**
 
 **Real-world example:**
 - **128 frames at 48000 Hz** = 2.67 milliseconds of latency
@@ -820,10 +820,10 @@ mkdir -p ~/.config/pipewire/pipewire.conf.d
 - `mkdir`: Make directory (create folder)
 - `-p`: Create parent directories if needed (no error if exists)
 - `~/.config/pipewire/pipewire.conf.d`: Directory path
-  - `~`: Your home directory (shortcut for /home/username)
-  - `.config`: Hidden config directory
-  - `pipewire`: PipeWire config folder
-  - `pipewire.conf.d`: Directory for configuration snippets
+- `~`: Your home directory (shortcut for /home/username)
+- `.config`: Hidden config directory
+- `pipewire`: PipeWire config folder
+- `pipewire.conf.d`: Directory for configuration snippets
 
 **What you'll see:**
 - Usually nothing (no output means success)
@@ -843,7 +843,7 @@ ls -la ~/.config/pipewire/
 drwxr-xr-x 2 username username 4096 Jan 15 10:30 pipewire.conf.d
 ```
 
-**If you see this, the directory exists ✅**
+**If you see this, the directory exists **
 
 ### Step 2: Create Low-Latency Configuration File
 
@@ -856,8 +856,8 @@ nano ~/.config/pipewire/pipewire.conf.d/99-lowlatency.conf
 **What this does:**
 - `nano`: Text editor
 - `~/.config/pipewire/pipewire.conf.d/99-lowlatency.conf`: File we're creating
-  - `99-`: Makes it load last (overrides earlier configs)
-  - `lowlatency.conf`: Descriptive name
+- `99-`: Makes it load last (overrides earlier configs)
+- `lowlatency.conf`: Descriptive name
 
 **Step 2a: Add the configuration:**
 
@@ -934,7 +934,7 @@ context.modules = [
 [ Wrote 25 lines ]
 ```
 
-**This means the file was saved ✅**
+**This means the file was saved **
 
 **Step 2c: Verify the file:**
 
@@ -1000,7 +1000,7 @@ systemctl --user status pipewire pipewire-pulse wireplumber
      Active: active (running)
 ```
 
-**If all show "active (running)", everything is working ✅**
+**If all show "active (running)", everything is working **
 
 ### Step 5: Verify Configuration is Applied
 
@@ -1017,7 +1017,7 @@ pactl info | grep "Default Sample Rate"
 Default Sample Rate: 48000
 ```
 
-**If you see 48000, sample rate is correct ✅**
+**If you see 48000, sample rate is correct **
 
 **Step 5b: Check quantum/buffer size:**
 
@@ -1037,7 +1037,7 @@ pw-dump | grep -A 5 "clock"
     "quantum": 128,
 ```
 
-**If you see `quantum: 128`, buffer size is correct ✅**
+**If you see `quantum: 128`, buffer size is correct **
 
 **Step 5c: Check PipeWire metadata:**
 
@@ -1049,7 +1049,7 @@ pw-metadata | grep clock
 
 ---
 
-## 🎹 Using JACK-Compatible Settings
+## Using JACK-Compatible Settings
 
 ### What is JACK?
 
@@ -1080,7 +1080,7 @@ dpkg -l | grep pipewire-jack
 rpm -q pipewire-jack
 ```
 
-**If you see a package name, it's installed ✅**
+**If you see a package name, it's installed **
 
 **If not, install it:**
 
@@ -1209,11 +1209,11 @@ system:playback_1
 system:playback_2
 ```
 
-**If you see ports listed, JACK compatibility is working ✅**
+**If you see ports listed, JACK compatibility is working **
 
 ---
 
-## 🚀 System Optimization
+## System Optimization
 
 ### Why Optimize Your System?
 
@@ -1247,7 +1247,7 @@ cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | head -1
 **What you might see:**
 - `powersave`: CPU slows down (bad for audio)
 - `ondemand`: CPU speeds up when needed (okay, but not ideal)
-- `performance`: CPU always at max speed (best for audio) ✅
+- `performance`: CPU always at max speed (best for audio) 
 
 **Step 1b: Set CPU to performance mode (temporary):**
 
@@ -1274,7 +1274,7 @@ cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | head -1
 performance
 ```
 
-**If you see this, CPU is in performance mode ✅**
+**If you see this, CPU is in performance mode **
 
 **Step 1d: Make it permanent (optional but recommended):**
 
@@ -1338,7 +1338,7 @@ sudo systemctl restart cpupower.service
 cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | head -1
 ```
 
-**You should see `performance` ✅**
+**You should see `performance` **
 
 **Note:** Performance mode uses more power and generates more heat. This is normal.
 
@@ -1395,7 +1395,7 @@ uname -r
 
 **You should see the kernel name (e.g., `6.17-zen` or `6.17-lowlatency`)**
 
-**If you see this, you're using the low-latency kernel ✅**
+**If you see this, you're using the low-latency kernel **
 
 ### Step 3: Disable CPU Power Saving (Advanced, Optional)
 
@@ -1502,7 +1502,7 @@ systemctl --user enable --now service-name
 
 ---
 
-## 🧪 Testing Your Latency
+## Testing Your Latency
 
 ### Why Test Latency?
 
@@ -1525,7 +1525,7 @@ Default Sample Rate: 48000
 Default Sample Specification: s16le 2ch 48000Hz
 ```
 
-**If you see 48000, sample rate is correct ✅**
+**If you see 48000, sample rate is correct **
 
 ### Method 2: Use Built-in Latency Check
 
@@ -1574,10 +1574,10 @@ pw-jack jack_latency
 **Or similar. Lower is better.**
 
 **Expected results:**
-- **<5ms**: Excellent (professional quality) ✅
-- **5-10ms**: Very good (low latency) ✅
-- **10-20ms**: Good (acceptable) ✅
-- **>20ms**: Noticeable delay (needs improvement) ❌
+- **<5ms**: Excellent (professional quality) 
+- **5-10ms**: Very good (low latency) 
+- **10-20ms**: Good (acceptable) 
+- **>20ms**: Noticeable delay (needs improvement) 
 
 ### Method 4: Manual Test (Real-World)
 
@@ -1594,10 +1594,10 @@ pw-jack jack_latency
 **Step 5: Listen for delay in your headphones**
 
 **What you should experience:**
-- **<5ms**: Feels instant, like talking in a room ✅
-- **5-10ms**: Slight delay, barely noticeable ✅
-- **10-20ms**: Noticeable delay, but usable ✅
-- **>20ms**: Obvious delay, like a phone call ❌
+- **<5ms**: Feels instant, like talking in a room 
+- **5-10ms**: Slight delay, barely noticeable 
+- **10-20ms**: Noticeable delay, but usable 
+- **>20ms**: Obvious delay, like a phone call 
 
 **If you hear delay:**
 - Try decreasing buffer size (see troubleshooting)
@@ -1606,7 +1606,7 @@ pw-jack jack_latency
 
 ---
 
-## 🔧 Troubleshooting Common Issues
+## Troubleshooting Common Issues
 
 ### Problem 1: Audio Dropouts (Clicks, Pops, Stuttering)
 
@@ -2012,7 +2012,7 @@ cat /usr/share/pipewire/pipewire.conf | grep -A 5 "clock"
 
 ---
 
-## 📝 Summary
+## Summary
 
 This comprehensive guide covered achieving low-latency audio with PipeWire:
 
@@ -2049,7 +2049,7 @@ This comprehensive guide covered achieving low-latency audio with PipeWire:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - General audio setup and troubleshooting
 - **[PipeWire Guide](Linux-PipeWire-Guide)** - Complete PipeWire guide (if it exists)
@@ -2060,7 +2060,7 @@ This comprehensive guide covered achieving low-latency audio with PipeWire:
 
 ---
 
-## ⚠️ Important Notes
+## Important Notes
 
 ### Trade-offs
 

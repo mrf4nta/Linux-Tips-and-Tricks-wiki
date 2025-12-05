@@ -1,10 +1,10 @@
-# 🔍 Linux hexdump Guide
+# Linux hexdump Guide
 
 Complete beginner-friendly guide to hexdump on Linux, covering Arch Linux, CachyOS, and other distributions including hexadecimal dump, binary data inspection, and file analysis.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [hexdump Basics](#hexdump-basics)
 2. [Hexadecimal Dump](#hexadecimal-dump)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to hexdump on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🔍 hexdump Basics
+## hexdump Basics
 
 ### Hex Dump
 
@@ -40,7 +40,7 @@ hexdump -C file.txt
 
 ---
 
-## 📊 Hexadecimal Dump
+## Hexadecimal Dump
 
 ### Default Format
 
@@ -72,7 +72,7 @@ hexdump -C file.txt
 
 ---
 
-## 🔢 Different Formats
+## Different Formats
 
 ### Decimal Offset
 
@@ -98,7 +98,7 @@ hexdump -b file.txt
 
 ---
 
-## 📄 File Analysis
+## File Analysis
 
 ### ASCII View
 
@@ -124,7 +124,7 @@ hexdump -C -n 100 file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### hexdump Not Found
 
@@ -140,13 +140,13 @@ which hexdump
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hexdump usage, hexadecimal dump, and binary data analysis for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[od Guide](Linux-od-Guide)** - Octal dump
 - **[file Guide](Linux-file-Guide)** - File type detection

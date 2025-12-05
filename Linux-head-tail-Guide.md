@@ -1,10 +1,10 @@
-# 📄 Linux head and tail Guide
+# Linux head and tail Guide
 
 Complete beginner-friendly guide to head and tail on Linux, covering Arch Linux, CachyOS, and other distributions including viewing file beginnings, file endings, and file monitoring.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding head and tail](#understanding-head-and-tail)
 2. [head Usage](#head-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to head and tail on Linux, covering Arch Linux,
 
 ---
 
-## 🎯 Understanding head and tail
+## Understanding head and tail
 
 ### What are head and tail?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to head and tail on Linux, covering Arch Linux,
 
 ---
 
-## 📄 head Usage
+## head Usage
 
 ### First Lines
 
@@ -65,7 +65,7 @@ head -c 100 file.txt
 
 ---
 
-## 📄 tail Usage
+## tail Usage
 
 ### Last Lines
 
@@ -96,7 +96,7 @@ tail -f log.txt
 
 ---
 
-## 👀 Following Files
+## Following Files
 
 ### Monitor Logs
 
@@ -123,7 +123,7 @@ tail -f log1.txt log2.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### head/tail Not Found
 
@@ -141,13 +141,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered head and tail usage, file viewing, and log monitoring for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Log Management](Linux-Log-Management)** - System logs
 - **[Journalctl Troubleshooting](Journalctl-Troubleshooting)** - Journal logs

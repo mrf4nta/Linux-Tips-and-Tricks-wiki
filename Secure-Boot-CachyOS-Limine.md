@@ -118,28 +118,28 @@ Once you're in the firmware/UEFI setup screen, you need to configure Secure Boot
 **What to do:**
 
 1. **Navigate to Security or Boot settings:**
-   - Look for menus like "Security", "Boot", "Advanced", or "System Configuration"
-   - Use arrow keys to navigate (mouse may or may not work)
+- Look for menus like "Security", "Boot", "Advanced", or "System Configuration"
+- Use arrow keys to navigate (mouse may or may not work)
 
 2. **Find Secure Boot settings:**
-   - Look for "Secure Boot" option
-   - It may be under "Security Features" or "Boot Options"
+- Look for "Secure Boot" option
+- It may be under "Security Features" or "Boot Options"
 
 3. **Enable Setup Mode:**
-   - Set Secure Boot to **"Setup Mode"** or **"Custom Mode"**
-   - This allows you to manage your own keys
+- Set Secure Boot to **"Setup Mode"** or **"Custom Mode"**
+- This allows you to manage your own keys
 
 4. **Disable Secure Boot (temporarily):**
-   - Set Secure Boot to **"Disabled"**
-   - We'll enable it later after configuring keys
+- Set Secure Boot to **"Disabled"**
+- We'll enable it later after configuring keys
 
 5. **Delete existing keys (if present):**
-   - Look for options like "Delete All Secure Boot Keys" or "Reset to Setup Mode"
-   - This clears any existing keys so you can install your own
+- Look for options like "Delete All Secure Boot Keys" or "Reset to Setup Mode"
+- This clears any existing keys so you can install your own
 
 6. **Save and exit:**
-   - Press F10 (common) or look for "Save & Exit" option
-   - Confirm to save changes and reboot
+- Press F10 (common) or look for "Save & Exit" option
+- Confirm to save changes and reboot
 
 **Important Notes:**
 - The exact menu names and locations vary by manufacturer (Dell, HP, Lenovo, ASUS, etc.)
@@ -174,13 +174,13 @@ Secure Boot     ✘ Disabled
 ```
 
 **What each line means:**
-- **Installed:** Shows if sbctl keys are installed (✘ means not yet)
-- **Setup Mode:** Should show ✔ Enabled (this is what we want)
-- **Secure Boot:** Should show ✘ Disabled (we'll enable it later)
+- **Installed:** Shows if sbctl keys are installed ( means not yet)
+- **Setup Mode:** Should show Enabled (this is what we want)
+- **Secure Boot:** Should show Disabled (we'll enable it later)
 
 **If Setup Mode is enabled, we can proceed to the next step!**
 
-**If Setup Mode shows ✘ Disabled:**
+**If Setup Mode shows Disabled:**
 - You may need to go back into firmware settings
 - Make sure you saved the changes in Step 3
 - Some systems may require additional steps - check your manufacturer's documentation
@@ -227,9 +227,9 @@ sudo sbctl enroll-keys --microsoft
 **What each part means:**
 - `enroll-keys`: Installs the keys into your system's UEFI firmware
 - `--microsoft`: Also includes Microsoft's Secure Boot keys for compatibility
-  - This allows you to boot Windows (if dual-booting)
-  - Ensures compatibility with hardware that requires Microsoft keys
-  - Allows booting some third-party software signed with Microsoft keys
+- This allows you to boot Windows (if dual-booting)
+- Ensures compatibility with hardware that requires Microsoft keys
+- Allows booting some third-party software signed with Microsoft keys
 
 **What this does:**
 - Enrolls your custom keys into the UEFI firmware
@@ -271,10 +271,10 @@ Vendor Keys:    microsoft
 ```
 
 **What each line means:**
-- **Installed:** ✔ means sbctl keys are now installed
+- **Installed:** means sbctl keys are now installed
 - **Owner GUID:** Your unique key identifier (matches what was created in Step 5)
-- **Setup Mode:** ✔ Disabled means Setup Mode is off (keys are enrolled)
-- **Secure Boot:** ✘ Disabled means Secure Boot is still off (we'll enable it later)
+- **Setup Mode:** Disabled means Setup Mode is off (keys are enrolled)
+- **Secure Boot:** Disabled means Secure Boot is still off (we'll enable it later)
 - **Vendor Keys:** Shows "microsoft" if you used `--microsoft` flag
 
 **If you see this output, sbctl is properly installed and keys are enrolled!**
@@ -313,10 +313,10 @@ for var in PK KEK db dbx ; do efi-readvar -v $var -o old_${var}.esl ; done
 
 **What this command does:**
 - `for var in PK KEK db dbx`: Loops through four Secure Boot variables
-  - **PK** (Platform Key): The top-level key
-  - **KEK** (Key Exchange Key): Used to update the database
-  - **db** (Database): Contains trusted signing keys
-  - **dbx** (Forbidden Signatures Database): Contains revoked keys
+- **PK** (Platform Key): The top-level key
+- **KEK** (Key Exchange Key): Used to update the database
+- **db** (Database): Contains trusted signing keys
+- **dbx** (Forbidden Signatures Database): Contains revoked keys
 - `efi-readvar -v $var`: Reads the UEFI variable
 - `-o old_${var}.esl`: Saves it to a file (e.g., `old_PK.esl`, `old_KEK.esl`, etc.)
 
@@ -424,11 +424,11 @@ sudo systemctl reboot --firmware-setup
 
 1. Navigate to Secure Boot settings (same location as Step 3)
 2. **Enable Secure Boot:**
-   - Set Secure Boot to **"Enabled"**
-   - Some systems may have options like "Standard" or "Custom"
+- Set Secure Boot to **"Enabled"**
+- Some systems may have options like "Standard" or "Custom"
 3. **Save and exit:**
-   - Press F10 or select "Save & Exit"
-   - Your system will reboot
+- Press F10 or select "Save & Exit"
+- Your system will reboot
 
 **What to expect:**
 - If everything is signed correctly, your system should boot normally
@@ -455,8 +455,8 @@ Vendor Keys:    microsoft
 ```
 
 **Key indicators:**
-- **Secure Boot: ✔ Enabled** - This confirms Secure Boot is active!
-- **Setup Mode: ✔ Disabled** - This is correct (Setup Mode should be off when Secure Boot is on)
+- **Secure Boot: Enabled** - This confirms Secure Boot is active!
+- **Setup Mode: Disabled** - This is correct (Setup Mode should be off when Secure Boot is on)
 
 **Additional verification:**
 
@@ -476,7 +476,7 @@ dmesg | grep -i secure
 
 ## Troubleshooting
 
-### Issue: "Setup Mode: ✘ Disabled" when trying to create keys
+### Issue: "Setup Mode: Disabled" when trying to create keys
 
 **Symptoms:**
 - Cannot create keys because Setup Mode is not enabled
@@ -495,23 +495,23 @@ dmesg | grep -i secure
 
 **Solutions:**
 1. **Boot back into Setup Mode:**
-   - Access firmware settings
-   - Disable Secure Boot or enable Setup Mode
-   - Boot back into Linux
+- Access firmware settings
+- Disable Secure Boot or enable Setup Mode
+- Boot back into Linux
 
 2. **Check what wasn't signed:**
    ```bash
    sudo sbctl status
    ```
-   Look for unsigned files
+Look for unsigned files
 
 3. **Re-sign bootloader and kernel:**
-   - Follow Step 9 and Step 10 again
-   - Make sure all boot files are signed
+- Follow Step 9 and Step 10 again
+- Make sure all boot files are signed
 
 4. **Check bootloader configuration:**
-   - Verify your bootloader is pointing to signed files
-   - For systemd-boot, check `/boot/loader/entries/`
+- Verify your bootloader is pointing to signed files
+- For systemd-boot, check `/boot/loader/entries/`
 
 ### Issue: Kernel updates break Secure Boot
 
@@ -524,16 +524,16 @@ dmesg | grep -i secure
    ```bash
    sudo sbctl enroll
    ```
-   This should handle future updates automatically
+This should handle future updates automatically
 
 2. **Manually sign new kernel:**
    ```bash
    sudo sbctl sign -s /boot/vmlinuz-linux
    ```
-   Replace with your actual kernel path
+Replace with your actual kernel path
 
 3. **Set up a pacman hook** (advanced):
-   Create a hook to automatically sign kernels after updates
+Create a hook to automatically sign kernels after updates
 
 ### Issue: Can't boot Windows after enabling Secure Boot
 
@@ -548,11 +548,11 @@ dmesg | grep -i secure
    ```
 
 2. **Check Windows boot files:**
-   - Windows boot files should be signed by Microsoft
-   - If you modified Windows boot files, they may need to be re-signed
+- Windows boot files should be signed by Microsoft
+- If you modified Windows boot files, they may need to be re-signed
 
 3. **Verify in firmware:**
-   - Check that Microsoft keys are present in firmware settings
+- Check that Microsoft keys are present in firmware settings
 
 ---
 

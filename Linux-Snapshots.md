@@ -1,10 +1,10 @@
-# 📸 Linux Snapshots Guide
+# Linux Snapshots Guide
 
 Complete beginner-friendly guide to system snapshots on Linux, covering Arch Linux, CachyOS, and other distributions including Btrfs snapshots, Timeshift, and snapshot management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Btrfs Snapshots](#btrfs-snapshots)
 2. [Timeshift](#timeshift)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system snapshots on Linux, covering Arch Lin
 
 ---
 
-## 📸 Btrfs Snapshots
+## Btrfs Snapshots
 
 ### Create Snapshot
 
@@ -63,7 +63,7 @@ sudo crontab -e
 
 ---
 
-## 🔄 Timeshift
+## Timeshift
 
 ### Install Timeshift
 
@@ -103,7 +103,7 @@ sudo timeshift-gtk
 
 ---
 
-## 📊 Snapshot Management
+## Snapshot Management
 
 ### List Snapshots
 
@@ -131,7 +131,7 @@ sudo timeshift --delete --snapshot snapshot-name
 
 ---
 
-## 🔄 Restore from Snapshot
+## Restore from Snapshot
 
 ### Restore Btrfs Snapshot
 
@@ -157,7 +157,7 @@ sudo btrfs subvolume snapshot /mnt/snapshots/snapshot-name /mnt/restored
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Snapshot Issues
 
@@ -173,13 +173,13 @@ sudo btrfs filesystem df /mnt/snapshots
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered snapshots for Arch Linux, CachyOS, and other distributions, including Btrfs snapshots, Timeshift, and restoration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Btrfs Guide](Linux-BTRFS-Guide)** - Btrfs setup
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backups

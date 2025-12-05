@@ -1,10 +1,10 @@
-# 🔧 Arch Linux System Recovery Guide
+# Arch Linux System Recovery Guide
 
 Complete beginner-friendly guide to system recovery on Arch Linux, including chroot, boot repair, and recovery procedures.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Chroot into System](#chroot-into-system)
 2. [Boot Repair](#boot-repair)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to system recovery on Arch Linux, including chr
 
 ---
 
-## 🔄 Chroot into System
+## Chroot into System
 
 ### Boot from Live USB
 
@@ -51,7 +51,7 @@ arch-chroot /mnt
 
 ---
 
-## 🔨 Boot Repair
+## Boot Repair
 
 ### Reinstall Bootloader
 
@@ -82,7 +82,7 @@ mkinitcpio -P
 
 ---
 
-## 🛠️ Recovery Procedures
+## Recovery Procedures
 
 ### Fix Broken Packages
 
@@ -113,7 +113,7 @@ rsync -av /mnt/backup/home/ /mnt/home/
 
 ---
 
-## 💾 Data Recovery
+## Data Recovery
 
 ### Testdisk
 
@@ -141,13 +141,13 @@ sudo photorec
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered chroot, boot repair, recovery, and data recovery.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Backup and Restore](Arch-Linux-Backup-and-Restore)** - Backups
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

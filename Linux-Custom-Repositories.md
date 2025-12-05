@@ -1,4 +1,4 @@
-# 📦 Linux Custom Repositories Guide
+# Linux Custom Repositories Guide
 
 Complete beginner-friendly guide to custom repositories on Linux, covering Arch Linux, CachyOS, and other distributions including creating repositories, adding packages, and repository management.
 
@@ -6,7 +6,7 @@ Complete beginner-friendly guide to custom repositories on Linux, covering Arch 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Creating Repository](#creating-repository)
 2. [Adding Packages](#adding-packages)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to custom repositories on Linux, covering Arch 
 
 ---
 
-## 🔨 Creating Repository
+## Creating Repository
 
 ### Setup Repository
 
@@ -40,7 +40,7 @@ repo-add ~/repo/custom.db.tar.gz package.pkg.tar.zst
 
 ---
 
-## 📦 Adding Packages
+## Adding Packages
 
 ### Add Package
 
@@ -71,7 +71,7 @@ repo-add -n ~/repo/custom.db.tar.zst ~/repo/*.pkg.tar.zst
 
 ---
 
-## ⚙️ Repository Management
+## Repository Management
 
 ### Add to pacman.conf
 
@@ -114,7 +114,7 @@ repo-remove ~/repo/custom.db.tar.zst package-name
 
 ---
 
-## 🌐 Other Distributions
+## Other Distributions
 
 ### Debian/Ubuntu
 
@@ -143,7 +143,7 @@ createrepo ~/repo
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Repository Errors
 
@@ -177,13 +177,13 @@ pacman -Ql package-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered creating repositories, adding packages, and repository management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Linux-Package-Management)** - Package management
 - **[Arch Build System](Arch-Linux-Arch-Build-System)** - Building packages

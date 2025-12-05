@@ -1,10 +1,10 @@
-# 🐍 Linux Python Guide
+# Linux Python Guide
 
 Complete beginner-friendly guide to Python on Linux, covering Arch Linux, CachyOS, and other distributions including installation, virtual environments, package management, and development setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Python Installation](#python-installation)
 2. [Python Virtual Environments](#python-virtual-environments)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Python on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 Python Installation
+## Python Installation
 
 ### Install Python
 
@@ -59,7 +59,7 @@ pip3 --version
 
 ---
 
-## 🔄 Python Virtual Environments
+## Python Virtual Environments
 
 ### Create Virtual Environment
 
@@ -93,7 +93,7 @@ source myenv/bin/activate
 
 ---
 
-## 📦 Package Management
+## Package Management
 
 ### Install Packages
 
@@ -127,7 +127,7 @@ pip show package-name
 
 ---
 
-## 💻 Development Setup
+## Development Setup
 
 ### IDE Configuration
 
@@ -152,7 +152,7 @@ project/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Python Not Found
 
@@ -183,13 +183,13 @@ pip install package-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Python installation, virtual environments, and development setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

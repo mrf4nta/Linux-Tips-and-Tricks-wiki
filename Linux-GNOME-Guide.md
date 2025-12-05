@@ -1,10 +1,10 @@
-# 🎨 Linux GNOME Guide
+# Linux GNOME Guide
 
 Complete beginner-friendly guide to GNOME on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, customization, extensions, and GNOME-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding GNOME](#understanding-gnome)
 2. [Installing GNOME](#installing-gnome)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to GNOME on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding GNOME
+## Understanding GNOME
 
 ### What is GNOME?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to GNOME on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 Installing GNOME
+## Installing GNOME
 
 ### Install GNOME
 
@@ -87,7 +87,7 @@ sudo systemctl enable --now gdm.service
 
 ---
 
-## ⚙️ GNOME Configuration
+## GNOME Configuration
 
 ### GNOME Settings
 
@@ -118,7 +118,7 @@ gsettings set org.gnome.desktop.interface icon-theme 'Papirus'
 
 ---
 
-## 🔌 GNOME Extensions
+## GNOME Extensions
 
 ### Install Extension Manager
 
@@ -151,7 +151,7 @@ gnome-shell-extension-manager
 
 ---
 
-## 🎨 GNOME Customization
+## GNOME Customization
 
 ### Themes
 
@@ -179,7 +179,7 @@ gsettings set org.gnome.desktop.interface icon-theme 'Papirus'
 
 ---
 
-## 🎯 CachyOS GNOME Settings
+## CachyOS GNOME Settings
 
 ### CachyOS Settings Package
 
@@ -199,7 +199,7 @@ sudo pacman -S gnome cachyos-gnome-settings
 
 ---
 
-## 📱 GNOME Applications
+## GNOME Applications
 
 ### GNOME Apps
 
@@ -215,7 +215,7 @@ sudo pacman -S nautilus gedit evince
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Extensions Not Working
 
@@ -243,13 +243,13 @@ journalctl --user -u gnome-session
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered GNOME for Arch Linux, CachyOS, and other distributions, including installation, configuration, customization, extensions, and CachyOS-specific settings.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - X11 vs Wayland

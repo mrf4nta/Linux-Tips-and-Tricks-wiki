@@ -1,10 +1,10 @@
-# 💾 Linux efivar Guide
+# Linux efivar Guide
 
 Complete beginner-friendly guide to efivar on Linux, covering Arch Linux, CachyOS, and other distributions including EFI variable management, UEFI variable access, and firmware variable control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [efivar Installation](#efivar-installation)
 2. [efivar Basics](#efivar-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to efivar on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 efivar Installation
+## efivar Installation
 
 ### Install efivar
 
@@ -39,7 +39,7 @@ sudo dnf install efivar
 
 ---
 
-## 💾 efivar Basics
+## efivar Basics
 
 ### List Variables
 
@@ -65,7 +65,7 @@ efivar -n 8be4df61-93ca-11d2-aa0d-00e098032b8c-BootOrder
 
 ---
 
-## 📖 Reading Variables
+## Reading Variables
 
 ### Variable Information
 
@@ -90,7 +90,7 @@ efivar -n GUID-VariableName
 
 ---
 
-## ✏️ Writing Variables
+## Writing Variables
 
 ### Set Variable
 
@@ -108,7 +108,7 @@ sudo efivar -w -n GUID-VariableName -t type -a attributes -d data
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### efivar Not Found
 
@@ -124,13 +124,13 @@ sudo pacman -S efivar
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered efivar usage, EFI variable management, and UEFI variable access for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot)** - UEFI guide
 - **[efibootmgr Guide](Linux-efibootmgr-Guide)** - Boot entry management

@@ -1,10 +1,10 @@
-# 🔐 Arch Linux VPN Servers Guide
+# Arch Linux VPN Servers Guide
 
 Complete beginner-friendly guide to VPN servers on Arch Linux, including OpenVPN, WireGuard, and VPN server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [OpenVPN Setup](#openvpn-setup)
 2. [WireGuard Setup](#wireguard-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to VPN servers on Arch Linux, including OpenVPN
 
 ---
 
-## 🔒 OpenVPN Setup
+## OpenVPN Setup
 
 ### Install OpenVPN
 
@@ -39,7 +39,7 @@ sudo vim /etc/openvpn/server/server.conf
 
 ---
 
-## 🛡️ WireGuard Setup
+## WireGuard Setup
 
 ### Install WireGuard
 
@@ -78,7 +78,7 @@ AllowedIPs = 10.0.0.2/32
 
 ---
 
-## ⚙️ VPN Configuration
+## VPN Configuration
 
 ### Generate Keys
 
@@ -91,7 +91,7 @@ wg genkey | tee privatekey | wg pubkey > publickey
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VPN Not Connecting
 
@@ -107,13 +107,13 @@ sudo systemctl status openvpn-server@server
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered OpenVPN, WireGuard, VPN configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# ⚙️ Linux sysctl Guide
+# Linux sysctl Guide
 
 Complete beginner-friendly guide to sysctl on Linux, covering Arch Linux, CachyOS, and other distributions including kernel parameters, system tuning, and performance optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sysctl](#understanding-sysctl)
 2. [Viewing Parameters](#viewing-parameters)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to sysctl on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding sysctl
+## Understanding sysctl
 
 ### What is sysctl?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to sysctl on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📊 Viewing Parameters
+## Viewing Parameters
 
 ### List All Parameters
 
@@ -68,7 +68,7 @@ sysctl -a | grep vm
 
 ---
 
-## ⚙️ Setting Parameters
+## Setting Parameters
 
 ### Temporary Changes
 
@@ -112,7 +112,7 @@ sudo sysctl -p
 
 ---
 
-## 🔧 Common Parameters
+## Common Parameters
 
 ### Network Parameters
 
@@ -155,7 +155,7 @@ net.ipv4.tcp_syncookies = 1
 
 ---
 
-## ⚡ Performance Tuning
+## Performance Tuning
 
 ### Network Performance
 
@@ -183,7 +183,7 @@ fs.inotify.max_user_watches = 524288
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Parameter Not Applied
 
@@ -214,13 +214,13 @@ sysctl parameter-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sysctl usage, parameter configuration, and system tuning for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Performance Tuning](Linux-Performance-Tuning)** - System optimization
 - **[System Configuration](Linux-System-Configuration)** - System setup

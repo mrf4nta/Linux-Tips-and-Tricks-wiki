@@ -1,10 +1,10 @@
-# 💾 Linux cfdisk Guide
+# Linux cfdisk Guide
 
 Complete beginner-friendly guide to cfdisk on Linux, covering Arch Linux, CachyOS, and other distributions including disk partitioning with a user-friendly interface.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cfdisk](#understanding-cfdisk)
 2. [cfdisk Installation](#cfdisk-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to cfdisk on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding cfdisk
+## Understanding cfdisk
 
 ### What is cfdisk?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to cfdisk on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 cfdisk Installation
+## cfdisk Installation
 
 ### Install cfdisk
 
@@ -73,7 +73,7 @@ sudo cfdisk /dev/sda
 
 ---
 
-## 🖥️ cfdisk Interface
+## cfdisk Interface
 
 ### Menu Options
 
@@ -96,7 +96,7 @@ sudo cfdisk /dev/sda
 
 ---
 
-## ✏️ Creating Partitions
+## Creating Partitions
 
 ### Create Partition
 
@@ -118,7 +118,7 @@ sudo cfdisk /dev/sda
 
 ---
 
-## 🔧 Managing Partitions
+## Managing Partitions
 
 ### Delete Partition
 
@@ -140,7 +140,7 @@ sudo cfdisk /dev/sda
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### cfdisk Not Starting
 
@@ -167,13 +167,13 @@ sudo pacman -S util-linux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cfdisk usage, partition management, and disk partitioning for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fdisk Guide](Linux-fdisk-Guide)** - fdisk partitioning
 - **[Disk Utilities](Linux-Disk-Utilities)** - Disk tools

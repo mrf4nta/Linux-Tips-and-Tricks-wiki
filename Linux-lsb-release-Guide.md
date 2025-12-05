@@ -1,10 +1,10 @@
-# 📋 Linux lsb-release Guide
+# Linux lsb-release Guide
 
 Complete beginner-friendly guide to lsb-release on Linux, covering Arch Linux, CachyOS, and other distributions including distribution information, release details, and system identification.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [lsb-release Installation](#lsb-release-installation)
 2. [lsb-release Basics](#lsb-release-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lsb-release on Linux, covering Arch Linux, C
 
 ---
 
-## 📦 lsb-release Installation
+## lsb-release Installation
 
 ### Install lsb-release
 
@@ -39,7 +39,7 @@ sudo dnf install redhat-lsb-core
 
 ---
 
-## 📋 lsb-release Basics
+## lsb-release Basics
 
 ### Distribution Information
 
@@ -65,7 +65,7 @@ lsb_release -d
 
 ---
 
-## 📊 Distribution Information
+## Distribution Information
 
 ### Distribution ID
 
@@ -91,7 +91,7 @@ lsb_release -r
 
 ---
 
-## 🔍 Release Details
+## Release Details
 
 ### Codename
 
@@ -121,7 +121,7 @@ lsb_release -a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### lsb-release Not Found
 
@@ -137,13 +137,13 @@ sudo pacman -S lsb-release
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lsb-release usage, distribution information, and release details for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[uname Guide](Linux-uname-Guide)** - System information
 - **[System Configuration](Linux-System-Configuration)** - System setup

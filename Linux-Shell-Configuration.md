@@ -1,10 +1,10 @@
-# 🐚 Linux Shell Configuration Guide
+# Linux Shell Configuration Guide
 
 Complete beginner-friendly guide to shell configuration on Linux, covering Arch Linux, CachyOS, and other distributions including Bash, Zsh, Fish, and shell customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Bash Configuration](#bash-configuration)
 2. [Zsh Configuration](#zsh-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to shell configuration on Linux, covering Arch 
 
 ---
 
-## 🐚 Bash Configuration
+## Bash Configuration
 
 ### Install Bash
 
@@ -57,7 +57,7 @@ HISTFILESIZE=2000
 
 ---
 
-## 🐟 Zsh Configuration
+## Zsh Configuration
 
 ### Install Zsh
 
@@ -108,7 +108,7 @@ source ~/.zshrc
 
 ---
 
-## 🐠 Fish Configuration
+## Fish Configuration
 
 ### Install Fish
 
@@ -147,7 +147,7 @@ vim ~/.config/fish/config.fish
 
 ---
 
-## 🎨 Shell Customization
+## Shell Customization
 
 ### Prompt Customization
 
@@ -174,7 +174,7 @@ alias ..='cd ..'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Shell Not Changing
 
@@ -205,13 +205,13 @@ source ~/.bashrc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered shell configuration for Arch Linux, CachyOS, and other distributions, including Bash, Zsh, Fish, and customization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Terminal Emulators](Linux-Terminal-Emulators)** - Terminal setup
 - **[System Configuration](Linux-System-Configuration)** - System setup

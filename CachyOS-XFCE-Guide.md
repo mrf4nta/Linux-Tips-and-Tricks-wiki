@@ -1,10 +1,10 @@
-# 🎨 CachyOS XFCE Guide
+# CachyOS XFCE Guide
 
 Complete beginner-friendly guide to XFCE on CachyOS, including installation, configuration, customization, and XFCE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding XFCE](#understanding-xfce)
 2. [Installing XFCE](#installing-xfce)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to XFCE on CachyOS, including installation, con
 
 ---
 
-## 🎯 Understanding XFCE
+## Understanding XFCE
 
 ### What is XFCE?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to XFCE on CachyOS, including installation, con
 
 ---
 
-## 📦 Installing XFCE
+## Installing XFCE
 
 ### Installation
 
@@ -72,7 +72,7 @@ sudo pacman -S xfce4 cachyos-xfce-settings
 
 ---
 
-## ⚙️ Basic Configuration
+## Basic Configuration
 
 ### Settings Manager
 
@@ -105,7 +105,7 @@ sudo pacman -S xfce4 cachyos-xfce-settings
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Themes
 
@@ -154,7 +154,7 @@ sudo pacman -S arc-gtk-theme papirus-icon-theme
 
 ---
 
-## 📱 XFCE Applications
+## XFCE Applications
 
 ### Core Applications
 
@@ -192,7 +192,7 @@ sudo pacman -S thunar thunar-volman
 
 ---
 
-## 🚀 Advanced Features
+## Advanced Features
 
 ### Window Manager
 
@@ -236,7 +236,7 @@ sudo pacman -S thunar thunar-volman
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### XFCE Not Starting
 
@@ -275,7 +275,7 @@ mv ~/.config/xfce4 ~/.config/xfce4.backup
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE switching
 - **[CachyOS Desktop Environment Keybinds](CachyOS-Desktop-Environment-Keybinds)** - XFCE shortcuts
@@ -285,7 +285,7 @@ mv ~/.config/xfce4 ~/.config/xfce4.backup
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

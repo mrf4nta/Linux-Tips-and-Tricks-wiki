@@ -1,10 +1,10 @@
-# 🔄 Linux rsync Guide
+# Linux rsync Guide
 
 Complete beginner-friendly guide to rsync on Linux, covering Arch Linux, CachyOS, and other distributions including file synchronization, backup strategies, and efficient file transfer.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [rsync Installation](#rsync-installation)
 2. [rsync Basics](#rsync-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to rsync on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 rsync Installation
+## rsync Installation
 
 ### Install rsync
 
@@ -39,7 +39,7 @@ sudo dnf install rsync
 
 ---
 
-## 🔄 rsync Basics
+## rsync Basics
 
 ### Copy Files
 
@@ -67,7 +67,7 @@ rsync -avn source/ destination/
 
 ---
 
-## 📊 Synchronization
+## Synchronization
 
 ### Archive Mode
 
@@ -94,7 +94,7 @@ rsync -av --delete source/ destination/
 
 ---
 
-## 🌐 Remote Sync
+## Remote Sync
 
 ### Over SSH
 
@@ -120,7 +120,7 @@ rsync -av user@server:/path/source/ destination/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### rsync Not Found
 
@@ -147,13 +147,13 @@ ls -la source/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered rsync usage, file synchronization, and backup strategies for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backup strategies
 - **[scp Guide](Linux-scp-Guide)** - Simple file copying

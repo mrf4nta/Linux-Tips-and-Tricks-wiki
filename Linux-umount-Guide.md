@@ -1,10 +1,10 @@
-# 🔓 Linux umount Guide
+# Linux umount Guide
 
 Complete beginner-friendly guide to umount on Linux, covering Arch Linux, CachyOS, and other distributions including unmounting filesystems, troubleshooting unmount errors, and safe device removal.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding umount](#understanding-umount)
 2. [Basic Unmounting](#basic-unmounting)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to umount on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding umount
+## Understanding umount
 
 ### What is umount?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to umount on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔓 Basic Unmounting
+## Basic Unmounting
 
 ### Unmount by Mount Point
 
@@ -61,7 +61,7 @@ sudo umount /dev/sda2
 
 ---
 
-## ⚙️ Unmount Options
+## Unmount Options
 
 ### Force Unmount
 
@@ -98,7 +98,7 @@ sudo umount -v /mnt
 
 ---
 
-## 🔧 Troubleshooting Unmount
+## Troubleshooting Unmount
 
 ### Device Busy
 
@@ -132,7 +132,7 @@ sudo umount -f /mnt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Unmount Errors
 
@@ -151,13 +151,13 @@ findmnt /mnt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered umount usage, unmounting filesystems, and troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mount Guide](Linux-mount-Guide)** - Mounting devices
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup

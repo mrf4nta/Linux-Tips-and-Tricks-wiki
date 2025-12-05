@@ -1,10 +1,10 @@
-# ✂️ Linux csplit Guide
+# Linux csplit Guide
 
 Complete beginner-friendly guide to csplit on Linux, covering Arch Linux, CachyOS, and other distributions including context-based splitting, pattern-based file splitting, and conditional file division.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [csplit Basics](#csplit-basics)
 2. [Pattern-Based Splitting](#pattern-based-splitting)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to csplit on Linux, covering Arch Linux, CachyO
 
 ---
 
-## ✂️ csplit Basics
+## csplit Basics
 
 ### Split by Pattern
 
@@ -40,7 +40,7 @@ csplit -f output_ file.txt /pattern/
 
 ---
 
-## 🔍 Pattern-Based Splitting
+## Pattern-Based Splitting
 
 ### Split at Pattern
 
@@ -66,7 +66,7 @@ csplit file.txt /pattern1/ /pattern2/
 
 ---
 
-## 📊 Line Number Splitting
+## Line Number Splitting
 
 ### Split at Line
 
@@ -92,7 +92,7 @@ csplit file.txt 50 100 150
 
 ---
 
-## 🎯 Regular Expression Splitting
+## Regular Expression Splitting
 
 ### Regex Pattern
 
@@ -118,7 +118,7 @@ csplit -k file.txt /pattern/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### csplit Not Found
 
@@ -134,13 +134,13 @@ which csplit
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered csplit usage, pattern-based splitting, and context-based file division for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[split Guide](Linux-split-Guide)** - Size-based splitting
 - **[sed Guide](Linux-sed-awk-Guide)** - Text processing

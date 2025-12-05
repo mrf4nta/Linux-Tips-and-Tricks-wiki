@@ -1,10 +1,10 @@
-# 🌍 CachyOS Locale and Language Guide
+# CachyOS Locale and Language Guide
 
 Complete beginner-friendly guide to configuring locales and languages on CachyOS, including language settings, input methods, and keyboard layouts.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Locales](#understanding-locales)
 2. [Setting Locale](#setting-locale)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to configuring locales and languages on CachyOS
 
 ---
 
-## 🎯 Understanding Locales
+## Understanding Locales
 
 ### What is a Locale?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to configuring locales and languages on CachyOS
 
 ---
 
-## ⚙️ Setting Locale
+## Setting Locale
 
 ### List Available Locales
 
@@ -121,7 +121,7 @@ sudo reboot
 
 ---
 
-## 🗣️ Language Configuration
+## Language Configuration
 
 ### Desktop Environment Language
 
@@ -162,7 +162,7 @@ export LANG=en_US.UTF-8
 
 ---
 
-## ⌨️ Input Methods
+## ⌨ Input Methods
 
 ### What are Input Methods?
 
@@ -231,7 +231,7 @@ ibus-setup
 
 ---
 
-## ⌨️ Keyboard Layouts
+## ⌨ Keyboard Layouts
 
 ### Setting Keyboard Layout
 
@@ -304,7 +304,7 @@ sudo localectl set-x11-keymap us
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Locale Not Available
 
@@ -374,7 +374,7 @@ ibus list-engine
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation](CachyOS-Post-Installation)** - System setup
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE configuration
@@ -383,7 +383,7 @@ ibus list-engine
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

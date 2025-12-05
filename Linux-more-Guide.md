@@ -1,10 +1,10 @@
-# 📄 Linux more Guide
+# Linux more Guide
 
 Complete beginner-friendly guide to more on Linux, covering Arch Linux, CachyOS, and other distributions including file viewing, text paging, and basic file navigation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding more](#understanding-more)
 2. [more Basics](#more-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to more on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding more
+## Understanding more
 
 ### What is more?
 
@@ -29,7 +29,7 @@ Complete beginner-friendly guide to more on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📄 more Basics
+## more Basics
 
 ### View File
 
@@ -53,7 +53,7 @@ command | more
 
 ---
 
-## 🧭 more Navigation
+## more Navigation
 
 ### Basic Commands
 
@@ -67,7 +67,7 @@ command | more
 
 ---
 
-## 🔀 more vs less
+## more vs less
 
 ### When to Use more
 
@@ -85,7 +85,7 @@ command | more
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### more Not Found
 
@@ -102,13 +102,13 @@ sudo pacman -S util-linux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered more usage, file viewing, and basic navigation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[less Guide](Linux-less-Guide)** - Advanced pager
 - **[head and tail Guide](Linux-head-tail-Guide)** - File viewing

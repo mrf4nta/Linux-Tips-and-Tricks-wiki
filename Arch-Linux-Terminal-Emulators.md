@@ -1,10 +1,10 @@
-# 💻 Arch Linux Terminal Emulators Guide
+# Arch Linux Terminal Emulators Guide
 
 Complete beginner-friendly guide to terminal emulators on Arch Linux, including popular terminals, configuration, and terminal customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Popular Terminals](#popular-terminals)
 2. [Terminal Configuration](#terminal-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to terminal emulators on Arch Linux, including 
 
 ---
 
-## 🖥️ Popular Terminals
+## Popular Terminals
 
 ### GNOME Terminal
 
@@ -78,7 +78,7 @@ terminator
 
 ---
 
-## ⚙️ Terminal Configuration
+## Terminal Configuration
 
 ### GNOME Terminal
 
@@ -117,7 +117,7 @@ colors:
 
 ---
 
-## 🐚 Shell Configuration
+## Shell Configuration
 
 ### Bash
 
@@ -160,7 +160,7 @@ chsh -s /bin/fish
 
 ---
 
-## 📺 Terminal Multiplexers
+## Terminal Multiplexers
 
 ### tmux
 
@@ -200,7 +200,7 @@ screen -S mysession
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Terminal Not Working
 
@@ -225,13 +225,13 @@ export TERM=xterm-256color
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered terminal emulators, configuration, shells, multiplexers, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development

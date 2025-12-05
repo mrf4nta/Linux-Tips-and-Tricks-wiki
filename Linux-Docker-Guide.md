@@ -1,10 +1,10 @@
-# 🐳 Linux Docker Guide
+# Linux Docker Guide
 
 Complete beginner-friendly guide to Docker on Linux, covering Arch Linux, CachyOS, and other distributions including installation, container management, and Docker Compose.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Docker Installation](#docker-installation)
 2. [Docker Basics](#docker-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Docker on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 Docker Installation
+## Docker Installation
 
 ### Install Docker
 
@@ -60,7 +60,7 @@ docker run hello-world
 
 ---
 
-## 🐳 Docker Basics
+## Docker Basics
 
 ### Run Container
 
@@ -98,7 +98,7 @@ docker rm container-name
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Execute Commands
 
@@ -126,7 +126,7 @@ docker logs -f container-name
 
 ---
 
-## 🖼️ Docker Images
+## Docker Images
 
 ### Pull Images
 
@@ -157,7 +157,7 @@ docker tag my-image:latest my-image:v1.0
 
 ---
 
-## 🐙 Docker Compose
+## Docker Compose
 
 ### Docker Compose
 
@@ -193,7 +193,7 @@ services:
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Docker Not Starting
 
@@ -223,13 +223,13 @@ sudo usermod -aG docker $USER
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Docker installation, container management, and Docker Compose for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Virtualization](Linux-Virtualization)** - Virtualization
 - **[Container Orchestration](Linux-Container-Orchestration)** - Orchestration

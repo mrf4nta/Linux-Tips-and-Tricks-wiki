@@ -596,28 +596,28 @@ du -h -P /path    # Don't follow links
 This guide covered:
 
 1. **DF (Disk Free):**
-   - Basic usage and human-readable format
-   - Filesystem types
-   - Inode usage
-   - Specific filesystem checks
+- Basic usage and human-readable format
+- Filesystem types
+- Inode usage
+- Specific filesystem checks
 
 2. **DU (Disk Usage):**
-   - Directory size calculation
-   - Human-readable format
-   - Summary mode
-   - Depth control
-   - Sorting and filtering
+- Directory size calculation
+- Human-readable format
+- Summary mode
+- Depth control
+- Sorting and filtering
 
 3. **Troubleshooting Scenarios:**
-   - Disk full errors
-   - Finding large files/directories
-   - Inode exhaustion
-   - Monitoring disk usage
+- Disk full errors
+- Finding large files/directories
+- Inode exhaustion
+- Monitoring disk usage
 
 4. **Important Notes:**
-   - Permission denied errors
-   - Virtual filesystems
-   - Symbolic links
+- Permission denied errors
+- Virtual filesystems
+- Symbolic links
 
 **Next Steps:**
 - Practice with `df -h` for quick disk checks

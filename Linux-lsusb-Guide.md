@@ -1,10 +1,10 @@
-# 🔌 Linux lsusb Guide
+# Linux lsusb Guide
 
 Complete beginner-friendly guide to lsusb on Linux, covering Arch Linux, CachyOS, and other distributions including listing USB devices, USB device information, and hardware detection.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lsusb](#understanding-lsusb)
 2. [lsusb Installation](#lsusb-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lsusb on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding lsusb
+## Understanding lsusb
 
 ### What is lsusb?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lsusb on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 lsusb Installation
+## lsusb Installation
 
 ### Install lsusb
 
@@ -58,7 +58,7 @@ sudo dnf install usbutils
 
 ---
 
-## 🔌 lsusb Basics
+## lsusb Basics
 
 ### List Devices
 
@@ -84,7 +84,7 @@ lsusb -v
 
 ---
 
-## 📊 USB Device Information
+## USB Device Information
 
 ### Tree View
 
@@ -110,7 +110,7 @@ lsusb -d vendor:product
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### lsusb Not Found
 
@@ -126,13 +126,13 @@ sudo pacman -S usbutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lsusb usage, USB device listing, and hardware detection for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[lspci Guide](Linux-lspci-Guide)** - List PCI devices
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware detection

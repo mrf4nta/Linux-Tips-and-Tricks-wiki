@@ -1,10 +1,10 @@
-# 🔐 Linux base64 Guide
+# Linux base64 Guide
 
 Complete beginner-friendly guide to base64 on Linux, covering Arch Linux, CachyOS, and other distributions including encoding, decoding, and data conversion.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [base64 Basics](#base64-basics)
 2. [Encoding](#encoding)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to base64 on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔐 base64 Basics
+## base64 Basics
 
 ### Encode Text
 
@@ -40,7 +40,7 @@ echo "SGVsbG8gV29ybGQ=" | base64 -d
 
 ---
 
-## 📝 Encoding
+## Encoding
 
 ### Encode String
 
@@ -66,7 +66,7 @@ base64 file.txt
 
 ---
 
-## 🔓 Decoding
+## Decoding
 
 ### Decode String
 
@@ -92,7 +92,7 @@ base64 -d encoded.txt > decoded.txt
 
 ---
 
-## 📁 File Operations
+## File Operations
 
 ### Encode to File
 
@@ -118,7 +118,7 @@ base64 -d encoded.txt > decoded.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### base64 Not Found
 
@@ -134,13 +134,13 @@ which base64
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered base64 usage, encoding, decoding, and data conversion for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[gpg Guide](Linux-gpg-Guide)** - Encryption
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup

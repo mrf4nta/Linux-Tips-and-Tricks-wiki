@@ -1,10 +1,10 @@
-# 🎹 Linux MIDI Configuration Guide
+# Linux MIDI Configuration Guide
 
 Complete beginner-friendly guide to MIDI on Linux, covering Arch Linux, CachyOS, and other distributions including MIDI devices, software, and audio production setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding MIDI](#understanding-midi)
 2. [MIDI Hardware](#midi-hardware)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to MIDI on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding MIDI
+## Understanding MIDI
 
 ### What is MIDI?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to MIDI on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎹 MIDI Hardware
+## MIDI Hardware
 
 ### USB MIDI Devices
 
@@ -60,7 +60,7 @@ lsusb | grep -i midi
 
 ---
 
-## 🎵 MIDI Software
+## MIDI Software
 
 ### DAW Software
 
@@ -94,7 +94,7 @@ sudo pacman -S muse
 
 ---
 
-## 🔧 ALSA MIDI Setup
+## ALSA MIDI Setup
 
 ### ALSA MIDI
 
@@ -128,7 +128,7 @@ aconnect -l
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### MIDI Not Detected
 
@@ -159,13 +159,13 @@ qjackctl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered MIDI configuration, hardware, and software for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Multimedia](Linux-Multimedia)** - Media applications

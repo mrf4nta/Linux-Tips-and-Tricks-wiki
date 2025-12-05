@@ -1,10 +1,10 @@
-# 📡 Linux tcpdump Guide
+# Linux tcpdump Guide
 
 Complete beginner-friendly guide to tcpdump on Linux, covering Arch Linux, CachyOS, and other distributions including network packet capture, traffic analysis, and network debugging.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tcpdump Installation](#tcpdump-installation)
 2. [tcpdump Basics](#tcpdump-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tcpdump on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 tcpdump Installation
+## tcpdump Installation
 
 ### Install tcpdump
 
@@ -51,7 +51,7 @@ tcpdump --help
 
 ---
 
-## 📡 tcpdump Basics
+## tcpdump Basics
 
 ### List Interfaces
 
@@ -79,7 +79,7 @@ sudo tcpdump -i any
 
 ---
 
-## 📦 Packet Capture
+## Packet Capture
 
 ### Save to File
 
@@ -107,7 +107,7 @@ sudo tcpdump -i eth0 -w capture.pcap -c 100
 
 ---
 
-## 🔍 Filtering
+## Filtering
 
 ### Filter by Host
 
@@ -153,7 +153,7 @@ sudo tcpdump -i eth0 icmp
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Errors
 
@@ -169,13 +169,13 @@ sudo usermod -aG wireshark $USER
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tcpdump installation, packet capture, and network analysis for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools
 - **[nmap Guide](Linux-nmap-Guide)** - Network scanning

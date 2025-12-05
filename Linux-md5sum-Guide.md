@@ -1,10 +1,10 @@
-# 🔐 Linux md5sum Guide
+# Linux md5sum Guide
 
 Complete beginner-friendly guide to md5sum on Linux, covering Arch Linux, CachyOS, and other distributions including file checksums, integrity verification, and hash generation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding md5sum](#understanding-md5sum)
 2. [md5sum Basics](#md5sum-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to md5sum on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding md5sum
+## Understanding md5sum
 
 ### What is md5sum?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to md5sum on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔐 md5sum Basics
+## md5sum Basics
 
 ### Generate Checksum
 
@@ -59,7 +59,7 @@ md5sum file1.txt file2.txt file3.txt
 
 ---
 
-## 📝 Generating Checksums
+## Generating Checksums
 
 ### Save to File
 
@@ -86,7 +86,7 @@ md5sum -c checksums.md5
 
 ---
 
-## ✅ Verifying Checksums
+## Verifying Checksums
 
 ### Verify File
 
@@ -112,7 +112,7 @@ md5sum -c --quiet checksums.md5
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### md5sum Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered md5sum usage, checksum generation, and file verification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sha256sum Guide](Linux-sha256sum-Guide)** - SHA256 checksums
 - **[sha512sum Guide](Linux-sha512sum-Guide)** - SHA512 checksums

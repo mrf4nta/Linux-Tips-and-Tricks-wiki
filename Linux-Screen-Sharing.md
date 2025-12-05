@@ -1,10 +1,10 @@
-# 📺 Linux Screen Sharing Guide
+# Linux Screen Sharing Guide
 
 Complete beginner-friendly guide to screen sharing on Linux, covering Arch Linux, CachyOS, and other distributions including Wayland screen sharing, X11 screen sharing, and application screen sharing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Screen Sharing](#understanding-screen-sharing)
 2. [Wayland Screen Sharing](#wayland-screen-sharing)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to screen sharing on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding Screen Sharing
+## Understanding Screen Sharing
 
 ### What is Screen Sharing?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to screen sharing on Linux, covering Arch Linux
 
 ---
 
-## 🖥️ Wayland Screen Sharing
+## Wayland Screen Sharing
 
 ### Install Portals
 
@@ -69,7 +69,7 @@ sudo pacman -S xdg-desktop-portal-gtk
 
 ---
 
-## 🖼️ X11 Screen Sharing
+## X11 Screen Sharing
 
 ### Install Tools
 
@@ -101,7 +101,7 @@ sudo systemctl start x11vnc
 
 ---
 
-## 📱 Application Sharing
+## Application Sharing
 
 ### OBS Studio
 
@@ -131,7 +131,7 @@ obs
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Screen Sharing Not Working
 
@@ -156,13 +156,13 @@ systemctl --user restart xdg-desktop-portal
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered screen sharing for Arch Linux, CachyOS, and other distributions, including Wayland, X11, and application screen sharing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Remote Desktop](Linux-Remote-Desktop)** - Remote access
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - Display servers

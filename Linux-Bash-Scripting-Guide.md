@@ -1,10 +1,10 @@
-# 📜 Linux Bash Scripting Guide
+# Linux Bash Scripting Guide
 
 Complete beginner-friendly guide to Bash scripting on Linux, covering Arch Linux, CachyOS, and other distributions including script creation, variables, loops, conditionals, and automation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bash Scripting](#understanding-bash-scripting)
 2. [Creating Scripts](#creating-scripts)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to Bash scripting on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding Bash Scripting
+## Understanding Bash Scripting
 
 ### What is Bash Scripting?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to Bash scripting on Linux, covering Arch Linux
 
 ---
 
-## 📝 Creating Scripts
+## Creating Scripts
 
 ### First Script
 
@@ -75,7 +75,7 @@ chmod +x myscript.sh
 
 ---
 
-## 🔤 Variables
+## Variables
 
 ### Basic Variables
 
@@ -116,7 +116,7 @@ echo "Files: $FILES"
 
 ---
 
-## 🔀 Conditionals
+## Conditionals
 
 ### If Statements
 
@@ -163,7 +163,7 @@ esac
 
 ---
 
-## 🔄 Loops
+## Loops
 
 ### For Loop
 
@@ -200,7 +200,7 @@ done
 
 ---
 
-## 🔧 Functions
+## Functions
 
 ### Define Functions
 
@@ -232,7 +232,7 @@ echo "Sum: $sum"
 
 ---
 
-## 📥 Input/Output
+## Input/Output
 
 ### Read Input
 
@@ -272,7 +272,7 @@ echo "World" >> output.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Script Not Running
 
@@ -300,13 +300,13 @@ bash -n script.sh
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Bash scripting basics, variables, conditionals, loops, and functions for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[cron Guide](Linux-cron-Guide)** - Schedule scripts

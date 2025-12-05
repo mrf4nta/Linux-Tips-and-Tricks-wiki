@@ -1,10 +1,10 @@
-# 🌍 Linux Environment Variables Guide
+# Linux Environment Variables Guide
 
 Complete beginner-friendly guide to environment variables on Linux, covering Arch Linux, CachyOS, and other distributions including setting variables, PATH configuration, and environment management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Environment Variables](#understanding-environment-variables)
 2. [Setting Variables](#setting-variables)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to environment variables on Linux, covering Arc
 
 ---
 
-## 🎯 Understanding Environment Variables
+## Understanding Environment Variables
 
 ### What are Environment Variables?
 
@@ -29,7 +29,7 @@ Complete beginner-friendly guide to environment variables on Linux, covering Arc
 
 ---
 
-## ⚙️ Setting Variables
+## Setting Variables
 
 ### Temporary Setting
 
@@ -71,7 +71,7 @@ sudo vim /etc/environment
 
 ---
 
-## 🛤️ PATH Configuration
+## PATH Configuration
 
 ### Add to PATH
 
@@ -99,7 +99,7 @@ echo $PATH | tr ':' '\n'
 
 ---
 
-## 📝 Common Variables
+## Common Variables
 
 ### Editor
 
@@ -127,7 +127,7 @@ export LC_ALL=en_US.UTF-8
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Variable Not Set
 
@@ -146,13 +146,13 @@ cat ~/.bashrc | grep VARIABLE_NAME
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered environment variables for Arch Linux, CachyOS, and other distributions, including setting, PATH, and common variables.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[Locale and Language](Linux-Locale-and-Language)** - Locale setup

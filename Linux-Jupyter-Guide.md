@@ -1,10 +1,10 @@
-# 📓 Linux Jupyter Guide
+# Linux Jupyter Guide
 
 Complete beginner-friendly guide to Jupyter on Linux, covering Arch Linux, CachyOS, and other distributions including installation, notebooks, and data science setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Jupyter Installation](#jupyter-installation)
 2. [Jupyter Notebooks](#jupyter-notebooks)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Jupyter on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 Jupyter Installation
+## Jupyter Installation
 
 ### Install Jupyter
 
@@ -54,7 +54,7 @@ jupyter lab
 
 ---
 
-## 📓 Jupyter Notebooks
+## Jupyter Notebooks
 
 ### Create Notebook
 
@@ -74,7 +74,7 @@ jupyter lab
 
 ---
 
-## 🧪 JupyterLab
+## JupyterLab
 
 ### Install JupyterLab
 
@@ -98,7 +98,7 @@ jupyter lab
 
 ---
 
-## 🔧 Kernels
+## Kernels
 
 ### Install Kernels
 
@@ -123,7 +123,7 @@ pip install IJulia
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Jupyter Not Starting
 
@@ -149,13 +149,13 @@ pip install --upgrade jupyter
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Jupyter installation, notebooks, and JupyterLab for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Python Guide](Linux-Python-Guide)** - Python setup
 - **[Scientific Computing](Linux-Scientific-Computing)** - Scientific tools

@@ -1,10 +1,10 @@
-# 🌳 Linux systemd-cgls Guide
+# Linux systemd-cgls Guide
 
 Complete beginner-friendly guide to systemd-cgls on Linux, covering Arch Linux, CachyOS, and other distributions including control group listing, cgroup hierarchy, and system organization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd-cgls](#understanding-systemd-cgls)
 2. [systemd-cgls Basics](#systemd-cgls-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd-cgls on Linux, covering Arch Linux, 
 
 ---
 
-## 🎯 Understanding systemd-cgls
+## Understanding systemd-cgls
 
 ### What is systemd-cgls?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to systemd-cgls on Linux, covering Arch Linux, 
 
 ---
 
-## 🌳 systemd-cgls Basics
+## systemd-cgls Basics
 
 ### List All Cgroups
 
@@ -59,7 +59,7 @@ systemd-cgls /system.slice
 
 ---
 
-## 📊 Control Group Hierarchy
+## Control Group Hierarchy
 
 ### Tree Format
 
@@ -88,7 +88,7 @@ systemd-cgls
 
 ---
 
-## 🔍 Cgroup Information
+## Cgroup Information
 
 ### With PIDs
 
@@ -114,7 +114,7 @@ systemd-cgls --machine
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### systemd-cgls Not Found
 
@@ -130,13 +130,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd-cgls usage, control group listing, and system organization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[systemd-cgtop Guide](Linux-systemd-cgtop-Guide)** - Monitor cgroups
 - **[System Configuration](Linux-System-Configuration)** - System setup

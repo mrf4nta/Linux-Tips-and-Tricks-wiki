@@ -1,10 +1,10 @@
-# 🎨 Linux Fonts and Themes Guide
+# Linux Fonts and Themes Guide
 
 Complete beginner-friendly guide to installing and configuring fonts and themes on Linux, covering Arch Linux, CachyOS, and other distributions including system fonts, icon themes, and desktop customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Fonts and Themes](#understanding-fonts-and-themes)
 2. [Font Management](#font-management)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to installing and configuring fonts and themes 
 
 ---
 
-## 🎯 Understanding Fonts and Themes
+## Understanding Fonts and Themes
 
 ### What are Fonts and Themes?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to installing and configuring fonts and themes 
 
 ---
 
-## 📝 Font Management
+## Font Management
 
 ### Installing Fonts
 
@@ -91,7 +91,7 @@ sudo dnf install dejavu-fonts liberation-fonts google-noto-fonts
 
 ---
 
-## ⚙️ Font Configuration
+## Font Configuration
 
 ### Font Configuration
 
@@ -134,7 +134,7 @@ vim ~/.config/fontconfig/fonts.conf
 
 ---
 
-## 🎨 Icon Themes
+## Icon Themes
 
 ### Install Icon Themes
 
@@ -172,7 +172,7 @@ gsettings set org.gnome.desktop.interface icon-theme 'Papirus'
 
 ---
 
-## 🎭 GTK Themes
+## GTK Themes
 
 ### Install GTK Themes
 
@@ -205,7 +205,7 @@ gsettings set org.gnome.desktop.interface gtk-theme 'Arc-Dark'
 
 ---
 
-## 🖥️ Desktop Environment Customization
+## Desktop Environment Customization
 
 ### GNOME Customization
 
@@ -241,7 +241,7 @@ gnome-tweaks
 
 ---
 
-## 🖱️ Cursor Themes
+## Cursor Themes
 
 ### Install Cursor Themes
 
@@ -270,7 +270,7 @@ gsettings set org.gnome.desktop.interface cursor-theme 'Breeze'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Fonts Not Appearing
 
@@ -300,13 +300,13 @@ ls /usr/share/icons/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fonts and themes for Arch Linux, CachyOS, and other distributions, including installation, configuration, and desktop environment customization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - Display servers

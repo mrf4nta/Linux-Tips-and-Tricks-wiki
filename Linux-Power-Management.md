@@ -1,10 +1,10 @@
-# 🔋 Linux Power Management Guide
+# Linux Power Management Guide
 
 Complete beginner-friendly guide to power management on Linux, covering Arch Linux, CachyOS, and other distributions including laptop battery optimization, CPU frequency scaling, power saving, and TLP configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Power Management](#understanding-power-management)
 2. [CPU Frequency Scaling](#cpu-frequency-scaling)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to power management on Linux, covering Arch Lin
 
 ---
 
-## 🎯 Understanding Power Management
+## Understanding Power Management
 
 ### What is Power Management?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to power management on Linux, covering Arch Lin
 
 ---
 
-## ⚡ CPU Frequency Scaling
+## CPU Frequency Scaling
 
 ### Install cpupower
 
@@ -93,7 +93,7 @@ sudo systemctl enable cpupower
 
 ---
 
-## 💻 Laptop Battery Optimization
+## Laptop Battery Optimization
 
 ### Check Battery Status
 
@@ -162,7 +162,7 @@ WIFI_PWR_ON_BAT=on
 
 ---
 
-## ⚙️ Power Profiles
+## Power Profiles
 
 ### power-profiles-daemon
 
@@ -193,7 +193,7 @@ powerprofilesctl get
 
 ---
 
-## 😴 Suspend and Hibernate
+## Suspend and Hibernate
 
 ### Suspend
 
@@ -227,7 +227,7 @@ sudo vim /etc/systemd/sleep.conf
 
 ---
 
-## 📊 Power Monitoring
+## Power Monitoring
 
 ### Monitor Power
 
@@ -255,7 +255,7 @@ cat /sys/class/power_supply/BAT0/cycle_count
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Battery Not Detected
 
@@ -283,13 +283,13 @@ systemctl status cpupower
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered power management for Arch Linux, CachyOS, and other distributions, including CPU scaling, battery optimization, TLP, and power monitoring.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Laptop Configuration](Linux-Laptop-Configuration)** - Laptop setup
 - **[Performance Tuning](Linux-Performance-Tuning)** - Performance

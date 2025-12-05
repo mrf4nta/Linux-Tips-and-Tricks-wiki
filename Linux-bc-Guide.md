@@ -1,10 +1,10 @@
-# 🧮 Linux bc Guide
+# Linux bc Guide
 
 Complete beginner-friendly guide to bc on Linux, covering Arch Linux, CachyOS, and other distributions including calculator operations, mathematical calculations, and precision arithmetic.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [bc Installation](#bc-installation)
 2. [bc Basics](#bc-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to bc on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📦 bc Installation
+## bc Installation
 
 ### Install bc
 
@@ -39,7 +39,7 @@ sudo dnf install bc
 
 ---
 
-## 🧮 bc Basics
+## bc Basics
 
 ### Simple Calculation
 
@@ -65,7 +65,7 @@ echo "5 + 3 * 2" | bc
 
 ---
 
-## 💻 Interactive Mode
+## Interactive Mode
 
 ### Start Calculator
 
@@ -94,7 +94,7 @@ bc
 
 ---
 
-## 📜 Script Mode
+## Script Mode
 
 ### From File
 
@@ -122,7 +122,7 @@ bc <<< "5 + 3"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### bc Not Found
 
@@ -138,13 +138,13 @@ sudo pacman -S bc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bc usage, calculator operations, and mathematical calculations for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[expr Guide](Linux-expr-Guide)** - Expression evaluation
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

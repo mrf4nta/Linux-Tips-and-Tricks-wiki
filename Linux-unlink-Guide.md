@@ -1,10 +1,10 @@
-# 🔗 Linux unlink Guide
+# Linux unlink Guide
 
 Complete beginner-friendly guide to unlink on Linux, covering Arch Linux, CachyOS, and other distributions including file deletion, link removal, and file system operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [unlink Basics](#unlink-basics)
 2. [Deleting Files](#deleting-files)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to unlink on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔗 unlink Basics
+## unlink Basics
 
 ### Delete File
 
@@ -40,7 +40,7 @@ unlink symlink
 
 ---
 
-## 🗑️ Deleting Files
+## Deleting Files
 
 ### Single File
 
@@ -66,7 +66,7 @@ unlink directory/
 
 ---
 
-## 🔗 Removing Links
+## Removing Links
 
 ### Symbolic Links
 
@@ -92,7 +92,7 @@ unlink hardlink
 
 ---
 
-## ⚠️ Single File Only
+## Single File Only
 
 ### One at a Time
 
@@ -119,7 +119,7 @@ rm file1.txt file2.txt file3.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### unlink Not Found
 
@@ -135,13 +135,13 @@ which unlink
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered unlink usage, file deletion, and link removal for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rm Guide](Linux-rm-Guide)** - Remove files and directories
 - **[ln Guide](Linux-ln-Guide)** - Create links

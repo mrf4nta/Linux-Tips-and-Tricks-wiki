@@ -1,10 +1,10 @@
-# 🔐 Linux SSH Configuration Guide
+# Linux SSH Configuration Guide
 
 Complete beginner-friendly guide to SSH configuration on Linux, covering Arch Linux, CachyOS, and other distributions including server setup, client configuration, key-based authentication, and security hardening.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing SSH](#installing-ssh)
 2. [SSH Server Configuration](#ssh-server-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to SSH configuration on Linux, covering Arch Li
 
 ---
 
-## 🔧 Installing SSH
+## Installing SSH
 
 ### Install OpenSSH
 
@@ -46,7 +46,7 @@ systemctl status sshd
 
 ---
 
-## ⚙️ SSH Server Configuration
+## SSH Server Configuration
 
 ### Configure SSH Server
 
@@ -84,7 +84,7 @@ sudo systemctl restart sshd
 
 ---
 
-## 💻 SSH Client Configuration
+## SSH Client Configuration
 
 ### SSH Client Config
 
@@ -122,7 +122,7 @@ ssh -i ~/.ssh/key user@server
 
 ---
 
-## 🔑 Key-Based Authentication
+## Key-Based Authentication
 
 ### Generate Key
 
@@ -150,7 +150,7 @@ cat ~/.ssh/id_rsa.pub | ssh user@server "mkdir -p ~/.ssh && cat >> ~/.ssh/author
 
 ---
 
-## 🔒 SSH Security
+## SSH Security
 
 ### Harden SSH
 
@@ -185,7 +185,7 @@ sudo systemctl start fail2ban
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Connect
 
@@ -212,13 +212,13 @@ chmod 700 ~/.ssh
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered SSH configuration for Arch Linux, CachyOS, and other distributions, including server setup, client configuration, and security.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[Remote Desktop](Linux-Remote-Desktop)** - Remote access

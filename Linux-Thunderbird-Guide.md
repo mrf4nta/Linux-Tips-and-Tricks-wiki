@@ -1,10 +1,10 @@
-# 📧 Linux Thunderbird Guide
+# Linux Thunderbird Guide
 
 Complete beginner-friendly guide to Thunderbird on Linux, covering Arch Linux, CachyOS, and other distributions including installation, email configuration, and account setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Thunderbird Installation](#thunderbird-installation)
 2. [Account Setup](#account-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Thunderbird on Linux, covering Arch Linux, C
 
 ---
 
-## 📦 Thunderbird Installation
+## Thunderbird Installation
 
 ### Install Thunderbird
 
@@ -50,7 +50,7 @@ thunderbird
 
 ---
 
-## 📧 Account Setup
+## Account Setup
 
 ### Add Email Account
 
@@ -73,7 +73,7 @@ thunderbird
 
 ---
 
-## ⚙️ Email Configuration
+## Email Configuration
 
 ### IMAP Setup
 
@@ -97,7 +97,7 @@ Security: SSL/TLS
 
 ---
 
-## 🎯 Thunderbird Features
+## Thunderbird Features
 
 ### Extensions
 
@@ -118,7 +118,7 @@ Security: SSL/TLS
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Email Not Receiving
 
@@ -143,13 +143,13 @@ telnet imap.example.com 993
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Thunderbird installation, account setup, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Email Clients](Linux-Email-Clients)** - Email applications
 - **[Networking](Linux-Networking)** - Network setup

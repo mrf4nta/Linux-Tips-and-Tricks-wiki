@@ -49,15 +49,15 @@ sudo dnf install @virtualization -y
 - `dnf`: The package manager for Fedora (Dandified YUM)
 - `install`: Tells dnf to install the specified packages
 - `@virtualization`: This is a package group (indicated by the `@` symbol)
-  - Package groups are collections of related packages that work together
-  - The `@virtualization` group includes:
-    - virt-manager (the graphical interface)
-    - libvirt (the virtualization toolkit)
-    - QEMU (the virtualization engine)
-    - And all other necessary virtualization components
+- Package groups are collections of related packages that work together
+- The `@virtualization` group includes:
+- virt-manager (the graphical interface)
+- libvirt (the virtualization toolkit)
+- QEMU (the virtualization engine)
+- And all other necessary virtualization components
 - `-y`: Automatically answers "yes" to all prompts
-  - This saves you from having to confirm the installation
-  - Without this flag, dnf would ask you to confirm before installing
+- This saves you from having to confirm the installation
+- Without this flag, dnf would ask you to confirm before installing
 
 **What this does:**
 This single command installs everything you need for virtualization on Fedora, including virt-manager, libvirt, QEMU, and all their dependencies. It's much simpler than installing packages individually!
@@ -99,11 +99,11 @@ sudo systemctl enable --now libvirtd
 - `sudo`: Runs the command with administrator privileges (needed to manage system services)
 - `systemctl`: System control command - used to manage systemd services
 - `enable`: Enables the service to start automatically at boot
-  - This means libvirtd will start every time you boot your computer
-  - You won't have to manually start it each time
+- This means libvirtd will start every time you boot your computer
+- You won't have to manually start it each time
 - `--now`: Starts the service immediately (in addition to enabling it)
-  - Without `--now`, the service would only be enabled but not started until the next reboot
-  - This flag ensures the service starts right away
+- Without `--now`, the service would only be enabled but not started until the next reboot
+- This flag ensures the service starts right away
 
 **What this does:**
 This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
@@ -207,11 +207,11 @@ sudo pacman -S virt-manager qemu-full
 - `-S`: Synchronize/install packages (tells pacman to install the specified packages)
 - `virt-manager`: The Virtual Machine Manager graphical application
 - `qemu-full`: The complete QEMU virtualization package
-  - QEMU is a generic and open source machine emulator and virtualizer
-  - The `qemu-full` package is a meta-package that installs all QEMU components and features
-  - This includes all emulators, audio backends, block device support, and tools
-  - This ensures you have all the virtualization capabilities you might need
-  - Reference: [Arch Linux qemu-full package](https://archlinux.org/packages/extra/x86_64/qemu-full/)
+- QEMU is a generic and open source machine emulator and virtualizer
+- The `qemu-full` package is a meta-package that installs all QEMU components and features
+- This includes all emulators, audio backends, block device support, and tools
+- This ensures you have all the virtualization capabilities you might need
+- Reference: [Arch Linux qemu-full package](https://archlinux.org/packages/extra/x86_64/qemu-full/)
 
 **What this does:**
 This command installs both the virt-manager application (the GUI you'll use) and QEMU (the underlying virtualization engine that actually runs your virtual machines). Without QEMU, virt-manager wouldn't be able to create or run virtual machines.
@@ -266,11 +266,11 @@ sudo systemctl enable --now libvirtd
 - `sudo`: Runs the command with administrator privileges (needed to manage system services)
 - `systemctl`: System control command - used to manage systemd services
 - `enable`: Enables the service to start automatically at boot
-  - This means libvirtd will start every time you boot your computer
-  - You won't have to manually start it each time
+- This means libvirtd will start every time you boot your computer
+- You won't have to manually start it each time
 - `--now`: Starts the service immediately (in addition to enabling it)
-  - Without `--now`, the service would only be enabled but not started until the next reboot
-  - This flag ensures the service starts right away
+- Without `--now`, the service would only be enabled but not started until the next reboot
+- This flag ensures the service starts right away
 
 **What this does:**
 This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
@@ -410,13 +410,13 @@ sudo apt install virt-manager qemu-kvm libvirt-daemon-system libvirt-clients
 - `install`: Tells apt to install the specified packages
 - `virt-manager`: The Virtual Machine Manager graphical application
 - `qemu-kvm`: QEMU with KVM acceleration support
-  - QEMU is a generic and open source machine emulator and virtualizer
-  - KVM (Kernel-based Virtual Machine) provides hardware acceleration
-  - This package includes the core QEMU functionality needed for virtualization
+- QEMU is a generic and open source machine emulator and virtualizer
+- KVM (Kernel-based Virtual Machine) provides hardware acceleration
+- This package includes the core QEMU functionality needed for virtualization
 - `libvirt-daemon-system`: The libvirt system daemon and systemd service files
-  - This provides the libvirtd service that manages virtualization
+- This provides the libvirtd service that manages virtualization
 - `libvirt-clients`: Client libraries and utilities for libvirt
-  - Includes command-line tools for managing virtual machines
+- Includes command-line tools for managing virtual machines
 
 **What this does:**
 This command installs virt-manager (the GUI), QEMU with KVM support (the virtualization engine), and all the libvirt components needed to manage virtual machines.
@@ -471,11 +471,11 @@ sudo systemctl enable --now libvirtd
 - `sudo`: Runs the command with administrator privileges (needed to manage system services)
 - `systemctl`: System control command - used to manage systemd services
 - `enable`: Enables the service to start automatically at boot
-  - This means libvirtd will start every time you boot your computer
-  - You won't have to manually start it each time
+- This means libvirtd will start every time you boot your computer
+- You won't have to manually start it each time
 - `--now`: Starts the service immediately (in addition to enabling it)
-  - Without `--now`, the service would only be enabled but not started until the next reboot
-  - This flag ensures the service starts right away
+- Without `--now`, the service would only be enabled but not started until the next reboot
+- This flag ensures the service starts right away
 
 **What this does:**
 This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
@@ -579,13 +579,13 @@ sudo apt install virt-manager qemu-kvm libvirt-daemon-system libvirt-clients
 - `install`: Tells apt to install the specified packages
 - `virt-manager`: The Virtual Machine Manager graphical application
 - `qemu-kvm`: QEMU with KVM acceleration support
-  - QEMU is a generic and open source machine emulator and virtualizer
-  - KVM (Kernel-based Virtual Machine) provides hardware acceleration
-  - This package includes the core QEMU functionality needed for virtualization
+- QEMU is a generic and open source machine emulator and virtualizer
+- KVM (Kernel-based Virtual Machine) provides hardware acceleration
+- This package includes the core QEMU functionality needed for virtualization
 - `libvirt-daemon-system`: The libvirt system daemon and systemd service files
-  - This provides the libvirtd service that manages virtualization
+- This provides the libvirtd service that manages virtualization
 - `libvirt-clients`: Client libraries and utilities for libvirt
-  - Includes command-line tools for managing virtual machines
+- Includes command-line tools for managing virtual machines
 
 **What this does:**
 This command installs virt-manager (the GUI), QEMU with KVM support (the virtualization engine), and all the libvirt components needed to manage virtual machines.
@@ -640,11 +640,11 @@ sudo systemctl enable --now libvirtd
 - `sudo`: Runs the command with administrator privileges (needed to manage system services)
 - `systemctl`: System control command - used to manage systemd services
 - `enable`: Enables the service to start automatically at boot
-  - This means libvirtd will start every time you boot your computer
-  - You won't have to manually start it each time
+- This means libvirtd will start every time you boot your computer
+- You won't have to manually start it each time
 - `--now`: Starts the service immediately (in addition to enabling it)
-  - Without `--now`, the service would only be enabled but not started until the next reboot
-  - This flag ensures the service starts right away
+- Without `--now`, the service would only be enabled but not started until the next reboot
+- This flag ensures the service starts right away
 
 **What this does:**
 This single command both enables libvirtd to start automatically on boot AND starts it immediately so you can use virt-manager right away.
@@ -786,13 +786,13 @@ Before you can edit the XML configuration directly, you need to enable XML editi
 1. **Open virt-manager** (if not already open)
 
 2. **Go to Edit menu:**
-   - Click on **"Edit"** in the menu bar at the top
-   - Select **"Preferences"** (or **"Settings"** depending on your version)
+- Click on **"Edit"** in the menu bar at the top
+- Select **"Preferences"** (or **"Settings"** depending on your version)
 
 3. **Enable XML editing:**
-   - In the Preferences/Settings window, look for an option like **"Enable XML Edit Support"** or **"Enable XML editing"**
-   - Check the box to enable it
-   - Click **"OK"** or **"Close"** to save the setting
+- In the Preferences/Settings window, look for an option like **"Enable XML Edit Support"** or **"Enable XML editing"**
+- Check the box to enable it
+- Click **"OK"** or **"Close"** to save the setting
 
 **What this does:**
 - Enables the XML tab in device configuration windows
@@ -804,22 +804,22 @@ Before you can edit the XML configuration directly, you need to enable XML editi
 Now you'll modify the video device settings for your virtual machine:
 
 1. **Open your virtual machine settings:**
-   - In virt-manager, select your virtual machine from the list
-   - Click the **"Open"** button (or double-click the VM) to view its details
-   - Make sure the VM is **shut down** (not running) - you cannot edit hardware settings while the VM is running
+- In virt-manager, select your virtual machine from the list
+- Click the **"Open"** button (or double-click the VM) to view its details
+- Make sure the VM is **shut down** (not running) - you cannot edit hardware settings while the VM is running
 
 2. **Access the Video settings:**
-   - Click on **"Video"** in the left sidebar (under the hardware list)
-   - You should see a video device listed (usually "Video - virtio" or similar)
+- Click on **"Video"** in the left sidebar (under the hardware list)
+- You should see a video device listed (usually "Video - virtio" or similar)
 
 3. **Open the XML tab:**
-   - At the bottom of the Video settings window, click on the **"XML"** tab
-   - You'll see the current XML configuration for the video device
+- At the bottom of the Video settings window, click on the **"XML"** tab
+- You'll see the current XML configuration for the video device
 
 4. **Replace the XML content:**
-   - Select all the existing XML content in the XML tab (you can use Ctrl+A)
-   - Delete it
-   - Paste the following XML configuration:
+- Select all the existing XML content in the XML tab (you can use Ctrl+A)
+- Delete it
+- Paste the following XML configuration:
 
 ```xml
 <video>
@@ -834,30 +834,30 @@ Now you'll modify the video device settings for your virtual machine:
 **What each part means:**
 - `<video>`: The video device element
 - `<driver iommu="on" ats="on" packed="on"/>`: GPU driver settings
-  - `iommu="on"`: Enables Input/Output Memory Management Unit (allows direct GPU access)
-  - `ats="on"`: Enables Address Translation Services (improves performance)
-  - `packed="on"`: Enables packed virtqueues (improves virtio performance)
+- `iommu="on"`: Enables Input/Output Memory Management Unit (allows direct GPU access)
+- `ats="on"`: Enables Address Translation Services (improves performance)
+- `packed="on"`: Enables packed virtqueues (improves virtio performance)
 - `<model type="virtio" heads="1" primary="yes">`: Video model configuration
-  - `type="virtio"`: Uses virtio video device (paravirtualized, better performance)
-  - `heads="1"`: Number of display heads (monitors)
-  - `primary="yes"`: Makes this the primary display
+- `type="virtio"`: Uses virtio video device (paravirtualized, better performance)
+- `heads="1"`: Number of display heads (monitors)
+- `primary="yes"`: Makes this the primary display
 - `<acceleration accel3d="yes"/>`: Enables 3D acceleration
 - `<address type="pci" ...>`: PCI bus address for the device
 
 5. **Apply the changes:**
-   - Click **"Apply"** or **"OK"** to save the changes
+- Click **"Apply"** or **"OK"** to save the changes
 
 ### Step 3: Remove the Spice Graphics Server
 
 The default Spice graphics server needs to be removed and replaced:
 
 1. **Find the Graphics device:**
-   - In your VM settings, look for **"Graphics"** or **"Display"** in the hardware list
-   - Select it
+- In your VM settings, look for **"Graphics"** or **"Display"** in the hardware list
+- Select it
 
 2. **Remove the device:**
-   - Click the **"Remove"** button (usually at the bottom left of the settings window)
-   - Confirm the removal if prompted
+- Click the **"Remove"** button (usually at the bottom left of the settings window)
+- Confirm the removal if prompted
 
 **What this does:**
 - Removes the default Spice display server
@@ -868,19 +868,19 @@ The default Spice graphics server needs to be removed and replaced:
 Now you'll add a new graphics device configured for GPU acceleration:
 
 1. **Add a new Graphics device:**
-   - At the bottom left of the VM settings window, click **"Add Hardware"** or the **"+"** button
-   - In the "Add New Virtual Hardware" window, select **"Graphics"** from the list
-   - Click **"Add"**
+- At the bottom left of the VM settings window, click **"Add Hardware"** or the **"+"** button
+- In the "Add New Virtual Hardware" window, select **"Graphics"** from the list
+- Click **"Add"**
 
 2. **Configure the new Graphics device:**
-   - The new Graphics device should appear in your hardware list
-   - Select it
-   - Click on the **"XML"** tab at the bottom
+- The new Graphics device should appear in your hardware list
+- Select it
+- Click on the **"XML"** tab at the bottom
 
 3. **Replace the XML content:**
-   - Select all the existing XML content
-   - Delete it
-   - Paste the following XML configuration:
+- Select all the existing XML content
+- Delete it
+- Paste the following XML configuration:
 
 ```xml
 <graphics type="egl-headless">
@@ -890,14 +890,14 @@ Now you'll add a new graphics device configured for GPU acceleration:
 
 **What each part means:**
 - `<graphics type="egl-headless">`: Graphics device configuration
-  - `type="egl-headless"`: Uses EGL (Embedded-System Graphics Library) in headless mode
-  - Headless means it doesn't create a display window, but allows GPU access
+- `type="egl-headless"`: Uses EGL (Embedded-System Graphics Library) in headless mode
+- Headless means it doesn't create a display window, but allows GPU access
 - `<gl rendernode="/dev/nvidia0"/>`: OpenGL configuration
-  - `rendernode="/dev/nvidia0"`: Points to your NVIDIA GPU device
-  - This allows the VM to use your NVIDIA GPU for rendering
+- `rendernode="/dev/nvidia0"`: Points to your NVIDIA GPU device
+- This allows the VM to use your NVIDIA GPU for rendering
 
 4. **Apply the changes:**
-   - Click **"Apply"** or **"OK"** to save
+- Click **"Apply"** or **"OK"** to save
 
 **Note:** If you have multiple NVIDIA GPUs, you might need to use `/dev/nvidia1`, `/dev/nvidia2`, etc. You can check available devices with:
 ```bash
@@ -909,15 +909,15 @@ ls -la /dev/nvidia*
 Finally, add a standard Spice graphics device for the display:
 
 1. **Add another Graphics device:**
-   - Click **"Add Hardware"** or the **"+"** button again
-   - Select **"Graphics"** from the list
-   - Click **"Add"**
+- Click **"Add Hardware"** or the **"+"** button again
+- Select **"Graphics"** from the list
+- Click **"Add"**
 
 2. **Keep default settings:**
-   - Select the new Graphics device
-   - **Do NOT modify anything** - leave all settings at their defaults
-   - The default type should be "Spice server"
-   - Just click **"Apply"** or **"OK"**
+- Select the new Graphics device
+- **Do NOT modify anything** - leave all settings at their defaults
+- The default type should be "Spice server"
+- Just click **"Apply"** or **"OK"**
 
 **What this does:**
 - Adds back a Spice display server for viewing the VM's screen
@@ -929,18 +929,18 @@ Finally, add a standard Spice graphics device for the display:
 After making all these changes:
 
 1. **Review your hardware list:**
-   - You should see:
-     - One Video device (virtio with acceleration)
-     - Two Graphics devices (one EGL headless, one Spice)
+- You should see:
+- One Video device (virtio with acceleration)
+- Two Graphics devices (one EGL headless, one Spice)
 
 2. **Start your virtual machine:**
-   - Close the VM settings window
-   - Start your virtual machine
-   - The VM should now have GPU acceleration enabled
+- Close the VM settings window
+- Start your virtual machine
+- The VM should now have GPU acceleration enabled
 
 3. **Test GPU acceleration:**
-   - Install GPU drivers inside your guest OS (the OS running in the VM)
-   - Run GPU-intensive applications to verify acceleration is working
+- Install GPU drivers inside your guest OS (the OS running in the VM)
+- Run GPU-intensive applications to verify acceleration is working
 
 **Important Notes:**
 - Make sure your VM is shut down before making hardware changes
@@ -974,14 +974,14 @@ Before you begin, you need:
 
 **Hardware Requirements:**
 - **CPU with IOMMU support:**
-  - Intel processors: Must support **VT-d** (Virtualization Technology for Directed I/O)
-  - AMD processors: Must support **AMD-V/IOMMU** (Input/Output Memory Management Unit)
+- Intel processors: Must support **VT-d** (Virtualization Technology for Directed I/O)
+- AMD processors: Must support **AMD-V/IOMMU** (Input/Output Memory Management Unit)
 - **NVMe drive:** The physical NVMe drive you want to pass through to the VM
 
 **BIOS/UEFI Configuration:**
 - **Enable IOMMU in BIOS/UEFI:**
-  - Intel: Enable **VT-d** (Virtualization Technology for Directed I/O)
-  - AMD: Enable **SVM/IOMMU** (Secure Virtual Machine/IOMMU)
+- Intel: Enable **VT-d** (Virtualization Technology for Directed I/O)
+- AMD: Enable **SVM/IOMMU** (Secure Virtual Machine/IOMMU)
 - Access your BIOS/UEFI settings during boot (usually F2, F10, F12, or Delete key)
 - Look for virtualization settings in Advanced or CPU Configuration menus
 
@@ -1011,11 +1011,11 @@ lspci -nn | grep -i nvme
 
 **What you need from this output:**
 - **PCI Bus Address:** `04:00.0` (the first part before the device name)
-  - This tells the system where the device is located on the PCI bus
+- This tells the system where the device is located on the PCI bus
 - **Vendor and Device ID:** `144d:a808` (the numbers in brackets at the end)
-  - `144d` is the vendor ID (Samsung in this case)
-  - `a808` is the device ID (specific model)
-  - You'll need this in the format `144d:a808` for configuration
+- `144d` is the vendor ID (Samsung in this case)
+- `a808` is the device ID (specific model)
+- You'll need this in the format `144d:a808` for configuration
 
 **If you have multiple NVMe drives:**
 The command will show all of them. Make sure you identify the correct one by:
@@ -1034,17 +1034,17 @@ You need to add kernel parameters to enable IOMMU and bind your NVMe drive to th
 
 **Required Parameters:**
 - **Enable IOMMU:**
-  - Intel: `intel_iommu=on`
-  - AMD: `amd_iommu=on`
+- Intel: `intel_iommu=on`
+- AMD: `amd_iommu=on`
 - **Passthrough mode:** `iommu=pt`
-  - `pt` stands for "passthrough" mode
-  - This optimizes IOMMU for device passthrough
+- `pt` stands for "passthrough" mode
+- This optimizes IOMMU for device passthrough
 - **Bind NVMe to VFIO:** `vfio-pci.ids=144d:a808`
-  - Replace `144d:a808` with your actual vendor:device ID from Step 1
-  - This tells the kernel to use the VFIO driver for your NVMe controller
+- Replace `144d:a808` with your actual vendor:device ID from Step 1
+- This tells the kernel to use the VFIO driver for your NVMe controller
 - **Optional ACS override (for grouping issues):** `pcie_acs_override=multifunction`
-  - Only needed if you have IOMMU grouping issues
-  - ACS (Access Control Services) override helps with device grouping
+- Only needed if you have IOMMU grouping issues
+- ACS (Access Control Services) override helps with device grouping
 
 **Complete parameter string example:**
 ```
@@ -1314,18 +1314,18 @@ lspci | grep -i nvme
    ```bash
    cat /proc/cmdline
    ```
-   Check if your IOMMU parameters are present. If not, your bootloader configuration wasn't applied correctly.
+Check if your IOMMU parameters are present. If not, your bootloader configuration wasn't applied correctly.
 
 2. **Check for typos in vendor:device ID:**
-   - Make sure you used the correct format: `vfio-pci.ids=XXXX:YYYY`
-   - Verify the ID with: `lspci -nn | grep -i nvme`
-   - The format should be exactly `vendor:device` (e.g., `144d:a808`)
+- Make sure you used the correct format: `vfio-pci.ids=XXXX:YYYY`
+- Verify the ID with: `lspci -nn | grep -i nvme`
+- The format should be exactly `vendor:device` (e.g., `144d:a808`)
 
 3. **Verify IOMMU is enabled:**
    ```bash
    dmesg | grep -i iommu
    ```
-   You should see messages indicating IOMMU is enabled. If not, check BIOS settings.
+You should see messages indicating IOMMU is enabled. If not, check BIOS settings.
 
 4. **Manually unbind and bind to VFIO (temporary fix):**
    ```bash
@@ -1333,7 +1333,7 @@ lspci | grep -i nvme
    echo "0000:04:00.0" | sudo tee /sys/bus/pci/drivers/nvme/unbind
    echo "144d a808" | sudo tee /sys/bus/pci/drivers/vfio-pci/new_id
    ```
-   **Note:** This is temporary and will be lost on reboot. Fix the kernel parameters for a permanent solution.
+**Note:** This is temporary and will be lost on reboot. Fix the kernel parameters for a permanent solution.
 
 #### Issue: VM Won't Boot with NVMe Passthrough
 
@@ -1347,23 +1347,23 @@ lspci | grep -i nvme
    ```bash
    lspci -nnk -s 04:00.0
    ```
-   Must show "Kernel driver in use: vfio-pci"
+Must show "Kernel driver in use: vfio-pci"
 
 2. **Check IOMMU groups:**
    ```bash
    find /sys/kernel/iommu_groups/ -type l | sort -V
    ```
-   Your NVMe device should be in its own IOMMU group or with devices that can be safely passed through together.
+Your NVMe device should be in its own IOMMU group or with devices that can be safely passed through together.
 
 3. **Verify VM firmware:**
-   - Make sure your VM is using OVMF (UEFI) firmware, not BIOS
-   - Check in virt-manager: VM Settings → Overview → Firmware
+- Make sure your VM is using OVMF (UEFI) firmware, not BIOS
+- Check in virt-manager: VM Settings → Overview → Firmware
 
 4. **Check VM logs:**
    ```bash
    sudo journalctl -u libvirtd -n 50
    ```
-   Look for error messages related to the PCI device.
+Look for error messages related to the PCI device.
 
 #### Issue: NVMe Not Detected Inside VM
 
@@ -1373,18 +1373,18 @@ lspci | grep -i nvme
 
 **Solutions:**
 1. **Verify the device is attached in virt-manager:**
-   - Open VM settings
-   - Check that the PCI Host Device appears in the hardware list
-   - Make sure it's enabled (checkbox is checked)
+- Open VM settings
+- Check that the PCI Host Device appears in the hardware list
+- Make sure it's enabled (checkbox is checked)
 
 2. **Check guest OS support:**
-   - Some older operating systems may not have NVMe drivers
-   - Windows may need NVMe drivers installed
-   - Linux should detect it automatically
+- Some older operating systems may not have NVMe drivers
+- Windows may need NVMe drivers installed
+- Linux should detect it automatically
 
 3. **Verify the device is actually passed through:**
-   - Inside the VM, run: `lspci | grep -i nvme`
-   - If nothing appears, the passthrough didn't work
+- Inside the VM, run: `lspci | grep -i nvme`
+- If nothing appears, the passthrough didn't work
 
 #### Issue: Host Can't Access NVMe After VM Shutdown
 
@@ -1394,8 +1394,8 @@ lspci | grep -i nvme
 
 **Solutions:**
 1. **Fully power off the VM:**
-   - Don't just restart - do a complete shutdown
-   - Some NVMe controllers need a full power cycle to reset
+- Don't just restart - do a complete shutdown
+- Some NVMe controllers need a full power cycle to reset
 
 2. **Manually unbind from VFIO:**
    ```bash
@@ -1405,8 +1405,8 @@ lspci | grep -i nvme
    ```
 
 3. **Reboot the host system:**
-   - This will reset all PCI devices
-   - The drive should be available again after reboot
+- This will reset all PCI devices
+- The drive should be available again after reboot
 
 **Prevention:**
 - Consider using a dedicated NVMe drive for passthrough
@@ -1422,8 +1422,8 @@ lspci | grep -i nvme
 
 **Solutions:**
 1. **Use ACS override (already included in our configuration):**
-   - The `pcie_acs_override=multifunction` parameter should help
-   - If still having issues, try: `pcie_acs_override=downstream,multifunction`
+- The `pcie_acs_override=multifunction` parameter should help
+- If still having issues, try: `pcie_acs_override=downstream,multifunction`
 
 2. **Check IOMMU group:**
    ```bash
@@ -1434,8 +1434,8 @@ lspci | grep -i nvme
    ```
 
 3. **Pass through the entire group:**
-   - If necessary, you may need to pass through all devices in the IOMMU group
-   - This is usually safe if they're all related (like a PCIe switch)
+- If necessary, you may need to pass through all devices in the IOMMU group
+- This is usually safe if they're all related (like a PCIe switch)
 
 #### Issue: Performance Not as Expected
 
@@ -1445,20 +1445,20 @@ lspci | grep -i nvme
 
 **Solutions:**
 1. **Verify direct passthrough:**
-   - Make sure you're using PCI Host Device, not a virtual disk
-   - Check that the device shows "vfio-pci" driver on the host
+- Make sure you're using PCI Host Device, not a virtual disk
+- Check that the device shows "vfio-pci" driver on the host
 
 2. **Check CPU pinning:**
-   - Consider pinning VM vCPUs to specific physical cores
-   - This can improve performance by reducing CPU migration
+- Consider pinning VM vCPUs to specific physical cores
+- This can improve performance by reducing CPU migration
 
 3. **Verify NUMA topology (if applicable):**
-   - On multi-socket systems, ensure the VM and NVMe are on the same NUMA node
-   - Check with: `numactl --hardware`
+- On multi-socket systems, ensure the VM and NVMe are on the same NUMA node
+- Check with: `numactl --hardware`
 
 4. **Check for host system load:**
-   - High CPU usage on the host can affect VM performance
-   - Monitor with: `htop` or `top`
+- High CPU usage on the host can affect VM performance
+- Monitor with: `htop` or `top`
 
 ---
 
@@ -1475,7 +1475,7 @@ lspci | grep -i nvme
    ```bash
    sudo systemctl status libvirtd
    ```
-   If it's not running, start it:
+If it's not running, start it:
    ```bash
    sudo systemctl start libvirtd
    ```
@@ -1484,11 +1484,11 @@ lspci | grep -i nvme
    ```bash
    groups
    ```
-   You should see `libvirt` in the list. If not, add yourself:
+You should see `libvirt` in the list. If not, add yourself:
    ```bash
    sudo usermod -aG libvirt $USER
    ```
-   Then log out and log back in (or reboot) for the change to take effect.
+Then log out and log back in (or reboot) for the change to take effect.
 
 ### Issue: Virtual machines can't connect to the network
 
@@ -1501,7 +1501,7 @@ lspci | grep -i nvme
    ```bash
    sudo systemctl status iptables
    ```
-   If it's not running, start it:
+If it's not running, start it:
    ```bash
    sudo systemctl start iptables
    sudo systemctl enable iptables
@@ -1513,10 +1513,10 @@ lspci | grep -i nvme
    ```
 
 3. **Check the default network in virt-manager:**
-   - Open virt-manager
-   - Right-click on "QEMU/KVM" connection → "Details"
-   - Go to the "Virtual Networks" tab
-   - Make sure the "default" network is active (should show as "Active")
+- Open virt-manager
+- Right-click on "QEMU/KVM" connection → "Details"
+- Go to the "Virtual Networks" tab
+- Make sure the "default" network is active (should show as "Active")
 
 ### Issue: "Permission denied" errors
 
@@ -1529,13 +1529,13 @@ lspci | grep -i nvme
    ```bash
    sudo usermod -aG libvirt $USER
    ```
-   Then log out and log back in.
+Then log out and log back in.
 
 2. **Verify group membership:**
    ```bash
    groups
    ```
-   You should see `libvirt` in the output.
+You should see `libvirt` in the output.
 
 ### Issue: Services won't start
 
@@ -1549,13 +1549,13 @@ lspci | grep -i nvme
    sudo systemctl status libvirtd
    sudo journalctl -xe
    ```
-   Look for specific error messages that can help identify the problem.
+Look for specific error messages that can help identify the problem.
 
 2. **Verify packages are installed:**
    ```bash
    pacman -Q virt-manager qemu-full
    ```
-   If packages are missing, reinstall them.
+If packages are missing, reinstall them.
 
 ---
 

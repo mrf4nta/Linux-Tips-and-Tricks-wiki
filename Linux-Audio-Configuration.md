@@ -1,10 +1,10 @@
-# 🔊 Linux Audio Configuration Guide
+# Linux Audio Configuration Guide
 
 Complete beginner-friendly guide to audio configuration on Linux, covering Arch Linux, CachyOS, and other distributions including PulseAudio, PipeWire, ALSA, device management, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Audio](#understanding-linux-audio)
 2. [PulseAudio Configuration](#pulseaudio-configuration)
@@ -17,26 +17,26 @@ Complete beginner-friendly guide to audio configuration on Linux, covering Arch 
 
 ---
 
-## 🎯 Understanding Linux Audio
+## Understanding Linux Audio
 
 ### Linux Audio Stack
 
 **Linux audio** uses multiple layers:
 
 1. **ALSA (Advanced Linux Sound Architecture)**
-   - Low-level audio driver
-   - Direct communication with sound hardware
-   - Kernel level (closest to hardware)
+- Low-level audio driver
+- Direct communication with sound hardware
+- Kernel level (closest to hardware)
 
 2. **PulseAudio or PipeWire**
-   - Sound server (audio manager)
-   - Manages audio streams, mixing, routing
-   - User level (application interface)
+- Sound server (audio manager)
+- Manages audio streams, mixing, routing
+- User level (application interface)
 
 3. **Applications**
-   - Programs you use (browser, music player, etc.)
-   - Produces audio
-   - Application level
+- Programs you use (browser, music player, etc.)
+- Produces audio
+- Application level
 
 **How it works:**
 ```
@@ -62,7 +62,7 @@ Application → PulseAudio/PipeWire → ALSA → Hardware
 
 ---
 
-## 🔊 PulseAudio Configuration
+## PulseAudio Configuration
 
 ### Install PulseAudio
 
@@ -112,7 +112,7 @@ pavucontrol
 
 ---
 
-## 🎵 PipeWire Configuration
+## PipeWire Configuration
 
 ### Install PipeWire
 
@@ -153,7 +153,7 @@ systemctl --user status pipewire
 
 ---
 
-## 🎚️ ALSA Configuration
+## ALSA Configuration
 
 ### ALSA Basics
 
@@ -180,7 +180,7 @@ sudo vim /etc/asound.conf
 
 ---
 
-## 🎧 Audio Device Management
+## Audio Device Management
 
 ### List Audio Devices
 
@@ -210,7 +210,7 @@ pactl set-default-source source-name
 
 ---
 
-## 📻 Bluetooth Audio
+## Bluetooth Audio
 
 ### Setup Bluetooth Audio
 
@@ -233,7 +233,7 @@ pulseaudio -k && pulseaudio --start
 
 ---
 
-## 🎤 Microphone Configuration
+## Microphone Configuration
 
 ### Test Microphone
 
@@ -264,7 +264,7 @@ pactl set-source-volume source-name 100%
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Sound
 
@@ -309,13 +309,13 @@ sudo usermod -aG audio username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered audio configuration for Arch Linux, CachyOS, and other distributions, including PulseAudio, PipeWire, ALSA, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bluetooth Configuration](Linux-Bluetooth-Configuration)** - Bluetooth setup
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup

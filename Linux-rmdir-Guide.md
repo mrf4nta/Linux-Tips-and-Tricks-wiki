@@ -1,10 +1,10 @@
-# 🗂️ Linux rmdir Guide
+# Linux rmdir Guide
 
 Complete beginner-friendly guide to rmdir on Linux, covering Arch Linux, CachyOS, and other distributions including directory removal, empty directory deletion, and directory cleanup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [rmdir Basics](#rmdir-basics)
 2. [Removing Directories](#removing-directories)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to rmdir on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🗂️ rmdir Basics
+## rmdir Basics
 
 ### Remove Directory
 
@@ -40,7 +40,7 @@ rmdir dir1 dir2 dir3
 
 ---
 
-## 📂 Removing Directories
+## Removing Directories
 
 ### Empty Only
 
@@ -66,7 +66,7 @@ rmdir mydir
 
 ---
 
-## 🗑️ Empty Directories
+## Empty Directories
 
 ### Check First
 
@@ -94,7 +94,7 @@ rmdir -p path/to/empty/dir
 
 ---
 
-## 🌳 Parent Directories
+## Parent Directories
 
 ### Remove Parents
 
@@ -120,7 +120,7 @@ rmdir --ignore-fail-on-non-empty mydir
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### rmdir Not Found
 
@@ -136,13 +136,13 @@ which rmdir
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered rmdir usage, directory removal, and empty directory deletion for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rm Guide](Linux-rm-Guide)** - Remove files and directories
 - **[mkdir Guide](Linux-mkdir-Guide)** - Create directories

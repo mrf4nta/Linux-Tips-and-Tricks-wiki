@@ -1,10 +1,10 @@
-# 🎨 CachyOS Fonts and Themes Guide
+# CachyOS Fonts and Themes Guide
 
 Complete beginner-friendly guide to customizing fonts and themes on CachyOS, including font installation, theme installation, and desktop environment customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Fonts and Themes](#understanding-fonts-and-themes)
 2. [Font Management](#font-management)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to customizing fonts and themes on CachyOS, inc
 
 ---
 
-## 🎯 Understanding Fonts and Themes
+## Understanding Fonts and Themes
 
 ### What are Fonts and Themes?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to customizing fonts and themes on CachyOS, inc
 
 ---
 
-## 📝 Font Management
+## Font Management
 
 ### Installing Fonts
 
@@ -110,7 +110,7 @@ fc-match "Font Name"
 
 ---
 
-## 🎨 Theme Installation
+## Theme Installation
 
 ### Installing Themes
 
@@ -160,7 +160,7 @@ sudo pacman -S adwaita-dark materia-gtk-theme
 
 ---
 
-## 🖥️ Desktop Environment Customization
+## Desktop Environment Customization
 
 ### GNOME Themes
 
@@ -222,7 +222,7 @@ sudo pacman -S xfce4-themes
 
 ---
 
-## 🎯 Icon Themes
+## Icon Themes
 
 ### Installing Icon Themes
 
@@ -274,7 +274,7 @@ sudo pacman -S adwaita-icon-theme
 
 ---
 
-## 🖱️ Cursor Themes
+## Cursor Themes
 
 ### Installing Cursor Themes
 
@@ -313,7 +313,7 @@ sudo pacman -S adwaita-icon-theme
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Fonts Not Appearing
 
@@ -387,7 +387,7 @@ ls ~/.local/share/icons/
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE configuration
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - System customization
@@ -396,7 +396,7 @@ ls ~/.local/share/icons/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

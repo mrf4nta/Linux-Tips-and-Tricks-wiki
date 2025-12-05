@@ -1,10 +1,10 @@
-# ✅ Linux yes Guide
+# Linux yes Guide
 
 Complete beginner-friendly guide to yes on Linux, covering Arch Linux, CachyOS, and other distributions including automatic yes responses, infinite output, and command automation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [yes Basics](#yes-basics)
 2. [Automatic Responses](#automatic-responses)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to yes on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## ✅ yes Basics
+## yes Basics
 
 ### Default Output
 
@@ -40,7 +40,7 @@ yes
 
 ---
 
-## 🤖 Automatic Responses
+## Automatic Responses
 
 ### Pipe to Commands
 
@@ -67,7 +67,7 @@ yes | rm -i *
 
 ---
 
-## 💬 Custom Messages
+## Custom Messages
 
 ### Custom Text
 
@@ -93,7 +93,7 @@ yes "This is a test"
 
 ---
 
-## ♾️ Infinite Output
+## Infinite Output
 
 ### Continuous Output
 
@@ -119,7 +119,7 @@ yes | head -10
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### yes Not Found
 
@@ -135,13 +135,13 @@ which yes
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered yes usage, automatic responses, and command automation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[xargs Guide](Linux-xargs-Guide)** - Command building

@@ -1,10 +1,10 @@
-# 📝 Linux printf Guide
+# Linux printf Guide
 
 Complete beginner-friendly guide to printf on Linux, covering Arch Linux, CachyOS, and other distributions including formatted output, string formatting, and output control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [printf Basics](#printf-basics)
 2. [Format Specifiers](#format-specifiers)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to printf on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📝 printf Basics
+## printf Basics
 
 ### Formatted Output
 
@@ -40,7 +40,7 @@ printf "Name: %s, Age: %d\n" "John" 30
 
 ---
 
-## 🎨 Format Specifiers
+## Format Specifiers
 
 ### Common Specifiers
 
@@ -74,7 +74,7 @@ printf "%10.2f\n" 3.14159
 
 ---
 
-## 📄 String Formatting
+## String Formatting
 
 ### String Output
 
@@ -109,7 +109,7 @@ printf "%5d\n" 42
 
 ---
 
-## 🔢 Numeric Formatting
+## Numeric Formatting
 
 ### Integer Formats
 
@@ -146,7 +146,7 @@ printf "%g\n" 3.14
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### printf Not Found
 
@@ -162,13 +162,13 @@ which printf
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered printf usage, formatted output, and string formatting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[echo Guide](Linux-echo-Guide)** - Text output
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

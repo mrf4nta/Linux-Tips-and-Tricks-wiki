@@ -1,10 +1,10 @@
-# 📝 Linux strings Guide
+# Linux strings Guide
 
 Complete beginner-friendly guide to strings on Linux, covering Arch Linux, CachyOS, and other distributions including extracting printable strings, binary file analysis, and text extraction.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [strings Basics](#strings-basics)
 2. [Extracting Strings](#extracting-strings)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to strings on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📝 strings Basics
+## strings Basics
 
 ### Extract Strings
 
@@ -40,7 +40,7 @@ strings -n 10 file.bin
 
 ---
 
-## 🔍 Extracting Strings
+## Extracting Strings
 
 ### Default Behavior
 
@@ -66,7 +66,7 @@ strings file.bin > strings.txt
 
 ---
 
-## 📦 Binary Files
+## Binary Files
 
 ### Binary Analysis
 
@@ -92,7 +92,7 @@ strings -a file.bin
 
 ---
 
-## 🚀 Advanced Usage
+## Advanced Usage
 
 ### Encoding
 
@@ -118,7 +118,7 @@ strings -t x file.bin
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### strings Not Found
 
@@ -134,13 +134,13 @@ which strings
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered strings usage, string extraction, and binary file analysis for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[hexdump Guide](Linux-hexdump-Guide)** - Hex dump
 - **[od Guide](Linux-od-Guide)** - Octal dump

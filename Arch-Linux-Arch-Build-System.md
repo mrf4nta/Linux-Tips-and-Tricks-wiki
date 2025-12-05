@@ -1,10 +1,10 @@
-# 🔨 Arch Linux Arch Build System Guide
+# Arch Linux Arch Build System Guide
 
 Complete beginner-friendly guide to the Arch Build System (ABS), including building packages from source, creating custom packages, and PKGBUILD creation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ABS](#understanding-abs)
 2. [Installing ABS](#installing-abs)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to the Arch Build System (ABS), including build
 
 ---
 
-## 🎯 Understanding ABS
+## Understanding ABS
 
 ### What is ABS?
 
@@ -27,7 +27,7 @@ Complete beginner-friendly guide to the Arch Build System (ABS), including build
 
 ---
 
-## 🔧 Installing ABS
+## Installing ABS
 
 ### Install Tools
 
@@ -43,7 +43,7 @@ sudo pacman -S asp
 
 ---
 
-## 📦 Building Packages
+## Building Packages
 
 ### Get PKGBUILD
 
@@ -77,7 +77,7 @@ makepkg -si
 
 ---
 
-## ✍️ Creating PKGBUILDs
+## Creating PKGBUILDs
 
 ### PKGBUILD Structure
 
@@ -109,7 +109,7 @@ package() {
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Build Failures
 
@@ -125,13 +125,13 @@ makepkg -c
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ABS, building packages, and creating PKGBUILDs.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development

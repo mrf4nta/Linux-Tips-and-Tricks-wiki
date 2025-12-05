@@ -1,10 +1,10 @@
-# 🔄 Arch Linux Proxy Servers Guide
+# Arch Linux Proxy Servers Guide
 
 Complete beginner-friendly guide to proxy servers on Arch Linux, including Squid, and proxy server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Squid Setup](#squid-setup)
 2. [Proxy Configuration](#proxy-configuration)
@@ -12,7 +12,7 @@ Complete beginner-friendly guide to proxy servers on Arch Linux, including Squid
 
 ---
 
-## 🦑 Squid Setup
+## Squid Setup
 
 ### Install Squid
 
@@ -46,7 +46,7 @@ http_access allow localnet
 
 ---
 
-## ⚙️ Proxy Configuration
+## Proxy Configuration
 
 ### Test Proxy
 
@@ -59,7 +59,7 @@ curl -x http://localhost:3128 http://example.com
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Proxy Not Working
 
@@ -75,13 +75,13 @@ sudo tail -f /var/log/squid/access.log
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Squid, proxy configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Web Servers](Arch-Linux-Web-Servers)** - Web servers

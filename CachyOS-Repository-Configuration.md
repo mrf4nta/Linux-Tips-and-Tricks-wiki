@@ -1,10 +1,10 @@
-# 📦 CachyOS Repository Configuration Guide
+# CachyOS Repository Configuration Guide
 
 Complete beginner-friendly guide to configuring package repositories on CachyOS, including mirror selection, repository priorities, and optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Repositories](#understanding-repositories)
 2. [Repository Configuration File](#repository-configuration-file)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring package repositories on CachyOS,
 
 ---
 
-## 🎯 Understanding Repositories
+## Understanding Repositories
 
 ### What are Repositories?
 
@@ -57,7 +57,7 @@ Complete beginner-friendly guide to configuring package repositories on CachyOS,
 
 ---
 
-## ⚙️ Repository Configuration File
+## Repository Configuration File
 
 ### Configuration File Location
 
@@ -166,7 +166,7 @@ Usage = All
 
 ---
 
-## 🌐 Mirror Configuration
+## Mirror Configuration
 
 ### What are Mirrors?
 
@@ -244,7 +244,7 @@ sudo mv /tmp/mirrorlist.ranked /etc/pacman.d/mirrorlist
 - Saves to temporary file
 - Replaces mirror list with ranked version
 
-**⚠️ Warning**: Backup original first:
+** Warning**: Backup original first:
 ```bash
 sudo cp /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.backup
 ```
@@ -299,7 +299,7 @@ curl -o /dev/null -s -w "%{time_total}\n" https://mirror.example.com/repo/x86_64
 
 ---
 
-## 📊 Repository Priorities
+## Repository Priorities
 
 ### What are Repository Priorities?
 
@@ -369,7 +369,7 @@ Priority = 25
 
 ---
 
-## 🚀 Optimizing Repository Performance
+## Optimizing Repository Performance
 
 ### Update Frequency
 
@@ -455,7 +455,7 @@ sudo pacman -S aria2
 
 ---
 
-## ➕ Adding Custom Repositories
+## Adding Custom Repositories
 
 ### When to Add Custom Repositories
 
@@ -465,7 +465,7 @@ sudo pacman -S aria2
 - **Third-party software**: Software from other sources
 - **Custom builds**: Your own package builds
 
-**⚠️ Warning**: Only add repositories you trust!
+** Warning**: Only add repositories you trust!
 
 ### Adding a Repository
 
@@ -517,7 +517,7 @@ Server = https://cdn-mirror.chaotic.cx/$repo/$arch
 SigLevel = Never
 ```
 
-**⚠️ Warning**: `SigLevel = Never` disables signature checking (less secure)
+** Warning**: `SigLevel = Never` disables signature checking (less secure)
 
 **Update (use -Syu for full update):**
 ```bash
@@ -527,7 +527,7 @@ sudo pacman -Syu
 
 ---
 
-## 🔍 Troubleshooting Repository Issues
+## Troubleshooting Repository Issues
 
 ### Repository Not Found
 
@@ -544,16 +544,16 @@ error: failed retrieving file 'package.pkg.tar.zst' from mirror: The requested U
    ```
 
 2. **Check mirror status:**
-   - Mirror may be down
-   - Try different mirror
-   - Check CachyOS website
+- Mirror may be down
+- Try different mirror
+- Check CachyOS website
 
 3. **Check repository configuration:**
    ```bash
    cat /etc/pacman.conf
    ```
-   - Verify repository is enabled
-   - Check mirror list
+- Verify repository is enabled
+- Check mirror list
 
 ### Slow Downloads
 
@@ -569,13 +569,13 @@ error: failed retrieving file 'package.pkg.tar.zst' from mirror: The requested U
    ```
 
 2. **Change mirror:**
-   - Edit mirror list
-   - Move faster mirrors to top
-   - Test different mirrors
+- Edit mirror list
+- Move faster mirrors to top
+- Test different mirrors
 
 3. **Enable parallel downloads:**
-   - Add `ParallelDownloads = 5` to pacman.conf
-   - Faster package installation
+- Add `ParallelDownloads = 5` to pacman.conf
+- Faster package installation
 
 ### Signature Errors
 
@@ -597,8 +597,8 @@ error: package-name: signature from "..." is unknown trust
    ```
 
 3. **Check repository signature:**
-   - Verify repository is signed
-   - Check SigLevel in pacman.conf
+- Verify repository is signed
+- Check SigLevel in pacman.conf
 
 ### Repository Sync Errors
 
@@ -614,8 +614,8 @@ error: failed to synchronize all databases
    ```
 
 2. **Check mirror availability:**
-   - Test mirror manually
-   - Try different mirror
+- Test mirror manually
+- Try different mirror
 
 3. **Clear package cache:**
    ```bash
@@ -629,7 +629,7 @@ error: failed to synchronize all databases
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Package Management Guide](CachyOS-Package-Management)** - Package management
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
@@ -638,7 +638,7 @@ error: failed to synchronize all databases
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

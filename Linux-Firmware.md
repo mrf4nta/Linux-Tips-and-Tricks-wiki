@@ -1,10 +1,10 @@
-# 🔧 Linux Firmware Guide
+# Linux Firmware Guide
 
 Complete beginner-friendly guide to firmware on Linux, covering Arch Linux, CachyOS, and other distributions including firmware installation, updates, and hardware firmware management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Firmware](#understanding-firmware)
 2. [Installing Firmware](#installing-firmware)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to firmware on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding Firmware
+## Understanding Firmware
 
 ### What is Firmware?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to firmware on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 Installing Firmware
+## Installing Firmware
 
 ### Install Base Firmware
 
@@ -60,7 +60,7 @@ sudo dnf install linux-firmware
 
 ---
 
-## ⚡ CPU Microcode
+## CPU Microcode
 
 ### Install Microcode
 
@@ -104,7 +104,7 @@ sudo bootctl update
 
 ---
 
-## 🔄 Firmware Updates
+## Firmware Updates
 
 ### Update Firmware
 
@@ -134,7 +134,7 @@ pacman -Q linux-firmware
 
 ---
 
-## 🔧 Hardware-Specific Firmware
+## Hardware-Specific Firmware
 
 ### GPU Firmware
 
@@ -166,7 +166,7 @@ ls /lib/firmware/ | grep -i network
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Firmware Not Loading
 
@@ -194,13 +194,13 @@ yay -S firmware-package
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered firmware for Arch Linux, CachyOS, and other distributions, including installation, CPU microcode, and firmware updates.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU setup

@@ -1,10 +1,10 @@
-# 🗑️ Linux groupdel Guide
+# Linux groupdel Guide
 
 Complete beginner-friendly guide to groupdel on Linux, covering Arch Linux, CachyOS, and other distributions including deleting groups, removing groups, and group cleanup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding groupdel](#understanding-groupdel)
 2. [Deleting Groups](#deleting-groups)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to groupdel on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding groupdel
+## Understanding groupdel
 
 ### What is groupdel?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to groupdel on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🗑️ Deleting Groups
+## Deleting Groups
 
 ### Basic Deletion
 
@@ -62,7 +62,7 @@ sudo gpasswd -d username groupname
 
 ---
 
-## 🧹 Group Cleanup
+## Group Cleanup
 
 ### Remove Members
 
@@ -89,7 +89,7 @@ getent group groupname
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Delete Group
 
@@ -109,13 +109,13 @@ sudo groupdel groupname
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered groupdel usage, group deletion, and cleanup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[groupadd Guide](Linux-groupadd-Guide)** - Group creation
 - **[groupmod Guide](Linux-groupmod-Guide)** - Group modification

@@ -1,10 +1,10 @@
-# 👥 Linux User and Groups Guide
+# Linux User and Groups Guide
 
 Complete beginner-friendly guide to user and group management on Linux, covering Arch Linux, CachyOS, and other distributions including creating users, managing groups, permissions, and user administration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [User Management](#user-management)
 2. [Group Management](#group-management)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to user and group management on Linux, covering
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create User
 
@@ -60,7 +60,7 @@ sudo userdel -r username
 
 ---
 
-## 👥 Group Management
+## Group Management
 
 ### Create Group
 
@@ -98,7 +98,7 @@ sudo gpasswd -d username group-name
 
 ---
 
-## 🔐 Permissions
+## Permissions
 
 ### File Permissions
 
@@ -126,7 +126,7 @@ chmod -R 755 directory
 
 ---
 
-## 👨‍💼 User Administration
+## ‍ User Administration
 
 ### List Users
 
@@ -157,7 +157,7 @@ groups username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -184,13 +184,13 @@ sudo usermod -aG group-name username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered user and group management for Arch Linux, CachyOS, and other distributions, including creating users, managing groups, and permissions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[System Configuration](Linux-System-Configuration)** - System setup

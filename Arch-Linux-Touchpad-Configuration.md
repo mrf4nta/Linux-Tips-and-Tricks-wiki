@@ -1,10 +1,10 @@
-# 👆 Arch Linux Touchpad Configuration Guide
+# Arch Linux Touchpad Configuration Guide
 
 Complete beginner-friendly guide to configuring touchpads on Arch Linux, including gestures, sensitivity, multi-touch settings, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Touchpad Detection](#touchpad-detection)
 2. [libinput Configuration](#libinput-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring touchpads on Arch Linux, includi
 
 ---
 
-## 🔍 Touchpad Detection
+## Touchpad Detection
 
 ### Identify Touchpad
 
@@ -33,7 +33,7 @@ cat /proc/bus/input/devices | grep -i touchpad
 
 ---
 
-## ⚙️ libinput Configuration
+## libinput Configuration
 
 ### Install libinput
 
@@ -79,7 +79,7 @@ EndSection
 
 ---
 
-## 🖱️ Synaptics Configuration
+## Synaptics Configuration
 
 ### Install Synaptics
 
@@ -118,7 +118,7 @@ EndSection
 
 ---
 
-## 👆 Gestures
+## Gestures
 
 ### libinput-gestures
 
@@ -166,7 +166,7 @@ vim ~/.config/fusuma/config.yml
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Touchpad Not Working
 
@@ -205,13 +205,13 @@ xinput set-prop "Touchpad" "libinput Accel Speed" 0.5
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered touchpad configuration, libinput, Synaptics, gestures, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware
 - **[Arch Linux Laptop Configuration](Arch-Linux-Laptop-Configuration)** - Laptop setup

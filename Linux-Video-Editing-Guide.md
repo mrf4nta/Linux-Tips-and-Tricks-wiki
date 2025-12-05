@@ -1,10 +1,10 @@
-# 🎬 Linux Video Editing Guide
+# Linux Video Editing Guide
 
 Complete beginner-friendly guide to video editing on Linux, covering Arch Linux, CachyOS, and other distributions including Kdenlive, DaVinci Resolve, and other video editors.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Video Editing Software](#video-editing-software)
 2. [Kdenlive](#kdenlive)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to video editing on Linux, covering Arch Linux,
 
 ---
 
-## 🎬 Video Editing Software
+## Video Editing Software
 
 ### Popular Editors
 
@@ -29,7 +29,7 @@ Complete beginner-friendly guide to video editing on Linux, covering Arch Linux,
 
 ---
 
-## 🎞️ Kdenlive
+## Kdenlive
 
 ### Install Kdenlive
 
@@ -66,7 +66,7 @@ sudo dnf install kdenlive
 
 ---
 
-## 🎨 DaVinci Resolve
+## DaVinci Resolve
 
 ### Install DaVinci Resolve
 
@@ -82,7 +82,7 @@ sudo pacman -S fuse fuse-libs libxcrypt-compat
 
 ---
 
-## 🎥 Other Editors
+## Other Editors
 
 ### Olive
 
@@ -113,7 +113,7 @@ sudo pacman -S blender
 
 ---
 
-## ⚡ Hardware Acceleration
+## Hardware Acceleration
 
 ### Enable GPU Acceleration
 
@@ -135,7 +135,7 @@ sudo pacman -S mesa vulkan-radeon
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Playback Issues
 
@@ -160,13 +160,13 @@ ffmpeg -codecs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered video editing software installation and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[DaVinci Resolve Installation](DaVinci-Resolve-Installation)** - DaVinci Resolve
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration

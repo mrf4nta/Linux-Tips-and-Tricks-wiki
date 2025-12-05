@@ -1,10 +1,10 @@
-# 📝 Linux Emacs Guide
+# Linux Emacs Guide
 
 Complete beginner-friendly guide to Emacs text editor on Linux, covering Arch Linux, CachyOS, and other distributions including installation, basic usage, and configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Emacs Installation](#emacs-installation)
 2. [Emacs Basics](#emacs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Emacs text editor on Linux, covering Arch Li
 
 ---
 
-## 📦 Emacs Installation
+## Emacs Installation
 
 ### Install Emacs
 
@@ -57,7 +57,7 @@ emacs -nw filename.txt
 
 ---
 
-## ✏️ Emacs Basics
+## Emacs Basics
 
 ### Interface
 
@@ -77,7 +77,7 @@ emacs -nw filename.txt
 
 ---
 
-## ⌨️ Emacs Commands
+## ⌨ Emacs Commands
 
 ### File Operations
 
@@ -110,7 +110,7 @@ emacs -nw filename.txt
 
 ---
 
-## ⚙️ Emacs Configuration
+## Emacs Configuration
 
 ### Configuration File
 
@@ -141,7 +141,7 @@ vim ~/.emacs.d/init.el
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Emacs Not Starting
 
@@ -158,13 +158,13 @@ sudo pacman -S emacs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Emacs installation, basic usage, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Text Editors](Linux-Text-Editors)** - Text editors
 - **[Vim Guide](Linux-Vim-Guide)** - Vim editor

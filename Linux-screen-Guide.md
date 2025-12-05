@@ -1,10 +1,10 @@
-# 🖥️ Linux screen Guide
+# Linux screen Guide
 
 Complete beginner-friendly guide to screen on Linux, covering Arch Linux, CachyOS, and other distributions including terminal multiplexing, session management, and persistent terminals.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [screen Installation](#screen-installation)
 2. [screen Basics](#screen-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to screen on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 screen Installation
+## screen Installation
 
 ### Install screen
 
@@ -39,7 +39,7 @@ sudo dnf install screen
 
 ---
 
-## 🖥️ screen Basics
+## screen Basics
 
 ### Start screen
 
@@ -65,7 +65,7 @@ screen
 
 ---
 
-## 🔄 Session Management
+## Session Management
 
 ### List Sessions
 
@@ -91,7 +91,7 @@ screen -r
 
 ---
 
-## 🪟 Window Management
+## Window Management
 
 ### Create Window
 
@@ -117,7 +117,7 @@ screen -r
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### screen Not Found
 
@@ -133,13 +133,13 @@ sudo pacman -S screen
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered screen usage, terminal multiplexing, and session management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[tmux Guide](Linux-tmux-screen-Guide)** - Modern terminal multiplexer
 - **[tmux and screen Guide](Linux-tmux-screen-Guide)** - Combined guide

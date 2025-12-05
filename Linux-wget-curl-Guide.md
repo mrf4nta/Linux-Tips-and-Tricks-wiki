@@ -1,10 +1,10 @@
-# 📥 Linux wget and curl Guide
+# Linux wget and curl Guide
 
 Complete beginner-friendly guide to wget and curl on Linux, covering Arch Linux, CachyOS, and other distributions including file downloads, HTTP requests, and web interactions.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [wget Installation](#wget-installation)
 2. [wget Usage](#wget-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to wget and curl on Linux, covering Arch Linux,
 
 ---
 
-## 📦 wget Installation
+## wget Installation
 
 ### Install wget
 
@@ -41,7 +41,7 @@ sudo dnf install wget
 
 ---
 
-## 📥 wget Usage
+## wget Usage
 
 ### Download File
 
@@ -72,7 +72,7 @@ wget -r -l 2 https://example.com
 
 ---
 
-## 📡 curl Installation
+## curl Installation
 
 ### Install curl
 
@@ -99,7 +99,7 @@ sudo dnf install curl
 
 ---
 
-## 🔄 curl Usage
+## curl Usage
 
 ### Download File
 
@@ -130,7 +130,7 @@ curl -X POST -d "data=value" https://api.example.com/endpoint
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Download Errors
 
@@ -146,13 +146,13 @@ curl -I https://example.com
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered wget and curl installation, file downloads, and HTTP requests for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools
 - **[Networking](Linux-Networking)** - Network setup

@@ -1,10 +1,10 @@
-# 🔐 Linux SSH Tunneling Guide
+# Linux SSH Tunneling Guide
 
 Complete beginner-friendly guide to SSH tunneling on Linux, covering Arch Linux, CachyOS, and other distributions including port forwarding, SOCKS proxy, and secure connections.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding SSH Tunneling](#understanding-ssh-tunneling)
 2. [Local Port Forwarding](#local-port-forwarding)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to SSH tunneling on Linux, covering Arch Linux,
 
 ---
 
-## 🎯 Understanding SSH Tunneling
+## Understanding SSH Tunneling
 
 ### What is SSH Tunneling?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to SSH tunneling on Linux, covering Arch Linux,
 
 ---
 
-## 🔌 Local Port Forwarding
+## Local Port Forwarding
 
 ### Basic Forwarding
 
@@ -56,7 +56,7 @@ ssh -L 8080:target-server:80 user@remote-server
 
 ---
 
-## 🌐 Remote Port Forwarding
+## Remote Port Forwarding
 
 ### Remote Forwarding
 
@@ -71,7 +71,7 @@ ssh -R 8080:localhost:80 user@remote-server
 
 ---
 
-## 🔄 Dynamic Port Forwarding
+## Dynamic Port Forwarding
 
 ### SOCKS Proxy
 
@@ -87,7 +87,7 @@ ssh -D 1080 user@remote-server
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Tunnel Not Working
 
@@ -115,13 +115,13 @@ AllowTcpForwarding yes
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered SSH tunneling, port forwarding, and SOCKS proxy for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup
 - **[Networking](Linux-Networking)** - Network setup

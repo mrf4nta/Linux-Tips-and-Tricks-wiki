@@ -1,10 +1,10 @@
-# 🐳 Linux Podman Guide
+# Linux Podman Guide
 
 Complete beginner-friendly guide to Podman on Linux, covering Arch Linux, CachyOS, and other distributions including installation, container management, and rootless containers.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Podman Installation](#podman-installation)
 2. [Podman Basics](#podman-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Podman on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 Podman Installation
+## Podman Installation
 
 ### Install Podman
 
@@ -54,7 +54,7 @@ podman run hello-world
 
 ---
 
-## 🐳 Podman Basics
+## Podman Basics
 
 ### Run Container
 
@@ -92,7 +92,7 @@ podman rm container-name
 
 ---
 
-## 👤 Rootless Containers
+## Rootless Containers
 
 ### Rootless Mode
 
@@ -120,7 +120,7 @@ sudo sysctl -p
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Execute Commands
 
@@ -148,7 +148,7 @@ podman logs -f container-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Podman Not Working
 
@@ -176,13 +176,13 @@ podman network ls
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Podman installation, rootless containers, and container management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Docker Guide](Linux-Docker-Guide)** - Docker setup
 - **[Virtualization](Linux-Virtualization)** - Virtualization

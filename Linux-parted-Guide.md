@@ -1,10 +1,10 @@
-# 💾 Linux parted Guide
+# Linux parted Guide
 
 Complete beginner-friendly guide to parted on Linux, covering Arch Linux, CachyOS, and other distributions including disk partitioning, GPT/MBR tables, and advanced partition management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding parted](#understanding-parted)
 2. [parted Installation](#parted-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to parted on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding parted
+## Understanding parted
 
 ### What is parted?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to parted on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 parted Installation
+## parted Installation
 
 ### Install parted
 
@@ -74,7 +74,7 @@ sudo parted /dev/sda
 
 ---
 
-## 🔧 parted Basics
+## parted Basics
 
 ### View Partitions
 
@@ -102,7 +102,7 @@ sudo parted /dev/sda
 
 ---
 
-## ✏️ Creating Partitions
+## Creating Partitions
 
 ### Create Partition Table
 
@@ -130,7 +130,7 @@ mkpart primary ext4 1MiB 10GiB
 
 ---
 
-## 🔧 Managing Partitions
+## Managing Partitions
 
 ### Resize Partition
 
@@ -156,7 +156,7 @@ rm 1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### parted Errors
 
@@ -172,13 +172,13 @@ sudo parted /dev/sda check
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered parted usage, partition management, and disk partitioning for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fdisk Guide](Linux-fdisk-Guide)** - fdisk partitioning
 - **[cfdisk Guide](Linux-cfdisk-Guide)** - cfdisk partitioning

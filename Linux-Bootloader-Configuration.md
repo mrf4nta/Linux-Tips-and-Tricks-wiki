@@ -1,10 +1,10 @@
-# 🚀 Linux Bootloader Configuration Guide
+# Linux Bootloader Configuration Guide
 
 Complete beginner-friendly guide to configuring bootloaders on Linux, covering Arch Linux, CachyOS, and other distributions including GRUB, systemd-boot, rEFInd, and Limine.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bootloaders](#understanding-bootloaders)
 2. [GRUB Configuration](#grub-configuration)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to configuring bootloaders on Linux, covering A
 
 ---
 
-## 🎯 Understanding Bootloaders
+## Understanding Bootloaders
 
 ### What is a Bootloader?
 
@@ -56,7 +56,7 @@ Complete beginner-friendly guide to configuring bootloaders on Linux, covering A
 
 ---
 
-## 🔧 GRUB Configuration
+## GRUB Configuration
 
 ### Installing GRUB
 
@@ -116,7 +116,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚡ systemd-boot Configuration
+## systemd-boot Configuration
 
 ### Installing systemd-boot
 
@@ -167,7 +167,7 @@ options root=UUID=xxxx-xxxx rw
 
 ---
 
-## 🎨 rEFInd Configuration
+## rEFInd Configuration
 
 ### Installing rEFInd
 
@@ -192,7 +192,7 @@ sudo vim /boot/efi/EFI/refind/refind.conf
 
 ---
 
-## 🚀 Limine Configuration
+## Limine Configuration
 
 ### Installing Limine
 
@@ -227,7 +227,7 @@ sudo vim /boot/limine/limine.cfg
 
 ---
 
-## 🎯 CachyOS-Specific Notes
+## CachyOS-Specific Notes
 
 ### Limine on CachyOS
 
@@ -257,7 +257,7 @@ sudo limine-enroll-config
 
 ---
 
-## 🔄 Switching Bootloaders
+## Switching Bootloaders
 
 ### Switch to GRUB
 
@@ -282,7 +282,7 @@ sudo bootctl install
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bootloader Not Loading
 
@@ -316,13 +316,13 @@ sudo bootctl update
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bootloader configuration for Arch Linux, CachyOS, and other distributions, including GRUB, systemd-boot, rEFInd, and Limine.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Boot Process](Arch-Linux-Boot-Process)** - Understanding boot process
 - **[UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot)** - Secure Boot setup

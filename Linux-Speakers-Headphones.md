@@ -1,10 +1,10 @@
-# 🔊 Linux Speakers and Headphones Guide
+# Linux Speakers and Headphones Guide
 
 Complete beginner-friendly guide to speakers and headphones on Linux, covering Arch Linux, CachyOS, and other distributions including audio device setup, configuration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Audio Device Setup](#audio-device-setup)
 2. [Speaker Configuration](#speaker-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to speakers and headphones on Linux, covering A
 
 ---
 
-## 🎧 Audio Device Setup
+## Audio Device Setup
 
 ### Check Audio Devices
 
@@ -32,7 +32,7 @@ aplay -l
 
 ---
 
-## 🔊 Speaker Configuration
+## Speaker Configuration
 
 ### Set Default Output
 
@@ -51,7 +51,7 @@ speaker-test -c 2
 
 ---
 
-## 🎧 Headphone Configuration
+## Headphone Configuration
 
 ### Headphone Setup
 
@@ -82,7 +82,7 @@ yay -S pulseaudio-switcher
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Sound
 
@@ -113,13 +113,13 @@ pactl set-default-sink sink-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered speakers and headphones for Arch Linux, CachyOS, and other distributions, including setup, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Microphone Configuration](Linux-Microphone-Configuration)** - Microphone setup

@@ -1,10 +1,10 @@
-# 📡 Linux iwconfig Guide
+# Linux iwconfig Guide
 
 Complete beginner-friendly guide to iwconfig on Linux, covering Arch Linux, CachyOS, and other distributions including wireless interface configuration, WiFi setup, and wireless network management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding iwconfig](#understanding-iwconfig)
 2. [iwconfig Installation](#iwconfig-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to iwconfig on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding iwconfig
+## Understanding iwconfig
 
 ### What is iwconfig?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to iwconfig on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 iwconfig Installation
+## iwconfig Installation
 
 ### Install iwconfig
 
@@ -55,7 +55,7 @@ sudo dnf install wireless-tools
 
 ---
 
-## 📡 iwconfig Basics
+## iwconfig Basics
 
 ### View Interfaces
 
@@ -81,7 +81,7 @@ iwconfig wlan0
 
 ---
 
-## 📶 Wireless Configuration
+## Wireless Configuration
 
 ### Set ESSID
 
@@ -107,7 +107,7 @@ sudo iwconfig wlan0 channel 6
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### iwconfig Not Found
 
@@ -123,13 +123,13 @@ sudo pacman -S wireless_tools
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered iwconfig usage, wireless configuration, and WiFi setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[iw Guide](Linux-iw-Guide)** - Modern wireless tool
 - **[Networking](Linux-Networking)** - Network setup

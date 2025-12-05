@@ -1,10 +1,10 @@
-# 💾 Linux mkfs Guide
+# Linux mkfs Guide
 
 Complete beginner-friendly guide to mkfs on Linux, covering Arch Linux, CachyOS, and other distributions including creating filesystems, formatting partitions, and filesystem types.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mkfs](#understanding-mkfs)
 2. [mkfs Basics](#mkfs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mkfs on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding mkfs
+## Understanding mkfs
 
 ### What is mkfs?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to mkfs on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 💿 mkfs Basics
+## mkfs Basics
 
 ### Basic Syntax
 
@@ -61,7 +61,7 @@ sudo mkfs -t ext4 /dev/sdb1
 
 ---
 
-## 📁 Filesystem Types
+## Filesystem Types
 
 ### ext4
 
@@ -137,7 +137,7 @@ sudo mkfs.ntfs /dev/sdb1
 
 ---
 
-## 🔧 Formatting Partitions
+## Formatting Partitions
 
 ### Check Before Formatting
 
@@ -166,7 +166,7 @@ sudo mkfs.ext4 -L "Data" -m 0 /dev/sdb1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Format Errors
 
@@ -200,13 +200,13 @@ sudo umount /dev/sdb1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mkfs usage, filesystem creation, and partition formatting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[fdisk Guide](Linux-fdisk-Guide)** - Partitioning

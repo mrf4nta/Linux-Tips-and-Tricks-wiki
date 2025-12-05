@@ -1,10 +1,10 @@
-# 🔒 Linux Security Configuration Guide
+# Linux Security Configuration Guide
 
 Complete beginner-friendly guide to securing your Linux system, covering Arch Linux, CachyOS, and other distributions including firewall setup, user management, file permissions, encryption, SSH security, and best practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Security](#understanding-linux-security)
 2. [Firewall Configuration](#firewall-configuration)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to securing your Linux system, covering Arch Li
 
 ---
 
-## 🎯 Understanding Linux Security
+## Understanding Linux Security
 
 ### Security Principles
 
@@ -40,7 +40,7 @@ Complete beginner-friendly guide to securing your Linux system, covering Arch Li
 
 ---
 
-## 🔥 Firewall Configuration
+## Firewall Configuration
 
 ### UFW (Uncomplicated Firewall)
 
@@ -136,7 +136,7 @@ sudo iptables-save > /etc/iptables/iptables.rules
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create User
 
@@ -177,7 +177,7 @@ sudo passwd -l root
 
 ---
 
-## 📁 File Permissions
+## File Permissions
 
 ### Understanding Permissions
 
@@ -224,7 +224,7 @@ sudo chown -R user:group directory
 
 ---
 
-## 🔐 Disk Encryption
+## Disk Encryption
 
 ### LUKS Encryption
 
@@ -245,7 +245,7 @@ sudo mkfs.ext4 /dev/mapper/cryptroot
 
 ---
 
-## 🔒 SSH Security
+## SSH Security
 
 ### Harden SSH
 
@@ -275,7 +275,7 @@ sudo systemctl restart sshd
 
 ---
 
-## 🔄 System Updates
+## System Updates
 
 ### Regular Updates
 
@@ -299,7 +299,7 @@ sudo dnf update
 
 ---
 
-## ✅ Security Best Practices
+## Security Best Practices
 
 ### General Practices
 
@@ -337,13 +337,13 @@ sudo systemctl start fail2ban
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered security configuration for Arch Linux, CachyOS, and other distributions, including firewall, user management, file permissions, encryption, SSH, and best practices.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup
 - **[System Hardening](Linux-System-Hardening)** - Advanced security

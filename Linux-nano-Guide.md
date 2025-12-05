@@ -1,10 +1,10 @@
-# 📝 Linux nano Guide
+# Linux nano Guide
 
 Complete beginner-friendly guide to nano text editor on Linux, covering Arch Linux, CachyOS, and other distributions including installation, basic usage, and configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nano Installation](#nano-installation)
 2. [nano Basics](#nano-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nano text editor on Linux, covering Arch Lin
 
 ---
 
-## 📦 nano Installation
+## nano Installation
 
 ### Install nano
 
@@ -53,7 +53,7 @@ nano newfile.txt
 
 ---
 
-## ✏️ nano Basics
+## nano Basics
 
 ### Interface
 
@@ -73,7 +73,7 @@ nano newfile.txt
 
 ---
 
-## ⌨️ nano Commands
+## ⌨ nano Commands
 
 ### Save and Exit
 
@@ -103,7 +103,7 @@ nano newfile.txt
 
 ---
 
-## ⚙️ nano Configuration
+## nano Configuration
 
 ### Configuration File
 
@@ -134,7 +134,7 @@ set tabsize 4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### nano Not Starting
 
@@ -151,13 +151,13 @@ sudo pacman -S nano
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nano installation, basic usage, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Text Editors](Linux-Text-Editors)** - Text editors
 - **[Vim Guide](Linux-Vim-Guide)** - Vim editor

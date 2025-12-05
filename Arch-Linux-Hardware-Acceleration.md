@@ -1,10 +1,10 @@
-# 🚀 Arch Linux Hardware Acceleration Guide
+# Arch Linux Hardware Acceleration Guide
 
 Complete beginner-friendly guide to hardware acceleration on Arch Linux, including VAAPI, VDPAU, GPU acceleration for video playback, encoding, and browser acceleration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Hardware Acceleration](#understanding-hardware-acceleration)
 2. [VAAPI Setup](#vaapi-setup)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to hardware acceleration on Arch Linux, includi
 
 ---
 
-## 🎯 Understanding Hardware Acceleration
+## Understanding Hardware Acceleration
 
 ### What is Hardware Acceleration?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to hardware acceleration on Arch Linux, includi
 
 ---
 
-## 🖥️ VAAPI Setup
+## VAAPI Setup
 
 ### Install VAAPI
 
@@ -68,7 +68,7 @@ vainfo --display drm --codecs
 
 ---
 
-## 🎮 VDPAU Setup
+## VDPAU Setup
 
 ### Install VDPAU
 
@@ -93,7 +93,7 @@ vdpauinfo
 
 ---
 
-## 🎬 Video Player Configuration
+## Video Player Configuration
 
 ### MPV
 
@@ -133,7 +133,7 @@ ffmpeg -hwaccel vaapi -hwaccel_device /dev/dri/renderD128 -i input.mp4 output.mp
 
 ---
 
-## 🌐 Browser Acceleration
+## Browser Acceleration
 
 ### Firefox
 
@@ -157,7 +157,7 @@ chromium --enable-features=VaapiVideoDecoder
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Acceleration Not Working
 
@@ -185,13 +185,13 @@ sudo pacman -S gstreamer-vaapi
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered VAAPI, VDPAU, video player configuration, browser acceleration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup
 - **[Arch Linux Multimedia](Arch-Linux-Multimedia)** - Multimedia

@@ -1,10 +1,10 @@
-# 📁 Linux File Managers Guide
+# Linux File Managers Guide
 
 Complete beginner-friendly guide to file managers on Linux, covering Arch Linux, CachyOS, and other distributions including Nautilus, Dolphin, Thunar, ranger, and file manager configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [GUI File Managers](#gui-file-managers)
 2. [Terminal File Managers](#terminal-file-managers)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to file managers on Linux, covering Arch Linux,
 
 ---
 
-## 🖥️ GUI File Managers
+## GUI File Managers
 
 ### Nautilus (GNOME)
 
@@ -65,7 +65,7 @@ pcmanfm
 
 ---
 
-## ⌨️ Terminal File Managers
+## ⌨ Terminal File Managers
 
 ### ranger
 
@@ -105,7 +105,7 @@ vifm
 
 ---
 
-## ⚙️ File Manager Configuration
+## File Manager Configuration
 
 ### Nautilus
 
@@ -130,7 +130,7 @@ gsettings set org.gnome.nautilus.preferences default-folder-viewer 'list-view'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### File Manager Not Working
 
@@ -146,13 +146,13 @@ sudo pacman -S nautilus
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered file managers for Arch Linux, CachyOS, and other distributions, including GUI and terminal file managers.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Text Editors](Linux-Text-Editors)** - Text editors

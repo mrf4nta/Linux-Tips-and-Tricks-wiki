@@ -1,10 +1,10 @@
-# 📄 Linux pr Guide
+# Linux pr Guide
 
 Complete beginner-friendly guide to pr on Linux, covering Arch Linux, CachyOS, and other distributions including text formatting, pagination, and print preparation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [pr Basics](#pr-basics)
 2. [Page Formatting](#page-formatting)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to pr on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📄 pr Basics
+## pr Basics
 
 ### Format for Printing
 
@@ -40,7 +40,7 @@ pr file.txt
 
 ---
 
-## 📊 Page Formatting
+## Page Formatting
 
 ### Page Length
 
@@ -66,7 +66,7 @@ pr -w 80 file.txt
 
 ---
 
-## 📑 Column Formatting
+## Column Formatting
 
 ### Multiple Columns
 
@@ -92,7 +92,7 @@ pr -2 -w 40 file.txt
 
 ---
 
-## 📋 Headers and Footers
+## Headers and Footers
 
 ### Custom Header
 
@@ -118,7 +118,7 @@ pr -t file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### pr Not Found
 
@@ -134,13 +134,13 @@ which pr
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pr usage, text formatting, and print preparation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fmt Guide](Linux-fmt-Guide)** - Text formatting
 - **[fold Guide](Linux-fold-Guide)** - Line wrapping

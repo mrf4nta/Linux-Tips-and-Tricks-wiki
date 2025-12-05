@@ -1,10 +1,10 @@
-# 📅 Linux cal Guide
+# Linux cal Guide
 
 Complete beginner-friendly guide to cal on Linux, covering Arch Linux, CachyOS, and other distributions including calendar display, date viewing, and calendar navigation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [cal Basics](#cal-basics)
 2. [Calendar Display](#calendar-display)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cal on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📅 cal Basics
+## cal Basics
 
 ### Current Month
 
@@ -40,7 +40,7 @@ cal 12 2024
 
 ---
 
-## 📊 Calendar Display
+## Calendar Display
 
 ### Three Months
 
@@ -66,7 +66,7 @@ cal -m
 
 ---
 
-## 📆 Date Ranges
+## Date Ranges
 
 ### Year Calendar
 
@@ -92,7 +92,7 @@ cal -j
 
 ---
 
-## 🗓️ Year View
+## Year View
 
 ### All Months
 
@@ -118,7 +118,7 @@ cal -y
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### cal Not Found
 
@@ -134,13 +134,13 @@ which cal
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cal usage, calendar display, and date viewing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[date Guide](Linux-date-Guide)** - Date and time commands
 - **[timedatectl Guide](Linux-timedatectl-Guide)** - Time management

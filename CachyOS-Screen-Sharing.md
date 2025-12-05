@@ -1,10 +1,10 @@
-# 📺 CachyOS Screen Sharing Guide
+# CachyOS Screen Sharing Guide
 
 Complete beginner-friendly guide to screen sharing on CachyOS, including Wayland screen sharing, X11 screen sharing, and remote desktop sharing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Screen Sharing](#understanding-screen-sharing)
 2. [Wayland Screen Sharing](#wayland-screen-sharing)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to screen sharing on CachyOS, including Wayland
 
 ---
 
-## 🎯 Understanding Screen Sharing
+## Understanding Screen Sharing
 
 ### What is Screen Sharing?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to screen sharing on CachyOS, including Wayland
 
 ---
 
-## 🖥️ Wayland Screen Sharing
+## Wayland Screen Sharing
 
 ### Wayland Screen Sharing Setup
 
@@ -76,7 +76,7 @@ sudo pacman -S xdg-desktop-portal-kde
 
 ---
 
-## 🖥️ X11 Screen Sharing
+## X11 Screen Sharing
 
 ### X11 Screen Sharing
 
@@ -106,7 +106,7 @@ x11vnc -display :0 -auth guess
 
 ---
 
-## 📱 Application Screen Sharing
+## Application Screen Sharing
 
 ### Zoom Screen Sharing
 
@@ -160,7 +160,7 @@ x11vnc -display :0 -auth guess
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Screen Sharing Not Working (Wayland)
 
@@ -212,7 +212,7 @@ sudo pacman -S xdg-desktop-portal-kde
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Remote Desktop](CachyOS-Remote-Desktop)** - Remote desktop setup
 - **[CachyOS Display Server Configuration](CachyOS-Display-Server-Configuration)** - X11 vs Wayland
@@ -220,7 +220,7 @@ sudo pacman -S xdg-desktop-portal-kde
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

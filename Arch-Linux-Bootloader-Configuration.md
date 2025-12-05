@@ -1,10 +1,10 @@
-# 🚀 Arch Linux Bootloader Configuration Guide
+# Arch Linux Bootloader Configuration Guide
 
 Complete beginner-friendly guide to configuring bootloaders on Arch Linux, including GRUB, systemd-boot, rEFInd, and Limine.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bootloaders](#understanding-bootloaders)
 2. [GRUB Configuration](#grub-configuration)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring bootloaders on Arch Linux, inclu
 
 ---
 
-## 🎯 Understanding Bootloaders
+## Understanding Bootloaders
 
 ### What is a Bootloader?
 
@@ -49,7 +49,7 @@ Complete beginner-friendly guide to configuring bootloaders on Arch Linux, inclu
 
 ---
 
-## 🔧 GRUB Configuration
+## GRUB Configuration
 
 ### Installing GRUB
 
@@ -152,7 +152,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚡ systemd-boot Configuration
+## systemd-boot Configuration
 
 ### Installing systemd-boot
 
@@ -235,7 +235,7 @@ lsblk -f
 
 ---
 
-## 🎨 rEFInd Configuration
+## rEFInd Configuration
 
 ### Installing rEFInd
 
@@ -286,7 +286,7 @@ include themes/refind-theme-regular/theme.conf
 
 ---
 
-## 🔷 Limine Configuration
+## Limine Configuration
 
 ### Installing Limine
 
@@ -330,7 +330,7 @@ sudo limine-install /dev/sda
 
 ---
 
-## 🔄 Switching Bootloaders
+## Switching Bootloaders
 
 ### From GRUB to systemd-boot
 
@@ -368,7 +368,7 @@ sudo limine-install /dev/sda
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### GRUB Not Showing
 
@@ -418,7 +418,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -439,7 +439,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Managing kernels
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

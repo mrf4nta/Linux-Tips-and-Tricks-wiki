@@ -1,10 +1,10 @@
-# 👥 Arch Linux User and Groups Guide
+# Arch Linux User and Groups Guide
 
 Complete beginner-friendly guide to user and group management on Arch Linux, including creating users, managing groups, permissions, and user administration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [User Management](#user-management)
 2. [Group Management](#group-management)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to user and group management on Arch Linux, inc
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create User
 
@@ -59,7 +59,7 @@ sudo userdel -r username
 
 ---
 
-## 👥 Group Management
+## Group Management
 
 ### Create Group
 
@@ -96,7 +96,7 @@ sudo groupdel group-name
 
 ---
 
-## 🔐 Permissions
+## Permissions
 
 ### File Permissions
 
@@ -126,7 +126,7 @@ sudo chown -R user:group directory
 
 ---
 
-## ⚙️ User Administration
+## User Administration
 
 ### User Information
 
@@ -157,13 +157,13 @@ sudo visudo
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered user management, group management, permissions, and user administration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

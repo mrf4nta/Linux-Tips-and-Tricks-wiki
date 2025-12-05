@@ -1,10 +1,10 @@
-# 📧 Arch Linux Mail Servers Guide
+# Arch Linux Mail Servers Guide
 
 Complete beginner-friendly guide to mail servers on Arch Linux, including Postfix, Dovecot, and mail server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Postfix Setup](#postfix-setup)
 2. [Dovecot Setup](#dovecot-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to mail servers on Arch Linux, including Postfi
 
 ---
 
-## 📮 Postfix Setup
+## Postfix Setup
 
 ### Install Postfix
 
@@ -49,7 +49,7 @@ mydestination = $myhostname, localhost.$mydomain, $mydomain
 
 ---
 
-## 📥 Dovecot Setup
+## Dovecot Setup
 
 ### Install Dovecot
 
@@ -75,7 +75,7 @@ sudo vim /etc/dovecot/dovecot.conf
 
 ---
 
-## ⚙️ Mail Server Configuration
+## Mail Server Configuration
 
 ### Test Mail Server
 
@@ -91,7 +91,7 @@ postqueue -p
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Mail Not Sending
 
@@ -107,13 +107,13 @@ postqueue -p
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Postfix, Dovecot, mail server configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

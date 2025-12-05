@@ -1,10 +1,10 @@
-# 🔍 Linux ltrace Guide
+# Linux ltrace Guide
 
 Complete beginner-friendly guide to ltrace on Linux, covering Arch Linux, CachyOS, and other distributions including library call tracing, function calls, and debugging.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [ltrace Installation](#ltrace-installation)
 2. [ltrace Basics](#ltrace-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ltrace on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 ltrace Installation
+## ltrace Installation
 
 ### Install ltrace
 
@@ -39,7 +39,7 @@ sudo dnf install ltrace
 
 ---
 
-## 🔍 ltrace Basics
+## ltrace Basics
 
 ### Trace Command
 
@@ -65,7 +65,7 @@ ltrace -p PID
 
 ---
 
-## 📚 Tracing Library Calls
+## Tracing Library Calls
 
 ### Library Functions
 
@@ -95,7 +95,7 @@ ltrace -c ls
 
 ---
 
-## 🔎 Filtering
+## Filtering
 
 ### Filter Functions
 
@@ -121,7 +121,7 @@ ltrace -e malloc,free ls
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### ltrace Not Found
 
@@ -137,13 +137,13 @@ sudo pacman -S ltrace
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ltrace usage, library call tracing, and debugging for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[strace Guide](Linux-strace-Guide)** - System call tracing
 - **[Process Management](Linux-Process-Management)** - Process monitoring

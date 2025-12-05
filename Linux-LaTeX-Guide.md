@@ -1,10 +1,10 @@
-# 📝 Linux LaTeX Guide
+# Linux LaTeX Guide
 
 Complete beginner-friendly guide to LaTeX on Linux, covering Arch Linux, CachyOS, and other distributions including installation, document creation, and typesetting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [LaTeX Installation](#latex-installation)
 2. [Basic LaTeX Usage](#basic-latex-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to LaTeX on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 LaTeX Installation
+## LaTeX Installation
 
 ### Install LaTeX
 
@@ -54,7 +54,7 @@ tlmgr --version
 
 ---
 
-## 📄 Basic LaTeX Usage
+## Basic LaTeX Usage
 
 ### Create Document
 
@@ -81,7 +81,7 @@ xelatex document.tex
 
 ---
 
-## ✏️ LaTeX Editors
+## LaTeX Editors
 
 ### TeXstudio
 
@@ -105,7 +105,7 @@ texstudio
 
 ---
 
-## 🔨 Compiling Documents
+## Compiling Documents
 
 ### Basic Compilation
 
@@ -136,7 +136,7 @@ pdflatex document.tex
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### LaTeX Not Found
 
@@ -164,13 +164,13 @@ cat document.log
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered LaTeX installation, document creation, and compilation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Office Software](Linux-Office-Software)** - Office applications
 - **[Text Editors](Linux-Text-Editors)** - Text editors

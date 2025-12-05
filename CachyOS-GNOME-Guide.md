@@ -1,10 +1,10 @@
-# 🎨 CachyOS GNOME Guide
+# CachyOS GNOME Guide
 
 Complete beginner-friendly guide to GNOME on CachyOS, including installation, configuration, customization, and GNOME-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding GNOME](#understanding-gnome)
 2. [Installing GNOME](#installing-gnome)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to GNOME on CachyOS, including installation, co
 
 ---
 
-## 🎯 Understanding GNOME
+## Understanding GNOME
 
 ### What is GNOME?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to GNOME on CachyOS, including installation, co
 
 ---
 
-## 📦 Installing GNOME
+## Installing GNOME
 
 ### Installation
 
@@ -81,7 +81,7 @@ sudo systemctl enable --now gdm.service
 
 ---
 
-## ⚙️ Basic Configuration
+## Basic Configuration
 
 ### Settings
 
@@ -113,7 +113,7 @@ sudo systemctl enable --now gdm.service
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### GNOME Tweaks
 
@@ -188,7 +188,7 @@ sudo pacman -S gnome-shell-extension-manager
 
 ---
 
-## 🔌 GNOME Extensions
+## GNOME Extensions
 
 ### Installing Extensions
 
@@ -218,7 +218,7 @@ sudo pacman -S gnome-shell-extension-manager
 
 ---
 
-## 📱 GNOME Applications
+## GNOME Applications
 
 ### Core Applications
 
@@ -256,7 +256,7 @@ sudo pacman -S gnome-calculator gnome-calendar
 
 ---
 
-## 🚀 Advanced Features
+## Advanced Features
 
 ### Activities Overview
 
@@ -295,7 +295,7 @@ sudo pacman -S gnome-calculator gnome-calendar
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### GNOME Not Starting
 
@@ -317,7 +317,7 @@ dconf reset -f /
 **What this does:**
 - Resets GNOME settings
 - Returns to defaults
-- **⚠️ Loses all customizations**
+- ** Loses all customizations**
 
 ### Extensions Not Working
 
@@ -338,7 +338,7 @@ gnome-extensions list
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE switching
 - **[CachyOS Desktop Environment Keybinds](CachyOS-Desktop-Environment-Keybinds)** - GNOME shortcuts
@@ -349,7 +349,7 @@ gnome-extensions list
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

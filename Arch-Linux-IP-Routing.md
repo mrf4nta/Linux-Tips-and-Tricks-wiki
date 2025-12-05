@@ -1,10 +1,10 @@
-# 🛣️ Arch Linux IP Routing Guide
+# Arch Linux IP Routing Guide
 
 Complete beginner-friendly guide to IP routing on Arch Linux, including routing tables, static routes, and network routing configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Routing Tables](#routing-tables)
 2. [Static Routes](#static-routes)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to IP routing on Arch Linux, including routing 
 
 ---
 
-## 📊 Routing Tables
+## Routing Tables
 
 ### View Routes
 
@@ -32,7 +32,7 @@ ip route list
 
 ---
 
-## 🛤️ Static Routes
+## Static Routes
 
 ### Add Route
 
@@ -57,7 +57,7 @@ sudo ip route del 192.168.2.0/24
 
 ---
 
-## ⚙️ Routing Configuration
+## Routing Configuration
 
 ### Persistent Routes
 
@@ -78,7 +78,7 @@ Gateway=192.168.1.1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Routing Issues
 
@@ -97,13 +97,13 @@ traceroute 192.168.2.1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered routing tables, static routes, routing configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Network Utilities](Arch-Linux-Network-Utilities)** - Network tools

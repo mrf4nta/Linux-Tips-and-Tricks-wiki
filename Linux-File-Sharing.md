@@ -1,10 +1,10 @@
-# 📁 Linux File Sharing Guide
+# Linux File Sharing Guide
 
 Complete beginner-friendly guide to file sharing on Linux, covering Arch Linux, CachyOS, and other distributions including Samba (Windows file sharing), NFS, and network file sharing setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding File Sharing](#understanding-file-sharing)
 2. [Samba Setup](#samba-setup)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to file sharing on Linux, covering Arch Linux, 
 
 ---
 
-## 🎯 Understanding File Sharing
+## Understanding File Sharing
 
 ### What is File Sharing?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to file sharing on Linux, covering Arch Linux, 
 
 ---
 
-## 📂 Samba Setup
+## Samba Setup
 
 ### What is Samba?
 
@@ -107,7 +107,7 @@ sudo smbpasswd -e username
 
 ---
 
-## 📂 NFS Setup
+## NFS Setup
 
 ### Install NFS
 
@@ -161,7 +161,7 @@ sudo exportfs -ra
 
 ---
 
-## 🔐 SSH File Sharing
+## SSH File Sharing
 
 ### SSH File Transfer
 
@@ -190,7 +190,7 @@ get file.txt
 
 ---
 
-## 📂 Accessing Shared Files
+## Accessing Shared Files
 
 ### Access Samba Share
 
@@ -227,7 +227,7 @@ server:/share /mnt/share nfs defaults 0 0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Samba Not Working
 
@@ -253,13 +253,13 @@ sudo chown user:group /path/to/share
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered file sharing for Arch Linux, CachyOS, and other distributions, including Samba, NFS, and SSH file sharing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Remote Desktop](Linux-Remote-Desktop)** - Remote access

@@ -1,10 +1,10 @@
-# 🔄 Linux Proxy Servers Guide
+# Linux Proxy Servers Guide
 
 Complete beginner-friendly guide to proxy servers on Linux, covering Arch Linux, CachyOS, and other distributions including Squid, and proxy server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Squid Setup](#squid-setup)
 2. [Proxy Configuration](#proxy-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to proxy servers on Linux, covering Arch Linux,
 
 ---
 
-## 🦑 Squid Setup
+## Squid Setup
 
 ### Install Squid
 
@@ -70,7 +70,7 @@ systemctl status squid
 
 ---
 
-## ⚙️ Proxy Configuration
+## Proxy Configuration
 
 ### Access Control
 
@@ -118,7 +118,7 @@ maximum_object_size 10 MB
 
 ---
 
-## 💻 Client Configuration
+## Client Configuration
 
 ### Browser Configuration
 
@@ -145,7 +145,7 @@ echo 'export http_proxy=http://proxy-server:3128' >> ~/.bashrc
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Proxy Not Working
 
@@ -176,13 +176,13 @@ http_proxy=http://localhost:3128 curl http://example.com
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered proxy servers for Arch Linux, CachyOS, and other distributions, including Squid setup, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Web Servers](Linux-Web-Servers)** - Web servers

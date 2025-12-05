@@ -1,10 +1,10 @@
-# 🖥️ Linux lspci Guide
+# Linux lspci Guide
 
 Complete beginner-friendly guide to lspci on Linux, covering Arch Linux, CachyOS, and other distributions including listing PCI devices, hardware information, and device detection.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lspci](#understanding-lspci)
 2. [lspci Installation](#lspci-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lspci on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding lspci
+## Understanding lspci
 
 ### What is lspci?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lspci on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 lspci Installation
+## lspci Installation
 
 ### Install lspci
 
@@ -58,7 +58,7 @@ sudo dnf install pciutils
 
 ---
 
-## 🖥️ lspci Basics
+## lspci Basics
 
 ### List Devices
 
@@ -84,7 +84,7 @@ lspci -v
 
 ---
 
-## 📊 Device Information
+## Device Information
 
 ### Kernel Drivers
 
@@ -110,7 +110,7 @@ lspci -t
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### lspci Not Found
 
@@ -126,13 +126,13 @@ sudo pacman -S pciutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lspci usage, PCI device listing, and hardware detection for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[lsusb Guide](Linux-lsusb-Guide)** - List USB devices
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware detection

@@ -1,10 +1,10 @@
-# 🌐 Linux Web Servers Guide
+# Linux Web Servers Guide
 
 Complete beginner-friendly guide to web servers on Linux, covering Arch Linux, CachyOS, and other distributions including Apache, Nginx, and web server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Apache](#apache)
 2. [Nginx](#nginx)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to web servers on Linux, covering Arch Linux, C
 
 ---
 
-## 🦅 Apache
+## Apache
 
 ### Install Apache
 
@@ -68,7 +68,7 @@ curl http://localhost
 
 ---
 
-## 🚀 Nginx
+## Nginx
 
 ### Install Nginx
 
@@ -111,7 +111,7 @@ sudo vim /etc/nginx/sites-available/default
 
 ---
 
-## ⚙️ Web Server Configuration
+## Web Server Configuration
 
 ### Virtual Hosts
 
@@ -131,7 +131,7 @@ sudo vim /etc/nginx/sites-available/example.com
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Server Not Starting
 
@@ -147,13 +147,13 @@ journalctl -u nginx
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered web servers for Arch Linux, CachyOS, and other distributions, including Apache and Nginx.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# 📊 Linux System Monitoring Guide
+# Linux System Monitoring Guide
 
 Complete beginner-friendly guide to system monitoring on Linux, covering Arch Linux, CachyOS, and other distributions including resource monitoring, system health checks, and monitoring tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Resource Monitoring](#resource-monitoring)
 2. [System Health](#system-health)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system monitoring on Linux, covering Arch Li
 
 ---
 
-## 📈 Resource Monitoring
+## Resource Monitoring
 
 ### CPU Monitoring
 
@@ -68,7 +68,7 @@ du -sh /path
 
 ---
 
-## 🏥 System Health
+## System Health
 
 ### System Information
 
@@ -102,7 +102,7 @@ journalctl -u service-name
 
 ---
 
-## 🛠️ Monitoring Tools
+## Monitoring Tools
 
 ### htop
 
@@ -142,7 +142,7 @@ glances
 
 ---
 
-## ⚡ Performance Monitoring
+## Performance Monitoring
 
 ### Monitor Performance
 
@@ -164,7 +164,7 @@ iftop
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### High Resource Usage
 
@@ -183,13 +183,13 @@ iostat -x 1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered system monitoring for Arch Linux, CachyOS, and other distributions, including resource monitoring, system health, and monitoring tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Free & Top Resource Monitoring](Free-Top-Resource-Monitoring)** - Resource monitoring
 - **[Process Management](Linux-Process-Management)** - Process management

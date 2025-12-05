@@ -1,10 +1,10 @@
-# 🖥️ Linux hostnamectl Guide
+# Linux hostnamectl Guide
 
 Complete beginner-friendly guide to hostnamectl on Linux, covering Arch Linux, CachyOS, and other distributions including hostname management, system identification, and systemd hostname control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding hostnamectl](#understanding-hostnamectl)
 2. [hostnamectl Basics](#hostnamectl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to hostnamectl on Linux, covering Arch Linux, C
 
 ---
 
-## 🎯 Understanding hostnamectl
+## Understanding hostnamectl
 
 ### What is hostnamectl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to hostnamectl on Linux, covering Arch Linux, C
 
 ---
 
-## 🖥️ hostnamectl Basics
+## hostnamectl Basics
 
 ### View Hostname
 
@@ -59,7 +59,7 @@ hostnamectl status
 
 ---
 
-## ✏️ Setting Hostname
+## Setting Hostname
 
 ### Set Hostname
 
@@ -85,7 +85,7 @@ sudo hostnamectl set-hostname --static new-hostname
 
 ---
 
-## 📊 Hostname Information
+## Hostname Information
 
 ### All Information
 
@@ -116,7 +116,7 @@ sudo hostnamectl set-hostname --pretty "My Computer"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### hostnamectl Not Found
 
@@ -132,13 +132,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hostnamectl usage, hostname management, and system identification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[hostname Guide](Linux-hostname-Guide)** - Legacy hostname tool
 - **[System Configuration](Linux-System-Configuration)** - System setup

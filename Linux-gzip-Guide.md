@@ -1,10 +1,10 @@
-# 📦 Linux gzip Guide
+# Linux gzip Guide
 
 Complete beginner-friendly guide to gzip on Linux, covering Arch Linux, CachyOS, and other distributions including file compression, decompression, and archive management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding gzip](#understanding-gzip)
 2. [gzip Basics](#gzip-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to gzip on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding gzip
+## Understanding gzip
 
 ### What is gzip?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to gzip on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 gzip Basics
+## gzip Basics
 
 ### Compress File
 
@@ -60,7 +60,7 @@ gzip -k file.txt
 
 ---
 
-## 📥 Compressing Files
+## Compressing Files
 
 ### Compression Level
 
@@ -87,7 +87,7 @@ gzip file1.txt file2.txt file3.txt
 
 ---
 
-## 📤 Decompressing Files
+## Decompressing Files
 
 ### Decompress
 
@@ -116,7 +116,7 @@ gzip -l file.txt.gz
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### gzip Not Found
 
@@ -133,13 +133,13 @@ sudo pacman -S gzip
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered gzip usage, file compression, and decompression for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[bzip2 Guide](Linux-bzip2-Guide)** - bzip2 compression
 - **[xz Guide](Linux-xz-Guide)** - xz compression

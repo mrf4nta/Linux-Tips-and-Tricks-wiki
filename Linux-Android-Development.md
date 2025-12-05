@@ -1,10 +1,10 @@
-# 📱 Linux Android Development Guide
+# Linux Android Development Guide
 
 Complete beginner-friendly guide to Android development on Linux, covering Arch Linux, CachyOS, and other distributions including Android Studio, ADB, and app development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Android Studio Installation](#android-studio-installation)
 2. [ADB Setup](#adb-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to Android development on Linux, covering Arch 
 
 ---
 
-## 📦 Android Studio Installation
+## Android Studio Installation
 
 ### Install Android Studio
 
@@ -53,7 +53,7 @@ android-studio
 
 ---
 
-## 🔌 ADB Setup
+## ADB Setup
 
 ### Install ADB
 
@@ -93,7 +93,7 @@ adb devices
 
 ---
 
-## 📱 Android Development
+## Android Development
 
 ### Create Project
 
@@ -115,7 +115,7 @@ adb devices
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### ADB Not Detecting Device
 
@@ -134,13 +134,13 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="####", MODE="0666"
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Android development setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

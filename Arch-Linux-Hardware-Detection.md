@@ -1,10 +1,10 @@
-# 🔍 Arch Linux Hardware Detection Guide
+# Arch Linux Hardware Detection Guide
 
 Complete beginner-friendly guide to hardware detection on Arch Linux, including identifying hardware, installing drivers, and troubleshooting hardware issues.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Identifying Hardware](#identifying-hardware)
 2. [PCI Devices](#pci-devices)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to hardware detection on Arch Linux, including 
 
 ---
 
-## 🔍 Identifying Hardware
+## Identifying Hardware
 
 ### List All Hardware
 
@@ -79,7 +79,7 @@ df -h
 
 ---
 
-## 🖥️ PCI Devices
+## PCI Devices
 
 ### List PCI Devices
 
@@ -131,7 +131,7 @@ lspci | grep -i wireless
 
 ---
 
-## 🔌 USB Devices
+## USB Devices
 
 ### List USB Devices
 
@@ -162,7 +162,7 @@ udevadm info -a -n /dev/sdb
 
 ---
 
-## 🛠️ Hardware Information Tools
+## Hardware Information Tools
 
 ### inxi
 
@@ -223,7 +223,7 @@ sudo dmidecode -t bios
 
 ---
 
-## 💿 Driver Installation
+## Driver Installation
 
 ### Automatic Detection
 
@@ -263,7 +263,7 @@ sudo pacman -S network-driver-package
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Hardware Not Detected
 
@@ -309,13 +309,13 @@ ls -l /dev/ttyUSB*
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hardware detection, PCI/USB devices, information tools, driver installation, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware

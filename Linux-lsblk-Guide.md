@@ -1,10 +1,10 @@
-# 💿 Linux lsblk Guide
+# Linux lsblk Guide
 
 Complete beginner-friendly guide to lsblk on Linux, covering Arch Linux, CachyOS, and other distributions including listing block devices, device information, and disk management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lsblk](#understanding-lsblk)
 2. [lsblk Basics](#lsblk-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lsblk on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding lsblk
+## Understanding lsblk
 
 ### What is lsblk?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lsblk on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 💿 lsblk Basics
+## lsblk Basics
 
 ### List Devices
 
@@ -60,7 +60,7 @@ lsblk
 
 ---
 
-## ⚙️ lsblk Options
+## lsblk Options
 
 ### Output Formats
 
@@ -94,7 +94,7 @@ lsblk -e 7
 
 ---
 
-## 📊 Device Information
+## Device Information
 
 ### Detailed Information
 
@@ -125,7 +125,7 @@ lsblk -a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Device Not Showing
 
@@ -144,13 +144,13 @@ dmesg | grep -i disk
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lsblk usage, device listing, and disk information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Disk Utilities](Linux-Disk-Utilities)** - Disk tools
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup

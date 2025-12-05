@@ -1,10 +1,10 @@
-# ⚙️ Arch Linux System Configuration Guide
+# Arch Linux System Configuration Guide
 
 Complete beginner-friendly guide to configuring Arch Linux system settings, including systemd, services, users, and system administration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Systemd Basics](#systemd-basics)
 2. [Service Management](#service-management)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring Arch Linux system settings, incl
 
 ---
 
-## 🎯 Systemd Basics
+## Systemd Basics
 
 ### What is Systemd?
 
@@ -39,7 +39,7 @@ Complete beginner-friendly guide to configuring Arch Linux system settings, incl
 
 ---
 
-## 🔧 Service Management
+## Service Management
 
 ### Enable Service
 
@@ -131,7 +131,7 @@ sudo systemctl disable --now service-name
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create User
 
@@ -208,7 +208,7 @@ sudo whoami
 
 ---
 
-## 📊 System Information
+## System Information
 
 ### System Info
 
@@ -334,7 +334,7 @@ export LANG=en_US.UTF-8
 
 ---
 
-## 🏷️ Hostname Configuration
+## Hostname Configuration
 
 ### Set Hostname
 
@@ -369,7 +369,7 @@ sudo vim /etc/hosts
 
 ---
 
-## 🔧 System Maintenance
+## System Maintenance
 
 ### System Updates
 
@@ -443,7 +443,7 @@ systemd-analyze critical-chain
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -464,7 +464,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader setup
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Kernel management

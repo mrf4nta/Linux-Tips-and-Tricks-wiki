@@ -1,10 +1,10 @@
-# 🔐 Linux ssh-agent Guide
+# Linux ssh-agent Guide
 
 Complete beginner-friendly guide to ssh-agent on Linux, covering Arch Linux, CachyOS, and other distributions including SSH key agent, key caching, and passwordless authentication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ssh-agent](#understanding-ssh-agent)
 2. [ssh-agent Basics](#ssh-agent-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ssh-agent on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding ssh-agent
+## Understanding ssh-agent
 
 ### What is ssh-agent?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to ssh-agent on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🔐 ssh-agent Basics
+## ssh-agent Basics
 
 ### Start Agent
 
@@ -59,7 +59,7 @@ ssh-add -l
 
 ---
 
-## ➕ Adding Keys
+## Adding Keys
 
 ### Add Key
 
@@ -85,7 +85,7 @@ ssh-add
 
 ---
 
-## 🔧 Agent Management
+## Agent Management
 
 ### List Keys
 
@@ -111,7 +111,7 @@ ssh-add -d ~/.ssh/id_ed25519
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Agent Not Running
 
@@ -127,13 +127,13 @@ ssh-add ~/.ssh/id_ed25519
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ssh-agent usage, key caching, and passwordless authentication for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ssh-keygen Guide](Linux-ssh-keygen-Guide)** - Generate keys
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

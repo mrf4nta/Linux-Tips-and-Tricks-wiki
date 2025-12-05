@@ -1,10 +1,10 @@
-# 👥 Linux w Guide
+# Linux w Guide
 
 Complete beginner-friendly guide to w on Linux, covering Arch Linux, CachyOS, and other distributions including viewing logged-in users, system load, and user activity.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding w](#understanding-w)
 2. [w Basics](#w-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to w on Linux, covering Arch Linux, CachyOS, an
 
 ---
 
-## 🎯 Understanding w
+## Understanding w
 
 ### What is w?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to w on Linux, covering Arch Linux, CachyOS, an
 
 ---
 
-## 👥 w Basics
+## w Basics
 
 ### List Users
 
@@ -65,7 +65,7 @@ w -u username
 
 ---
 
-## 📊 User Activity
+## User Activity
 
 ### Current Commands
 
@@ -99,7 +99,7 @@ w -h
 
 ---
 
-## 💻 System Information
+## System Information
 
 ### Load Average
 
@@ -129,7 +129,7 @@ w -s
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### w Not Found
 
@@ -146,13 +146,13 @@ sudo pacman -S procps-ng
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered w usage, user activity monitoring, and system information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[who Guide](Linux-who-Guide)** - Logged in users
 - **[whoami Guide](Linux-whoami-Guide)** - Current user

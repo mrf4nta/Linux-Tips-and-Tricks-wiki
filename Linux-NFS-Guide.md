@@ -1,10 +1,10 @@
-# 📁 Linux NFS Guide
+# Linux NFS Guide
 
 Complete beginner-friendly guide to NFS on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and network file sharing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [NFS Installation](#nfs-installation)
 2. [NFS Server Setup](#nfs-server-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to NFS on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 NFS Installation
+## NFS Installation
 
 ### Install NFS Server
 
@@ -54,7 +54,7 @@ sudo systemctl enable --now rpcbind
 
 ---
 
-## 🖥️ NFS Server Setup
+## NFS Server Setup
 
 ### Configure Exports
 
@@ -85,7 +85,7 @@ exportfs -v
 
 ---
 
-## 💻 NFS Client Setup
+## NFS Client Setup
 
 ### Mount NFS
 
@@ -116,7 +116,7 @@ server:/srv/nfs/share  /mnt/nfs  nfs  defaults  0  0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### NFS Not Working
 
@@ -147,13 +147,13 @@ rpcinfo -p server
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered NFS installation, server/client setup, and mounting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[File Sharing](Linux-File-Sharing)** - File sharing setup
 - **[Networking](Linux-Networking)** - Network setup

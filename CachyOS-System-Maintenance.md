@@ -1,10 +1,10 @@
-# 🔧 CachyOS System Maintenance Guide
+# CachyOS System Maintenance Guide
 
 Complete beginner-friendly guide to maintaining your CachyOS system, including updates, cleaning, optimization, and system health checks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding System Maintenance](#understanding-system-maintenance)
 2. [System Updates](#system-updates)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to maintaining your CachyOS system, including u
 
 ---
 
-## 🎯 Understanding System Maintenance
+## Understanding System Maintenance
 
 ### What is System Maintenance?
 
@@ -44,7 +44,7 @@ Complete beginner-friendly guide to maintaining your CachyOS system, including u
 
 ---
 
-## 🔄 System Updates
+## System Updates
 
 ### Updating System
 
@@ -116,7 +116,7 @@ sudo pacman -Syu
 
 ---
 
-## 📦 Package Management
+## Package Management
 
 ### Cleaning Package Cache
 
@@ -171,7 +171,7 @@ sudo pacman -Rns $(pacman -Qtdq)
 - `-Rns`: Remove with dependencies and configs
 - Frees disk space
 
-**⚠️ Review first:**
+** Review first:**
 ```bash
 pacman -Qtdq
 ```
@@ -203,7 +203,7 @@ sudo pacman-key --populate archlinux
 
 ---
 
-## 🧹 System Cleaning
+## System Cleaning
 
 ### Cleaning Temporary Files
 
@@ -217,7 +217,7 @@ sudo rm -rf /tmp/*
 - Cleans /tmp directory
 - Frees space
 
-**⚠️ Warning**: Only if you're sure no programs are using /tmp
+** Warning**: Only if you're sure no programs are using /tmp
 
 **Clean user temp:**
 ```bash
@@ -305,11 +305,11 @@ sudo pacman -Rns linux-cachyos-5.19.1-1
 - Keep current and one backup
 - Frees space
 
-**⚠️ Keep at least 2 kernels!**
+** Keep at least 2 kernels!**
 
 ---
 
-## 💾 Disk Space Management
+## Disk Space Management
 
 ### Checking Disk Usage
 
@@ -386,7 +386,7 @@ df -h | awk '$5 > 80 {print "Warning: " $6 " is " $5 " full"}'
 
 ---
 
-## 🏥 System Health Checks
+## System Health Checks
 
 ### System Information
 
@@ -481,7 +481,7 @@ sudo systemctl restart service-name
 
 ---
 
-## 📋 Log Management
+## Log Management
 
 ### Viewing Logs
 
@@ -545,7 +545,7 @@ sudo systemctl restart systemd-journald
 
 ---
 
-## 📊 Performance Monitoring
+## Performance Monitoring
 
 ### CPU Monitoring
 
@@ -643,7 +643,7 @@ ip -s link show
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Package Management](CachyOS-Package-Management)** - Package management
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - System optimizations
@@ -652,7 +652,7 @@ ip -s link show
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

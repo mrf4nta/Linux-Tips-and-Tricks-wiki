@@ -1,10 +1,10 @@
-# 🌐 Arch Linux DNS Servers Guide
+# Arch Linux DNS Servers Guide
 
 Complete beginner-friendly guide to DNS servers on Arch Linux, including Bind, dnsmasq, and DNS server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Bind Setup](#bind-setup)
 2. [dnsmasq Setup](#dnsmasq-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to DNS servers on Arch Linux, including Bind, d
 
 ---
 
-## 🔧 Bind Setup
+## Bind Setup
 
 ### Install Bind
 
@@ -39,7 +39,7 @@ sudo vim /etc/named.conf
 
 ---
 
-## 🚀 dnsmasq Setup
+## dnsmasq Setup
 
 ### Install dnsmasq
 
@@ -73,7 +73,7 @@ listen-address=127.0.0.1
 
 ---
 
-## ⚙️ DNS Configuration
+## DNS Configuration
 
 ### Test DNS
 
@@ -89,7 +89,7 @@ nslookup example.com localhost
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### DNS Not Resolving
 
@@ -105,13 +105,13 @@ sudo journalctl -u named
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Bind, dnsmasq, DNS configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Web Servers](Arch-Linux-Web-Servers)** - Web servers

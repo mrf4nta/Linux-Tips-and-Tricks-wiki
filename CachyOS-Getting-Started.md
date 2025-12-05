@@ -4,7 +4,7 @@ This comprehensive guide will help you understand what CachyOS is, why you might
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [What is CachyOS?](#what-is-cachyos)
 2. [Why Choose CachyOS?](#why-choose-cachyos)
@@ -17,7 +17,7 @@ This comprehensive guide will help you understand what CachyOS is, why you might
 
 ---
 
-## 🎯 What is CachyOS?
+## What is CachyOS?
 
 ### Introduction
 
@@ -46,7 +46,7 @@ CachyOS is ideal for:
 
 ---
 
-## ⚡ Why Choose CachyOS?
+## Why Choose CachyOS?
 
 ### Performance Benefits
 
@@ -76,7 +76,7 @@ CachyOS is ideal for:
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 ### 1. Optimized Performance
 
@@ -172,16 +172,16 @@ You can choose the interface that best fits your workflow and preferences. Each 
 **Two installation methods:**
 
 1. **GUI Installer (Calamares-based)**
-   - Graphical interface
-   - Point-and-click installation
-   - Visual disk partitioning
-   - Easy for beginners
+- Graphical interface
+- Point-and-click installation
+- Visual disk partitioning
+- Easy for beginners
 
 2. **CLI Installer (Command-line)**
-   - Text-based interface
-   - Faster installation
-   - More control over the process
-   - Better for experienced users
+- Text-based interface
+- Faster installation
+- More control over the process
+- Better for experienced users
 
 **Both methods allow you to:**
 - Choose your desktop environment
@@ -220,7 +220,7 @@ Helper tool for working with chroot environments (advanced system management).
 
 ---
 
-## 💻 System Requirements
+## System Requirements
 
 ### Minimum Requirements
 
@@ -235,15 +235,15 @@ Helper tool for working with chroot environments (advanced system management).
 
 **For optimal performance:**
 - **CPU**: Modern 64-bit processor (2015 or newer for x86-64-v3 optimizations)
-  - Intel: Haswell (4th gen) or newer
-  - AMD: Excavator or newer
-  - For Zen4 optimizations: AMD Ryzen 7000 series or newer
+- Intel: Haswell (4th gen) or newer
+- AMD: Excavator or newer
+- For Zen4 optimizations: AMD Ryzen 7000 series or newer
 - **RAM**: 8 GB or more
 - **Storage**: 50 GB or more free disk space (SSD recommended)
 - **Graphics**: Modern graphics card with good Linux driver support
-  - NVIDIA: GTX 900 series or newer (with proprietary drivers)
-  - AMD: GCN 2.0 or newer (open-source drivers work well)
-  - Intel: Integrated graphics work fine
+- NVIDIA: GTX 900 series or newer (with proprietary drivers)
+- AMD: GCN 2.0 or newer (open-source drivers work well)
+- Intel: Integrated graphics work fine
 - **Network**: Stable internet connection
 
 ### CPU Architecture Support
@@ -251,18 +251,18 @@ Helper tool for working with chroot environments (advanced system management).
 **CachyOS supports different CPU optimization levels:**
 
 1. **x86-64-v3** (Recommended minimum)
-   - Intel: Haswell (4th gen Core) or newer
-   - AMD: Excavator or newer
-   - Provides good performance improvements
+- Intel: Haswell (4th gen Core) or newer
+- AMD: Excavator or newer
+- Provides good performance improvements
 
 2. **x86-64-v4** (Better performance)
-   - Intel: Skylake (6th gen Core) or newer
-   - AMD: Zen (Ryzen 1000 series) or newer
-   - Better optimizations for newer CPUs
+- Intel: Skylake (6th gen Core) or newer
+- AMD: Zen (Ryzen 1000 series) or newer
+- Better optimizations for newer CPUs
 
 3. **Zen4** (Best for AMD Ryzen 7000+)
-   - AMD: Ryzen 7000 series (Zen 4 architecture)
-   - Latest optimizations for newest AMD CPUs
+- AMD: Ryzen 7000 series (Zen 4 architecture)
+- Latest optimizations for newest AMD CPUs
 
 **How to check your CPU:**
 ```bash
@@ -315,8 +315,8 @@ cat /proc/cpuinfo | grep "model name" | head -1
 
 **What this command does:**
 - `cat /proc/cpuinfo`: Reads CPU information file
-  - `/proc/cpuinfo`: A special file that contains CPU information
-  - `/proc/`: Virtual filesystem showing system information
+- `/proc/cpuinfo`: A special file that contains CPU information
+- `/proc/`: Virtual filesystem showing system information
 - `| grep "model name"`: Finds the line with CPU model
 - `| head -1`: Shows only the first line (all cores show same model)
 
@@ -340,11 +340,11 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 ---
 
-## 🔧 Pre-Installation Setup
+## Pre-Installation Setup
 
 ### Step 1: Backup Your Data
 
-**⚠️ Important**: Installing a new operating system will erase data on the target disk. Always backup important files!
+** Important**: Installing a new operating system will erase data on the target disk. Always backup important files!
 
 **What to backup:**
 - Documents, photos, videos
@@ -413,34 +413,34 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **Before installing, you may need to adjust BIOS/UEFI settings:**
 
 1. **Access BIOS/UEFI:**
-   - Restart your computer
-   - Press the key during boot (usually F2, F10, F12, Del, or Esc)
-   - Common keys by manufacturer:
-     - **Dell**: F2 or F12
-     - **HP**: F10 or Esc
-     - **Lenovo**: F1 or F2
-     - **ASUS**: F2 or Del
-     - **Acer**: F2 or Del
+- Restart your computer
+- Press the key during boot (usually F2, F10, F12, Del, or Esc)
+- Common keys by manufacturer:
+- **Dell**: F2 or F12
+- **HP**: F10 or Esc
+- **Lenovo**: F1 or F2
+- **ASUS**: F2 or Del
+- **Acer**: F2 or Del
 
 2. **Enable UEFI mode** (if available):
-   - Look for "UEFI" or "EFI" settings
-   - Enable UEFI boot (disable Legacy/CSM if present)
-   - Modern systems (2012+) usually use UEFI
+- Look for "UEFI" or "EFI" settings
+- Enable UEFI boot (disable Legacy/CSM if present)
+- Modern systems (2012+) usually use UEFI
 
 3. **Disable Secure Boot** (temporarily, for installation):
-   - Find "Secure Boot" option
-   - Disable it (you can re-enable after installation if needed)
-   - Some systems require setting an administrator password first
+- Find "Secure Boot" option
+- Disable it (you can re-enable after installation if needed)
+- Some systems require setting an administrator password first
 
 4. **Set boot priority:**
-   - Find "Boot Order" or "Boot Priority"
-   - Set USB drive as first boot device
-   - Or use one-time boot menu (usually F12 or similar)
+- Find "Boot Order" or "Boot Priority"
+- Set USB drive as first boot device
+- Or use one-time boot menu (usually F12 or similar)
 
 5. **Save and exit:**
-   - Save changes (usually F10)
-   - Exit BIOS/UEFI
-   - Computer will restart
+- Save changes (usually F10)
+- Exit BIOS/UEFI
+- Computer will restart
 
 **Note**: BIOS/UEFI interfaces vary by manufacturer. Consult your motherboard manual if needed.
 
@@ -449,25 +449,25 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **If you want to keep your current operating system:**
 
 1. **Shrink existing partition:**
-   - Use disk management tools to create free space
-   - Windows: Disk Management utility
-   - Linux: GParted or similar
-   - Leave at least 40 GB free space for CachyOS
+- Use disk management tools to create free space
+- Windows: Disk Management utility
+- Linux: GParted or similar
+- Leave at least 40 GB free space for CachyOS
 
 2. **Disable Fast Startup (Windows):**
-   - Windows 10/11: Settings → System → Power & Sleep → Additional Power Settings
-   - Uncheck "Turn on fast startup"
-   - This prevents issues with dual booting
+- Windows 10/11: Settings → System → Power & Sleep → Additional Power Settings
+- Uncheck "Turn on fast startup"
+- This prevents issues with dual booting
 
 3. **Backup Windows recovery:**
-   - Create Windows recovery media
-   - In case you need to restore Windows later
+- Create Windows recovery media
+- In case you need to restore Windows later
 
-**⚠️ Warning**: Dual booting can be complex. Make sure you understand partitioning and have backups!
+** Warning**: Dual booting can be complex. Make sure you understand partitioning and have backups!
 
 ---
 
-## 📥 Downloading CachyOS
+## Downloading CachyOS
 
 ### Official Download Sources
 
@@ -481,19 +481,19 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **CachyOS offers different ISO variants:**
 
 1. **Standard ISO** (Recommended for most users)
-   - Includes GUI installer (Calamares)
-   - Multiple desktop environments available
-   - Full installation experience
+- Includes GUI installer (Calamares)
+- Multiple desktop environments available
+- Full installation experience
 
 2. **CLI ISO** (For advanced users)
-   - Command-line installer only
-   - Faster download
-   - More control over installation
+- Command-line installer only
+- Faster download
+- More control over installation
 
 3. **Minimal ISO** (For experienced users)
-   - Minimal base system
-   - Install what you need
-   - Smallest download size
+- Minimal base system
+- Install what you need
+- Smallest download size
 
 **Which one to choose:**
 - **Beginners**: Standard ISO with GUI installer
@@ -503,17 +503,17 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 ### Download Steps
 
 1. **Visit the download page:**
-   - Go to https://cachyos.org/download/
-   - Or use SourceForge: https://sourceforge.net/projects/cachyos/
+- Go to https://cachyos.org/download/
+- Or use SourceForge: https://sourceforge.net/projects/cachyos/
 
 2. **Select your ISO:**
-   - Choose Standard, CLI, or Minimal
-   - Select the latest version
-   - ISO files are typically 2-4 GB in size
+- Choose Standard, CLI, or Minimal
+- Select the latest version
+- ISO files are typically 2-4 GB in size
 
 3. **Verify the download** (Recommended):
-   - Download the checksum file (SHA256 or MD5)
-   - Verify the ISO integrity:
+- Download the checksum file (SHA256 or MD5)
+- Verify the ISO integrity:
      ```bash
      # On Linux/Mac
      sha256sum cachyos-*.iso
@@ -524,8 +524,8 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
      ```
 
 4. **Save the ISO:**
-   - Save to a location you can find (Downloads folder is common)
-   - Don't extract the ISO - it will be used as-is
+- Save to a location you can find (Downloads folder is common)
+- Don't extract the ISO - it will be used as-is
 
 **Download time:**
 - Depends on your internet speed
@@ -534,7 +534,7 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 ---
 
-## 💾 Creating Bootable Media
+## Creating Bootable Media
 
 ### Method 1: Using Etcher (Recommended for Beginners)
 
@@ -543,33 +543,33 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **Steps:**
 
 1. **Download Etcher:**
-   - Visit: https://etcher.balena.io/
-   - Download for your operating system (Windows, macOS, or Linux)
-   - Install Etcher
+- Visit: https://etcher.balena.io/
+- Download for your operating system (Windows, macOS, or Linux)
+- Install Etcher
 
 2. **Launch Etcher:**
-   - Open the Etcher application
+- Open the Etcher application
 
 3. **Select the ISO:**
-   - Click "Flash from file"
-   - Navigate to where you saved the CachyOS ISO
-   - Select the ISO file
+- Click "Flash from file"
+- Navigate to where you saved the CachyOS ISO
+- Select the ISO file
 
 4. **Select USB drive:**
-   - Insert your USB flash drive
-   - Etcher should detect it automatically
-   - If multiple drives appear, make sure you select the correct one
-   - **⚠️ Warning**: All data on the USB drive will be erased!
+- Insert your USB flash drive
+- Etcher should detect it automatically
+- If multiple drives appear, make sure you select the correct one
+- ** Warning**: All data on the USB drive will be erased!
 
 5. **Flash the ISO:**
-   - Click "Flash!" button
-   - Wait for the process to complete (5-15 minutes depending on USB speed)
-   - Etcher will verify the flash automatically
+- Click "Flash!" button
+- Wait for the process to complete (5-15 minutes depending on USB speed)
+- Etcher will verify the flash automatically
 
 6. **Eject the USB:**
-   - Wait for Etcher to finish
-   - Safely eject the USB drive
-   - Your bootable USB is ready!
+- Wait for Etcher to finish
+- Safely eject the USB drive
+- Your bootable USB is ready!
 
 **Advantages:**
 - Very easy to use
@@ -581,7 +581,7 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 **`dd` is a command-line tool** available on Linux and macOS.
 
-**⚠️ Warning**: Using `dd` incorrectly can erase your hard drive! Double-check the device name.
+** Warning**: Using `dd` incorrectly can erase your hard drive! Double-check the device name.
 
 **Steps:**
 
@@ -593,10 +593,10 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
    # Or on macOS
    diskutil list
    ```
-   
-   **Look for your USB drive** - it will typically be `/dev/sdX` (Linux) or `/dev/diskX` (macOS)
-   - Example: `/dev/sdb` or `/dev/sdc`
-   - **Make sure it's the USB drive, not your main hard drive!**
+
+**Look for your USB drive** - it will typically be `/dev/sdX` (Linux) or `/dev/diskX` (macOS)
+- Example: `/dev/sdb` or `/dev/sdc`
+- **Make sure it's the USB drive, not your main hard drive!**
 
 2. **Unmount the USB drive:**
    ```bash
@@ -616,18 +616,18 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
    # On macOS
    sudo dd if=/path/to/cachyos-*.iso of=/dev/rdiskX bs=4m
    ```
-   
-   **What each part means:**
-   - `if=`: Input file (the ISO file)
-   - `of=`: Output file (the USB device - **NOT a partition!**)
-   - `bs=4M`: Block size (4 megabytes)
-   - `status=progress`: Show progress (Linux only)
-   - `oflag=sync`: Ensure data is written (Linux only)
+
+**What each part means:**
+- `if=`: Input file (the ISO file)
+- `of=`: Output file (the USB device - **NOT a partition!**)
+- `bs=4M`: Block size (4 megabytes)
+- `status=progress`: Show progress (Linux only)
+- `oflag=sync`: Ensure data is written (Linux only)
 
 4. **Wait for completion:**
-   - The process may take 5-15 minutes
-   - Don't interrupt it
-   - When complete, you'll see a summary
+- The process may take 5-15 minutes
+- Don't interrupt it
+- When complete, you'll see a summary
 
 5. **Eject the USB:**
    ```bash
@@ -655,38 +655,38 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **Steps:**
 
 1. **Download Rufus:**
-   - Visit: https://rufus.ie/
-   - Download the latest version
-   - No installation needed (portable)
+- Visit: https://rufus.ie/
+- Download the latest version
+- No installation needed (portable)
 
 2. **Launch Rufus:**
-   - Run the Rufus executable
-   - You may need to allow administrator privileges
+- Run the Rufus executable
+- You may need to allow administrator privileges
 
 3. **Select USB drive:**
-   - Insert your USB flash drive
-   - Select it from the "Device" dropdown
-   - **⚠️ Warning**: Make sure it's the correct drive!
+- Insert your USB flash drive
+- Select it from the "Device" dropdown
+- ** Warning**: Make sure it's the correct drive!
 
 4. **Select the ISO:**
-   - Click "SELECT" button
-   - Navigate to your CachyOS ISO file
-   - Select it
+- Click "SELECT" button
+- Navigate to your CachyOS ISO file
+- Select it
 
 5. **Configure settings:**
-   - **Partition scheme**: GPT (for UEFI) or MBR (for Legacy BIOS)
-   - **Target system**: UEFI (non-CSM) or BIOS
-   - **File system**: Leave as default
-   - Most modern systems use GPT + UEFI
+- **Partition scheme**: GPT (for UEFI) or MBR (for Legacy BIOS)
+- **Target system**: UEFI (non-CSM) or BIOS
+- **File system**: Leave as default
+- Most modern systems use GPT + UEFI
 
 6. **Start the process:**
-   - Click "START"
-   - Confirm any warnings
-   - Wait for completion (5-15 minutes)
+- Click "START"
+- Confirm any warnings
+- Wait for completion (5-15 minutes)
 
 7. **Eject the USB:**
-   - Wait for Rufus to finish
-   - Safely eject the USB drive
+- Wait for Rufus to finish
+- Safely eject the USB drive
 
 **Advantages:**
 - Windows-specific tool
@@ -698,14 +698,14 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 **After creating the bootable USB, verify it works:**
 
 1. **Check the USB contents:**
-   - The USB should contain files and folders (not just the ISO file)
-   - You should see directories like `boot/`, `EFI/`, etc.
+- The USB should contain files and folders (not just the ISO file)
+- You should see directories like `boot/`, `EFI/`, etc.
 
 2. **Test boot (optional but recommended):**
-   - Insert USB into your computer
-   - Boot from USB (use boot menu or set in BIOS)
-   - You should see the CachyOS boot menu
-   - You don't need to install - just verify it boots
+- Insert USB into your computer
+- Boot from USB (use boot menu or set in BIOS)
+- You should see the CachyOS boot menu
+- You don't need to install - just verify it boots
 
 **If the USB doesn't boot:**
 - Try recreating it with a different tool
@@ -715,7 +715,7 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 
 ### After Creating Bootable Media
 
@@ -733,13 +733,13 @@ model name      : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
 
 Before installing, make sure you have:
 
-- ✅ Backed up important data
-- ✅ Verified system requirements
-- ✅ Downloaded CachyOS ISO
-- ✅ Created bootable USB drive
-- ✅ Configured BIOS/UEFI settings
-- ✅ Prepared disk space (if dual booting)
-- ✅ Read the installation guide
+- Backed up important data
+- Verified system requirements
+- Downloaded CachyOS ISO
+- Created bootable USB drive
+- Configured BIOS/UEFI settings
+- Prepared disk space (if dual booting)
+- Read the installation guide
 
 ### Getting Help
 
@@ -752,7 +752,7 @@ Before installing, make sure you have:
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **CachyOS Official Website**: https://cachyos.org/
 - **CachyOS Wiki**: https://wiki.cachyos.org/
@@ -761,7 +761,7 @@ Before installing, make sure you have:
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

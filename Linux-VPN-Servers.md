@@ -1,10 +1,10 @@
-# 🔐 Linux VPN Servers Guide
+# Linux VPN Servers Guide
 
 Complete beginner-friendly guide to VPN servers on Linux, covering Arch Linux, CachyOS, and other distributions including OpenVPN, WireGuard, and VPN server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [OpenVPN Setup](#openvpn-setup)
 2. [WireGuard Setup](#wireguard-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to VPN servers on Linux, covering Arch Linux, C
 
 ---
 
-## 🔒 OpenVPN Setup
+## OpenVPN Setup
 
 ### Install OpenVPN
 
@@ -71,7 +71,7 @@ systemctl status openvpn-server@server
 
 ---
 
-## 🛡️ WireGuard Setup
+## WireGuard Setup
 
 ### Install WireGuard
 
@@ -143,7 +143,7 @@ systemctl status wg-quick@wg0
 
 ---
 
-## ⚙️ VPN Configuration
+## VPN Configuration
 
 ### IP Forwarding
 
@@ -173,7 +173,7 @@ sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VPN Not Connecting
 
@@ -208,13 +208,13 @@ ping -c 4 10.0.0.1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered VPN servers for Arch Linux, CachyOS, and other distributions, including OpenVPN, WireGuard, and configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

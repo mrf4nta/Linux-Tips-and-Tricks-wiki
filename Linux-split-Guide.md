@@ -1,10 +1,10 @@
-# ✂️ Linux split Guide
+# Linux split Guide
 
 Complete beginner-friendly guide to split on Linux, covering Arch Linux, CachyOS, and other distributions including file splitting, chunk creation, and large file management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [split Basics](#split-basics)
 2. [Splitting Files](#splitting-files)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to split on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## ✂️ split Basics
+## split Basics
 
 ### Split File
 
@@ -40,7 +40,7 @@ split file.txt output_
 
 ---
 
-## 📦 Splitting Files
+## Splitting Files
 
 ### Default Size
 
@@ -66,7 +66,7 @@ split -l 500 file.txt
 
 ---
 
-## 📏 Size-Based Splitting
+## Size-Based Splitting
 
 ### Byte Size
 
@@ -96,7 +96,7 @@ split -b 1G file.txt
 
 ---
 
-## 📄 Line-Based Splitting
+## Line-Based Splitting
 
 ### Lines per File
 
@@ -122,7 +122,7 @@ split -n 5 file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### split Not Found
 
@@ -138,13 +138,13 @@ which split
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered split usage, file splitting, and chunk creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cat Guide](Linux-cat-Guide)** - Combine files
 - **[File Operations](Linux-File-Operations)** - File management

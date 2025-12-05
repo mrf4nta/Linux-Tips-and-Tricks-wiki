@@ -1,10 +1,10 @@
-# 🔍 Linux xxd Guide
+# Linux xxd Guide
 
 Complete beginner-friendly guide to xxd on Linux, covering Arch Linux, CachyOS, and other distributions including hex dump, binary file editing, and data conversion.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [xxd Installation](#xxd-installation)
 2. [xxd Basics](#xxd-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to xxd on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 xxd Installation
+## xxd Installation
 
 ### Install xxd
 
@@ -39,7 +39,7 @@ sudo dnf install vim
 
 ---
 
-## 🔍 xxd Basics
+## xxd Basics
 
 ### Hex Dump
 
@@ -65,7 +65,7 @@ xxd -r hex.txt > output.bin
 
 ---
 
-## 📊 Hex Dump
+## Hex Dump
 
 ### Default Format
 
@@ -94,7 +94,7 @@ xxd -l 100 file.txt
 
 ---
 
-## 🔄 Reverse Operation
+## Reverse Operation
 
 ### Hex to Binary
 
@@ -120,7 +120,7 @@ xxd -p file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### xxd Not Found
 
@@ -136,13 +136,13 @@ sudo pacman -S vim
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered xxd usage, hex dump, and binary file conversion for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[hexdump Guide](Linux-hexdump-Guide)** - Hex dump alternative
 - **[od Guide](Linux-od-Guide)** - Octal dump

@@ -1,10 +1,10 @@
-# 💾 Linux efibootmgr Guide
+# Linux efibootmgr Guide
 
 Complete beginner-friendly guide to efibootmgr on Linux, covering Arch Linux, CachyOS, and other distributions including EFI boot entry management, UEFI boot configuration, and boot order control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [efibootmgr Installation](#efibootmgr-installation)
 2. [efibootmgr Basics](#efibootmgr-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to efibootmgr on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 efibootmgr Installation
+## efibootmgr Installation
 
 ### Install efibootmgr
 
@@ -39,7 +39,7 @@ sudo dnf install efibootmgr
 
 ---
 
-## 💾 efibootmgr Basics
+## efibootmgr Basics
 
 ### List Boot Entries
 
@@ -65,7 +65,7 @@ efibootmgr -v
 
 ---
 
-## ➕ Boot Entry Management
+## Boot Entry Management
 
 ### Create Boot Entry
 
@@ -97,7 +97,7 @@ sudo efibootmgr -b 0000 -B
 
 ---
 
-## 🔄 Boot Order
+## Boot Order
 
 ### Set Boot Order
 
@@ -123,7 +123,7 @@ sudo efibootmgr -n 0000
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### efibootmgr Not Found
 
@@ -139,13 +139,13 @@ sudo pacman -S efibootmgr
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered efibootmgr usage, EFI boot entry management, and boot order control for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader guide
 - **[UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot)** - UEFI guide

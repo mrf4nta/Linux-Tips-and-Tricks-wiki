@@ -1,10 +1,10 @@
-# ⚙️ Linux Kernel Management Guide
+# Linux Kernel Management Guide
 
 Complete beginner-friendly guide to managing kernels on Linux, covering Arch Linux, CachyOS, and other distributions including installation, removal, switching, kernel parameters, and custom kernels.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Kernels](#understanding-kernels)
 2. [Available Kernels](#available-kernels)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to managing kernels on Linux, covering Arch Lin
 
 ---
 
-## 🎯 Understanding Kernels
+## Understanding Kernels
 
 ### What is a Kernel?
 
@@ -49,7 +49,7 @@ Complete beginner-friendly guide to managing kernels on Linux, covering Arch Lin
 
 ---
 
-## 📦 Available Kernels
+## Available Kernels
 
 ### Official Kernels (Arch)
 
@@ -74,7 +74,7 @@ uname -r
 
 ---
 
-## 📥 Installing Kernels
+## Installing Kernels
 
 ### Install Stable Kernel
 
@@ -108,7 +108,7 @@ sudo pacman -S linux-zen linux-zen-headers
 
 ---
 
-## 🗑️ Removing Kernels
+## Removing Kernels
 
 ### Remove Kernel
 
@@ -136,7 +136,7 @@ sudo pacman -R linux-old-version
 
 ---
 
-## 🔄 Switching Kernels
+## Switching Kernels
 
 ### Switch at Boot
 
@@ -160,7 +160,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚙️ Kernel Parameters
+## Kernel Parameters
 
 ### Edit Kernel Parameters
 
@@ -185,7 +185,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🚀 CachyOS-Specific Kernels
+## CachyOS-Specific Kernels
 
 ### CachyOS Kernels
 
@@ -232,7 +232,7 @@ sudo pacman -S linux-cachyos-eevdf linux-cachyos-eevdf-headers
 
 ---
 
-## 🔨 Custom Kernels
+## Custom Kernels
 
 ### Compile Custom Kernel
 
@@ -240,7 +240,7 @@ sudo pacman -S linux-cachyos-eevdf linux-cachyos-eevdf-headers
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Kernel Not Booting
 
@@ -264,13 +264,13 @@ sudo modprobe module-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered kernel management for Arch Linux, CachyOS, and other distributions, including installation, removal, switching, kernel parameters, and CachyOS-specific kernels.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader setup
 - **[CachyOS Kernel Management](CachyOS-Kernel-Management)** - CachyOS kernels

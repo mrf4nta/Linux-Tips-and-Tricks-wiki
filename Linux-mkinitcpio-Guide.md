@@ -1,10 +1,10 @@
-# 🔧 Linux mkinitcpio Guide
+# Linux mkinitcpio Guide
 
 Complete beginner-friendly guide to mkinitcpio on Linux, covering Arch Linux, CachyOS, and other distributions including initramfs generation, kernel image creation, and boot image management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mkinitcpio](#understanding-mkinitcpio)
 2. [mkinitcpio Basics](#mkinitcpio-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mkinitcpio on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding mkinitcpio
+## Understanding mkinitcpio
 
 ### What is mkinitcpio?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to mkinitcpio on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🔧 mkinitcpio Basics
+## mkinitcpio Basics
 
 ### Generate Image
 
@@ -56,7 +56,7 @@ sudo mkinitcpio -P
 
 ---
 
-## 📦 Generating Images
+## Generating Images
 
 ### Specific Kernel
 
@@ -83,7 +83,7 @@ sudo mkinitcpio -v -p linux
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Configuration File
 
@@ -107,7 +107,7 @@ HOOKS=(base udev autodetect modconf block filesystems keyboard fsck)
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### mkinitcpio Not Found
 
@@ -123,13 +123,13 @@ sudo pacman -S mkinitcpio
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mkinitcpio usage, initramfs generation, and boot image creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Initramfs](Arch-Linux-Initramfs)** - Initramfs guide
 - **[Kernel Management](Linux-Kernel-Management)** - Kernel management

@@ -1,10 +1,10 @@
-# ⚙️ Arch Linux Pacman Configuration Guide
+# Arch Linux Pacman Configuration Guide
 
 Complete beginner-friendly guide to configuring pacman on Arch Linux, including pacman.conf settings, performance optimization, and advanced configuration options.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding pacman.conf](#understanding-pacmanconf)
 2. [Basic Configuration](#basic-configuration)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring pacman on Arch Linux, including 
 
 ---
 
-## 🎯 Understanding pacman.conf
+## Understanding pacman.conf
 
 ### What is pacman.conf?
 
@@ -53,7 +53,7 @@ Complete beginner-friendly guide to configuring pacman on Arch Linux, including 
 
 ---
 
-## 🔧 Basic Configuration
+## Basic Configuration
 
 ### Opening pacman.conf
 
@@ -76,7 +76,7 @@ sudo nano /etc/pacman.conf
 
 ---
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### Parallel Downloads
 
@@ -122,7 +122,7 @@ Color
 
 ---
 
-## 📦 Repository Configuration
+## Repository Configuration
 
 ### Official Repositories
 
@@ -160,7 +160,7 @@ SigLevel = PackageRequired
 
 ---
 
-## 🔒 Security Settings
+## Security Settings
 
 ### Signature Verification
 
@@ -193,7 +193,7 @@ CheckSpace
 
 ---
 
-## 🎛️ Advanced Options
+## Advanced Options
 
 ### Ignore Packages
 
@@ -247,7 +247,7 @@ NoExtract = /etc/pacman.conf
 
 ---
 
-## 🔍 Useful Options
+## Useful Options
 
 ### Verbose Output
 
@@ -274,7 +274,7 @@ sudo pacman -Syu -v
 
 ---
 
-## 🛠️ Common Configurations
+## Common Configurations
 
 ### Minimal Configuration
 
@@ -324,7 +324,7 @@ Include = /etc/pacman.d/mirrorlist
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Configuration Errors
 
@@ -361,7 +361,7 @@ Include = /etc/pacman.d/mirrorlist
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pacman.conf configuration, including performance optimization, repository settings, security options, and advanced configuration.
 
@@ -373,7 +373,7 @@ This guide covered pacman.conf configuration, including performance optimization
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Arch-Linux-Package-Management)** - Using pacman
 - **[Repository Configuration](Arch-Linux-Repository-Configuration)** - Repository setup

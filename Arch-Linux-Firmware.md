@@ -1,10 +1,10 @@
-# 🔧 Arch Linux Firmware Guide
+# Arch Linux Firmware Guide
 
 Complete beginner-friendly guide to firmware on Arch Linux, including firmware installation, updates, and hardware firmware management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Firmware](#understanding-firmware)
 2. [Installing Firmware](#installing-firmware)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to firmware on Arch Linux, including firmware i
 
 ---
 
-## 🎯 Understanding Firmware
+## Understanding Firmware
 
 ### What is Firmware?
 
@@ -28,7 +28,7 @@ Complete beginner-friendly guide to firmware on Arch Linux, including firmware i
 
 ---
 
-## 📦 Installing Firmware
+## Installing Firmware
 
 ### Install Base Firmware
 
@@ -58,7 +58,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🔄 Firmware Updates
+## Firmware Updates
 
 ### Update Firmware
 
@@ -86,7 +86,7 @@ ls /lib/firmware/
 
 ---
 
-## 🖥️ Hardware-Specific Firmware
+## Hardware-Specific Firmware
 
 ### Graphics Firmware
 
@@ -124,7 +124,7 @@ ls /lib/firmware/ | grep -i storage
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Missing Firmware
 
@@ -152,13 +152,13 @@ ls -la /lib/firmware/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered firmware installation, updates, hardware-specific firmware, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Hardware Detection](Arch-Linux-Hardware-Detection)** - Hardware detection
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup

@@ -1,10 +1,10 @@
-# 🌐 Linux ifconfig Guide
+# Linux ifconfig Guide
 
 Complete beginner-friendly guide to ifconfig on Linux, covering Arch Linux, CachyOS, and other distributions including network interface configuration, IP address management, and network setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ifconfig](#understanding-ifconfig)
 2. [ifconfig Installation](#ifconfig-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ifconfig on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding ifconfig
+## Understanding ifconfig
 
 ### What is ifconfig?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to ifconfig on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 ifconfig Installation
+## ifconfig Installation
 
 ### Install ifconfig
 
@@ -55,7 +55,7 @@ sudo dnf install net-tools
 
 ---
 
-## 🌐 ifconfig Basics
+## ifconfig Basics
 
 ### View Interfaces
 
@@ -81,7 +81,7 @@ ifconfig eth0
 
 ---
 
-## ⚙️ Interface Configuration
+## Interface Configuration
 
 ### Set IP Address
 
@@ -107,7 +107,7 @@ sudo ifconfig eth0 192.168.1.100 netmask 255.255.255.0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### ifconfig Not Found
 
@@ -123,13 +123,13 @@ sudo pacman -S net-tools
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ifconfig usage, interface configuration, and network setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ip Guide](IP-Network-Interface)** - Modern network tool
 - **[Networking](Linux-Networking)** - Network setup

@@ -1,10 +1,10 @@
-# 📦 CachyOS Package Management Guide
+# CachyOS Package Management Guide
 
 Complete beginner-friendly guide to managing packages on CachyOS using pacman, AUR helpers, and package repositories.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Package Management](#understanding-package-management)
 2. [Using pacman (Package Manager)](#using-pacman-package-manager)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to managing packages on CachyOS using pacman, A
 
 ---
 
-## 🎯 Understanding Package Management
+## Understanding Package Management
 
 ### What is Package Management?
 
@@ -42,7 +42,7 @@ Complete beginner-friendly guide to managing packages on CachyOS using pacman, A
 
 ---
 
-## 📥 Using pacman (Package Manager)
+## Using pacman (Package Manager)
 
 ### What is pacman?
 
@@ -323,7 +323,7 @@ sudo pacman -Scc
 
 ---
 
-## 🔧 AUR (Arch User Repository)
+## AUR (Arch User Repository)
 
 ### What is AUR?
 
@@ -369,14 +369,14 @@ makepkg -si
 - `git clone`: Downloads package build script
 - `cd`: Changes to package directory
 - `makepkg -si`: Builds and installs package
-  - `-s`: Install dependencies
-  - `-i`: Install package after building
+- `-s`: Install dependencies
+- `-i`: Install package after building
 
 **Manual process is tedious**, so use AUR helpers instead.
 
 ---
 
-## 🛠️ AUR Helpers (yay, paru)
+## AUR Helpers (yay, paru)
 
 ### What are AUR Helpers?
 
@@ -498,7 +498,7 @@ makepkg -si
 
 ---
 
-## 📚 Package Repositories
+## Package Repositories
 
 ### What are Repositories?
 
@@ -571,7 +571,7 @@ sudo pacman-mirrors -c United_States
 
 ---
 
-## 🔍 Troubleshooting Package Issues
+## Troubleshooting Package Issues
 
 ### Common Problems
 
@@ -664,7 +664,7 @@ error: package-name: signature from "..." is unknown trust
 
 ---
 
-## ✅ Best Practices
+## Best Practices
 
 ### Regular Updates
 
@@ -737,7 +737,7 @@ sudo pacman -Sc
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - Essential setup
@@ -746,7 +746,7 @@ sudo pacman -Sc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

@@ -1,10 +1,10 @@
-# ✍️ Arch Linux Text Editors Guide
+# Arch Linux Text Editors Guide
 
 Complete beginner-friendly guide to text editors on Arch Linux, including Vim, Neovim, Emacs, VS Code, and text editor configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Terminal Editors](#terminal-editors)
 2. [GUI Editors](#gui-editors)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to text editors on Arch Linux, including Vim, N
 
 ---
 
-## ⌨️ Terminal Editors
+## ⌨ Terminal Editors
 
 ### Vim
 
@@ -65,7 +65,7 @@ nano file.txt
 
 ---
 
-## 🖥️ GUI Editors
+## GUI Editors
 
 ### Visual Studio Code
 
@@ -117,7 +117,7 @@ geany
 
 ---
 
-## ⚙️ Editor Configuration
+## Editor Configuration
 
 ### Vim Configuration
 
@@ -158,7 +158,7 @@ vim ~/.emacs.d/init.el
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Editor Not Found
 
@@ -190,13 +190,13 @@ ls ~/.emacs.d/init.el
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered terminal and GUI text editors, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development
 - **[Arch Linux Terminal Emulators](Arch-Linux-Terminal-Emulators)** - Terminals

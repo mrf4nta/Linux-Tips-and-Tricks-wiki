@@ -1,10 +1,10 @@
-# 🗑️ Linux shred Guide
+# Linux shred Guide
 
 Complete beginner-friendly guide to shred on Linux, covering Arch Linux, CachyOS, and other distributions including secure file deletion, data overwriting, and privacy protection.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding shred](#understanding-shred)
 2. [shred Basics](#shred-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to shred on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding shred
+## Understanding shred
 
 ### What is shred?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to shred on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🗑️ shred Basics
+## shred Basics
 
 ### Shred File
 
@@ -56,7 +56,7 @@ shred file.txt
 
 ---
 
-## 🔒 Secure Deletion
+## Secure Deletion
 
 ### Remove After Shred
 
@@ -82,7 +82,7 @@ shred -v file.txt
 
 ---
 
-## 🔄 Multiple Passes
+## Multiple Passes
 
 ### Custom Passes
 
@@ -108,7 +108,7 @@ shred -z file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### shred Not Found
 
@@ -124,13 +124,13 @@ which shred
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered shred usage, secure file deletion, and data overwriting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rm Guide](Linux-rm-Guide)** - File deletion
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup

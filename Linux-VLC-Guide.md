@@ -1,10 +1,10 @@
-# 📺 Linux VLC Guide
+# Linux VLC Guide
 
 Complete beginner-friendly guide to VLC Media Player on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and advanced features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [VLC Installation](#vlc-installation)
 2. [VLC Configuration](#vlc-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to VLC Media Player on Linux, covering Arch Lin
 
 ---
 
-## 📦 VLC Installation
+## VLC Installation
 
 ### Install VLC
 
@@ -53,7 +53,7 @@ vlc
 
 ---
 
-## ⚙️ VLC Configuration
+## VLC Configuration
 
 ### VLC Settings
 
@@ -74,7 +74,7 @@ vlc
 
 ---
 
-## 🎬 Playback Features
+## Playback Features
 
 ### Playback Controls
 
@@ -95,7 +95,7 @@ vlc
 
 ---
 
-## 📡 Streaming
+## Streaming
 
 ### Stream Media
 
@@ -109,7 +109,7 @@ vlc
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Playback Issues
 
@@ -132,13 +132,13 @@ pulseaudio --start
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered VLC installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Multimedia](Linux-Multimedia)** - Media applications
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration

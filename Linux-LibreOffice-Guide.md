@@ -1,10 +1,10 @@
-# 📄 Linux LibreOffice Guide
+# Linux LibreOffice Guide
 
 Complete beginner-friendly guide to LibreOffice on Linux, covering Arch Linux, CachyOS, and other distributions including Writer, Calc, Impress, and office suite configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [LibreOffice Installation](#libreoffice-installation)
 2. [LibreOffice Writer](#libreoffice-writer)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to LibreOffice on Linux, covering Arch Linux, C
 
 ---
 
-## 📦 LibreOffice Installation
+## LibreOffice Installation
 
 ### Install LibreOffice
 
@@ -63,7 +63,7 @@ libreoffice --impress
 
 ---
 
-## 📝 LibreOffice Writer
+## LibreOffice Writer
 
 ### Create Document
 
@@ -83,7 +83,7 @@ libreoffice --impress
 
 ---
 
-## 📊 LibreOffice Calc
+## LibreOffice Calc
 
 ### Create Spreadsheet
 
@@ -105,7 +105,7 @@ libreoffice --impress
 
 ---
 
-## 📽️ LibreOffice Impress
+## LibreOffice Impress
 
 ### Create Presentation
 
@@ -125,7 +125,7 @@ libreoffice --impress
 
 ---
 
-## 📑 Other Components
+## Other Components
 
 ### Draw
 
@@ -153,7 +153,7 @@ libreoffice --math
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### LibreOffice Not Starting
 
@@ -181,13 +181,13 @@ fc-cache -fv
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered LibreOffice installation and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Office Software](Linux-Office-Software)** - Office applications
 - **[Fonts and Themes](Linux-Fonts-and-Themes)** - Font setup

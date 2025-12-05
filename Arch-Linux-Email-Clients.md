@@ -1,10 +1,10 @@
-# 📧 Arch Linux Email Clients Guide
+# Arch Linux Email Clients Guide
 
 Complete beginner-friendly guide to email clients on Arch Linux, including Thunderbird, Evolution, Mutt, and email client configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [GUI Email Clients](#gui-email-clients)
 2. [Terminal Email Clients](#terminal-email-clients)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to email clients on Arch Linux, including Thund
 
 ---
 
-## 🖥️ GUI Email Clients
+## GUI Email Clients
 
 ### Thunderbird
 
@@ -53,7 +53,7 @@ geary
 
 ---
 
-## ⌨️ Terminal Email Clients
+## ⌨ Terminal Email Clients
 
 ### Mutt
 
@@ -81,7 +81,7 @@ alpine
 
 ---
 
-## ⚙️ Email Configuration
+## Email Configuration
 
 ### Thunderbird Setup
 
@@ -112,7 +112,7 @@ set smtp_pass = "password"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Issues
 
@@ -137,13 +137,13 @@ telnet smtp.example.com 587
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered GUI and terminal email clients, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

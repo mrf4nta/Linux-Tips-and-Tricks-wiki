@@ -1,10 +1,10 @@
-# 🌍 Linux Locale and Language Guide
+# Linux Locale and Language Guide
 
 Complete beginner-friendly guide to configuring locales and languages on Linux, covering Arch Linux, CachyOS, and other distributions including language settings, input methods, and keyboard layouts.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Locales](#understanding-locales)
 2. [Setting Locale](#setting-locale)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to configuring locales and languages on Linux, 
 
 ---
 
-## 🎯 Understanding Locales
+## Understanding Locales
 
 ### What is a Locale?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to configuring locales and languages on Linux, 
 
 ---
 
-## ⚙️ Setting Locale
+## Setting Locale
 
 ### List Available Locales
 
@@ -97,7 +97,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 
 ---
 
-## 🗣️ Language Settings
+## Language Settings
 
 ### Desktop Language
 
@@ -123,7 +123,7 @@ gsettings set org.gnome.system.locale region 'en_US.UTF-8'
 
 ---
 
-## ⌨️ Input Methods
+## ⌨ Input Methods
 
 ### Install Input Methods
 
@@ -166,7 +166,7 @@ ibus-setup
 
 ---
 
-## ⌨️ Keyboard Layouts
+## ⌨ Keyboard Layouts
 
 ### Set Keyboard Layout
 
@@ -204,7 +204,7 @@ sudo localectl set-x11-keymap us
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Locale Not Working
 
@@ -232,13 +232,13 @@ ibus-daemon -drx
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered locale and language configuration for Arch Linux, CachyOS, and other distributions, including locale setup, language settings, input methods, and keyboard layouts.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Time Synchronization](Linux-Time-Synchronization)** - Time setup
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup

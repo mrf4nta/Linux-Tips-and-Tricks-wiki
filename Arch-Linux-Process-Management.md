@@ -1,10 +1,10 @@
-# ⚙️ Arch Linux Process Management Guide
+# Arch Linux Process Management Guide
 
 Complete beginner-friendly guide to process management on Arch Linux, including viewing processes, managing processes, process priorities, and resource monitoring.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Viewing Processes](#viewing-processes)
 2. [Managing Processes](#managing-processes)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to process management on Arch Linux, including 
 
 ---
 
-## 👀 Viewing Processes
+## Viewing Processes
 
 ### ps Command
 
@@ -61,7 +61,7 @@ htop
 
 ---
 
-## 🎮 Managing Processes
+## Managing Processes
 
 ### Kill Process
 
@@ -95,7 +95,7 @@ killall -9 process-name
 
 ---
 
-## ⚡ Process Priorities
+## Process Priorities
 
 ### nice
 
@@ -123,7 +123,7 @@ sudo renice -n 10 -u username
 
 ---
 
-## 📊 Resource Monitoring
+## Resource Monitoring
 
 ### Monitor Resources
 
@@ -155,7 +155,7 @@ sudo iotop
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### High CPU Usage
 
@@ -197,13 +197,13 @@ ps aux | grep defunct
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered viewing processes, managing processes, priorities, resource monitoring, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[PS Process Management](PS-Process-Management)** - More on ps
 - **[Free & Top Resource Monitoring](Free-Top-Resource-Monitoring)** - Resource monitoring

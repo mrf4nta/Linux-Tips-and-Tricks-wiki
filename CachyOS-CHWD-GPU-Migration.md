@@ -1,10 +1,10 @@
-# 🎮 CachyOS CHWD GPU Migration Guide
+# CachyOS CHWD GPU Migration Guide
 
 Complete beginner-friendly guide to using CHWD (CachyOS Hardware Detection) for GPU migration and driver management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding CHWD](#understanding-chwd)
 2. [GPU Migration Basics](#gpu-migration-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to using CHWD (CachyOS Hardware Detection) for 
 
 ---
 
-## 🎯 Understanding CHWD
+## Understanding CHWD
 
 ### What is CHWD?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to using CHWD (CachyOS Hardware Detection) for 
 
 ---
 
-## 🎮 GPU Migration Basics
+## GPU Migration Basics
 
 ### What is GPU Migration?
 
@@ -55,7 +55,7 @@ Complete beginner-friendly guide to using CHWD (CachyOS Hardware Detection) for 
 
 ---
 
-## 🔧 Using CHWD for GPU Migration
+## Using CHWD for GPU Migration
 
 ### Detecting GPUs
 
@@ -124,7 +124,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 📦 Driver Management
+## Driver Management
 
 ### Removing Drivers
 
@@ -162,7 +162,7 @@ chwd -l
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Migration Failed
 
@@ -215,7 +215,7 @@ sudo pacman -S mesa vulkan-radeon
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Tools Guide](CachyOS-Tools-Guide)** - CHWD overview
 - **[CachyOS Dual GPU Setup](CachyOS-Dual-GPU-Setup)** - Dual GPU configuration
@@ -223,7 +223,7 @@ sudo pacman -S mesa vulkan-radeon
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

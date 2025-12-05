@@ -1,10 +1,10 @@
-# 📸 Arch Linux Snapshots Guide
+# Arch Linux Snapshots Guide
 
 Complete beginner-friendly guide to system snapshots on Arch Linux, including Btrfs snapshots, Timeshift, and snapshot management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Btrfs Snapshots](#btrfs-snapshots)
 2. [Timeshift](#timeshift)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to system snapshots on Arch Linux, including Bt
 
 ---
 
-## 📸 Btrfs Snapshots
+## Btrfs Snapshots
 
 ### Create Snapshot
 
@@ -46,7 +46,7 @@ sudo btrfs subvolume snapshot / "$SNAPSHOT_DIR/$(date +%Y%m%d-%H%M%S)"
 
 ---
 
-## 🔄 Timeshift
+## Timeshift
 
 ### Install Timeshift
 
@@ -74,7 +74,7 @@ sudo timeshift --list
 
 ---
 
-## 📊 Snapshot Management
+## Snapshot Management
 
 ### List Snapshots
 
@@ -102,7 +102,7 @@ sudo timeshift --delete --snapshot 'snapshot-name'
 
 ---
 
-## 🔄 Restore from Snapshot
+## Restore from Snapshot
 
 ### Restore Btrfs
 
@@ -129,13 +129,13 @@ sudo btrfs subvolume snapshot /mnt/snapshots/snapshot-20240115 /mnt/restored
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Btrfs snapshots, Timeshift, snapshot management, and restoration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Btrfs Guide](Arch-Linux-BTRFS-Guide)** - Btrfs
 - **[Arch Linux Backup and Restore](Arch-Linux-Backup-and-Restore)** - Backups

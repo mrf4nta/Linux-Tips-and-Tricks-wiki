@@ -1,10 +1,10 @@
-# 📷 Arch Linux Scanner Configuration Guide
+# Arch Linux Scanner Configuration Guide
 
 Complete beginner-friendly guide to scanner configuration on Arch Linux, including SANE setup, scanner drivers, and scanning applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing SANE](#installing-sane)
 2. [Scanner Drivers](#scanner-drivers)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to scanner configuration on Arch Linux, includi
 
 ---
 
-## 🔧 Installing SANE
+## Installing SANE
 
 ### Install SANE
 
@@ -41,7 +41,7 @@ scanimage > test.pnm
 
 ---
 
-## 📦 Scanner Drivers
+## Scanner Drivers
 
 ### Install Drivers
 
@@ -66,7 +66,7 @@ sudo vim /etc/sane.d/dll.conf
 
 ---
 
-## 📱 Scanning Applications
+## Scanning Applications
 
 ### Simple Scan
 
@@ -106,7 +106,7 @@ gscan2pdf
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Scanner Not Detected
 
@@ -136,13 +136,13 @@ sudo usermod -aG scanner username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered SANE installation, scanner drivers, scanning applications, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Printer Configuration](Arch-Linux-Printer-Configuration)** - Printers
 - **[Arch Linux Hardware Detection](Arch-Linux-Hardware-Detection)** - Hardware

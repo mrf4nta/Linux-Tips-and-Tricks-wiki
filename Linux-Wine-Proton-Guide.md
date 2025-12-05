@@ -1,10 +1,10 @@
-# 🍷 Linux Wine and Proton Guide
+# Linux Wine and Proton Guide
 
 Complete beginner-friendly guide to Wine and Proton on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and running Windows applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Wine and Proton](#understanding-wine-and-proton)
 2. [Wine Installation](#wine-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Wine and Proton on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Wine and Proton
+## Understanding Wine and Proton
 
 ### What is Wine?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to Wine and Proton on Linux, covering Arch Linu
 
 ---
 
-## 📦 Wine Installation
+## Wine Installation
 
 ### Install Wine
 
@@ -80,7 +80,7 @@ sudo dnf install winetricks
 
 ---
 
-## ⚙️ Wine Configuration
+## Wine Configuration
 
 ### Initialize Wine
 
@@ -110,7 +110,7 @@ winecfg
 
 ---
 
-## 🚀 Proton Setup
+## Proton Setup
 
 ### Steam Proton
 
@@ -136,7 +136,7 @@ winecfg
 
 ---
 
-## 💻 Running Applications
+## Running Applications
 
 ### Run Windows Application
 
@@ -167,7 +167,7 @@ winetricks corefonts
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Application Not Running
 
@@ -195,13 +195,13 @@ wine regsvr32 dll-name.dll
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Wine and Proton installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Gaming Configuration](Linux-Gaming-Configuration)** - Gaming setup
 - **[Steam Guide](Linux-Steam-Guide)** - Steam setup

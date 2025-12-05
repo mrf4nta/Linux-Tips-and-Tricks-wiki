@@ -1,10 +1,10 @@
-# 📂 Linux cd Guide
+# Linux cd Guide
 
 Complete beginner-friendly guide to cd on Linux, covering Arch Linux, CachyOS, and other distributions including changing directories, navigation, and directory shortcuts.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cd](#understanding-cd)
 2. [cd Basics](#cd-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cd on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding cd
+## Understanding cd
 
 ### What is cd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to cd on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📂 cd Basics
+## cd Basics
 
 ### Change Directory
 
@@ -67,7 +67,7 @@ cd subdirectory
 
 ---
 
-## 🏠 Directory Shortcuts
+## Directory Shortcuts
 
 ### Home Directory
 
@@ -97,7 +97,7 @@ cd -
 
 ---
 
-## 🧭 Navigation Tips
+## Navigation Tips
 
 ### Absolute vs Relative
 
@@ -126,7 +126,7 @@ cd doc<Tab>
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Directory Not Found
 
@@ -145,13 +145,13 @@ ls
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cd usage, directory navigation, and shortcuts for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[pwd Guide](Linux-pwd-Guide)** - Current directory
 - **[ls Guide](Linux-ls-Guide)** - List files

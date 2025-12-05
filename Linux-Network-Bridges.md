@@ -1,10 +1,10 @@
-# 🌉 Linux Network Bridges Guide
+# Linux Network Bridges Guide
 
 Complete beginner-friendly guide to network bridges on Linux, covering Arch Linux, CachyOS, and other distributions including bridge creation, bridge configuration, and bridge management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bridges](#understanding-bridges)
 2. [Creating Bridges](#creating-bridges)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to network bridges on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Bridges
+## Understanding Bridges
 
 ### What is a Bridge?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to network bridges on Linux, covering Arch Linu
 
 ---
 
-## 🔨 Creating Bridges
+## Creating Bridges
 
 ### Create Bridge
 
@@ -78,7 +78,7 @@ sudo dnf install bridge-utils
 
 ---
 
-## ⚙️ Bridge Configuration
+## Bridge Configuration
 
 ### Configure Bridge
 
@@ -135,7 +135,7 @@ sudo ip link set eth0 nomaster
 
 ---
 
-## 📊 Bridge Management
+## Bridge Management
 
 ### Bridge Status
 
@@ -166,7 +166,7 @@ bridge fdb show
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bridge Not Working
 
@@ -200,13 +200,13 @@ sudo ip link set eth0 master br0
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered network bridges for Arch Linux, CachyOS, and other distributions, including creation, configuration, and management.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Virtualization](Linux-Virtualization)** - Virtualization

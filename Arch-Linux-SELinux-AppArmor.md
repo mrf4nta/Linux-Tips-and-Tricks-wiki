@@ -1,10 +1,10 @@
-# 🔒 Arch Linux SELinux and AppArmor Guide
+# Arch Linux SELinux and AppArmor Guide
 
 Complete beginner-friendly guide to mandatory access control on Arch Linux, including SELinux and AppArmor configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [AppArmor Setup](#apparmor-setup)
 2. [SELinux Setup](#selinux-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to mandatory access control on Arch Linux, incl
 
 ---
 
-## 🛡️ AppArmor Setup
+## AppArmor Setup
 
 ### Install AppArmor
 
@@ -42,7 +42,7 @@ sudo aa-status --enforced
 
 ---
 
-## 🔐 SELinux Setup
+## SELinux Setup
 
 ### Install SELinux
 
@@ -58,7 +58,7 @@ sudo pacman -S selinux-utils selinux-python
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### AppArmor Profiles
 
@@ -77,7 +77,7 @@ sudo aa-disable /etc/apparmor.d/profile-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### AppArmor Issues
 
@@ -93,13 +93,13 @@ sudo journalctl | grep apparmor
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered AppArmor, SELinux setup, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security
 - **[Arch Linux System Hardening](Arch-Linux-System-Hardening)** - Hardening

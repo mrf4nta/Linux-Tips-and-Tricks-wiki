@@ -1,10 +1,10 @@
-# 🎚️ Linux JACK Audio Guide
+# Linux JACK Audio Guide
 
 Complete beginner-friendly guide to JACK Audio on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and audio production setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding JACK](#understanding-jack)
 2. [JACK Installation](#jack-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to JACK Audio on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding JACK
+## Understanding JACK
 
 ### What is JACK?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to JACK Audio on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 JACK Installation
+## JACK Installation
 
 ### Install JACK
 
@@ -73,7 +73,7 @@ qjackctl
 
 ---
 
-## ⚙️ JACK Configuration
+## JACK Configuration
 
 ### Start JACK
 
@@ -105,7 +105,7 @@ jack_control stop
 
 ---
 
-## 🔌 Connecting Applications
+## Connecting Applications
 
 ### Audio Routing
 
@@ -130,7 +130,7 @@ sudo pacman -S pulseaudio-jack
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### JACK Not Starting
 
@@ -156,13 +156,13 @@ killall pulseaudio
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered JACK Audio installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[MIDI Configuration](Linux-MIDI-Configuration)** - MIDI setup

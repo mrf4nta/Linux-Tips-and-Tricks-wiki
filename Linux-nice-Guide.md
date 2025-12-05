@@ -1,10 +1,10 @@
-# ⚡ Linux nice Guide
+# Linux nice Guide
 
 Complete beginner-friendly guide to nice on Linux, covering Arch Linux, CachyOS, and other distributions including process priority, CPU scheduling, and performance tuning.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding nice](#understanding-nice)
 2. [nice Basics](#nice-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nice on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding nice
+## Understanding nice
 
 ### What is nice?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to nice on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## ⚡ nice Basics
+## nice Basics
 
 ### Run with Priority
 
@@ -59,7 +59,7 @@ nice -n 15 command
 
 ---
 
-## 📊 Setting Priority
+## Setting Priority
 
 ### Nice Values
 
@@ -90,7 +90,7 @@ renice 10 -p 1234
 
 ---
 
-## 🔢 Priority Levels
+## Priority Levels
 
 ### High Priority
 
@@ -116,7 +116,7 @@ nice -n 19 command
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -132,13 +132,13 @@ sudo renice -10 -p PID
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nice usage, process priority, and CPU scheduling for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[renice Guide](Linux-renice-Guide)** - Change priority
 - **[Process Management](Linux-Process-Management)** - Process management

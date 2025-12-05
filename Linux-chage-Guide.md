@@ -1,10 +1,10 @@
-# 📅 Linux chage Guide
+# Linux chage Guide
 
 Complete beginner-friendly guide to chage on Linux, covering Arch Linux, CachyOS, and other distributions including password expiration, account aging, and user account policies.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding chage](#understanding-chage)
 2. [chage Basics](#chage-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to chage on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding chage
+## Understanding chage
 
 ### What is chage?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to chage on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📅 chage Basics
+## chage Basics
 
 ### View Information
 
@@ -66,7 +66,7 @@ sudo chage username
 
 ---
 
-## 🔒 Password Expiration
+## Password Expiration
 
 ### Set Expiration
 
@@ -119,7 +119,7 @@ sudo chage -I 30 username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### chage Errors
 
@@ -135,13 +135,13 @@ sudo chage -l username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered chage usage, password expiration, and account aging for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[passwd Guide](Linux-passwd-Guide)** - Password management
 - **[User and Groups](Linux-User-Groups)** - User management

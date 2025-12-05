@@ -1,10 +1,10 @@
-# ⚙️ Linux Process Management Guide
+# Linux Process Management Guide
 
 Complete beginner-friendly guide to process management on Linux, covering Arch Linux, CachyOS, and other distributions including viewing processes, managing processes, process priorities, and resource monitoring.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Viewing Processes](#viewing-processes)
 2. [Managing Processes](#managing-processes)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to process management on Linux, covering Arch L
 
 ---
 
-## 👀 Viewing Processes
+## Viewing Processes
 
 ### ps Command
 
@@ -65,7 +65,7 @@ htop
 
 ---
 
-## 🎮 Managing Processes
+## Managing Processes
 
 ### Kill Process
 
@@ -99,7 +99,7 @@ sudo systemctl kill service-name
 
 ---
 
-## ⚡ Process Priorities
+## Process Priorities
 
 ### nice
 
@@ -127,7 +127,7 @@ sudo renice -n 10 -u username
 
 ---
 
-## 📊 Resource Monitoring
+## Resource Monitoring
 
 ### Monitor Resources
 
@@ -149,7 +149,7 @@ iftop
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### High CPU Usage
 
@@ -177,13 +177,13 @@ ps aux --sort=-%mem | head
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered process management for Arch Linux, CachyOS, and other distributions, including viewing, managing, priorities, and monitoring.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[PS Process Management](PS-Process-Management)** - ps command guide
 - **[Free & Top Resource Monitoring](Free-Top-Resource-Monitoring)** - Resource monitoring

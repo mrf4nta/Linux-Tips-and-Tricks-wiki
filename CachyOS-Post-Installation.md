@@ -4,7 +4,7 @@ This guide covers essential steps to take after installing CachyOS to optimize y
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Initial System Update](#initial-system-update)
 2. [Configure Graphics Drivers](#configure-graphics-drivers)
@@ -19,7 +19,7 @@ This guide covers essential steps to take after installing CachyOS to optimize y
 
 ---
 
-## 🔄 Initial System Update
+## Initial System Update
 
 ### Why Update First?
 
@@ -96,7 +96,7 @@ kernel 6.6.5-1 -> 6.6.6-1
 
 ---
 
-## 🖥️ Configure Graphics Drivers
+## Configure Graphics Drivers
 
 ### Why Configure Graphics Drivers?
 
@@ -119,23 +119,23 @@ sudo chwd -h -a amd     # For AMD (if needed)
 
 **What chwd does step-by-step:**
 1. **Scans your system**: Detects what graphics card you have
-   - Looks at hardware connected to your computer
-   - Identifies the graphics card model
+- Looks at hardware connected to your computer
+- Identifies the graphics card model
 2. **Identifies drivers needed**: Determines which driver packages to install
-   - Checks what drivers are available for your card
-   - Selects the appropriate driver version
+- Checks what drivers are available for your card
+- Selects the appropriate driver version
 3. **Downloads drivers**: Gets driver packages from internet
-   - Connects to CachyOS package servers
-   - Downloads necessary driver files
+- Connects to CachyOS package servers
+- Downloads necessary driver files
 4. **Installs drivers**: Installs driver packages on your system
-   - Extracts and installs driver files
-   - Sets up driver configuration
+- Extracts and installs driver files
+- Sets up driver configuration
 5. **Configures system**: Sets up configuration files
-   - Creates necessary config files
-   - Updates system settings
+- Creates necessary config files
+- Updates system settings
 6. **Prepares for reboot**: Tells you to reboot when done
-   - Drivers will be active after reboot
-   - System will use new drivers
+- Drivers will be active after reboot
+- System will use new drivers
 
 **Example output:**
 ```
@@ -243,7 +243,7 @@ glxinfo | grep "OpenGL renderer"
 
 **What this command does:**
 - `glxinfo`: Shows OpenGL graphics information
-  - **OpenGL**: Graphics API used by many applications and games
+- **OpenGL**: Graphics API used by many applications and games
 - `| grep "OpenGL renderer"`: Finds which GPU is being used
 
 **Example output (NVIDIA working):**
@@ -258,8 +258,8 @@ OpenGL renderer string: Mesa Intel(R) UHD Graphics 630 (CML GT2)
 
 **What this tells you:**
 - Shows which GPU is active for graphics
-- If it shows your GPU model, drivers are working ✅
-- If it shows "llvmpipe" or "software", hardware acceleration isn't working ❌
+- If it shows your GPU model, drivers are working 
+- If it shows "llvmpipe" or "software", hardware acceleration isn't working 
 
 **If command not found:**
 ```bash
@@ -274,7 +274,7 @@ vulkaninfo | grep "deviceName"
 
 **What this command does:**
 - `vulkaninfo`: Shows Vulkan graphics API information
-  - **Vulkan**: Modern graphics API (alternative to OpenGL, used by many games)
+- **Vulkan**: Modern graphics API (alternative to OpenGL, used by many games)
 - `| grep "deviceName"`: Finds GPU name in Vulkan output
 
 **Example output:**
@@ -283,9 +283,9 @@ deviceName     = NVIDIA GeForce RTX 3060
 ```
 
 **What this tells you:**
-- Your GPU supports Vulkan ✅
-- Vulkan drivers are installed correctly ✅
-- Games using Vulkan will work properly ✅
+- Your GPU supports Vulkan 
+- Vulkan drivers are installed correctly 
+- Games using Vulkan will work properly 
 
 **If command not found:**
 ```bash
@@ -307,14 +307,14 @@ sudo reboot
 
 **Why reboot is necessary:**
 - **Kernel modules need to load**: Graphics drivers are kernel modules that load at boot
-  - **Kernel modules**: Drivers that extend the Linux kernel
-  - They need to load when system starts
+- **Kernel modules**: Drivers that extend the Linux kernel
+- They need to load when system starts
 - **X server/Wayland needs to restart**: Display server must restart to use new drivers
-  - **X server/Wayland**: Software that handles graphics display
-  - Needs to reload with new driver configuration
+- **X server/Wayland**: Software that handles graphics display
+- Needs to reload with new driver configuration
 - **Changes take effect**: New drivers become active after reboot
-  - Configuration changes are applied
-  - System recognizes and uses new drivers
+- Configuration changes are applied
+- System recognizes and uses new drivers
 
 **What happens during reboot:**
 1. System shuts down gracefully
@@ -335,7 +335,7 @@ sudo reboot
 
 ---
 
-## 📦 Install Essential Software
+## Install Essential Software
 
 ### Package Managers
 
@@ -442,7 +442,7 @@ sudo pacman -S base-devel
 
 ---
 
-## ⚙️ Configure System Services
+## Configure System Services
 
 ### Essential Services
 
@@ -514,7 +514,7 @@ systemctl status service-name
 
 ---
 
-## 👤 Set Up User Account
+## Set Up User Account
 
 ### User Account Configuration
 
@@ -570,7 +570,7 @@ cat ~/.ssh/id_ed25519.pub
 
 ---
 
-## 🎨 Configure Desktop Environment
+## Configure Desktop Environment
 
 ### KDE Plasma
 
@@ -623,7 +623,7 @@ sudo pacman -S i3lock i3status dmenu
 
 ---
 
-## ⚡ Optimize System Performance
+## Optimize System Performance
 
 ### Enable Performance Optimizations
 
@@ -688,7 +688,7 @@ sudo systemctl disable service-name
 
 ---
 
-## 💾 Set Up Backup Strategy
+## Set Up Backup Strategy
 
 ### Why Backup?
 
@@ -742,7 +742,7 @@ borg create /path/to/repo::backup-name ~/
 
 ---
 
-## 🔒 Security Configuration
+## Security Configuration
 
 ### Firewall Setup
 
@@ -796,7 +796,7 @@ sudo visudo
 
 ---
 
-## 📝 Additional Recommendations
+## Additional Recommendations
 
 ### Install Development Tools
 
@@ -891,7 +891,7 @@ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flat
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[CachyOS Installation Guide](CachyOS-Installation-Guide)** - Installation instructions
@@ -902,7 +902,7 @@ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flat
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

@@ -1,10 +1,10 @@
-# 📄 Arch Linux Office Software Guide
+# Arch Linux Office Software Guide
 
 Complete beginner-friendly guide to office software on Arch Linux, including LibreOffice, document editors, spreadsheet applications, and presentation software.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [LibreOffice](#libreoffice)
 2. [Alternative Office Suites](#alternative-office-suites)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to office software on Arch Linux, including Lib
 
 ---
 
-## 📝 LibreOffice
+## LibreOffice
 
 ### Install LibreOffice
 
@@ -61,7 +61,7 @@ libreoffice --impress
 
 ---
 
-## 📊 Alternative Office Suites
+## Alternative Office Suites
 
 ### OnlyOffice
 
@@ -101,7 +101,7 @@ calligrawords
 
 ---
 
-## 📑 PDF Tools
+## PDF Tools
 
 ### PDF Viewers
 
@@ -135,7 +135,7 @@ sudo pacman -S qpdf
 
 ---
 
-## ✍️ Document Editors
+## Document Editors
 
 ### Markdown Editors
 
@@ -166,7 +166,7 @@ sudo pacman -S texmaker
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Font Issues
 
@@ -191,13 +191,13 @@ sudo pacman -S unoconv
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered LibreOffice, alternative office suites, PDF tools, document editors, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Multimedia](Arch-Linux-Multimedia)** - Multimedia
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development

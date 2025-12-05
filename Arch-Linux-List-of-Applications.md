@@ -1,10 +1,10 @@
-# 📱 Arch Linux List of Applications
+# Arch Linux List of Applications
 
 Complete beginner-friendly guide to applications available for Arch Linux, organized by category with installation instructions and descriptions.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Web Browsers](#web-browsers)
 2. [Email Clients](#email-clients)
@@ -19,7 +19,7 @@ Complete beginner-friendly guide to applications available for Arch Linux, organ
 
 ---
 
-## 🌐 Web Browsers
+## Web Browsers
 
 ### Firefox
 
@@ -47,7 +47,7 @@ yay -S google-chrome
 
 ---
 
-## 📧 Email Clients
+## Email Clients
 
 ### Thunderbird
 
@@ -69,7 +69,7 @@ sudo pacman -S evolution
 
 ---
 
-## 📄 Office Software
+## Office Software
 
 ### LibreOffice
 
@@ -94,7 +94,7 @@ yay -S onlyoffice-bin
 
 ---
 
-## 🎬 Multimedia
+## Multimedia
 
 ### Video Players
 
@@ -128,7 +128,7 @@ sudo pacman -S clementine
 
 ---
 
-## 🎨 Graphics
+## Graphics
 
 ### Image Editors
 
@@ -159,7 +159,7 @@ sudo pacman -S freecad
 
 ---
 
-## 💻 Development Tools
+## Development Tools
 
 ### IDEs
 
@@ -187,7 +187,7 @@ sudo pacman -S github-cli
 
 ---
 
-## 🛠️ System Tools
+## System Tools
 
 ### File Managers
 
@@ -221,7 +221,7 @@ sudo pacman -S alacritty
 
 ---
 
-## 🎮 Gaming
+## Gaming
 
 ### Steam
 
@@ -249,7 +249,7 @@ sudo pacman -S wine wine-gecko wine-mono
 
 ---
 
-## 💬 Communication
+## Communication
 
 ### Discord
 
@@ -274,7 +274,7 @@ sudo pacman -S telegram-desktop
 
 ---
 
-## 🔧 Utilities
+## Utilities
 
 ### Archive Tools
 
@@ -308,13 +308,13 @@ sudo pacman -S neofetch
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered applications available for Arch Linux, organized by category with installation instructions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Arch-Linux-Package-Management)** - Package management
 - **[AUR Guide](Arch-Linux-Package-Management#aur)** - AUR packages

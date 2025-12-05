@@ -1,10 +1,10 @@
-# 📋 Linux Log Management Guide
+# Linux Log Management Guide
 
 Complete beginner-friendly guide to log management on Linux, covering Arch Linux, CachyOS, and other distributions including systemd journal, journalctl usage, log rotation, log analysis, and log maintenance.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [systemd Journal](#systemd-journal)
 2. [journalctl Usage](#journalctl-usage)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to log management on Linux, covering Arch Linux
 
 ---
 
-## 📝 systemd Journal
+## systemd Journal
 
 ### Journal Location
 
@@ -49,7 +49,7 @@ SystemKeepFree=2G
 
 ---
 
-## 🔍 journalctl Usage
+## journalctl Usage
 
 ### View Logs
 
@@ -89,7 +89,7 @@ journalctl --since "2024-01-15 10:00" --until "2024-01-15 12:00"
 
 ---
 
-## 🔄 Log Rotation
+## Log Rotation
 
 ### Journal Rotation
 
@@ -123,7 +123,7 @@ sudo journalctl --vacuum-size=1G
 
 ---
 
-## 📊 Log Analysis
+## Log Analysis
 
 ### Search Logs
 
@@ -151,7 +151,7 @@ journalctl -u service-name > service-logs.txt
 
 ---
 
-## 🧹 Log Maintenance
+## Log Maintenance
 
 ### Check Disk Usage
 
@@ -179,7 +179,7 @@ sudo journalctl --vacuum-size=1G
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Logs Too Large
 
@@ -207,13 +207,13 @@ sudo systemctl restart systemd-journald
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered log management for Arch Linux, CachyOS, and other distributions, including journalctl, log rotation, and maintenance.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Journalctl Troubleshooting](Journalctl-Troubleshooting)** - journalctl guide
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring

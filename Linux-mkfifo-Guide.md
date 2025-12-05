@@ -1,10 +1,10 @@
-# 🔌 Linux mkfifo Guide
+# Linux mkfifo Guide
 
 Complete beginner-friendly guide to mkfifo on Linux, covering Arch Linux, CachyOS, and other distributions including named pipe creation, FIFO creation, and inter-process communication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mkfifo](#understanding-mkfifo)
 2. [mkfifo Basics](#mkfifo-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mkfifo on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding mkfifo
+## Understanding mkfifo
 
 ### What is mkfifo?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to mkfifo on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔌 mkfifo Basics
+## mkfifo Basics
 
 ### Create FIFO
 
@@ -59,7 +59,7 @@ mkfifo -m 666 mypipe
 
 ---
 
-## 📦 Creating FIFOs
+## Creating FIFOs
 
 ### Simple FIFO
 
@@ -85,7 +85,7 @@ mkfifo pipe1 pipe2 pipe3
 
 ---
 
-## 💬 Using FIFOs
+## Using FIFOs
 
 ### Write to FIFO
 
@@ -111,7 +111,7 @@ cat < mypipe
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### mkfifo Not Found
 
@@ -127,13 +127,13 @@ which mkfifo
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mkfifo usage, named pipe creation, and inter-process communication for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mknod Guide](Linux-mknod-Guide)** - Device node creation
 - **[Process Management](Linux-Process-Management)** - Process management

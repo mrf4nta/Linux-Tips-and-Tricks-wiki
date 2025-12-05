@@ -1,10 +1,10 @@
-# 💿 Linux RAID Guide
+# Linux RAID Guide
 
 Complete beginner-friendly guide to RAID configuration on Linux, covering Arch Linux, CachyOS, and other distributions including software RAID setup, RAID levels, and RAID management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding RAID](#understanding-raid)
 2. [RAID Setup](#raid-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to RAID configuration on Linux, covering Arch L
 
 ---
 
-## 🎯 Understanding RAID
+## Understanding RAID
 
 ### RAID Levels
 
@@ -31,7 +31,7 @@ Complete beginner-friendly guide to RAID configuration on Linux, covering Arch L
 
 ---
 
-## 🔨 RAID Setup
+## RAID Setup
 
 ### Install mdadm
 
@@ -93,7 +93,7 @@ sudo mount /dev/md0 /mnt/raid
 
 ---
 
-## 📊 RAID Management
+## RAID Management
 
 ### Monitor RAID
 
@@ -121,7 +121,7 @@ sudo mdadm --grow /dev/md0 --raid-devices=3
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### RAID Failure
 
@@ -137,13 +137,13 @@ sudo mdadm --add /dev/md0 /dev/sdd1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered RAID for Arch Linux, CachyOS, and other distributions, including setup, management, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[LVM](Linux-LVM)** - LVM setup

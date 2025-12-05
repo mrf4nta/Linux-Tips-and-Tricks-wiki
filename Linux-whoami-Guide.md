@@ -1,10 +1,10 @@
-# 👤 Linux whoami Guide
+# Linux whoami Guide
 
 Complete beginner-friendly guide to whoami on Linux, covering Arch Linux, CachyOS, and other distributions including user identification, current user information, and system user checks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding whoami](#understanding-whoami)
 2. [whoami Usage](#whoami-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to whoami on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding whoami
+## Understanding whoami
 
 ### What is whoami?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to whoami on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 👤 whoami Usage
+## whoami Usage
 
 ### Basic Usage
 
@@ -58,7 +58,7 @@ echo "Current user: $USER"
 
 ---
 
-## 🔍 Related Commands
+## Related Commands
 
 ### who
 
@@ -101,7 +101,7 @@ w username
 
 ---
 
-## 💡 Practical Examples
+## Practical Examples
 
 ### Check User in Script
 
@@ -131,7 +131,7 @@ fi
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### whoami Not Found
 
@@ -148,13 +148,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered whoami usage, user identification, and related commands for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[id Command](Linux-id-Guide)** - User information

@@ -1,10 +1,10 @@
-# 🔊 Arch Linux Speakers and Headphones Guide
+# Arch Linux Speakers and Headphones Guide
 
 Complete beginner-friendly guide to speakers and headphones on Arch Linux, including audio device setup, configuration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Audio Device Setup](#audio-device-setup)
 2. [Speaker Configuration](#speaker-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to speakers and headphones on Arch Linux, inclu
 
 ---
 
-## 🎧 Audio Device Setup
+## Audio Device Setup
 
 ### Check Audio Devices
 
@@ -32,7 +32,7 @@ aplay -l
 
 ---
 
-## 🔊 Speaker Configuration
+## Speaker Configuration
 
 ### Set Default Output
 
@@ -51,7 +51,7 @@ speaker-test -c 2
 
 ---
 
-## 🎧 Headphone Configuration
+## Headphone Configuration
 
 ### Headphone Setup
 
@@ -82,7 +82,7 @@ yay -S pulseaudio-switcher
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Sound
 
@@ -116,13 +116,13 @@ dmesg | grep -i audio
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered audio device setup, speakers, headphones, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup
 - **[Arch Linux Hardware Detection](Arch-Linux-Hardware-Detection)** - Hardware

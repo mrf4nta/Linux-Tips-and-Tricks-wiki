@@ -1,10 +1,10 @@
-# 🎨 Arch Linux Fonts and Themes Guide
+# Arch Linux Fonts and Themes Guide
 
 Complete beginner-friendly guide to installing and configuring fonts and themes on Arch Linux, including system fonts, icon themes, and desktop customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing Fonts](#installing-fonts)
 2. [Font Configuration](#font-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to installing and configuring fonts and themes 
 
 ---
 
-## 📝 Installing Fonts
+## Installing Fonts
 
 ### System Fonts
 
@@ -48,7 +48,7 @@ fc-cache -fv
 
 ---
 
-## ⚙️ Font Configuration
+## Font Configuration
 
 ### Font Configuration
 
@@ -76,7 +76,7 @@ vim ~/.config/fontconfig/fonts.conf
 
 ---
 
-## 🎨 Icon Themes
+## Icon Themes
 
 ### Install Icon Themes
 
@@ -106,7 +106,7 @@ gsettings set org.gnome.desktop.interface icon-theme 'Papirus'
 
 ---
 
-## 🖼️ GTK Themes
+## GTK Themes
 
 ### Install GTK Themes
 
@@ -133,7 +133,7 @@ gsettings set org.gnome.desktop.interface gtk-theme 'Arc-Dark'
 
 ---
 
-## 🎭 Desktop Themes
+## Desktop Themes
 
 ### GNOME Themes
 
@@ -159,13 +159,13 @@ yay -S sweet-kde-theme-git
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fonts, icon themes, GTK themes, and desktop customization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop setup
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

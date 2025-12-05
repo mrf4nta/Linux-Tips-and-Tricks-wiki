@@ -1,10 +1,10 @@
-# 🔍 Linux which Guide
+# Linux which Guide
 
 Complete beginner-friendly guide to which on Linux, covering Arch Linux, CachyOS, and other distributions including finding command locations, executable paths, and command resolution.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding which](#understanding-which)
 2. [which Basics](#which-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to which on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding which
+## Understanding which
 
 ### What is which?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to which on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔍 which Basics
+## which Basics
 
 ### Find Command
 
@@ -59,7 +59,7 @@ which ls cat grep
 
 ---
 
-## 🔎 Finding Commands
+## Finding Commands
 
 ### All Matches
 
@@ -85,7 +85,7 @@ fi
 
 ---
 
-## 🛤️ Path Resolution
+## Path Resolution
 
 ### PATH Check
 
@@ -115,7 +115,7 @@ fi
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Command Not Found
 
@@ -134,13 +134,13 @@ whereis command
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered which usage, command location, and path resolution for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[whereis Guide](Linux-whereis-Guide)** - Find commands and files
 - **[locate Guide](Linux-locate-Guide)** - Find files by name

@@ -1,10 +1,10 @@
-# 📦 Linux tar Guide
+# Linux tar Guide
 
 Complete beginner-friendly guide to tar on Linux, covering Arch Linux, CachyOS, and other distributions including creating archives, extracting files, and compression.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding tar](#understanding-tar)
 2. [Creating Archives](#creating-archives)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tar on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding tar
+## Understanding tar
 
 ### What is tar?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to tar on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 Creating Archives
+## Creating Archives
 
 ### Basic Archive
 
@@ -65,7 +65,7 @@ tar -cJf archive.tar.xz files/
 
 ---
 
-## 📤 Extracting Archives
+## Extracting Archives
 
 ### Extract Archive
 
@@ -96,7 +96,7 @@ tar -tvf archive.tar
 
 ---
 
-## 🗜️ Compression Options
+## Compression Options
 
 ### Compression Levels
 
@@ -112,7 +112,7 @@ tar -czf archive.tar.gz --use-compress-program="gzip -9" files/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Archive Errors
 
@@ -140,13 +140,13 @@ sudo tar -xf archive.tar
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tar usage, creating and extracting archives for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Compression Tools](Linux-Compression-Tools)** - Compression tools
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backup strategies

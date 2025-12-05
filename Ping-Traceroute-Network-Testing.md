@@ -242,7 +242,7 @@ traceroute -T destination
    ```bash
    ping -c 4 192.168.1.1
    ```
-   (Replace with your gateway IP)
+(Replace with your gateway IP)
 
 3. Test DNS:
    ```bash
@@ -397,22 +397,22 @@ ping -c 4 google.com            # Test DNS
 This guide covered:
 
 1. **Ping:**
-   - Basic connectivity testing
-   - Limiting packet count
-   - Timestamps and intervals
-   - Localhost testing
+- Basic connectivity testing
+- Limiting packet count
+- Timestamps and intervals
+- Localhost testing
 
 2. **Traceroute:**
-   - Network path discovery
-   - Limiting hops
-   - ICMP and TCP modes
+- Network path discovery
+- Limiting hops
+- ICMP and TCP modes
 
 3. **Troubleshooting Scenarios:**
-   - Internet connectivity
-   - Network latency
-   - Finding bottlenecks
-   - DNS testing
-   - Packet loss
+- Internet connectivity
+- Network latency
+- Finding bottlenecks
+- DNS testing
+- Packet loss
 
 **Next Steps:**
 - Practice with localhost and common destinations

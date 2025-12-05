@@ -1,10 +1,10 @@
-# 💾 CachyOS Backup and Restore Guide
+# CachyOS Backup and Restore Guide
 
 Complete beginner-friendly guide to backing up and restoring your CachyOS system, including files, system configuration, and full system backups.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Backups](#understanding-backups)
 2. [What to Backup](#what-to-backup)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to backing up and restoring your CachyOS system
 
 ---
 
-## 🎯 Understanding Backups
+## Understanding Backups
 
 ### What is a Backup?
 
@@ -62,7 +62,7 @@ Complete beginner-friendly guide to backing up and restoring your CachyOS system
 
 ---
 
-## 📁 What to Backup
+## What to Backup
 
 ### Essential Files to Backup
 
@@ -100,7 +100,7 @@ Complete beginner-friendly guide to backing up and restoring your CachyOS system
 
 ---
 
-## 📂 File-Level Backups
+## File-Level Backups
 
 ### Using rsync
 
@@ -221,7 +221,7 @@ sudo pacman -S timeshift
 
 ---
 
-## ⚙️ System Configuration Backups
+## System Configuration Backups
 
 ### Backing Up Configuration Files
 
@@ -313,7 +313,7 @@ dconf dump / > ~/gnome-settings-backup.txt
 
 ---
 
-## 💿 Full System Backups
+## Full System Backups
 
 ### Using Timeshift
 
@@ -346,7 +346,7 @@ sudo timeshift-gtk
 3. Click "Restore"
 4. Follow prompts
 
-**⚠️ Warning**: Restoring will replace current system!
+** Warning**: Restoring will replace current system!
 
 ### Using Clonezilla
 
@@ -375,13 +375,13 @@ sudo pacman -S clonezilla
 3. Choose target disk
 4. Start restore
 
-**⚠️ Warning**: Will overwrite target disk!
+** Warning**: Will overwrite target disk!
 
 ### Using dd
 
 **dd** is a low-level disk copying tool.
 
-**⚠️ Warning**: dd is powerful but dangerous! Use carefully.
+** Warning**: dd is powerful but dangerous! Use carefully.
 
 **Create disk image:**
 ```bash
@@ -402,13 +402,13 @@ sudo dd if=/path/to/backup.img of=/dev/sda bs=4M status=progress
 **What this does:**
 - Restores from image
 - Overwrites target disk
-- **⚠️ Destructive operation!**
+- ** Destructive operation!**
 
-**⚠️ Double-check device names!** Wrong device = data loss!
+** Double-check device names!** Wrong device = data loss!
 
 ---
 
-## 🤖 Automated Backups
+## Automated Backups
 
 ### Using cron
 
@@ -523,7 +523,7 @@ chmod +x ~/backup.sh
 
 ---
 
-## 🔄 Restoring from Backups
+## Restoring from Backups
 
 ### Restoring Files
 
@@ -557,7 +557,7 @@ tar -xzf ~/config-backup.tar.gz -C ~/
 **What this does:**
 - Restores configuration files
 - Overwrites existing config
-- **⚠️ May overwrite current settings**
+- ** May overwrite current settings**
 
 **Restore system config:**
 ```bash
@@ -567,7 +567,7 @@ sudo tar -xzf ~/etc-backup.tar.gz -C /
 **What this does:**
 - Restores system configuration
 - Requires sudo
-- **⚠️ May affect system**
+- ** May affect system**
 
 **Restore GNOME settings:**
 ```bash
@@ -594,11 +594,11 @@ dconf load / < ~/gnome-settings-backup.txt
 3. Choose target
 4. Start restore
 
-**⚠️ Warning**: System restore will replace current system!
+** Warning**: System restore will replace current system!
 
 ---
 
-## ✅ Backup Best Practices
+## Backup Best Practices
 
 ### Regular Backups
 
@@ -680,7 +680,7 @@ gpg -d backup.tar.gz.gpg | tar -xzf -
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
 - **Arch Linux Wiki - Rsync**: https://wiki.archlinux.org/title/Rsync
@@ -689,7 +689,7 @@ gpg -d backup.tar.gz.gpg | tar -xzf -
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

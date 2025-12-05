@@ -1,10 +1,10 @@
-# 📻 Linux Bluetooth Configuration Guide
+# Linux Bluetooth Configuration Guide
 
 Complete beginner-friendly guide to configuring Bluetooth on Linux, covering Arch Linux, CachyOS, and other distributions including device pairing, audio setup, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bluetooth](#understanding-bluetooth)
 2. [Installing Bluetooth](#installing-bluetooth)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring Bluetooth on Linux, covering Arc
 
 ---
 
-## 🎯 Understanding Bluetooth
+## Understanding Bluetooth
 
 ### What is Bluetooth?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to configuring Bluetooth on Linux, covering Arc
 
 ---
 
-## 🔧 Installing Bluetooth
+## Installing Bluetooth
 
 ### Install Bluetooth Stack
 
@@ -86,7 +86,7 @@ sudo dnf install blueman
 
 ---
 
-## 🔗 Pairing Devices
+## Pairing Devices
 
 ### Using bluetoothctl
 
@@ -141,7 +141,7 @@ quit
 
 ---
 
-## 🎧 Bluetooth Audio
+## Bluetooth Audio
 
 ### PulseAudio
 
@@ -185,7 +185,7 @@ systemctl --user restart pipewire pipewire-pulse
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bluetooth Not Working
 
@@ -243,13 +243,13 @@ pactl set-default-sink bluetooth-sink-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Bluetooth configuration for Arch Linux, CachyOS, and other distributions, including installation, pairing, audio setup, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup

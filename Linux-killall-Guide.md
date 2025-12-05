@@ -1,10 +1,10 @@
-# 💀 Linux killall Guide
+# Linux killall Guide
 
 Complete beginner-friendly guide to killall on Linux, covering Arch Linux, CachyOS, and other distributions including killing all processes by name, process termination, and batch process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding killall](#understanding-killall)
 2. [killall Basics](#killall-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to killall on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding killall
+## Understanding killall
 
 ### What is killall?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to killall on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 💀 killall Basics
+## killall Basics
 
 ### Kill All Processes
 
@@ -59,7 +59,7 @@ killall -i process-name
 
 ---
 
-## 🔄 Killing Processes
+## Killing Processes
 
 ### Force Kill
 
@@ -85,7 +85,7 @@ killall -w process-name
 
 ---
 
-## 📡 Signal Options
+## Signal Options
 
 ### Send Signal
 
@@ -103,7 +103,7 @@ killall -HUP process-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -119,13 +119,13 @@ sudo killall -9 process-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered killall usage, process termination, and batch process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[kill Guide](Linux-kill-Guide)** - Kill by PID
 - **[pkill Guide](Linux-pkill-Guide)** - Kill by pattern

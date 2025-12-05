@@ -1,10 +1,10 @@
-# 👤 Linux useradd Guide
+# Linux useradd Guide
 
 Complete beginner-friendly guide to useradd on Linux, covering Arch Linux, CachyOS, and other distributions including creating users, user configuration, and user management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding useradd](#understanding-useradd)
 2. [Creating Users](#creating-users)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to useradd on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding useradd
+## Understanding useradd
 
 ### What is useradd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to useradd on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 👥 Creating Users
+## Creating Users
 
 ### Basic User Creation
 
@@ -64,7 +64,7 @@ sudo useradd -m -u 1001 username
 
 ---
 
-## ⚙️ User Configuration
+## User Configuration
 
 ### User Options
 
@@ -96,7 +96,7 @@ sudo useradd -m -s /usr/bin/fish username
 
 ---
 
-## 🔧 User Management
+## User Management
 
 ### Modify User
 
@@ -127,7 +127,7 @@ sudo userdel -r username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### User Creation Errors
 
@@ -146,13 +146,13 @@ ls -la /home/username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered useradd usage, user creation, and management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[passwd Guide](Linux-passwd-Guide)** - Password management

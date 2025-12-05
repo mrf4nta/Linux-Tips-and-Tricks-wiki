@@ -1,10 +1,10 @@
-# 📡 Linux iw Guide
+# Linux iw Guide
 
 Complete beginner-friendly guide to iw on Linux, covering Arch Linux, CachyOS, and other distributions including modern wireless configuration, WiFi management, and wireless network setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [iw Installation](#iw-installation)
 2. [iw Basics](#iw-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to iw on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📦 iw Installation
+## iw Installation
 
 ### Install iw
 
@@ -39,7 +39,7 @@ sudo dnf install iw
 
 ---
 
-## 📡 iw Basics
+## iw Basics
 
 ### List Interfaces
 
@@ -65,7 +65,7 @@ iw dev wlan0 info
 
 ---
 
-## 📶 Wireless Configuration
+## Wireless Configuration
 
 ### Scan Networks
 
@@ -90,7 +90,7 @@ sudo iw dev wlan0 scan
 
 ---
 
-## 🔍 Network Scanning
+## Network Scanning
 
 ### Scan Results
 
@@ -116,7 +116,7 @@ sudo iw dev wlan0 scan | grep signal
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### iw Not Found
 
@@ -132,13 +132,13 @@ sudo pacman -S iw
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered iw usage, wireless configuration, and WiFi management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[nmcli Guide](Linux-nmcli-Guide)** - NetworkManager CLI

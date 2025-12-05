@@ -1,10 +1,10 @@
-# ⚙️ Linux systemd Advanced Guide
+# Linux systemd Advanced Guide
 
 Complete beginner-friendly guide to advanced systemd usage on Linux, covering Arch Linux, CachyOS, and other distributions including unit files, timers, targets, and systemd customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Unit Files](#unit-files)
 2. [Creating Services](#creating-services)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to advanced systemd usage on Linux, covering Ar
 
 ---
 
-## 📄 Unit Files
+## Unit Files
 
 ### Understanding Units
 
@@ -43,7 +43,7 @@ Complete beginner-friendly guide to advanced systemd usage on Linux, covering Ar
 
 ---
 
-## 🔧 Creating Services
+## Creating Services
 
 ### Create Service
 
@@ -130,7 +130,7 @@ systemctl status mytimer.timer
 
 ---
 
-## 🎯 Targets
+## Targets
 
 ### Understanding Targets
 
@@ -155,7 +155,7 @@ sudo systemctl isolate graphical.target
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Service Not Starting
 
@@ -183,13 +183,13 @@ sudo systemctl daemon-reload
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered advanced systemd usage for Arch Linux, CachyOS, and other distributions, including unit files, timers, and targets.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Configuration](Linux-System-Configuration)** - System setup
 - **[Systemctl Troubleshooting](Systemctl-Troubleshooting)** - Service management

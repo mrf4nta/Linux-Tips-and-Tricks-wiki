@@ -1,10 +1,10 @@
-# 📋 Linux modinfo Guide
+# Linux modinfo Guide
 
 Complete beginner-friendly guide to modinfo on Linux, covering Arch Linux, CachyOS, and other distributions including kernel module information, driver details, and module properties.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding modinfo](#understanding-modinfo)
 2. [modinfo Basics](#modinfo-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to modinfo on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding modinfo
+## Understanding modinfo
 
 ### What is modinfo?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to modinfo on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📋 modinfo Basics
+## modinfo Basics
 
 ### Show Module Info
 
@@ -59,7 +59,7 @@ modinfo -F description module-name
 
 ---
 
-## 📊 Module Information
+## Module Information
 
 ### Common Fields
 
@@ -92,7 +92,7 @@ modinfo module-name
 
 ---
 
-## 🔧 Module Properties
+## Module Properties
 
 ### Module Path
 
@@ -118,7 +118,7 @@ modinfo -F depends module-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Module Not Found
 
@@ -134,13 +134,13 @@ modinfo module-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered modinfo usage, module information, and driver details for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[lsmod Guide](Linux-lsmod-Guide)** - List modules
 - **[modprobe Guide](Linux-modprobe-Guide)** - Module management

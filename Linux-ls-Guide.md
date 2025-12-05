@@ -1,10 +1,10 @@
-# 📁 Linux ls Guide
+# Linux ls Guide
 
 Complete beginner-friendly guide to ls on Linux, covering Arch Linux, CachyOS, and other distributions including listing files, directory contents, and file information.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ls](#understanding-ls)
 2. [ls Basics](#ls-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ls on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding ls
+## Understanding ls
 
 ### What is ls?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to ls on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📁 ls Basics
+## ls Basics
 
 ### List Files
 
@@ -69,7 +69,7 @@ ls -l
 
 ---
 
-## ⚙️ ls Options
+## ls Options
 
 ### Common Options
 
@@ -106,7 +106,7 @@ ls -lR
 
 ---
 
-## 📊 File Information
+## File Information
 
 ### File Types
 
@@ -137,7 +137,7 @@ ls --color=auto
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### ls Not Found
 
@@ -154,13 +154,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ls usage, file listing, and directory navigation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[File Managers](Linux-File-Managers)** - GUI file managers
 - **[find Guide](Find-Command-Guide)** - Finding files

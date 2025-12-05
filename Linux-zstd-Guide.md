@@ -1,10 +1,10 @@
-# 📦 Linux zstd Guide
+# Linux zstd Guide
 
 Complete beginner-friendly guide to zstd on Linux, covering Arch Linux, CachyOS, and other distributions including file compression, decompression, and fast compression.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding zstd](#understanding-zstd)
 2. [zstd Installation](#zstd-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to zstd on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding zstd
+## Understanding zstd
 
 ### What is zstd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to zstd on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 zstd Installation
+## zstd Installation
 
 ### Install zstd
 
@@ -58,7 +58,7 @@ sudo dnf install zstd
 
 ---
 
-## 🔧 zstd Basics
+## zstd Basics
 
 ### Compress File
 
@@ -85,7 +85,7 @@ zstd -k file.txt
 
 ---
 
-## ⚙️ Compression Options
+## Compression Options
 
 ### Compression Level
 
@@ -115,7 +115,7 @@ zstd -d file.txt.zst
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### zstd Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S zstd
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered zstd usage, file compression, and decompression for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[gzip Guide](Linux-gzip-Guide)** - gzip compression
 - **[xz Guide](Linux-xz-Guide)** - xz compression

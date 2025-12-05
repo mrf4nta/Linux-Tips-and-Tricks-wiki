@@ -1,10 +1,10 @@
-# 🌐 Linux whois Guide
+# Linux whois Guide
 
 Complete beginner-friendly guide to whois on Linux, covering Arch Linux, CachyOS, and other distributions including domain information, IP lookups, and network queries.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [whois Installation](#whois-installation)
 2. [whois Basics](#whois-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to whois on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 whois Installation
+## whois Installation
 
 ### Install whois
 
@@ -39,7 +39,7 @@ sudo dnf install whois
 
 ---
 
-## 🌐 whois Basics
+## whois Basics
 
 ### Query Domain
 
@@ -65,7 +65,7 @@ whois 8.8.8.8
 
 ---
 
-## 🔍 Domain Queries
+## Domain Queries
 
 ### Domain Information
 
@@ -96,7 +96,7 @@ whois -h whois.example.com example.com
 
 ---
 
-## 📡 IP Queries
+## IP Queries
 
 ### IP Information
 
@@ -126,7 +126,7 @@ whois 2001:4860:4860::8888
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### whois Not Found
 
@@ -142,13 +142,13 @@ sudo pacman -S whois
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered whois usage, domain information, and IP lookups for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[dig Guide](Linux-dig-Guide)** - DNS queries
 - **[host Guide](Linux-host-Guide)** - DNS lookups

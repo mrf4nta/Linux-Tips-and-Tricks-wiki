@@ -1,10 +1,10 @@
-# 🖥️ Linux tmux and screen Guide
+# Linux tmux and screen Guide
 
 Complete beginner-friendly guide to tmux and screen on Linux, covering Arch Linux, CachyOS, and other distributions including terminal multiplexing, session management, and remote work.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Terminal Multiplexers](#understanding-terminal-multiplexers)
 2. [tmux Installation](#tmux-installation)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to tmux and screen on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Terminal Multiplexers
+## Understanding Terminal Multiplexers
 
 ### What are Terminal Multiplexers?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to tmux and screen on Linux, covering Arch Linu
 
 ---
 
-## 📦 tmux Installation
+## tmux Installation
 
 ### Install tmux
 
@@ -72,7 +72,7 @@ tmux new -s mysession
 
 ---
 
-## 🎮 tmux Basics
+## tmux Basics
 
 ### Key Bindings
 
@@ -103,7 +103,7 @@ tmux kill-session -t mysession
 
 ---
 
-## ⚡ tmux Advanced
+## tmux Advanced
 
 ### Windows and Panes
 
@@ -162,7 +162,7 @@ set -g base-index 1
 
 ---
 
-## 📺 screen Installation
+## screen Installation
 
 ### Install screen
 
@@ -199,7 +199,7 @@ screen -S mysession
 
 ---
 
-## 🎬 screen Basics
+## screen Basics
 
 ### Key Bindings
 
@@ -233,7 +233,7 @@ screen -X -S mysession quit
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tmux Not Starting
 
@@ -265,13 +265,13 @@ tmux attach -d
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tmux and screen installation, basic usage, and session management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Terminal Emulators](Linux-Terminal-Emulators)** - Terminal applications
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

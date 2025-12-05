@@ -1,10 +1,10 @@
-# 📄 Linux file Guide
+# Linux file Guide
 
 Complete beginner-friendly guide to file on Linux, covering Arch Linux, CachyOS, and other distributions including file type detection, MIME type identification, and file classification.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [file Basics](#file-basics)
 2. [File Type Detection](#file-type-detection)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to file on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📄 file Basics
+## file Basics
 
 ### Detect File Type
 
@@ -40,7 +40,7 @@ file unknown.bin
 
 ---
 
-## 🔍 File Type Detection
+## File Type Detection
 
 ### Text Files
 
@@ -66,7 +66,7 @@ file program.bin
 
 ---
 
-## 🏷️ MIME Types
+## MIME Types
 
 ### MIME Output
 
@@ -92,7 +92,7 @@ file --mime-encoding file.txt
 
 ---
 
-## 📚 Multiple Files
+## Multiple Files
 
 ### Multiple Files
 
@@ -118,7 +118,7 @@ file -r directory/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### file Not Found
 
@@ -132,13 +132,13 @@ sudo pacman -S file
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered file usage, file type detection, and MIME type identification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[stat Guide](Linux-stat-Guide)** - File statistics
 - **[ls Guide](Linux-ls-Guide)** - List files

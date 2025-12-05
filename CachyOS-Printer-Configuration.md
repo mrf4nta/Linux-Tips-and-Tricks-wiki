@@ -1,10 +1,10 @@
-# 🖨️ CachyOS Printer Configuration Guide
+# CachyOS Printer Configuration Guide
 
 Complete beginner-friendly guide to setting up and configuring printers on CachyOS, including CUPS, network printers, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Printing](#understanding-linux-printing)
 2. [CUPS Installation](#cups-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to setting up and configuring printers on Cachy
 
 ---
 
-## 🎯 Understanding Linux Printing
+## Understanding Linux Printing
 
 ### Printing System
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to setting up and configuring printers on Cachy
 
 ---
 
-## ☕ CUPS Installation
+## CUPS Installation
 
 ### Installing CUPS
 
@@ -75,7 +75,7 @@ sudo systemctl enable --now cups.service
 
 ---
 
-## 🖨️ Adding Printers
+## Adding Printers
 
 ### USB Printers
 
@@ -120,7 +120,7 @@ lpinfo -v
 
 ---
 
-## 🌐 Network Printers
+## Network Printers
 
 ### IPP Printers
 
@@ -157,7 +157,7 @@ smb://server/printer-name
 
 ---
 
-## ⚙️ Printer Configuration
+## Printer Configuration
 
 ### Printer Settings
 
@@ -191,7 +191,7 @@ lpoptions -d printer-name
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Printer Not Detected
 
@@ -271,7 +271,7 @@ lpinfo -m | grep printer-model
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
 - **Arch Linux Wiki - CUPS**: https://wiki.archlinux.org/title/CUPS
@@ -279,7 +279,7 @@ lpinfo -m | grep printer-model
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

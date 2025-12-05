@@ -1,10 +1,10 @@
-# 💾 Linux fdisk Guide
+# Linux fdisk Guide
 
 Complete beginner-friendly guide to fdisk on Linux, covering Arch Linux, CachyOS, and other distributions including disk partitioning, creating partitions, and partition management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding fdisk](#understanding-fdisk)
 2. [fdisk Basics](#fdisk-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to fdisk on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding fdisk
+## Understanding fdisk
 
 ### What is fdisk?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to fdisk on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 💿 fdisk Basics
+## fdisk Basics
 
 ### List Devices
 
@@ -61,7 +61,7 @@ sudo fdisk /dev/sda
 
 ---
 
-## ✏️ Creating Partitions
+## Creating Partitions
 
 ### Create New Partition
 
@@ -100,7 +100,7 @@ w
 
 ---
 
-## 🔧 Managing Partitions
+## Managing Partitions
 
 ### View Partitions
 
@@ -139,7 +139,7 @@ t
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Partition Not Showing
 
@@ -166,13 +166,13 @@ sudo sfdisk -V /dev/sda
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fdisk usage, partition creation, and disk management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Disk Utilities](Linux-Disk-Utilities)** - Disk tools
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup

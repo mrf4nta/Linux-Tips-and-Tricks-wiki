@@ -1,10 +1,10 @@
-# 📥 Linux wget Guide
+# Linux wget Guide
 
 Complete beginner-friendly guide to wget on Linux, covering Arch Linux, CachyOS, and other distributions including file downloads, recursive downloads, and web content retrieval.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [wget Installation](#wget-installation)
 2. [wget Basics](#wget-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to wget on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 wget Installation
+## wget Installation
 
 ### Install wget
 
@@ -39,7 +39,7 @@ sudo dnf install wget
 
 ---
 
-## 📥 wget Basics
+## wget Basics
 
 ### Download File
 
@@ -65,7 +65,7 @@ wget -O output.txt https://example.com/file.txt
 
 ---
 
-## 📂 File Downloads
+## File Downloads
 
 ### Resume Download
 
@@ -91,7 +91,7 @@ wget -b https://example.com/file.txt
 
 ---
 
-## 🔄 Recursive Downloads
+## Recursive Downloads
 
 ### Download Website
 
@@ -117,7 +117,7 @@ wget -r -l 2 https://example.com
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### wget Not Found
 
@@ -133,13 +133,13 @@ sudo pacman -S wget
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered wget usage, file downloads, and recursive downloads for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[curl Guide](Linux-curl-Guide)** - HTTP requests
 - **[wget and curl Guide](Linux-wget-curl-Guide)** - Combined guide

@@ -1,10 +1,10 @@
-# 🔗 Linux join Guide
+# Linux join Guide
 
 Complete beginner-friendly guide to join on Linux, covering Arch Linux, CachyOS, and other distributions including joining files, database-like operations, and file merging.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding join](#understanding-join)
 2. [join Basics](#join-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to join on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding join
+## Understanding join
 
 ### What is join?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to join on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🔗 join Basics
+## join Basics
 
 ### Join Files
 
@@ -60,7 +60,7 @@ join -1 2 -2 2 file1.txt file2.txt
 
 ---
 
-## 📄 Joining Files
+## Joining Files
 
 ### Output Format
 
@@ -84,7 +84,7 @@ join -o 1.1,2.2 file1.txt file2.txt
 
 ---
 
-## 🔧 Field Selection
+## Field Selection
 
 ### Multiple Fields
 
@@ -110,7 +110,7 @@ join -a 1 file1.txt file2.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Files Not Sorted
 
@@ -125,13 +125,13 @@ join file1.sorted.txt file2.sorted.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered join usage, file joining, and data merging for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sort Guide](Linux-sort-Guide)** - Sorting files
 - **[cut Guide](Linux-cut-Guide)** - Field extraction

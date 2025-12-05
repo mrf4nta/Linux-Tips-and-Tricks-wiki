@@ -1,10 +1,10 @@
-# 🔄 Linux tr Guide
+# Linux tr Guide
 
 Complete beginner-friendly guide to tr on Linux, covering Arch Linux, CachyOS, and other distributions including character translation, text transformation, and character manipulation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding tr](#understanding-tr)
 2. [tr Basics](#tr-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tr on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding tr
+## Understanding tr
 
 ### What is tr?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to tr on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🔄 tr Basics
+## tr Basics
 
 ### Translate Characters
 
@@ -59,7 +59,7 @@ echo "hello" | tr 'a-z' 'A-Z'
 
 ---
 
-## 🔤 Character Translation
+## Character Translation
 
 ### Character Sets
 
@@ -86,7 +86,7 @@ echo "hello123" | tr -d '0-9'
 
 ---
 
-## 🔧 Text Transformation
+## Text Transformation
 
 ### Squeeze Characters
 
@@ -114,7 +114,7 @@ echo "hello123" | tr -cd '0-9'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tr Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tr usage, character translation, and text transformation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sed and awk Guide](Linux-sed-awk-Guide)** - Text processing
 - **[cut Guide](Linux-cut-Guide)** - Field extraction

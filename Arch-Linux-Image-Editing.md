@@ -1,10 +1,10 @@
-# 🎨 Arch Linux Image Editing Guide
+# Arch Linux Image Editing Guide
 
 Complete beginner-friendly guide to image editing on Arch Linux, including GIMP, Inkscape, Krita, and image manipulation tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Raster Image Editors](#raster-image-editors)
 2. [Vector Image Editors](#vector-image-editors)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to image editing on Arch Linux, including GIMP,
 
 ---
 
-## 🖼️ Raster Image Editors
+## Raster Image Editors
 
 ### GIMP
 
@@ -54,7 +54,7 @@ pinta
 
 ---
 
-## ✏️ Vector Image Editors
+## Vector Image Editors
 
 ### Inkscape
 
@@ -82,7 +82,7 @@ libreoffice --draw
 
 ---
 
-## 👁️ Image Viewers
+## Image Viewers
 
 ### ImageMagick
 
@@ -116,7 +116,7 @@ feh -D 2 *.jpg
 
 ---
 
-## 🔄 Image Conversion
+## Image Conversion
 
 ### Convert Images
 
@@ -147,7 +147,7 @@ ffmpeg -i input.jpg output.png
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Image Not Opening
 
@@ -163,13 +163,13 @@ sudo pacman -S imagemagick
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered raster/vector editors, image viewers, conversion, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Multimedia](Arch-Linux-Multimedia)** - Multimedia
 - **[Arch Linux Office Software](Arch-Linux-Office-Software)** - Office

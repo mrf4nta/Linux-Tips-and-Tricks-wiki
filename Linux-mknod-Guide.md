@@ -1,10 +1,10 @@
-# 🔧 Linux mknod Guide
+# Linux mknod Guide
 
 Complete beginner-friendly guide to mknod on Linux, covering Arch Linux, CachyOS, and other distributions including device node creation, special files, and device management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mknod](#understanding-mknod)
 2. [mknod Basics](#mknod-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mknod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding mknod
+## Understanding mknod
 
 ### What is mknod?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to mknod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔧 mknod Basics
+## mknod Basics
 
 ### Create Device
 
@@ -59,7 +59,7 @@ mknod mypipe p
 
 ---
 
-## 📦 Device Types
+## Device Types
 
 ### Character Device
 
@@ -85,7 +85,7 @@ sudo mknod /dev/blockdev b 8 1
 
 ---
 
-## 🔨 Creating Devices
+## Creating Devices
 
 ### Major/Minor Numbers
 
@@ -112,7 +112,7 @@ sudo mknod -m 666 /dev/mydev c 1 1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### mknod Not Found
 
@@ -128,13 +128,13 @@ which mknod
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mknod usage, device node creation, and device management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mkfifo Guide](Linux-mkfifo-Guide)** - Named pipes
 - **[udev Guide](Linux-udev-Guide)** - Device management

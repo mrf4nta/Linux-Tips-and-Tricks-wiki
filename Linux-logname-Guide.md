@@ -1,10 +1,10 @@
-# 👤 Linux logname Guide
+# Linux logname Guide
 
 Complete beginner-friendly guide to logname on Linux, covering Arch Linux, CachyOS, and other distributions including login name display, user identification, and username retrieval.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [logname Basics](#logname-basics)
 2. [Login Name](#login-name)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to logname on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 👤 logname Basics
+## logname Basics
 
 ### Show Login Name
 
@@ -40,7 +40,7 @@ logname
 
 ---
 
-## 📝 Login Name
+## Login Name
 
 ### Original Login
 
@@ -67,7 +67,7 @@ logname
 
 ---
 
-## 🔍 User Identification
+## User Identification
 
 ### Compare with whoami
 
@@ -85,7 +85,7 @@ whoami     # Current user
 
 ---
 
-## 📜 Script Usage
+## Script Usage
 
 ### In Scripts
 
@@ -102,7 +102,7 @@ echo "Current user: $CURRENT_USER"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### logname Not Found
 
@@ -118,13 +118,13 @@ which logname
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered logname usage, login name display, and user identification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[whoami Guide](Linux-whoami-Guide)** - Current user
 - **[id Guide](Linux-id-Guide)** - User and group IDs

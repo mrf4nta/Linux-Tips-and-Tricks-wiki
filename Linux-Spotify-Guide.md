@@ -1,10 +1,10 @@
-# 🎵 Linux Spotify Guide
+# Linux Spotify Guide
 
 Complete beginner-friendly guide to Spotify on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Spotify Installation](#spotify-installation)
 2. [Spotify Configuration](#spotify-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to Spotify on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 Spotify Installation
+## Spotify Installation
 
 ### Install Spotify
 
@@ -57,7 +57,7 @@ spotify
 
 ---
 
-## ⚙️ Spotify Configuration
+## Spotify Configuration
 
 ### Account Setup
 
@@ -78,7 +78,7 @@ spotify
 
 ---
 
-## 🎧 Audio Quality
+## Audio Quality
 
 ### Quality Settings
 
@@ -101,7 +101,7 @@ spotify --audio-backend=pulseaudio
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Audio Not Working
 
@@ -129,13 +129,13 @@ rm -rf ~/.cache/spotify
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Spotify installation, configuration, and troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Multimedia](Linux-Multimedia)** - Media applications

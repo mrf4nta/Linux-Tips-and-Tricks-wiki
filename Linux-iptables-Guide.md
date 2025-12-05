@@ -1,10 +1,10 @@
-# 🔥 Linux iptables Guide
+# Linux iptables Guide
 
 Complete beginner-friendly guide to iptables on Linux, covering Arch Linux, CachyOS, and other distributions including rules, chains, and firewall configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding iptables](#understanding-iptables)
 2. [iptables Installation](#iptables-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to iptables on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding iptables
+## Understanding iptables
 
 ### What is iptables?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to iptables on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 iptables Installation
+## iptables Installation
 
 ### Install iptables
 
@@ -61,7 +61,7 @@ sudo dnf install iptables-services
 
 ---
 
-## 🔧 Basic Rules
+## Basic Rules
 
 ### Allow SSH
 
@@ -101,7 +101,7 @@ sudo iptables -P FORWARD DROP
 
 ---
 
-## ⚙️ Advanced Configuration
+## Advanced Configuration
 
 ### Allow HTTP/HTTPS
 
@@ -126,7 +126,7 @@ sudo iptables -A INPUT -p tcp --dport 22 -m connlimit --connlimit-above 3 -j REJ
 
 ---
 
-## 💾 Saving Rules
+## Saving Rules
 
 ### Save Rules
 
@@ -157,7 +157,7 @@ sudo service iptables save
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Check Rules
 
@@ -188,13 +188,13 @@ sudo iptables -D INPUT -p tcp --dport 22 -j ACCEPT
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered iptables configuration for Arch Linux, CachyOS, and other distributions, including basic and advanced rules.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Firewall Configuration](Linux-Firewall-Configuration)** - Firewall setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# 📹 Arch Linux Webcam Configuration Guide
+# Arch Linux Webcam Configuration Guide
 
 Complete beginner-friendly guide to webcam configuration on Arch Linux, including webcam detection, testing, and webcam applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Webcam Detection](#webcam-detection)
 2. [Testing Webcam](#testing-webcam)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to webcam configuration on Arch Linux, includin
 
 ---
 
-## 🔍 Webcam Detection
+## Webcam Detection
 
 ### Check Webcam
 
@@ -32,7 +32,7 @@ dmesg | grep -i video
 
 ---
 
-## 🧪 Testing Webcam
+## Testing Webcam
 
 ### v4l2
 
@@ -66,7 +66,7 @@ ffmpeg -f v4l2 -i /dev/video0 -t 10 output.mp4
 
 ---
 
-## 📱 Webcam Applications
+## Webcam Applications
 
 ### Cheese
 
@@ -106,7 +106,7 @@ obs
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Webcam Not Working
 
@@ -139,13 +139,13 @@ sudo usermod -aG video username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered webcam detection, testing, applications, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Multimedia](Arch-Linux-Multimedia)** - Multimedia
 - **[Arch Linux Hardware Detection](Arch-Linux-Hardware-Detection)** - Hardware

@@ -1,10 +1,10 @@
-# 🔍 Linux dig Guide
+# Linux dig Guide
 
 Complete beginner-friendly guide to dig on Linux, covering Arch Linux, CachyOS, and other distributions including DNS queries, domain information, and network troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [dig Installation](#dig-installation)
 2. [dig Basics](#dig-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to dig on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 dig Installation
+## dig Installation
 
 ### Install dig
 
@@ -39,7 +39,7 @@ sudo dnf install bind-utils
 
 ---
 
-## 🔍 dig Basics
+## dig Basics
 
 ### Query Domain
 
@@ -65,7 +65,7 @@ dig +short example.com
 
 ---
 
-## 📡 DNS Queries
+## DNS Queries
 
 ### Query Type
 
@@ -95,7 +95,7 @@ dig @8.8.8.8 example.com
 
 ---
 
-## 🔎 Query Types
+## Query Types
 
 ### Reverse DNS
 
@@ -121,7 +121,7 @@ dig +trace example.com
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### dig Not Found
 
@@ -137,13 +137,13 @@ sudo pacman -S bind
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered dig usage, DNS queries, and network troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[host Guide](Linux-host-Guide)** - DNS lookup
 - **[nslookup Guide](Linux-nslookup-Guide)** - DNS queries

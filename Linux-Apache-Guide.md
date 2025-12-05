@@ -1,10 +1,10 @@
-# 🦅 Linux Apache Guide
+# Linux Apache Guide
 
 Complete beginner-friendly guide to Apache HTTP Server on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and virtual hosts.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Apache Installation](#apache-installation)
 2. [Apache Configuration](#apache-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Apache HTTP Server on Linux, covering Arch L
 
 ---
 
-## 📦 Apache Installation
+## Apache Installation
 
 ### Install Apache
 
@@ -59,7 +59,7 @@ curl http://localhost
 
 ---
 
-## ⚙️ Apache Configuration
+## Apache Configuration
 
 ### Main Configuration
 
@@ -85,7 +85,7 @@ Listen 80
 
 ---
 
-## 🌐 Virtual Hosts
+## Virtual Hosts
 
 ### Create Virtual Host
 
@@ -118,7 +118,7 @@ sudo systemctl reload apache2
 
 ---
 
-## 🔌 Modules
+## Modules
 
 ### Enable Modules
 
@@ -142,7 +142,7 @@ sudo systemctl reload apache2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Apache Not Starting
 
@@ -173,13 +173,13 @@ sudo httpd -t
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Apache installation, configuration, and virtual hosts for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Web Servers](Linux-Web-Servers)** - Web server setup
 - **[Networking](Linux-Networking)** - Network setup

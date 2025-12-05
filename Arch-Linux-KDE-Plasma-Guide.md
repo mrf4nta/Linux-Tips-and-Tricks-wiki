@@ -1,10 +1,10 @@
-# 💎 Arch Linux KDE Plasma Guide
+# Arch Linux KDE Plasma Guide
 
 Complete beginner-friendly guide to KDE Plasma on Arch Linux, including installation, configuration, customization, and KDE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing KDE Plasma](#installing-kde-plasma)
 2. [KDE Configuration](#kde-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to KDE Plasma on Arch Linux, including installa
 
 ---
 
-## 📦 Installing KDE Plasma
+## Installing KDE Plasma
 
 ### Install KDE
 
@@ -46,7 +46,7 @@ sudo systemctl enable --now sddm
 
 ---
 
-## ⚙️ KDE Configuration
+## KDE Configuration
 
 ### System Settings
 
@@ -71,7 +71,7 @@ vim ~/.config/plasma-org.kde.plasma.desktop-appletsrc
 
 ---
 
-## 🎨 KDE Customization
+## KDE Customization
 
 ### Themes
 
@@ -105,7 +105,7 @@ yay -S tela-icon-theme
 
 ---
 
-## 📱 KDE Applications
+## KDE Applications
 
 ### KDE Apps
 
@@ -121,7 +121,7 @@ sudo pacman -S kate konsole dolphin ark
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Plasma Crashes
 
@@ -145,13 +145,13 @@ kstart plasmashell
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered KDE Plasma installation, configuration, customization, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop environments
 - **[Arch Linux Fonts and Themes](Arch-Linux-Fonts-and-Themes)** - Themes

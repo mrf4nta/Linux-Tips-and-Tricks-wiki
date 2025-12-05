@@ -1,10 +1,10 @@
-# ⌨️ Arch Linux Window Managers Guide
+# ⌨ Arch Linux Window Managers Guide
 
 Complete beginner-friendly guide to window managers on Arch Linux, including i3, Awesome, bspwm, Sway, and window manager configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [i3 Window Manager](#i3-window-manager)
 2. [Awesome Window Manager](#awesome-window-manager)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to window managers on Arch Linux, including i3,
 
 ---
 
-## 📐 i3 Window Manager
+## i3 Window Manager
 
 ### Install i3
 
@@ -54,7 +54,7 @@ Mod+Shift+E: Exit i3
 
 ---
 
-## 🎨 Awesome Window Manager
+## Awesome Window Manager
 
 ### Install Awesome
 
@@ -83,7 +83,7 @@ vim ~/.config/awesome/rc.lua
 
 ---
 
-## 📦 bspwm
+## bspwm
 
 ### Install bspwm
 
@@ -103,7 +103,7 @@ vim ~/.config/sxhkd/sxhkdrc
 
 ---
 
-## 🌊 Sway (Wayland)
+## Sway (Wayland)
 
 ### Install Sway
 
@@ -123,7 +123,7 @@ vim ~/.config/sway/config
 
 ---
 
-## 🪟 Other Window Managers
+## Other Window Managers
 
 ### Openbox
 
@@ -154,13 +154,13 @@ make && sudo make install
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered i3, Awesome, bspwm, Sway, and other window managers.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop environments
 - **[Arch Linux Display Server Configuration](Arch-Linux-Display-Server-Configuration)** - Display servers

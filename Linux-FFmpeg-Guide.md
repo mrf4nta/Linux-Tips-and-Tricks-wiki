@@ -1,10 +1,10 @@
-# 🎥 Linux FFmpeg Guide
+# Linux FFmpeg Guide
 
 Complete beginner-friendly guide to FFmpeg on Linux, covering Arch Linux, CachyOS, and other distributions including installation, video/audio conversion, and encoding.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [FFmpeg Installation](#ffmpeg-installation)
 2. [Basic Usage](#basic-usage)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to FFmpeg on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 FFmpeg Installation
+## FFmpeg Installation
 
 ### Install FFmpeg
 
@@ -55,7 +55,7 @@ ffmpeg -codecs
 
 ---
 
-## 🎬 Basic Usage
+## Basic Usage
 
 ### Convert Video
 
@@ -83,7 +83,7 @@ ffmpeg -i video.mp4 -vn audio.mp3
 
 ---
 
-## 🎥 Video Conversion
+## Video Conversion
 
 ### Video Formats
 
@@ -114,7 +114,7 @@ ffmpeg -i input.mp4 -vf scale=1280:720 output.mp4
 
 ---
 
-## 🎵 Audio Conversion
+## Audio Conversion
 
 ### Audio Formats
 
@@ -133,7 +133,7 @@ ffmpeg -i input.mp3 -b:a 320k output.mp3
 
 ---
 
-## ⚙️ Advanced Operations
+## Advanced Operations
 
 ### Cut Video
 
@@ -159,7 +159,7 @@ ffmpeg -f concat -safe 0 -i list.txt -c copy output.mp4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Codec Errors
 
@@ -187,13 +187,13 @@ file input.mp4
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered FFmpeg installation, basic usage, video/audio conversion, and advanced operations for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Multimedia](Linux-Multimedia)** - Media applications
 - **[Video Editing](Linux-Video-Editing-Guide)** - Video editing

@@ -1,10 +1,10 @@
-# 🆔 Linux id Guide
+# Linux id Guide
 
 Complete beginner-friendly guide to id on Linux, covering Arch Linux, CachyOS, and other distributions including user identification, group information, and user context.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding id](#understanding-id)
 2. [id Basics](#id-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to id on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding id
+## Understanding id
 
 ### What is id?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to id on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🆔 id Basics
+## id Basics
 
 ### Current User
 
@@ -60,7 +60,7 @@ id root
 
 ---
 
-## 👤 User Information
+## User Information
 
 ### User ID Only
 
@@ -88,7 +88,7 @@ id -u -n
 
 ---
 
-## 👥 Group Information
+## Group Information
 
 ### Group ID Only
 
@@ -116,7 +116,7 @@ id -G
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### id Not Found
 
@@ -133,13 +133,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered id usage, user/group information, and user context for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[whoami Guide](Linux-whoami-Guide)** - Current user
 - **[User and Groups](Linux-User-Groups)** - User management

@@ -1,10 +1,10 @@
-# 🔋 Arch Linux Power Management Guide
+# Arch Linux Power Management Guide
 
 Complete beginner-friendly guide to power management on Arch Linux, including laptop battery optimization, CPU frequency scaling, power saving, and TLP configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [CPU Frequency Scaling](#cpu-frequency-scaling)
 2. [Laptop Power Management](#laptop-power-management)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to power management on Arch Linux, including la
 
 ---
 
-## ⚡ CPU Frequency Scaling
+## CPU Frequency Scaling
 
 ### Install cpupower
 
@@ -68,7 +68,7 @@ sudo systemctl enable cpupower
 
 ---
 
-## 💻 Laptop Power Management
+## Laptop Power Management
 
 ### Install TLP
 
@@ -122,7 +122,7 @@ sudo tlp-stat -s
 
 ---
 
-## 🔋 Battery Optimization
+## Battery Optimization
 
 ### Battery Information
 
@@ -153,7 +153,7 @@ cat /sys/class/power_supply/BAT0/charge_control_end_threshold
 
 ---
 
-## 😴 Suspend and Hibernate
+## Suspend and Hibernate
 
 ### Suspend
 
@@ -199,7 +199,7 @@ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
 ---
 
-## 📊 Power Monitoring
+## Power Monitoring
 
 ### Power Statistics
 
@@ -230,7 +230,7 @@ upower -i /org/freedesktop/UPower/devices/battery_BAT0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### High Power Consumption
 
@@ -265,7 +265,7 @@ sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.ta
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -285,7 +285,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Performance Tuning](Arch-Linux-Performance-Tuning)** - Performance

@@ -1,10 +1,10 @@
-# 🎨 Arch Linux Color Management Guide
+# Arch Linux Color Management Guide
 
 Complete beginner-friendly guide to color management on Arch Linux, including color profiles, display calibration, and color accuracy.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Color Profiles](#color-profiles)
 2. [Display Calibration](#display-calibration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to color management on Arch Linux, including co
 
 ---
 
-## 🎨 Color Profiles
+## Color Profiles
 
 ### Install Color Management
 
@@ -42,7 +42,7 @@ sudo pacman -S icc-profiles
 
 ---
 
-## 🖥️ Display Calibration
+## Display Calibration
 
 ### DisplayCAL
 
@@ -70,7 +70,7 @@ dispcal -v -y l -d 1
 
 ---
 
-## 🛠️ Color Management Tools
+## Color Management Tools
 
 ### colord
 
@@ -98,7 +98,7 @@ gnome-color-manager
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Profile Not Applied
 
@@ -114,13 +114,13 @@ colormgr device-add-profile device-id profile-id
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered color profiles, display calibration, color tools, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup
 - **[Arch Linux Multiple Monitors](Arch-Linux-Multiple-Monitors)** - Multi-monitor

@@ -1,10 +1,10 @@
-# 🌐 CachyOS Network Configuration Guide
+# CachyOS Network Configuration Guide
 
 Complete beginner-friendly guide to network configuration on CachyOS, including wired, wireless, VPN, and network troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Networking](#understanding-linux-networking)
 2. [NetworkManager Configuration](#networkmanager-configuration)
@@ -17,29 +17,29 @@ Complete beginner-friendly guide to network configuration on CachyOS, including 
 
 ---
 
-## 🎯 Understanding Linux Networking
+## Understanding Linux Networking
 
 ### Network Components
 
 **Linux networking** uses several components:
 
 1. **Network Interface**: Physical or virtual network connection
-   - **Ethernet**: Wired connection (eth0, enp0s3, etc.)
-   - **Wi-Fi**: Wireless connection (wlan0, wlp2s0, etc.)
-   - **Virtual**: VPN, bridge, etc.
+- **Ethernet**: Wired connection (eth0, enp0s3, etc.)
+- **Wi-Fi**: Wireless connection (wlan0, wlp2s0, etc.)
+- **Virtual**: VPN, bridge, etc.
 
 2. **NetworkManager**: Network management service
-   - **What it does**: Manages network connections
-   - **GUI**: Provides graphical network settings
-   - **CLI**: Command-line tools (nmcli)
+- **What it does**: Manages network connections
+- **GUI**: Provides graphical network settings
+- **CLI**: Command-line tools (nmcli)
 
 3. **IP Address**: Network identifier
-   - **IPv4**: Traditional IP addresses (192.168.1.1)
-   - **IPv6**: Modern IP addresses (2001:db8::1)
+- **IPv4**: Traditional IP addresses (192.168.1.1)
+- **IPv6**: Modern IP addresses (2001:db8::1)
 
 4. **DNS**: Domain Name System
-   - **What it does**: Converts domain names to IP addresses
-   - **Example**: google.com → 142.250.191.14
+- **What it does**: Converts domain names to IP addresses
+- **Example**: google.com → 142.250.191.14
 
 ### Network Configuration Methods
 
@@ -51,7 +51,7 @@ Complete beginner-friendly guide to network configuration on CachyOS, including 
 
 ---
 
-## ⚙️ NetworkManager Configuration
+## NetworkManager Configuration
 
 ### What is NetworkManager?
 
@@ -161,7 +161,7 @@ nmcli device status
 
 ---
 
-## 🔌 Wired Network Setup
+## Wired Network Setup
 
 ### Connecting Ethernet Cable
 
@@ -260,7 +260,7 @@ sudo ip link set enp0s3 up
 
 ---
 
-## 📶 Wireless Network Setup
+## Wireless Network Setup
 
 ### Connecting to Wi-Fi
 
@@ -375,7 +375,7 @@ nmcli radio wifi
 
 ---
 
-## 🔧 Network Interface Configuration
+## Network Interface Configuration
 
 ### Viewing Network Interfaces
 
@@ -432,7 +432,7 @@ sudo ip route add default via 192.168.1.1
 - Assigns IP address
 - Sets default gateway
 
-**⚠️ Note**: These changes are temporary (lost on reboot)
+** Note**: These changes are temporary (lost on reboot)
 
 **Permanent configuration:**
 - Use NetworkManager (recommended)
@@ -457,7 +457,7 @@ ip link show
 
 ---
 
-## 🌍 DNS Configuration
+## DNS Configuration
 
 ### What is DNS?
 
@@ -555,7 +555,7 @@ nslookup google.com 8.8.8.8
 
 ---
 
-## 🔒 VPN Configuration
+## VPN Configuration
 
 ### What is VPN?
 
@@ -633,7 +633,7 @@ nmcli connection import type openvpn file /path/to/config.ovpn
 
 ---
 
-## 🔍 Network Troubleshooting
+## Network Troubleshooting
 
 ### No Internet Connection
 
@@ -744,11 +744,11 @@ sudo firewall-cmd --state
 sudo systemctl stop firewalld
 ```
 
-**⚠️ Warning**: Only for testing! Re-enable after.
+** Warning**: Only for testing! Re-enable after.
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - Network optimizations
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
@@ -757,7 +757,7 @@ sudo systemctl stop firewalld
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

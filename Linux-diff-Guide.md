@@ -1,10 +1,10 @@
-# 🔍 Linux diff Guide
+# Linux diff Guide
 
 Complete beginner-friendly guide to diff on Linux, covering Arch Linux, CachyOS, and other distributions including comparing files, finding differences, and generating patches.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding diff](#understanding-diff)
 2. [diff Basics](#diff-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to diff on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding diff
+## Understanding diff
 
 ### What is diff?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to diff on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🔍 diff Basics
+## diff Basics
 
 ### Compare Files
 
@@ -60,7 +60,7 @@ diff -u file1.txt file2.txt
 
 ---
 
-## 📄 Comparing Files
+## Comparing Files
 
 ### Context Lines
 
@@ -86,7 +86,7 @@ diff -i file1.txt file2.txt
 
 ---
 
-## 📁 Comparing Directories
+## Comparing Directories
 
 ### Compare Directories
 
@@ -112,7 +112,7 @@ diff -rq dir1/ dir2/
 
 ---
 
-## 🔧 Generating Patches
+## Generating Patches
 
 ### Create Patch
 
@@ -138,7 +138,7 @@ patch file.txt < patch.diff
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### diff Not Found
 
@@ -155,13 +155,13 @@ sudo pacman -S diffutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered diff usage, file comparison, and patch generation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[patch Guide](Linux-patch-Guide)** - Applying patches
 - **[Git Guide](Linux-Git-Guide)** - Version control

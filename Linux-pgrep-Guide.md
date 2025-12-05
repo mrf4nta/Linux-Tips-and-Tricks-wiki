@@ -1,10 +1,10 @@
-# 🔍 Linux pgrep Guide
+# Linux pgrep Guide
 
 Complete beginner-friendly guide to pgrep on Linux, covering Arch Linux, CachyOS, and other distributions including finding processes by name, pattern matching, and process searching.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding pgrep](#understanding-pgrep)
 2. [pgrep Basics](#pgrep-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to pgrep on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding pgrep
+## Understanding pgrep
 
 ### What is pgrep?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to pgrep on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔍 pgrep Basics
+## pgrep Basics
 
 ### Find Process
 
@@ -59,7 +59,7 @@ pgrep -l process-name
 
 ---
 
-## 🔎 Pattern Matching
+## Pattern Matching
 
 ### Full Command Line
 
@@ -85,7 +85,7 @@ pgrep -x process-name
 
 ---
 
-## 📊 Process Information
+## Process Information
 
 ### Count Processes
 
@@ -111,7 +111,7 @@ pgrep -u username process-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Processes Found
 
@@ -126,13 +126,13 @@ ps aux | grep process-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pgrep usage, process searching, and pattern matching for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[pkill Guide](Linux-pkill-Guide)** - Kill by name
 - **[ps Guide](PS-Process-Management)** - Process listing

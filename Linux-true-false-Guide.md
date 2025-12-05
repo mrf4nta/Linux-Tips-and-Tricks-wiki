@@ -1,10 +1,10 @@
-# ✅❌ Linux true and false Guide
+# Linux true and false Guide
 
 Complete beginner-friendly guide to true and false on Linux, covering Arch Linux, CachyOS, and other distributions including boolean commands, exit codes, and script logic.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [true and false Basics](#true-and-false-basics)
 2. [Exit Codes](#exit-codes)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to true and false on Linux, covering Arch Linux
 
 ---
 
-## ✅❌ true and false Basics
+## true and false Basics
 
 ### true Command
 
@@ -40,7 +40,7 @@ false
 
 ---
 
-## 🔢 Exit Codes
+## Exit Codes
 
 ### Check Exit Code
 
@@ -76,7 +76,7 @@ fi
 
 ---
 
-## 📜 Script Usage
+## Script Usage
 
 ### Infinite Loop
 
@@ -107,7 +107,7 @@ fi
 
 ---
 
-## 🔀 Conditional Logic
+## Conditional Logic
 
 ### Test Conditions
 
@@ -136,7 +136,7 @@ command1 || false
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Commands Not Found
 
@@ -153,13 +153,13 @@ which false
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered true and false usage, exit codes, and script logic for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[test Guide](Linux-test-Guide)** - Conditional testing
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

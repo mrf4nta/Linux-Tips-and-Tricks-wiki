@@ -1,10 +1,10 @@
-# 📦 Linux xz Guide
+# Linux xz Guide
 
 Complete beginner-friendly guide to xz on Linux, covering Arch Linux, CachyOS, and other distributions including file compression, decompression, and archive management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding xz](#understanding-xz)
 2. [xz Basics](#xz-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to xz on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding xz
+## Understanding xz
 
 ### What is xz?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to xz on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📦 xz Basics
+## xz Basics
 
 ### Compress File
 
@@ -60,7 +60,7 @@ xz -k file.txt
 
 ---
 
-## 📥 Compressing Files
+## Compressing Files
 
 ### Compression Level
 
@@ -87,7 +87,7 @@ xz -v file.txt
 
 ---
 
-## 📤 Decompressing Files
+## Decompressing Files
 
 ### Decompress
 
@@ -116,7 +116,7 @@ xz -t file.txt.xz
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### xz Not Found
 
@@ -132,13 +132,13 @@ sudo pacman -S xz
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered xz usage, file compression, and decompression for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[gzip Guide](Linux-gzip-Guide)** - gzip compression
 - **[bzip2 Guide](Linux-bzip2-Guide)** - bzip2 compression

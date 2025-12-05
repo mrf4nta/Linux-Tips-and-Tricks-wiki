@@ -1,10 +1,10 @@
-# 🍃 Linux MongoDB Guide
+# Linux MongoDB Guide
 
 Complete beginner-friendly guide to MongoDB on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and database management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [MongoDB Installation](#mongodb-installation)
 2. [MongoDB Configuration](#mongodb-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to MongoDB on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 MongoDB Installation
+## MongoDB Installation
 
 ### Install MongoDB
 
@@ -58,7 +58,7 @@ systemctl status mongodb
 
 ---
 
-## ⚙️ MongoDB Configuration
+## MongoDB Configuration
 
 ### MongoDB Shell
 
@@ -86,7 +86,7 @@ db.collection.insertOne({name: "example"})
 
 ---
 
-## 💾 MongoDB Usage
+## MongoDB Usage
 
 ### Basic Operations
 
@@ -108,7 +108,7 @@ db.collection.deleteOne({key: "value"})
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### MongoDB Not Starting
 
@@ -127,13 +127,13 @@ ls -la /var/lib/mongodb
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered MongoDB installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Database Servers](Linux-Database-Servers)** - Database setup
 - **[Development Environment](Linux-Development-Environment)** - Development

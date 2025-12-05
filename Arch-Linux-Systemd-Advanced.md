@@ -1,10 +1,10 @@
-# ⚙️ Arch Linux systemd Advanced Guide
+# Arch Linux systemd Advanced Guide
 
 Complete beginner-friendly guide to advanced systemd usage on Arch Linux, including unit files, timers, targets, and systemd customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Unit Files](#unit-files)
 2. [Creating Services](#creating-services)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to advanced systemd usage on Arch Linux, includ
 
 ---
 
-## 📄 Unit Files
+## Unit Files
 
 ### Understanding Units
 
@@ -43,7 +43,7 @@ Complete beginner-friendly guide to advanced systemd usage on Arch Linux, includ
 
 ---
 
-## 🔧 Creating Services
+## Creating Services
 
 ### Create Service
 
@@ -129,7 +129,7 @@ systemctl status mytimer.timer
 
 ---
 
-## 🎯 Targets
+## Targets
 
 ### Understanding Targets
 
@@ -154,7 +154,7 @@ sudo systemctl isolate multi-user.target
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Service Not Starting
 
@@ -185,13 +185,13 @@ systemd-analyze verify /etc/systemd/system/service.service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered unit files, creating services, timers, targets, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Systemctl Troubleshooting](Systemctl-Troubleshooting)** - More on systemctl
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

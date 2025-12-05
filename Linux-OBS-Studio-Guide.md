@@ -1,10 +1,10 @@
-# 📹 Linux OBS Studio Guide
+# Linux OBS Studio Guide
 
 Complete beginner-friendly guide to OBS Studio on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, streaming, and recording.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [OBS Studio Installation](#obs-studio-installation)
 2. [OBS Configuration](#obs-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to OBS Studio on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 OBS Studio Installation
+## OBS Studio Installation
 
 ### Install OBS
 
@@ -54,7 +54,7 @@ obs
 
 ---
 
-## ⚙️ OBS Configuration
+## OBS Configuration
 
 ### Initial Setup
 
@@ -76,7 +76,7 @@ obs
 
 ---
 
-## 📡 Streaming Setup
+## Streaming Setup
 
 ### Streaming Services
 
@@ -98,7 +98,7 @@ obs
 
 ---
 
-## 🎬 Recording Setup
+## Recording Setup
 
 ### Recording Settings
 
@@ -120,7 +120,7 @@ obs
 
 ---
 
-## ⚡ Hardware Acceleration
+## Hardware Acceleration
 
 ### NVIDIA NVENC
 
@@ -149,7 +149,7 @@ obs
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Black Screen
 
@@ -170,13 +170,13 @@ obs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered OBS Studio installation, configuration, streaming, and recording for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration
 - **[Screen Sharing](Linux-Screen-Sharing)** - Screen sharing

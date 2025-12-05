@@ -1,10 +1,10 @@
-# 🌐 Linux curl Guide
+# Linux curl Guide
 
 Complete beginner-friendly guide to curl on Linux, covering Arch Linux, CachyOS, and other distributions including HTTP requests, file downloads, API interactions, and web data transfer.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [curl Installation](#curl-installation)
 2. [curl Basics](#curl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to curl on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 curl Installation
+## curl Installation
 
 ### Install curl
 
@@ -39,7 +39,7 @@ sudo dnf install curl
 
 ---
 
-## 🌐 curl Basics
+## curl Basics
 
 ### Download File
 
@@ -65,7 +65,7 @@ curl -o output.txt https://example.com/file.txt
 
 ---
 
-## 📡 HTTP Requests
+## HTTP Requests
 
 ### GET Request
 
@@ -92,7 +92,7 @@ curl -X POST -d "data=value" https://example.com/api
 
 ---
 
-## 📥 File Downloads
+## File Downloads
 
 ### Follow Redirects
 
@@ -118,7 +118,7 @@ curl -C - -O https://example.com/large-file.zip
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### curl Not Found
 
@@ -134,13 +134,13 @@ sudo pacman -S curl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered curl usage, HTTP requests, and file downloads for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[wget Guide](Linux-wget-Guide)** - File downloads
 - **[wget and curl Guide](Linux-wget-curl-Guide)** - Combined guide

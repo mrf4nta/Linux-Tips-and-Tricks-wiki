@@ -1,10 +1,10 @@
-# 🐹 Linux Go Language Guide
+# Linux Go Language Guide
 
 Complete beginner-friendly guide to Go programming language on Linux, covering Arch Linux, CachyOS, and other distributions including installation, workspace setup, and development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Go Installation](#go-installation)
 2. [Go Workspace](#go-workspace)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Go programming language on Linux, covering A
 
 ---
 
-## 📦 Go Installation
+## Go Installation
 
 ### Install Go
 
@@ -53,7 +53,7 @@ go env
 
 ---
 
-## 📁 Go Workspace
+## Go Workspace
 
 ### Setup Workspace
 
@@ -85,7 +85,7 @@ go run main.go
 
 ---
 
-## 💻 Basic Usage
+## Basic Usage
 
 ### Hello World
 
@@ -118,7 +118,7 @@ go run main.go
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Go Not Found
 
@@ -146,13 +146,13 @@ go mod tidy
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Go installation, workspace setup, and development for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

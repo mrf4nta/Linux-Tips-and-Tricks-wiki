@@ -1,10 +1,10 @@
-# 🔢 Linux nl Guide
+# Linux nl Guide
 
 Complete beginner-friendly guide to nl on Linux, covering Arch Linux, CachyOS, and other distributions including line numbering, text numbering, and file line counting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nl Basics](#nl-basics)
 2. [Line Numbering](#line-numbering)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to nl on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🔢 nl Basics
+## nl Basics
 
 ### Number Lines
 
@@ -40,7 +40,7 @@ cat file.txt | nl
 
 ---
 
-## 📊 Line Numbering
+## Line Numbering
 
 ### All Lines
 
@@ -66,7 +66,7 @@ nl -v 10 file.txt
 
 ---
 
-## 🎨 Number Format
+## Number Format
 
 ### Format String
 
@@ -96,7 +96,7 @@ nl -n rz file.txt
 
 ---
 
-## 🎯 Selective Numbering
+## Selective Numbering
 
 ### Only Numbered Lines
 
@@ -122,7 +122,7 @@ nl -b t file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### nl Not Found
 
@@ -138,13 +138,13 @@ which nl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nl usage, line numbering, and text numbering for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cat Guide](Linux-cat-Guide)** - Display files
 - **[head Guide](Linux-head-tail-Guide)** - View file beginnings

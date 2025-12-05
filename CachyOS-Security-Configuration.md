@@ -1,10 +1,10 @@
-# 🔒 CachyOS Security Configuration Guide
+# CachyOS Security Configuration Guide
 
 Complete beginner-friendly guide to securing your CachyOS system, including firewall, user management, encryption, and security best practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Security](#understanding-linux-security)
 2. [Firewall Configuration](#firewall-configuration)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to securing your CachyOS system, including fire
 
 ---
 
-## 🎯 Understanding Linux Security
+## Understanding Linux Security
 
 ### Security Principles
 
@@ -40,7 +40,7 @@ Complete beginner-friendly guide to securing your CachyOS system, including fire
 
 ---
 
-## 🔥 Firewall Configuration
+## Firewall Configuration
 
 ### What is a Firewall?
 
@@ -117,7 +117,7 @@ sudo firewall-cmd --reload
 
 ---
 
-## 👥 User Management
+## User Management
 
 ### User Accounts
 
@@ -149,7 +149,7 @@ sudo userdel -r username
 **What this does:**
 - `-r`: Removes home directory
 - Deletes user account
-- **⚠️ Permanent action**
+- ** Permanent action**
 
 ### Sudo Configuration
 
@@ -161,7 +161,7 @@ sudo visudo
 **What this does:**
 - Opens sudo configuration
 - Safe editing (validates syntax)
-- **⚠️ Edit carefully**
+- ** Edit carefully**
 
 **Allow user sudo:**
 ```
@@ -185,7 +185,7 @@ username ALL=(ALL) NOPASSWD: /usr/bin/pacman
 
 ---
 
-## 📁 File Permissions
+## File Permissions
 
 ### Understanding Permissions
 
@@ -248,7 +248,7 @@ sudo chown user:group file.txt
 
 ---
 
-## 🔐 Encryption
+## Encryption
 
 ### Disk Encryption
 
@@ -293,7 +293,7 @@ sudo pacman -S gnupg
 
 ---
 
-## 🔑 SSH Security
+## SSH Security
 
 ### SSH Configuration
 
@@ -348,7 +348,7 @@ ssh-copy-id user@server
 
 ---
 
-## 🔄 System Updates
+## System Updates
 
 ### Security Updates
 
@@ -391,11 +391,11 @@ pacman -Syu --noconfirm
 sudo systemctl enable --now update.timer
 ```
 
-**⚠️ Automatic updates can be risky!**
+** Automatic updates can be risky!**
 
 ---
 
-## ✅ Security Best Practices
+## Security Best Practices
 
 ### Password Security
 
@@ -443,7 +443,7 @@ sudo lastb
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS System Maintenance](CachyOS-System-Maintenance)** - System maintenance
 - **[CachyOS Backup and Restore](CachyOS-Backup-and-Restore)** - Backup procedures
@@ -452,7 +452,7 @@ sudo lastb
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

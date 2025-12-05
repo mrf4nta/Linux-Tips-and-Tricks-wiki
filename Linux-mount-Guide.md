@@ -1,10 +1,10 @@
-# 💾 Linux mount Guide
+# Linux mount Guide
 
 Complete beginner-friendly guide to mount on Linux, covering Arch Linux, CachyOS, and other distributions including mounting filesystems, fstab configuration, and device management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding mount](#understanding-mount)
 2. [Basic Mounting](#basic-mounting)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to mount on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding mount
+## Understanding mount
 
 ### What is mount?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to mount on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 💾 Basic Mounting
+## Basic Mounting
 
 ### List Mounts
 
@@ -65,7 +65,7 @@ sudo mount -t ext4 /dev/sdb1 /mnt
 
 ---
 
-## ⚙️ Mount Options
+## Mount Options
 
 ### Common Options
 
@@ -99,7 +99,7 @@ sudo mount -t ntfs-3g -o defaults /dev/sdb1 /mnt
 
 ---
 
-## 📋 fstab Configuration
+## fstab Configuration
 
 ### Edit fstab
 
@@ -128,7 +128,7 @@ UUID=xxxx-xxxx  /mnt  ext4  defaults  0  2
 
 ---
 
-## 🔓 Unmounting
+## Unmounting
 
 ### Unmount Device
 
@@ -150,7 +150,7 @@ sudo umount -l /mnt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Mount Errors
 
@@ -184,13 +184,13 @@ sudo umount -f /mnt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mount usage, fstab configuration, and filesystem management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[Automount Disks Guide](Automount-Disks-Guide)** - Auto-mounting

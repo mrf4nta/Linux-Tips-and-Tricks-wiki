@@ -1,10 +1,10 @@
-# 🔐 Linux PAM Guide
+# Linux PAM Guide
 
 Complete beginner-friendly guide to PAM (Pluggable Authentication Modules) on Linux, covering Arch Linux, CachyOS, and other distributions including authentication configuration, security policies, and user authentication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding PAM](#understanding-pam)
 2. [PAM Configuration](#pam-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to PAM (Pluggable Authentication Modules) on Li
 
 ---
 
-## 🎯 Understanding PAM
+## Understanding PAM
 
 ### What is PAM?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to PAM (Pluggable Authentication Modules) on Li
 
 ---
 
-## ⚙️ PAM Configuration
+## PAM Configuration
 
 ### Configuration Files
 
@@ -62,7 +62,7 @@ sudo vim /etc/pam.d/login
 
 ---
 
-## 🔧 PAM Modules
+## PAM Modules
 
 ### Common Modules
 
@@ -85,7 +85,7 @@ sudo vim /etc/pam.d/login
 
 ---
 
-## 💡 Common Configurations
+## Common Configurations
 
 ### Password Policy
 
@@ -121,7 +121,7 @@ auth required pam_faillock.so authfail
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Authentication Errors
 
@@ -148,13 +148,13 @@ journalctl -u pam
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered PAM configuration, authentication modules, and security policies for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[User and Groups](Linux-User-Groups)** - User management

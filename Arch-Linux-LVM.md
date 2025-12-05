@@ -1,10 +1,10 @@
-# 💾 Arch Linux LVM Guide
+# Arch Linux LVM Guide
 
 Complete beginner-friendly guide to Logical Volume Management (LVM) on Arch Linux, including volume groups, logical volumes, and LVM management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding LVM](#understanding-lvm)
 2. [Creating LVM](#creating-lvm)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Logical Volume Management (LVM) on Arch Linu
 
 ---
 
-## 🎯 Understanding LVM
+## Understanding LVM
 
 ### LVM Components
 
@@ -26,7 +26,7 @@ Complete beginner-friendly guide to Logical Volume Management (LVM) on Arch Linu
 
 ---
 
-## 🔨 Creating LVM
+## Creating LVM
 
 ### Create Physical Volume
 
@@ -81,7 +81,7 @@ sudo mount /dev/myvg/mylv /mnt/data
 
 ---
 
-## 📊 Managing Volumes
+## Managing Volumes
 
 ### List Volumes
 
@@ -105,7 +105,7 @@ sudo lvdisplay
 
 ---
 
-## 📏 Resizing Volumes
+## Resizing Volumes
 
 ### Extend Volume
 
@@ -133,7 +133,7 @@ sudo lvreduce -L 15G /dev/myvg/mylv
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Volume Not Found
 
@@ -149,13 +149,13 @@ sudo vgscan
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered LVM creation, management, and resizing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Filesystem Management](Arch-Linux-Filesystem-Management)** - Filesystems
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

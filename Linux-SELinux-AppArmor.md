@@ -1,10 +1,10 @@
-# 🔒 Linux SELinux and AppArmor Guide
+# Linux SELinux and AppArmor Guide
 
 Complete beginner-friendly guide to mandatory access control on Linux, covering Arch Linux, CachyOS, and other distributions including SELinux and AppArmor configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [AppArmor Setup](#apparmor-setup)
 2. [SELinux Setup](#selinux-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to mandatory access control on Linux, covering 
 
 ---
 
-## 🛡️ AppArmor Setup
+## AppArmor Setup
 
 ### Install AppArmor
 
@@ -54,7 +54,7 @@ sudo aa-status --enforced
 
 ---
 
-## 🔐 SELinux Setup
+## SELinux Setup
 
 ### Install SELinux
 
@@ -76,7 +76,7 @@ sudo dnf install selinux-policy-targeted
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### AppArmor Profiles
 
@@ -107,7 +107,7 @@ sudo setenforce enforcing
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### AppArmor Issues
 
@@ -123,13 +123,13 @@ journalctl -u apparmor
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mandatory access control for Arch Linux, CachyOS, and other distributions, including AppArmor and SELinux.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[System Hardening](Linux-System-Hardening)** - System hardening

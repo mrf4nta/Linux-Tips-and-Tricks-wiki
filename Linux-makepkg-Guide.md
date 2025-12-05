@@ -1,10 +1,10 @@
-# 📦 Linux makepkg Guide
+# Linux makepkg Guide
 
 Complete beginner-friendly guide to makepkg on Linux, covering Arch Linux, CachyOS, and other distributions including building packages from PKGBUILD files, creating custom packages, and package building best practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding makepkg](#understanding-makepkg)
 2. [makepkg Installation](#makepkg-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to makepkg on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding makepkg
+## Understanding makepkg
 
 ### What is makepkg?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to makepkg on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 makepkg Installation
+## makepkg Installation
 
 ### Install makepkg
 
@@ -52,7 +52,7 @@ makepkg --version
 
 ---
 
-## 🔨 Building Packages
+## Building Packages
 
 ### Build from PKGBUILD
 
@@ -89,7 +89,7 @@ makepkg -S
 
 ---
 
-## 📝 PKGBUILD Files
+## PKGBUILD Files
 
 ### PKGBUILD Structure
 
@@ -121,7 +121,7 @@ package() {
 
 ---
 
-## ✏️ Creating PKGBUILDs
+## Creating PKGBUILDs
 
 ### New PKGBUILD
 
@@ -150,7 +150,7 @@ makepkg -f
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Build Errors
 
@@ -177,13 +177,13 @@ groups
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered makepkg usage, PKGBUILD creation, and package building for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Build System](Arch-Linux-Arch-Build-System)** - ABS guide
 - **[Package Management](Linux-Package-Management)** - Package management

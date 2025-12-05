@@ -1,10 +1,10 @@
-# 📦 Linux yay Guide
+# Linux yay Guide
 
 Complete beginner-friendly guide to yay AUR helper on Linux, covering Arch Linux, CachyOS, and other distributions including installation, usage, and AUR package management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [yay Installation](#yay-installation)
 2. [yay Basics](#yay-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to yay AUR helper on Linux, covering Arch Linux
 
 ---
 
-## 📦 yay Installation
+## yay Installation
 
 ### Install yay
 
@@ -46,7 +46,7 @@ yay --help
 
 ---
 
-## 🔧 yay Basics
+## yay Basics
 
 ### Search Packages
 
@@ -74,7 +74,7 @@ yay -S package-name --noconfirm
 
 ---
 
-## 📥 AUR Packages
+## AUR Packages
 
 ### Update Packages
 
@@ -102,7 +102,7 @@ yay -Rs package-name
 
 ---
 
-## ⚙️ yay Configuration
+## yay Configuration
 
 ### Configuration File
 
@@ -131,7 +131,7 @@ vim ~/.config/yay/config.json
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### yay Not Working
 
@@ -161,13 +161,13 @@ yay -Sc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered yay installation, AUR package management, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[paru Guide](Linux-paru-Guide)** - paru AUR helper
 - **[Package Management](Linux-Package-Management)** - Package management

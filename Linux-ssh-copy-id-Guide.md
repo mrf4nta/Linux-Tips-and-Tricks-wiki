@@ -1,10 +1,10 @@
-# 📋 Linux ssh-copy-id Guide
+# Linux ssh-copy-id Guide
 
 Complete beginner-friendly guide to ssh-copy-id on Linux, covering Arch Linux, CachyOS, and other distributions including copying SSH keys to servers, key-based authentication setup, and passwordless login.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [ssh-copy-id Basics](#ssh-copy-id-basics)
 2. [Copying Keys](#copying-keys)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to ssh-copy-id on Linux, covering Arch Linux, C
 
 ---
 
-## 📋 ssh-copy-id Basics
+## ssh-copy-id Basics
 
 ### Copy Key to Server
 
@@ -39,7 +39,7 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server
 
 ---
 
-## 📤 Copying Keys
+## Copying Keys
 
 ### Default Key
 
@@ -65,7 +65,7 @@ ssh-copy-id -p 2222 user@server
 
 ---
 
-## 🔐 Key-Based Authentication
+## Key-Based Authentication
 
 ### After Copying
 
@@ -91,7 +91,7 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### ssh-copy-id Not Found
 
@@ -117,13 +117,13 @@ chmod 600 ~/.ssh/authorized_keys
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ssh-copy-id usage, key copying, and passwordless authentication setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ssh-keygen Guide](Linux-ssh-keygen-Guide)** - Generate keys
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

@@ -1,10 +1,10 @@
-# ⚙️ Linux tune2fs Guide
+# Linux tune2fs Guide
 
 Complete beginner-friendly guide to tune2fs on Linux, covering Arch Linux, CachyOS, and other distributions including ext filesystem tuning, filesystem parameters, and ext filesystem management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding tune2fs](#understanding-tune2fs)
 2. [tune2fs Basics](#tune2fs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tune2fs on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding tune2fs
+## Understanding tune2fs
 
 ### What is tune2fs?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to tune2fs on Linux, covering Arch Linux, Cachy
 
 ---
 
-## ⚙️ tune2fs Basics
+## tune2fs Basics
 
 ### View Information
 
@@ -56,7 +56,7 @@ sudo tune2fs -L "MyLabel" /dev/sda1
 
 ---
 
-## 📊 Filesystem Parameters
+## Filesystem Parameters
 
 ### Mount Count
 
@@ -82,7 +82,7 @@ sudo tune2fs -i 2w /dev/sda1
 
 ---
 
-## 🏷️ Label and UUID
+## Label and UUID
 
 ### Change UUID
 
@@ -108,7 +108,7 @@ sudo tune2fs -l /dev/sda1 | grep UUID
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Unmount First
 
@@ -124,13 +124,13 @@ sudo tune2fs -L "NewLabel" /dev/sda1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tune2fs usage, ext filesystem tuning, and filesystem management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mkfs Guide](Linux-mkfs-Guide)** - Creating filesystems
 - **[fsck Guide](Linux-fsck-Guide)** - Filesystem checking

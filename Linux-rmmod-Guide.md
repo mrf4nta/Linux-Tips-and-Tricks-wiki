@@ -1,10 +1,10 @@
-# 🗑️ Linux rmmod Guide
+# Linux rmmod Guide
 
 Complete beginner-friendly guide to rmmod on Linux, covering Arch Linux, CachyOS, and other distributions including removing kernel modules, unloading drivers, and module removal.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding rmmod](#understanding-rmmod)
 2. [rmmod Basics](#rmmod-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to rmmod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding rmmod
+## Understanding rmmod
 
 ### What is rmmod?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to rmmod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🗑️ rmmod Basics
+## rmmod Basics
 
 ### Remove Module
 
@@ -56,7 +56,7 @@ sudo rmmod module-name
 
 ---
 
-## 🔄 Removing Modules
+## Removing Modules
 
 ### Check Dependencies
 
@@ -82,7 +82,7 @@ sudo rmmod -f module-name
 
 ---
 
-## ⚠️ Force Removal
+## Force Removal
 
 ### Warning
 
@@ -98,7 +98,7 @@ sudo rmmod -f module-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Module in Use
 
@@ -115,13 +115,13 @@ sudo rmmod module-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered rmmod usage, module removal, and low-level module management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[modprobe Guide](Linux-modprobe-Guide)** - Recommended method
 - **[insmod Guide](Linux-insmod-Guide)** - Load modules

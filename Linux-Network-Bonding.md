@@ -1,10 +1,10 @@
-# 🔗 Linux Network Bonding Guide
+# Linux Network Bonding Guide
 
 Complete beginner-friendly guide to network bonding on Linux, covering Arch Linux, CachyOS, and other distributions including bond creation, bond modes, and bond configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Bonding](#understanding-bonding)
 2. [Creating Bonds](#creating-bonds)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to network bonding on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Bonding
+## Understanding Bonding
 
 ### What is Bonding?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to network bonding on Linux, covering Arch Linu
 
 ---
 
-## 🔨 Creating Bonds
+## Creating Bonds
 
 ### Load Bonding Module
 
@@ -78,26 +78,26 @@ Mode=active-backup
 
 ---
 
-## ⚙️ Bond Modes
+## Bond Modes
 
 ### Bond Mode Options
 
 **Available modes:**
 
 - **mode=0 (balance-rr)**: Round-robin
-  - Transmits packets in round-robin fashion
-  - Provides load balancing
+- Transmits packets in round-robin fashion
+- Provides load balancing
 
 - **mode=1 (active-backup)**: Active-backup
-  - One interface active, others backup
-  - Provides fault tolerance
+- One interface active, others backup
+- Provides fault tolerance
 
 - **mode=4 (802.3ad)**: LACP
-  - Requires switch support
-  - Provides aggregation
+- Requires switch support
+- Provides aggregation
 
 - **mode=6 (balance-alb)**: Adaptive load balancing
-  - Provides load balancing and fault tolerance
+- Provides load balancing and fault tolerance
 
 ### Set Bond Mode
 
@@ -120,7 +120,7 @@ Mode=active-backup
 
 ---
 
-## 🔧 Bond Configuration
+## Bond Configuration
 
 ### Add Interfaces
 
@@ -169,7 +169,7 @@ DHCP=yes
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bond Issues
 
@@ -203,13 +203,13 @@ sudo ip link set eth0 master bond0
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered network bonding for Arch Linux, CachyOS, and other distributions, including creation, modes, configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Network Bridges](Linux-Network-Bridges)** - Bridges

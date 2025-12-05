@@ -1,10 +1,10 @@
-# 💾 Linux dd Guide
+# Linux dd Guide
 
 Complete beginner-friendly guide to dd on Linux, covering Arch Linux, CachyOS, and other distributions including disk cloning, creating disk images, and data copying.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding dd](#understanding-dd)
 2. [dd Basics](#dd-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to dd on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding dd
+## Understanding dd
 
 ### What is dd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to dd on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 💿 dd Basics
+## dd Basics
 
 ### Basic Syntax
 
@@ -61,7 +61,7 @@ dd if=source.txt of=dest.txt bs=1M
 
 ---
 
-## 🔄 Disk Cloning
+## Disk Cloning
 
 ### Clone Disk
 
@@ -86,7 +86,7 @@ sudo dd if=/dev/sda1 of=/dev/sdb1 bs=4M status=progress
 
 ---
 
-## 📦 Creating Images
+## Creating Images
 
 ### Create Disk Image
 
@@ -114,7 +114,7 @@ gunzip -c disk.img.gz | sudo dd of=/dev/sda bs=4M status=progress
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### dd Errors
 
@@ -145,13 +145,13 @@ sudo dd if=/dev/sda of=/dev/sdb bs=4M status=progress
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered dd usage, disk cloning, and image creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backup strategies
 - **[Disk Utilities](Linux-Disk-Utilities)** - Disk tools

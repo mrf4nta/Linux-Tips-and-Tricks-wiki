@@ -4,7 +4,7 @@ Complete beginner-friendly guide to wait on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding wait](#understanding-wait)
 2. [wait Basics](#wait-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to wait on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding wait
+## Understanding wait
 
 ### What is wait?
 
@@ -62,7 +62,7 @@ wait 1
 
 ---
 
-## 🔄 Waiting for Jobs
+## Waiting for Jobs
 
 ### Multiple Jobs
 
@@ -87,7 +87,7 @@ echo "Exit code: $?"
 
 ---
 
-## 🔗 Process Synchronization
+## Process Synchronization
 
 ### In Scripts
 
@@ -107,7 +107,7 @@ echo "Both commands completed"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Job Not Found
 
@@ -122,13 +122,13 @@ jobs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered wait usage, job synchronization, and process coordination for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[jobs Guide](Linux-jobs-Guide)** - List jobs
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting

@@ -1,10 +1,10 @@
-# 🎨 CachyOS KDE Plasma Guide
+# CachyOS KDE Plasma Guide
 
 Complete beginner-friendly guide to KDE Plasma on CachyOS, including installation, configuration, customization, and KDE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding KDE Plasma](#understanding-kde-plasma)
 2. [Installing KDE Plasma](#installing-kde-plasma)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to KDE Plasma on CachyOS, including installatio
 
 ---
 
-## 🎯 Understanding KDE Plasma
+## Understanding KDE Plasma
 
 ### What is KDE Plasma?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to KDE Plasma on CachyOS, including installatio
 
 ---
 
-## 📦 Installing KDE Plasma
+## Installing KDE Plasma
 
 ### Installation
 
@@ -83,7 +83,7 @@ sudo pacman -S kde-applications
 
 ---
 
-## ⚙️ Basic Configuration
+## Basic Configuration
 
 ### System Settings
 
@@ -113,7 +113,7 @@ sudo pacman -S kde-applications
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Themes
 
@@ -163,7 +163,7 @@ sudo pacman -S arc-gtk-theme papirus-icon-theme
 
 ---
 
-## 📱 KDE Applications
+## KDE Applications
 
 ### Core Applications
 
@@ -201,7 +201,7 @@ sudo pacman -S dolphin konsole kate
 
 ---
 
-## 🚀 Advanced Features
+## Advanced Features
 
 ### Activities
 
@@ -244,7 +244,7 @@ sudo pacman -S dolphin konsole kate
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### KDE Not Starting
 
@@ -282,7 +282,7 @@ mv ~/.config/plasma-org.kde.plasma.desktop-appletsrc ~/.config/plasma-org.kde.pl
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE switching
 - **[CachyOS Desktop Environment Keybinds](CachyOS-Desktop-Environment-Keybinds)** - KDE shortcuts
@@ -292,7 +292,7 @@ mv ~/.config/plasma-org.kde.plasma.desktop-appletsrc ~/.config/plasma-org.kde.pl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

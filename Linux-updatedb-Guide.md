@@ -1,10 +1,10 @@
-# 🗄️ Linux updatedb Guide
+# Linux updatedb Guide
 
 Complete beginner-friendly guide to updatedb on Linux, covering Arch Linux, CachyOS, and other distributions including updating locate database, database configuration, and search index management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding updatedb](#understanding-updatedb)
 2. [updatedb Basics](#updatedb-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to updatedb on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding updatedb
+## Understanding updatedb
 
 ### What is updatedb?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to updatedb on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🗄️ updatedb Basics
+## updatedb Basics
 
 ### Update Database
 
@@ -59,7 +59,7 @@ sudo updatedb -v
 
 ---
 
-## ⚙️ Database Configuration
+## Database Configuration
 
 ### Configuration File
 
@@ -112,7 +112,7 @@ sudo systemctl start updatedb.service
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### updatedb Errors
 
@@ -128,13 +128,13 @@ ls -la /var/lib/mlocate/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered updatedb usage, database updates, and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[locate Guide](Linux-locate-Guide)** - File searching
 - **[find Guide](Find-Command-Guide)** - Advanced searching

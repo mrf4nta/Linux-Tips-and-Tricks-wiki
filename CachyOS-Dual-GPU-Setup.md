@@ -4,7 +4,7 @@ This guide covers setting up systems with multiple graphics cards (dual GPU), in
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Dual GPU Systems](#understanding-dual-gpu-systems)
 2. [NVIDIA + Intel Setup](#nvidia--intel-setup)
@@ -17,7 +17,7 @@ This guide covers setting up systems with multiple graphics cards (dual GPU), in
 
 ---
 
-## 🖥️ Understanding Dual GPU Systems
+## Understanding Dual GPU Systems
 
 ### What is a Dual GPU System?
 
@@ -48,19 +48,19 @@ This guide covers setting up systems with multiple graphics cards (dual GPU), in
 **Two main approaches:**
 
 1. **PRIME** (Linux standard)
-   - One GPU drives display
-   - Applications can use either GPU
-   - Requires manual configuration
+- One GPU drives display
+- Applications can use either GPU
+- Requires manual configuration
 
 2. **NVIDIA Optimus** (NVIDIA specific)
-   - Automatic switching
-   - Uses integrated for desktop
-   - Uses NVIDIA for applications
-   - Requires special drivers
+- Automatic switching
+- Uses integrated for desktop
+- Uses NVIDIA for applications
+- Requires special drivers
 
 ---
 
-## 🎮 NVIDIA + Intel Setup
+## NVIDIA + Intel Setup
 
 ### Overview
 
@@ -126,11 +126,11 @@ lspci | grep -i vga
 
 **What this command does:**
 - `lspci`: Lists all PCI devices (hardware connected to your motherboard)
-  - **PCI**: Peripheral Component Interconnect - how hardware connects to your computer
+- **PCI**: Peripheral Component Interconnect - how hardware connects to your computer
 - `|`: Pipe symbol - sends output of first command to second command
 - `grep -i vga`: Searches for "vga" (video graphics adapter) in the output
-  - `-i`: Case-insensitive search (matches VGA, vga, Vga, etc.)
-  - `grep`: A search tool that finds matching text
+- `-i`: Case-insensitive search (matches VGA, vga, Vga, etc.)
+- `grep`: A search tool that finds matching text
 
 **Example output you might see:**
 ```
@@ -140,10 +140,10 @@ lspci | grep -i vga
 
 **Understanding the output:**
 - **00:02.0**: This is the bus ID for Intel graphics
-  - Format: `XX:YY.Z` where XX=bus, YY=device, Z=function
-  - For X config: Convert to `PCI:0:2:0` (remove leading zeros, use colons)
+- Format: `XX:YY.Z` where XX=bus, YY=device, Z=function
+- For X config: Convert to `PCI:0:2:0` (remove leading zeros, use colons)
 - **01:00.0**: This is the bus ID for NVIDIA graphics
-  - For X config: Convert to `PCI:1:0:0`
+- For X config: Convert to `PCI:1:0:0`
 
 **How to convert bus ID format:**
 - `lspci` shows: `01:00.0`
@@ -269,9 +269,9 @@ glxinfo | grep "OpenGL renderer"
 
 **What this command does:**
 - `glxinfo`: Shows OpenGL (graphics API) information
-  - **OpenGL**: A graphics library used by many applications
+- **OpenGL**: A graphics library used by many applications
 - `| grep "OpenGL renderer"`: Searches for the renderer line
-  - **Renderer**: The actual GPU being used for graphics
+- **Renderer**: The actual GPU being used for graphics
 
 **Example output (NVIDIA active):**
 ```
@@ -297,7 +297,7 @@ sudo pacman -S mesa-utils
 
 ---
 
-## 🎨 AMD + Intel Setup
+## AMD + Intel Setup
 
 ### Overview
 
@@ -369,7 +369,7 @@ prime-run application-name
 
 ---
 
-## 🔄 NVIDIA + AMD Setup
+## NVIDIA + AMD Setup
 
 ### Overview
 
@@ -412,7 +412,7 @@ DRI_PRIME=1 application-name
 
 ---
 
-## 🔀 Switching Between GPUs
+## Switching Between GPUs
 
 ### Using chwd
 
@@ -461,7 +461,7 @@ sudo optimus-manager --switch hybrid
 
 ---
 
-## 🎯 Configuring Applications
+## Configuring Applications
 
 ### Running Applications with Specific GPU
 
@@ -521,7 +521,7 @@ DRI_PRIME=1 steam
 
 ---
 
-## ⚡ Power Management
+## Power Management
 
 ### Laptop Power Saving
 
@@ -562,7 +562,7 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Problem: Can't Switch GPUs
 
@@ -582,9 +582,9 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
    ```
 
 3. **Try different switching method:**
-   - Try optimus-manager
-   - Try manual configuration
-   - Try chwd
+- Try optimus-manager
+- Try manual configuration
+- Try chwd
 
 ### Problem: Applications Use Wrong GPU
 
@@ -599,8 +599,8 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
    ```
 
 2. **Check application settings:**
-   - Some apps have GPU selection in settings
-   - Check Steam launch options
+- Some apps have GPU selection in settings
+- Check Steam launch options
 
 3. **Verify GPU is working:**
    ```bash
@@ -626,8 +626,8 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
    ```
 
 3. **Check cables:**
-   - Ensure monitor is connected
-   - Try different ports
+- Ensure monitor is connected
+- Try different ports
 
 ### Problem: Performance Issues
 
@@ -643,12 +643,12 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
    ```
 
 3. **Check power settings:**
-   - Ensure not in power-saving mode
-   - Check CPU/GPU frequencies
+- Ensure not in power-saving mode
+- Check CPU/GPU frequencies
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Tools Guide](CachyOS-Tools-Guide)** - Using chwd for hardware
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Performance optimization
@@ -658,7 +658,7 @@ sudo nano /etc/optimus-manager/optimus-manager.conf
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

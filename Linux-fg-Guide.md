@@ -1,10 +1,10 @@
-# ▶️ Linux fg Guide
+# Linux fg Guide
 
 Complete beginner-friendly guide to fg on Linux, covering Arch Linux, CachyOS, and other distributions including bringing jobs to foreground, job control, and process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding fg](#understanding-fg)
 2. [fg Basics](#fg-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to fg on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding fg
+## Understanding fg
 
 ### What is fg?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to fg on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## ▶️ fg Basics
+## fg Basics
 
 ### Bring Job Forward
 
@@ -62,7 +62,7 @@ fg 1
 
 ---
 
-## 🔄 Bringing Jobs Forward
+## Bringing Jobs Forward
 
 ### From Background
 
@@ -89,7 +89,7 @@ fg %1
 
 ---
 
-## 🔧 Job Control
+## Job Control
 
 ### Job Numbers
 
@@ -105,7 +105,7 @@ fg %-    # Previous job
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Such Job
 
@@ -120,13 +120,13 @@ jobs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fg usage, job control, and foreground process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[bg Guide](Linux-bg-Guide)** - Background jobs
 - **[jobs Guide](Linux-jobs-Guide)** - List jobs

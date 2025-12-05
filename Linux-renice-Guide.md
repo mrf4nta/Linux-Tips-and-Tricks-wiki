@@ -1,10 +1,10 @@
-# ⚡ Linux renice Guide
+# Linux renice Guide
 
 Complete beginner-friendly guide to renice on Linux, covering Arch Linux, CachyOS, and other distributions including changing process priority, modifying nice values, and process priority management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding renice](#understanding-renice)
 2. [renice Basics](#renice-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to renice on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding renice
+## Understanding renice
 
 ### What is renice?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to renice on Linux, covering Arch Linux, CachyO
 
 ---
 
-## ⚡ renice Basics
+## renice Basics
 
 ### Change Priority
 
@@ -59,7 +59,7 @@ renice 10 -u username
 
 ---
 
-## 🔄 Changing Priority
+## Changing Priority
 
 ### Process Priority
 
@@ -85,7 +85,7 @@ renice 10 -u username
 
 ---
 
-## 📊 Priority Management
+## Priority Management
 
 ### Process Group
 
@@ -113,7 +113,7 @@ sudo renice -10 -p 1234
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -129,13 +129,13 @@ sudo renice 10 -u otheruser
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered renice usage, priority changes, and process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[nice Guide](Linux-nice-Guide)** - Set initial priority
 - **[Process Management](Linux-Process-Management)** - Process management

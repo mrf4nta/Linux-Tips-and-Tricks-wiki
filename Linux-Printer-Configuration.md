@@ -1,10 +1,10 @@
-# 🖨️ Linux Printer Configuration Guide
+# Linux Printer Configuration Guide
 
 Complete beginner-friendly guide to setting up and configuring printers on Linux, covering Arch Linux, CachyOS, and other distributions including CUPS, USB printers, network printers, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Printing](#understanding-linux-printing)
 2. [CUPS Installation](#cups-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to setting up and configuring printers on Linux
 
 ---
 
-## 🎯 Understanding Linux Printing
+## Understanding Linux Printing
 
 ### Printing System
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to setting up and configuring printers on Linux
 
 ---
 
-## ☕ CUPS Installation
+## CUPS Installation
 
 ### Install CUPS
 
@@ -102,7 +102,7 @@ sudo usermod -aG lp username
 
 ---
 
-## 🔌 USB Printer Setup
+## USB Printer Setup
 
 ### Connect Printer
 
@@ -140,7 +140,7 @@ lpoptions -d PrinterName
 
 ---
 
-## 🌐 Network Printer Setup
+## Network Printer Setup
 
 ### Add Network Printer
 
@@ -173,7 +173,7 @@ lpadmin -p SambaPrinter -E -v smb://server/printer -m driver
 
 ---
 
-## ⚙️ Printer Configuration
+## Printer Configuration
 
 ### Test Print
 
@@ -198,7 +198,7 @@ lpoptions -p PrinterName -o media=A4 -o sides=two-sided-long-edge
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Printer Not Detected
 
@@ -244,13 +244,13 @@ sudo pacman -S hplip
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered printer configuration for Arch Linux, CachyOS, and other distributions, including CUPS setup, USB/network printers, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[Network Configuration](Linux-Networking)** - Network setup

@@ -1,10 +1,10 @@
-# 🎬 Arch Linux Multimedia Guide
+# Arch Linux Multimedia Guide
 
 Complete beginner-friendly guide to multimedia on Arch Linux, including video playback, audio editing, codecs, media servers, and multimedia applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Codecs Installation](#codecs-installation)
 2. [Video Players](#video-players)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to multimedia on Arch Linux, including video pl
 
 ---
 
-## 🎥 Codecs Installation
+## Codecs Installation
 
 ### Install Codecs
 
@@ -46,7 +46,7 @@ ffmpeg -codecs
 
 ---
 
-## 🎬 Video Players
+## Video Players
 
 ### VLC
 
@@ -89,7 +89,7 @@ mplayer video.mp4
 
 ---
 
-## 🎵 Audio Players
+## Audio Players
 
 ### Audacious
 
@@ -129,7 +129,7 @@ rhythmbox
 
 ---
 
-## ✂️ Media Editing
+## Media Editing
 
 ### Video Editing
 
@@ -184,7 +184,7 @@ ardour
 
 ---
 
-## 🖥️ Media Servers
+## Media Servers
 
 ### Plex
 
@@ -230,7 +230,7 @@ kodi
 
 ---
 
-## 📺 Streaming
+## Streaming
 
 ### OBS Studio
 
@@ -258,7 +258,7 @@ streamlabs-obs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -278,7 +278,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup

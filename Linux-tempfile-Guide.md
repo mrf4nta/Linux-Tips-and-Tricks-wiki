@@ -1,10 +1,10 @@
-# 📄 Linux tempfile Guide
+# Linux tempfile Guide
 
 Complete beginner-friendly guide to tempfile on Linux, covering Arch Linux, CachyOS, and other distributions including temporary file creation, temp file management, and script utilities.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tempfile Installation](#tempfile-installation)
 2. [tempfile Basics](#tempfile-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tempfile on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 tempfile Installation
+## tempfile Installation
 
 ### Install tempfile
 
@@ -39,7 +39,7 @@ sudo dnf install debianutils
 
 ---
 
-## 📄 tempfile Basics
+## tempfile Basics
 
 ### Create Temp File
 
@@ -67,7 +67,7 @@ rm "$TEMP_FILE"
 
 ---
 
-## 📁 Temporary Files
+## Temporary Files
 
 ### Default Location
 
@@ -93,7 +93,7 @@ tempfile -p myprefix
 
 ---
 
-## ⚙️ Options
+## Options
 
 ### Suffix
 
@@ -119,7 +119,7 @@ tempfile -d /custom/tmp
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tempfile Not Found
 
@@ -135,13 +135,13 @@ sudo pacman -S debianutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tempfile usage, temporary file creation, and temp file management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mktemp Guide](Linux-mktemp-Guide)** - Modern temp file creation
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

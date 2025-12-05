@@ -1,10 +1,10 @@
-# 👤 Linux loginctl Guide
+# Linux loginctl Guide
 
 Complete beginner-friendly guide to loginctl on Linux, covering Arch Linux, CachyOS, and other distributions including user session management, login control, and session information.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding loginctl](#understanding-loginctl)
 2. [loginctl Basics](#loginctl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to loginctl on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding loginctl
+## Understanding loginctl
 
 ### What is loginctl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to loginctl on Linux, covering Arch Linux, Cach
 
 ---
 
-## 👤 loginctl Basics
+## loginctl Basics
 
 ### List Sessions
 
@@ -59,7 +59,7 @@ loginctl list-users
 
 ---
 
-## 🔄 Session Management
+## Session Management
 
 ### Session Information
 
@@ -85,7 +85,7 @@ loginctl list-sessions --user username
 
 ---
 
-## 👥 User Sessions
+## User Sessions
 
 ### User Information
 
@@ -111,7 +111,7 @@ sudo loginctl lock-session SESSION_ID
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### loginctl Not Found
 
@@ -127,13 +127,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered loginctl usage, session management, and user session control for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[who Guide](Linux-who-Guide)** - Logged in users
 - **[w Guide](Linux-w-Guide)** - User activity

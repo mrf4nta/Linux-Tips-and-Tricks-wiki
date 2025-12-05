@@ -135,14 +135,14 @@ MiB Swap:  63842.0 total,  63841.8 free,      0.2 used.  52198.4 avail Mem
 - **Load average:** System load (1min, 5min, 15min)
 - **Tasks:** Process counts (total, running, sleeping, stopped, zombie)
 - **CPU:** CPU usage breakdown
-  - `us` - User space
-  - `sy` - System (kernel)
-  - `ni` - Nice (low priority)
-  - `id` - Idle
-  - `wa` - Wait I/O
-  - `hi` - Hardware interrupts
-  - `si` - Software interrupts
-  - `st` - Steal time (virtualization)
+- `us` - User space
+- `sy` - System (kernel)
+- `ni` - Nice (low priority)
+- `id` - Idle
+- `wa` - Wait I/O
+- `hi` - Hardware interrupts
+- `si` - Software interrupts
+- `st` - Steal time (virtualization)
 
 **Process list:**
 - **PID:** Process ID
@@ -315,20 +315,20 @@ h - Help
 This guide covered:
 
 1. **Free:**
-   - Memory usage display
-   - Human-readable format
-   - Continuous monitoring
+- Memory usage display
+- Human-readable format
+- Continuous monitoring
 
 2. **Top:**
-   - Interactive process monitor
-   - CPU and memory monitoring
-   - Process management
-   - Sorting and filtering
+- Interactive process monitor
+- CPU and memory monitoring
+- Process management
+- Sorting and filtering
 
 3. **Troubleshooting:**
-   - Finding resource hogs
-   - Monitoring system load
-   - Memory usage checks
+- Finding resource hogs
+- Monitoring system load
+- Memory usage checks
 
 **Next Steps:**
 - Practice with `free -h` for quick memory checks

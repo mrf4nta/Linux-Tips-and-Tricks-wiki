@@ -1,10 +1,10 @@
-# 📋 Linux logrotate Guide
+# Linux logrotate Guide
 
 Complete beginner-friendly guide to logrotate on Linux, covering Arch Linux, CachyOS, and other distributions including log rotation, configuration, and log management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding logrotate](#understanding-logrotate)
 2. [logrotate Installation](#logrotate-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to logrotate on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding logrotate
+## Understanding logrotate
 
 ### What is logrotate?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to logrotate on Linux, covering Arch Linux, Cac
 
 ---
 
-## 📦 logrotate Installation
+## logrotate Installation
 
 ### Install logrotate
 
@@ -74,7 +74,7 @@ systemctl status logrotate.timer
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Main Configuration
 
@@ -118,7 +118,7 @@ ls /etc/logrotate.d/
 
 ---
 
-## 📝 Creating Rules
+## Creating Rules
 
 ### Basic Rule
 
@@ -163,7 +163,7 @@ sudo vim /etc/logrotate.d/myapp
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Test Configuration
 
@@ -194,7 +194,7 @@ sudo logrotate -v /etc/logrotate.d/myapp
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Logs Not Rotating
 
@@ -225,13 +225,13 @@ sudo chown user:group /var/log/myapp.log
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered logrotate installation, configuration, and log management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Log Management](Linux-Log-Management)** - System logs
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring

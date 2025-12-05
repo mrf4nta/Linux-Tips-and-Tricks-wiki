@@ -1,10 +1,10 @@
-# 💾 Arch Linux Backup and Restore Guide
+# Arch Linux Backup and Restore Guide
 
 Complete beginner-friendly guide to backing up and restoring your Arch Linux system, including file backups, system backups, automated backups, and restore procedures.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Backup Strategies](#backup-strategies)
 2. [File Backups](#file-backups)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to backing up and restoring your Arch Linux sys
 
 ---
 
-## 🎯 Backup Strategies
+## Backup Strategies
 
 ### What to Backup
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to backing up and restoring your Arch Linux sys
 
 ---
 
-## 📁 File Backups
+## File Backups
 
 ### rsync
 
@@ -80,7 +80,7 @@ tar -xzf backup-home-20240115.tar.gz -C /restore/path
 
 ---
 
-## 🖥️ System Backups
+## System Backups
 
 ### Clonezilla
 
@@ -104,7 +104,7 @@ sudo dd if=/dev/sda of=/backup/system.img bs=4M status=progress
 sudo dd if=/backup/system.img of=/dev/sda bs=4M status=progress
 ```
 
-**⚠️ Warning**: dd can destroy data if used incorrectly!
+** Warning**: dd can destroy data if used incorrectly!
 
 ### Timeshift
 
@@ -123,7 +123,7 @@ sudo timeshift --list
 
 ---
 
-## 🤖 Automated Backups
+## Automated Backups
 
 ### Cron Jobs
 
@@ -191,7 +191,7 @@ sudo systemctl start backup.timer
 
 ---
 
-## 🔄 Restore Procedures
+## Restore Procedures
 
 ### Restore Files
 
@@ -231,7 +231,7 @@ sudo dd if=backup.img of=/dev/sda
 
 ---
 
-## 🛠️ Backup Tools
+## Backup Tools
 
 ### BorgBackup
 
@@ -286,7 +286,7 @@ duplicity restore file:///backup/home ~/restore
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -306,7 +306,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Filesystem Management](Arch-Linux-Filesystem-Management)** - Filesystems

@@ -1,10 +1,10 @@
-# 🔧 Linux sed and awk Guide
+# Linux sed and awk Guide
 
 Complete beginner-friendly guide to sed and awk on Linux, covering Arch Linux, CachyOS, and other distributions including text processing, pattern matching, and data manipulation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sed and awk](#understanding-sed-and-awk)
 2. [sed Basics](#sed-basics)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to sed and awk on Linux, covering Arch Linux, C
 
 ---
 
-## 🎯 Understanding sed and awk
+## Understanding sed and awk
 
 ### What is sed?
 
@@ -40,7 +40,7 @@ Complete beginner-friendly guide to sed and awk on Linux, covering Arch Linux, C
 
 ---
 
-## 🔧 sed Basics
+## sed Basics
 
 ### Install sed
 
@@ -82,7 +82,7 @@ sed -i.bak 's/old/new/g' file.txt
 
 ---
 
-## ⚡ sed Advanced
+## sed Advanced
 
 ### Delete Lines
 
@@ -113,7 +113,7 @@ sed '3a\New line' file.txt
 
 ---
 
-## 📊 awk Basics
+## awk Basics
 
 ### Install awk
 
@@ -155,7 +155,7 @@ awk -F':' '{print $1}' /etc/passwd
 
 ---
 
-## 🚀 awk Advanced
+## awk Advanced
 
 ### Pattern Matching
 
@@ -183,7 +183,7 @@ awk '{sum += $1; count++} END {print sum/count}' file.txt
 
 ---
 
-## 💡 Practical Examples
+## Practical Examples
 
 ### sed Examples
 
@@ -217,7 +217,7 @@ awk '{print $1}' file.txt | sort -u
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### sed Not Working
 
@@ -245,13 +245,13 @@ awk -F',' '{print NF}' file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sed and awk installation, basic usage, and advanced features for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Grep Command Guide](Grep-Command-Guide)** - Text searching
 - **[Text Editors](Linux-Text-Editors)** - Text editors

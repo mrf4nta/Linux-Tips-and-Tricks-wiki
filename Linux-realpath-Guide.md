@@ -1,10 +1,10 @@
-# 🛤️ Linux realpath Guide
+# Linux realpath Guide
 
 Complete beginner-friendly guide to realpath on Linux, covering Arch Linux, CachyOS, and other distributions including absolute path resolution, canonical paths, and path normalization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [realpath Basics](#realpath-basics)
 2. [Path Resolution](#path-resolution)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to realpath on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🛤️ realpath Basics
+## realpath Basics
 
 ### Resolve Path
 
@@ -40,7 +40,7 @@ realpath ../file.txt
 
 ---
 
-## 📍 Path Resolution
+## Path Resolution
 
 ### Absolute Path
 
@@ -66,7 +66,7 @@ realpath symlink
 
 ---
 
-## 🔗 Canonical Paths
+## Canonical Paths
 
 ### Canonical Form
 
@@ -92,7 +92,7 @@ realpath /path/./to/../file
 
 ---
 
-## 📚 Multiple Paths
+## Multiple Paths
 
 ### Multiple Files
 
@@ -118,7 +118,7 @@ echo -e "file1.txt\nfile2.txt" | xargs realpath
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### realpath Not Found
 
@@ -134,13 +134,13 @@ which realpath
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered realpath usage, absolute path resolution, and canonical paths for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[readlink Guide](Linux-readlink-Guide)** - Symbolic link resolution
 - **[pwd Guide](Linux-pwd-Guide)** - Print working directory

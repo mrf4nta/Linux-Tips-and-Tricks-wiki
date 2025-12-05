@@ -1,10 +1,10 @@
-# 🎉 Arch Linux Post-Installation Guide
+# Arch Linux Post-Installation Guide
 
 Complete beginner-friendly guide to essential steps after installing Arch Linux, including system configuration, drivers, and software installation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Initial System Setup](#initial-system-setup)
 2. [Network Configuration](#network-configuration)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to essential steps after installing Arch Linux,
 
 ---
 
-## 🚀 Initial System Setup
+## Initial System Setup
 
 ### First Boot
 
@@ -48,7 +48,7 @@ sudo pacman-key --refresh-keys
 
 ---
 
-## 🌐 Network Configuration
+## Network Configuration
 
 ### Enable NetworkManager
 
@@ -100,7 +100,7 @@ quit
 
 ---
 
-## 🎮 Graphics Drivers
+## Graphics Drivers
 
 ### Detect Graphics Card
 
@@ -176,7 +176,7 @@ sudo pacman -S mesa xf86-video-intel
 
 ---
 
-## 🔊 Audio Configuration
+## Audio Configuration
 
 ### PulseAudio
 
@@ -218,7 +218,7 @@ systemctl --user start pipewire pipewire-pulse
 
 ---
 
-## 📦 Essential Software
+## Essential Software
 
 ### Text Editors
 
@@ -297,7 +297,7 @@ sudo pacman -S nodejs npm
 
 ---
 
-## 🖥️ Desktop Environment
+## Desktop Environment
 
 ### Install Desktop Environment
 
@@ -348,7 +348,7 @@ sudo systemctl start gdm
 
 ---
 
-## ⚙️ System Services
+## System Services
 
 ### Essential Services
 
@@ -388,7 +388,7 @@ sudo systemctl disable service-name
 
 ---
 
-## 👤 User Configuration
+## User Configuration
 
 ### Sudo Configuration
 
@@ -439,7 +439,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 ---
 
-## 🔧 System Maintenance
+## System Maintenance
 
 ### Regular Updates
 
@@ -495,7 +495,7 @@ inxi -F
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -519,7 +519,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - Advanced configuration

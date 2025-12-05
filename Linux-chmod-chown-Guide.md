@@ -1,10 +1,10 @@
-# 🔐 Linux chmod and chown Guide
+# Linux chmod and chown Guide
 
 Complete beginner-friendly guide to chmod and chown on Linux, covering Arch Linux, CachyOS, and other distributions including file permissions, ownership, and access control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Permissions](#understanding-permissions)
 2. [chmod Usage](#chmod-usage)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to chmod and chown on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Permissions
+## Understanding Permissions
 
 ### File Permissions
 
@@ -43,7 +43,7 @@ Complete beginner-friendly guide to chmod and chown on Linux, covering Arch Linu
 
 ---
 
-## 🔧 chmod Usage
+## chmod Usage
 
 ### Change Permissions
 
@@ -95,7 +95,7 @@ chmod a=rwx file.txt
 
 ---
 
-## 👤 chown Usage
+## chown Usage
 
 ### Change Ownership
 
@@ -129,7 +129,7 @@ sudo chown -R username:groupname directory/
 
 ---
 
-## 💡 Permission Examples
+## Permission Examples
 
 ### Common Permissions
 
@@ -167,7 +167,7 @@ chmod 700 directory/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -198,13 +198,13 @@ sudo chown username file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered chmod and chown usage, file permissions, and ownership for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[System Configuration](Linux-System-Configuration)** - System setup

@@ -1,10 +1,10 @@
-# 💾 Linux Swap Guide
+# Linux Swap Guide
 
 Complete beginner-friendly guide to swap on Linux, covering Arch Linux, CachyOS, and other distributions including swap files, swap partitions, swap configuration, and memory management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Swap](#understanding-swap)
 2. [Swap Partition](#swap-partition)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to swap on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding Swap
+## Understanding Swap
 
 ### What is Swap?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to swap on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 💿 Swap Partition
+## Swap Partition
 
 ### Create Swap Partition
 
@@ -74,7 +74,7 @@ swapon --show
 
 ---
 
-## 📄 Swap File
+## Swap File
 
 ### Create Swap File
 
@@ -114,7 +114,7 @@ swapon --show
 
 ---
 
-## ⚙️ Swap Configuration
+## Swap Configuration
 
 ### fstab Entry
 
@@ -146,7 +146,7 @@ UUID=xxxx-xxxx  none  swap  defaults  0  0
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Swap Not Working
 
@@ -179,13 +179,13 @@ sudo swapon /swapfile
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered swap setup, swap files, and swap configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[fdisk Guide](Linux-fdisk-Guide)** - Partitioning

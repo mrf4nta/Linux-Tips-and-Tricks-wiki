@@ -1,10 +1,10 @@
-# 🖥️ Linux machinectl Guide
+# Linux machinectl Guide
 
 Complete beginner-friendly guide to machinectl on Linux, covering Arch Linux, CachyOS, and other distributions including container management, systemd-nspawn containers, and machine control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding machinectl](#understanding-machinectl)
 2. [machinectl Basics](#machinectl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to machinectl on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding machinectl
+## Understanding machinectl
 
 ### What is machinectl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to machinectl on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🖥️ machinectl Basics
+## machinectl Basics
 
 ### List Machines
 
@@ -59,7 +59,7 @@ machinectl status container-name
 
 ---
 
-## 🔄 Container Management
+## Container Management
 
 ### Start Container
 
@@ -85,7 +85,7 @@ sudo machinectl stop container-name
 
 ---
 
-## 🎮 Machine Control
+## Machine Control
 
 ### Shell Access
 
@@ -111,7 +111,7 @@ sudo journalctl -M container-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### machinectl Not Found
 
@@ -127,13 +127,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered machinectl usage, container management, and systemd-nspawn control for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Virtualization](Linux-Virtualization)** - Virtualization guide
 - **[systemd-nspawn Guide](Linux-systemd-nspawn-Guide)** - Container creation

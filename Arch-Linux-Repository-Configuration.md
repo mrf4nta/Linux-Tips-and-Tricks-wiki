@@ -1,10 +1,10 @@
-# 📦 Arch Linux Repository Configuration Guide
+# Arch Linux Repository Configuration Guide
 
 Complete beginner-friendly guide to configuring package repositories on Arch Linux, including mirror selection, repository priorities, and repository management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Repositories](#understanding-repositories)
 2. [Mirror Configuration](#mirror-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring package repositories on Arch Lin
 
 ---
 
-## 🎯 Understanding Repositories
+## Understanding Repositories
 
 ### Official Repositories
 
@@ -36,7 +36,7 @@ sudo vim /etc/pacman.conf
 
 ---
 
-## 🌍 Mirror Configuration
+## Mirror Configuration
 
 ### Using Reflector
 
@@ -67,7 +67,7 @@ sudo vim /etc/pacman.d/mirrorlist
 
 ---
 
-## ⚡ Repository Priorities
+## Repository Priorities
 
 ### Priority Configuration
 
@@ -93,7 +93,7 @@ Include = /etc/pacman.d/mirrorlist
 
 ---
 
-## 🔧 Custom Repositories
+## Custom Repositories
 
 ### Add Custom Repository
 
@@ -123,7 +123,7 @@ sudo pacman -Syu
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Slow Downloads
 
@@ -152,13 +152,13 @@ sudo pacman -Sc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered repository configuration, mirrors, priorities, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

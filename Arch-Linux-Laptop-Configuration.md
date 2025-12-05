@@ -1,10 +1,10 @@
-# 💻 Arch Linux Laptop Configuration Guide
+# Arch Linux Laptop Configuration Guide
 
 Complete beginner-friendly guide to configuring Arch Linux on laptops, including battery optimization, power management, touchpad, function keys, and laptop-specific settings.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Power Management](#power-management)
 2. [Function Keys](#function-keys)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring Arch Linux on laptops, including
 
 ---
 
-## 🔋 Power Management
+## Power Management
 
 ### TLP
 
@@ -45,7 +45,7 @@ powerprofilesctl set power-saver
 
 ---
 
-## ⌨️ Function Keys
+## ⌨ Function Keys
 
 ### Function Key Configuration
 
@@ -76,7 +76,7 @@ light -U 10
 
 ---
 
-## 🛠️ Laptop Mode Tools
+## Laptop Mode Tools
 
 ### Install LMT
 
@@ -93,7 +93,7 @@ sudo systemctl start laptop-mode
 
 ---
 
-## 📊 Battery Monitoring
+## Battery Monitoring
 
 ### Battery Tools
 
@@ -110,7 +110,7 @@ upower -i /org/freedesktop/UPower/devices/battery_BAT0
 
 ---
 
-## 🌡️ Thermal Management
+## Thermal Management
 
 ### Thermal Configuration
 
@@ -142,13 +142,13 @@ sensors
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered laptop power management, function keys, battery monitoring, and thermal management.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Power Management](Arch-Linux-Power-Management)** - Power management
 - **[Arch Linux Touchpad Configuration](Arch-Linux-Touchpad-Configuration)** - Touchpad setup

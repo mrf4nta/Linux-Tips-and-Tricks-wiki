@@ -1,10 +1,10 @@
-# 📦 Linux Repository Configuration Guide
+# Linux Repository Configuration Guide
 
 Complete beginner-friendly guide to configuring package repositories on Linux, covering Arch Linux, CachyOS, and other distributions including mirror selection, repository priorities, performance optimization, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Repositories](#understanding-repositories)
 2. [Repository Configuration File](#repository-configuration-file)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to configuring package repositories on Linux, c
 
 ---
 
-## 🎯 Understanding Repositories
+## Understanding Repositories
 
 ### What are Repositories?
 
@@ -46,7 +46,7 @@ Complete beginner-friendly guide to configuring package repositories on Linux, c
 
 ---
 
-## ⚙️ Repository Configuration File
+## Repository Configuration File
 
 ### Configuration File Location
 
@@ -78,7 +78,7 @@ sudo vim /etc/pacman.conf
 
 ---
 
-## 🌍 Mirror Configuration
+## Mirror Configuration
 
 ### Using Reflector
 
@@ -113,7 +113,7 @@ sudo vim /etc/pacman.d/mirrorlist
 
 ---
 
-## ⚡ Repository Priorities
+## Repository Priorities
 
 ### Priority Configuration
 
@@ -139,7 +139,7 @@ Include = /etc/pacman.d/mirrorlist
 
 ---
 
-## 🚀 CachyOS-Specific Repositories
+## CachyOS-Specific Repositories
 
 ### CachyOS Repositories
 
@@ -175,7 +175,7 @@ Server = https://mirror.cachyos.org/repo/x86_64-v3/$repo
 
 ---
 
-## ⚡ Optimizing Repository Performance
+## Optimizing Repository Performance
 
 ### Mirror Ranking
 
@@ -204,7 +204,7 @@ ParallelDownloads = 5
 
 ---
 
-## 🔧 Custom Repositories
+## Custom Repositories
 
 ### Add Custom Repository
 
@@ -224,7 +224,7 @@ Server = https://example.com/repo
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Repository Errors
 
@@ -251,13 +251,13 @@ sudo reflector --latest 20 --sort rate --save /etc/pacman.d/mirrorlist
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered repository configuration for Arch Linux, CachyOS, and other distributions, including mirror selection, repository priorities, CachyOS-specific repositories, and optimization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Package Management](Linux-Package-Management)** - Package management
 - **[Mirror Setup](Arch-Linux-Mirror-Setup)** - Mirror setup

@@ -1,10 +1,10 @@
-# 🗄️ Linux Database Servers Guide
+# Linux Database Servers Guide
 
 Complete beginner-friendly guide to database servers on Linux, covering Arch Linux, CachyOS, and other distributions including PostgreSQL, MySQL, MariaDB, MongoDB, and SQLite.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [PostgreSQL](#postgresql)
 2. [MySQL/MariaDB](#mysqlmariadb)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to database servers on Linux, covering Arch Lin
 
 ---
 
-## 🐘 PostgreSQL
+## PostgreSQL
 
 ### Install PostgreSQL
 
@@ -58,7 +58,7 @@ sudo vim /var/lib/postgres/data/pg_hba.conf
 
 ---
 
-## 🐬 MySQL/MariaDB
+## MySQL/MariaDB
 
 ### Install MariaDB
 
@@ -104,7 +104,7 @@ mariadb -u root -p
 
 ---
 
-## 🍃 MongoDB
+## MongoDB
 
 ### Install MongoDB
 
@@ -121,7 +121,7 @@ sudo systemctl start mongodb
 
 ---
 
-## 📊 SQLite
+## SQLite
 
 ### Install SQLite
 
@@ -137,7 +137,7 @@ sqlite3 database.db
 
 ---
 
-## 🛠️ Database Tools
+## Database Tools
 
 ### phpMyAdmin
 
@@ -153,7 +153,7 @@ sudo vim /etc/webapps/phpmyadmin/config.inc.php
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Database Not Starting
 
@@ -169,13 +169,13 @@ journalctl -u mariadb
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered database servers for Arch Linux, CachyOS, and other distributions, including PostgreSQL, MySQL/MariaDB, MongoDB, and SQLite.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Web Servers](Linux-Web-Servers)** - Web server setup
 - **[Development Environment](Linux-Development-Environment)** - Development

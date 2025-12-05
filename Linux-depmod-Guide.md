@@ -1,10 +1,10 @@
-# 🔗 Linux depmod Guide
+# Linux depmod Guide
 
 Complete beginner-friendly guide to depmod on Linux, covering Arch Linux, CachyOS, and other distributions including generating module dependencies, kernel module database, and dependency management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding depmod](#understanding-depmod)
 2. [depmod Basics](#depmod-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to depmod on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding depmod
+## Understanding depmod
 
 ### What is depmod?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to depmod on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔗 depmod Basics
+## depmod Basics
 
 ### Generate Dependencies
 
@@ -59,7 +59,7 @@ sudo depmod 6.1.0-arch1
 
 ---
 
-## 📊 Generating Dependencies
+## Generating Dependencies
 
 ### Verbose Mode
 
@@ -85,7 +85,7 @@ sudo depmod -a
 
 ---
 
-## 🗄️ Dependency Database
+## Dependency Database
 
 ### Database Location
 
@@ -101,7 +101,7 @@ cat /lib/modules/$(uname -r)/modules.dep
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### depmod Errors
 
@@ -117,13 +117,13 @@ uname -r
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered depmod usage, dependency generation, and module database for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[modprobe Guide](Linux-modprobe-Guide)** - Module management
 - **[lsmod Guide](Linux-lsmod-Guide)** - List modules

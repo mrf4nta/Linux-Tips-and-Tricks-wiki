@@ -1,10 +1,10 @@
-# 💤 Linux Gigabyte B550 Sleep Issue Fix Guide
+# Linux Gigabyte B550 Sleep Issue Fix Guide
 
 Complete beginner-friendly guide to fixing the immediate wake-up sleep issue on Gigabyte B550 motherboards (and similar Gigabyte motherboards) on Linux, including detailed step-by-step instructions, explanations of every command, expected outputs, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding the Problem](#understanding-the-problem)
 2. [Diagnosing the Issue](#diagnosing-the-issue)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to fixing the immediate wake-up sleep issue on 
 
 ---
 
-## 🎯 Understanding the Problem
+## Understanding the Problem
 
 ### What is the Sleep Issue?
 
@@ -86,7 +86,7 @@ Product Name: B550 AORUS PRO AC
 
 ---
 
-## 🔍 Diagnosing the Issue
+## Diagnosing the Issue
 
 ### Step 1: Open a Terminal
 
@@ -149,7 +149,7 @@ PWRB	  S4	*enabled   platform:PNP0C0C:00
 GPP0	  S4	*enabled   pci:0000:00:01.1
 ```
 
-**This is likely the problem!** ✅
+**This is likely the problem!** 
 
 **If GPP0 is disabled:**
 ```
@@ -170,20 +170,20 @@ GPP0	  S4	*disabled
 **Common devices you might see:**
 
 1. **GPP0, GPP1, GPP2, etc.**
-   - PCIe bridges
-   - GPP0 is often the culprit on Gigabyte B550
+- PCIe bridges
+- GPP0 is often the culprit on Gigabyte B550
 
 2. **USB0, USB1, EHC1, EHC2, XHC**
-   - USB controllers
-   - These are usually fine to have enabled (you want USB to wake the system)
+- USB controllers
+- These are usually fine to have enabled (you want USB to wake the system)
 
 3. **PWRB**
-   - Power button
-   - Should be enabled (you want power button to wake the system)
+- Power button
+- Should be enabled (you want power button to wake the system)
 
 4. **Other devices**
-   - Various hardware components
-   - Most are fine to have enabled
+- Various hardware components
+- Most are fine to have enabled
 
 **The problem:**
 - GPP0 should NOT be enabled as a wakeup source
@@ -197,7 +197,7 @@ GPP0	  S4	*disabled
 
 ---
 
-## 🧪 Testing the Fix Temporarily
+## Testing the Fix Temporarily
 
 ### Step 1: Test the Fix (Temporary)
 
@@ -261,7 +261,7 @@ cat /proc/acpi/wakeup | grep GPP0
 GPP0	  S4	*disabled   pci:0000:00:01.1
 ```
 
-**Notice `*disabled` instead of `*enabled`.** ✅
+**Notice `*disabled` instead of `*enabled`.** 
 
 **If it still shows `*enabled`:**
 - The toggle might have re-enabled it (if it was already disabled)
@@ -316,12 +316,12 @@ systemctl suspend
 ### Step 4: Did It Work?
 
 **If the computer stayed asleep:**
-- ✅ **The fix works!**
+- **The fix works!**
 - GPP0 was the problem
 - Now we need to make it permanent (see next section)
 
 **If the computer still wakes immediately:**
-- ❌ GPP0 might not be the problem
+- GPP0 might not be the problem
 - Or there might be another issue
 - See troubleshooting section
 
@@ -329,7 +329,7 @@ systemctl suspend
 
 ---
 
-## 🔧 Making the Fix Permanent
+## Making the Fix Permanent
 
 ### Why Make It Permanent?
 
@@ -391,8 +391,8 @@ WantedBy=multi-user.target
 **`[Service]` section:**
 - `Type=oneshot`: Service runs once and exits (doesn't stay running)
 - `ExecStart=`: Command to run when service starts
-  - `/bin/bash -c`: Run a bash command
-  - `"echo GPP0 > /proc/acpi/wakeup"`: Disable GPP0 wakeup
+- `/bin/bash -c`: Run a bash command
+- `"echo GPP0 > /proc/acpi/wakeup"`: Disable GPP0 wakeup
 
 **`[Install]` section:**
 - `WantedBy=multi-user.target`: Enable this service when system reaches multi-user mode
@@ -409,7 +409,7 @@ WantedBy=multi-user.target
 [ Wrote 9 lines ]
 ```
 
-**This means the file was saved successfully.** ✅
+**This means the file was saved successfully.** 
 
 **Step 1d: Verify the file was created:**
 
@@ -435,7 +435,7 @@ ExecStart=/bin/bash -c "echo GPP0 > /proc/acpi/wakeup"
 WantedBy=multi-user.target
 ```
 
-**If you see this, the file is correct.** ✅
+**If you see this, the file is correct.** 
 
 ### Step 2: Enable the Service
 
@@ -458,7 +458,7 @@ sudo systemctl enable wakeup-disable-GPP0.service
 Created symlink /etc/systemd/system/multi-user.target.wants/wakeup-disable-GPP0.service → /etc/systemd/system/wakeup-disable-GPP0.service.
 ```
 
-**This means the service is enabled.** ✅
+**This means the service is enabled.** 
 
 **If you see an error:**
 - Make sure the service file exists and is correct
@@ -491,7 +491,7 @@ cat /proc/acpi/wakeup | grep GPP0
 GPP0	  S4	*disabled   pci:0000:00:01.1
 ```
 
-**If GPP0 is disabled, the service works!** ✅
+**If GPP0 is disabled, the service works!** 
 
 **Check service status:**
 
@@ -507,9 +507,9 @@ sudo systemctl status wakeup-disable-GPP0.service
 ```
 
 **What this means:**
-- `Loaded: loaded`: Service file is loaded ✅
-- `enabled`: Service will run on boot ✅
-- `Active: inactive (dead)`: Service ran and exited (this is normal for oneshot services) ✅
+- `Loaded: loaded`: Service file is loaded 
+- `enabled`: Service will run on boot 
+- `Active: inactive (dead)`: Service ran and exited (this is normal for oneshot services) 
 
 **If you see this, everything is working correctly!**
 
@@ -555,7 +555,7 @@ cat /proc/acpi/wakeup | grep GPP0
 GPP0	  S4	*disabled   pci:0000:00:01.1
 ```
 
-**If GPP0 shows `*disabled`, the permanent fix is working!** ✅
+**If GPP0 shows `*disabled`, the permanent fix is working!** 
 
 3. **Test sleep again:**
 
@@ -563,11 +563,11 @@ GPP0	  S4	*disabled   pci:0000:00:01.1
 - **It should stay asleep** (not wake immediately)
 - Wake it with power button or mouse
 
-**If sleep works properly, the fix is complete!** 🎉
+**If sleep works properly, the fix is complete!** 
 
 ---
 
-## ✅ Verifying the Fix
+## Verifying the Fix
 
 ### Step 1: Check Service Status
 
@@ -585,9 +585,9 @@ sudo systemctl status wakeup-disable-GPP0.service
 ```
 
 **Key indicators:**
-- `Loaded: loaded`: Service file is loaded ✅
-- `enabled`: Service is enabled (will run on boot) ✅
-- `Active: inactive (dead)`: Service ran and exited (normal for oneshot) ✅
+- `Loaded: loaded`: Service file is loaded 
+- `enabled`: Service is enabled (will run on boot) 
+- `Active: inactive (dead)`: Service ran and exited (normal for oneshot) 
 
 **If you see this, the service is working correctly.**
 
@@ -604,7 +604,7 @@ cat /proc/acpi/wakeup | grep GPP0
 GPP0	  S4	*disabled   pci:0000:00:01.1
 ```
 
-**If you see `*disabled`, GPP0 is correctly disabled.** ✅
+**If you see `*disabled`, GPP0 is correctly disabled.** 
 
 ### Step 3: Test Sleep Multiple Times
 
@@ -615,7 +615,7 @@ GPP0	  S4	*disabled   pci:0000:00:01.1
 3. **Wake computer** (power button or mouse)
 4. **Repeat 2-3 times**
 
-**If the computer stays asleep every time, the fix is working!** ✅
+**If the computer stays asleep every time, the fix is working!** 
 
 ### Step 4: Check Service Logs (Optional)
 
@@ -636,11 +636,11 @@ Jan 15 10:30:00 hostname systemd[1]: Starting Disable GPP0 as ACPI wakeup source
 Jan 15 10:30:00 hostname systemd[1]: Started Disable GPP0 as ACPI wakeup source.
 ```
 
-**This shows the service ran successfully on boot.** ✅
+**This shows the service ran successfully on boot.** 
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Problem 1: GPP0 Not Found in /proc/acpi/wakeup
 
@@ -937,7 +937,7 @@ sudo systemctl daemon-reload
 
 ---
 
-## 📝 Summary
+## Summary
 
 This comprehensive guide covered fixing the immediate wake-up sleep issue on Gigabyte B550 motherboards:
 
@@ -969,7 +969,7 @@ This comprehensive guide covered fixing the immediate wake-up sleep issue on Gig
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Power Management Guide](Linux-Power-Management)** - Complete guide to power management on Linux (if it exists)
 - **[Systemd Services Guide](Linux-Systemd-Services)** - Learn more about systemd services
@@ -979,7 +979,7 @@ This comprehensive guide covered fixing the immediate wake-up sleep issue on Gig
 
 ---
 
-## ⚠️ Important Notes
+## Important Notes
 
 ### Safety
 

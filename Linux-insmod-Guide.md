@@ -1,10 +1,10 @@
-# 📦 Linux insmod Guide
+# Linux insmod Guide
 
 Complete beginner-friendly guide to insmod on Linux, covering Arch Linux, CachyOS, and other distributions including loading kernel modules, manual module loading, and low-level module management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding insmod](#understanding-insmod)
 2. [insmod Basics](#insmod-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to insmod on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding insmod
+## Understanding insmod
 
 ### What is insmod?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to insmod on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 insmod Basics
+## insmod Basics
 
 ### Load Module
 
@@ -56,7 +56,7 @@ sudo insmod /lib/modules/$(uname -r)/kernel/drivers/module.ko
 
 ---
 
-## 📥 Loading Modules
+## Loading Modules
 
 ### With Options
 
@@ -82,7 +82,7 @@ sudo insmod -v module.ko
 
 ---
 
-## ⚙️ Module Options
+## Module Options
 
 ### Check Options
 
@@ -108,7 +108,7 @@ sudo insmod module.ko param=value
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Module Not Found
 
@@ -124,13 +124,13 @@ ls -la /lib/modules/$(uname -r)/kernel/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered insmod usage, module loading, and low-level module management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[modprobe Guide](Linux-modprobe-Guide)** - Recommended method
 - **[rmmod Guide](Linux-rmmod-Guide)** - Remove modules

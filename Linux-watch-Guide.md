@@ -1,10 +1,10 @@
-# 👀 Linux watch Guide
+# Linux watch Guide
 
 Complete beginner-friendly guide to watch on Linux, covering Arch Linux, CachyOS, and other distributions including monitoring commands, periodic execution, and real-time monitoring.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding watch](#understanding-watch)
 2. [watch Basics](#watch-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to watch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding watch
+## Understanding watch
 
 ### What is watch?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to watch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 👀 watch Basics
+## watch Basics
 
 ### Watch Command
 
@@ -59,7 +59,7 @@ watch -n 5 command
 
 ---
 
-## 📊 Monitoring Commands
+## Monitoring Commands
 
 ### System Monitoring
 
@@ -89,7 +89,7 @@ watch -d command
 
 ---
 
-## ⏱️ Update Intervals
+## ⏱ Update Intervals
 
 ### Fast Updates
 
@@ -115,7 +115,7 @@ watch -n 10 command
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### watch Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S procps-ng
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered watch usage, command monitoring, and periodic execution for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[htop Guide](Linux-htop-Guide)** - Interactive monitoring
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring

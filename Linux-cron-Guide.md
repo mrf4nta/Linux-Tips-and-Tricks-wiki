@@ -4,7 +4,7 @@ Complete beginner-friendly guide to cron on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cron](#understanding-cron)
 2. [cron Installation](#cron-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cron on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding cron
+## Understanding cron
 
 ### What is cron?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to cron on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 cron Installation
+## cron Installation
 
 ### Install cron
 
@@ -72,7 +72,7 @@ crontab -l
 
 ---
 
-## ⚙️ Crontab Configuration
+## Crontab Configuration
 
 ### Edit Crontab
 
@@ -141,7 +141,7 @@ sudo vim /etc/crontab
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cron Not Running
 
@@ -173,13 +173,13 @@ crontab -l
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cron installation, crontab configuration, and scheduled tasks for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Configuration](Linux-System-Configuration)** - System setup
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Automated backups

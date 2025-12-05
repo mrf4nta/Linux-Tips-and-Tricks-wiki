@@ -1,10 +1,10 @@
-# 🎨 Linux GIMP Guide
+# Linux GIMP Guide
 
 Complete beginner-friendly guide to GIMP on Linux, covering Arch Linux, CachyOS, and other distributions including installation, basic usage, and image editing techniques.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [GIMP Installation](#gimp-installation)
 2. [GIMP Basics](#gimp-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to GIMP on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 GIMP Installation
+## GIMP Installation
 
 ### Install GIMP
 
@@ -53,7 +53,7 @@ gimp
 
 ---
 
-## 🎨 GIMP Basics
+## GIMP Basics
 
 ### Interface
 
@@ -74,7 +74,7 @@ gimp
 
 ---
 
-## ✏️ Basic Editing
+## Basic Editing
 
 ### Crop Image
 
@@ -102,7 +102,7 @@ gimp
 
 ---
 
-## ⚡ Advanced Features
+## Advanced Features
 
 ### Layers
 
@@ -123,7 +123,7 @@ gimp
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### GIMP Not Starting
 
@@ -147,13 +147,13 @@ gimp --verbose
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered GIMP installation, basic usage, and image editing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Image Editing](Linux-Image-Editing)** - Image editing tools
 - **[Multimedia](Linux-Multimedia)** - Media applications

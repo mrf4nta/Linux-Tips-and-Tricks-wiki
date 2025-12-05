@@ -1,10 +1,10 @@
-# 🔍 Linux od Guide
+# Linux od Guide
 
 Complete beginner-friendly guide to od on Linux, covering Arch Linux, CachyOS, and other distributions including octal dump, file inspection, and binary data analysis.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [od Basics](#od-basics)
 2. [Octal Dump](#octal-dump)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to od on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🔍 od Basics
+## od Basics
 
 ### Octal Dump
 
@@ -40,7 +40,7 @@ od -x file.txt
 
 ---
 
-## 📊 Octal Dump
+## Octal Dump
 
 ### Default Format
 
@@ -69,7 +69,7 @@ od -A d file.txt
 
 ---
 
-## 🔢 Different Formats
+## Different Formats
 
 ### Hexadecimal
 
@@ -95,7 +95,7 @@ od -d file.txt
 
 ---
 
-## 📄 File Inspection
+## File Inspection
 
 ### ASCII View
 
@@ -121,7 +121,7 @@ od -S file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### od Not Found
 
@@ -137,13 +137,13 @@ which od
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered od usage, octal dump, and binary data analysis for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[hexdump Guide](Linux-hexdump-Guide)** - Hex dump alternative
 - **[file Guide](Linux-file-Guide)** - File type detection

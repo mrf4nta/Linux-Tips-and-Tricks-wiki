@@ -1,10 +1,10 @@
-# 👥 Linux groupadd Guide
+# Linux groupadd Guide
 
 Complete beginner-friendly guide to groupadd on Linux, covering Arch Linux, CachyOS, and other distributions including creating groups, group management, and permissions.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding groupadd](#understanding-groupadd)
 2. [Creating Groups](#creating-groups)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to groupadd on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding groupadd
+## Understanding groupadd
 
 ### What is groupadd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to groupadd on Linux, covering Arch Linux, Cach
 
 ---
 
-## 👥 Creating Groups
+## Creating Groups
 
 ### Basic Group Creation
 
@@ -67,7 +67,7 @@ sudo groupadd -f groupname
 
 ---
 
-## 🔧 Group Management
+## Group Management
 
 ### Add User to Group
 
@@ -95,7 +95,7 @@ sudo usermod -G group1,group2 username
 
 ---
 
-## 🔐 Group Permissions
+## Group Permissions
 
 ### Set Group Ownership
 
@@ -123,7 +123,7 @@ chmod g-w file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Group Creation Errors
 
@@ -142,13 +142,13 @@ getent group groupname
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered groupadd usage, group creation, and management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[chmod and chown Guide](Linux-chmod-chown-Guide)** - Permissions

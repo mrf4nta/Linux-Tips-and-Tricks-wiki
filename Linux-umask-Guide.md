@@ -1,10 +1,10 @@
-# 🔐 Linux umask Guide
+# Linux umask Guide
 
 Complete beginner-friendly guide to umask on Linux, covering Arch Linux, CachyOS, and other distributions including file permission masks, default permissions, and permission control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [umask Basics](#umask-basics)
 2. [Viewing umask](#viewing-umask)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to umask on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔐 umask Basics
+## umask Basics
 
 ### View umask
 
@@ -40,7 +40,7 @@ umask -S
 
 ---
 
-## 👀 Viewing umask
+## Viewing umask
 
 ### Current Value
 
@@ -66,7 +66,7 @@ umask -S
 
 ---
 
-## ⚙️ Setting umask
+## Setting umask
 
 ### Set umask
 
@@ -92,7 +92,7 @@ umask u=rwx,g=rx,o=
 
 ---
 
-## 🧮 Permission Calculation
+## Permission Calculation
 
 ### How umask Works
 
@@ -125,7 +125,7 @@ umask 077
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### umask Not Found
 
@@ -141,13 +141,13 @@ which bash
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered umask usage, file permission masks, and default permissions for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[chmod Guide](Linux-chmod-chown-Guide)** - Change permissions
 - **[File Permissions](Linux-File-Permissions)** - Permission guide

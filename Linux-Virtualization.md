@@ -1,10 +1,10 @@
-# 🖥️ Linux Virtualization Guide
+# Linux Virtualization Guide
 
 Complete beginner-friendly guide to virtualization on Linux, covering Arch Linux, CachyOS, and other distributions including QEMU/KVM, VirtualBox, Docker, container management, and GPU passthrough.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Virtualization](#understanding-virtualization)
 2. [QEMU/KVM Setup](#qemukvm-setup)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to virtualization on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding Virtualization
+## Understanding Virtualization
 
 ### What is Virtualization?
 
@@ -53,7 +53,7 @@ Complete beginner-friendly guide to virtualization on Linux, covering Arch Linux
 
 ---
 
-## ⚡ QEMU/KVM Setup
+## QEMU/KVM Setup
 
 ### Check Hardware Support
 
@@ -125,7 +125,7 @@ virt-manager
 
 ---
 
-## 🖥️ VirtualBox Setup
+## VirtualBox Setup
 
 ### Install VirtualBox
 
@@ -156,7 +156,7 @@ echo "vboxdrv" | sudo tee -a /etc/modules-load.d/virtualbox.conf
 
 ---
 
-## 🐳 Docker Setup
+## Docker Setup
 
 ### Install Docker
 
@@ -200,7 +200,7 @@ sudo pacman -S docker-compose-plugin
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Podman
 
@@ -221,7 +221,7 @@ sudo dnf install podman
 
 ---
 
-## 🎮 GPU Passthrough
+## GPU Passthrough
 
 ### Prerequisites
 
@@ -257,7 +257,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### CPU Pinning
 
@@ -279,7 +279,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VM Not Starting
 
@@ -306,13 +306,13 @@ groups
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered virtualization for Arch Linux, CachyOS, and other distributions, including QEMU/KVM, VirtualBox, Docker, and GPU passthrough.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Virt-manager Installation Guide](Virt-manager-Arch-Linux)** - Detailed virt-manager setup
 - **[Container Orchestration](Linux-Container-Orchestration)** - Container management

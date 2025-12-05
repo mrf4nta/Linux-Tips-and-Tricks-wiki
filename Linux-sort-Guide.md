@@ -1,10 +1,10 @@
-# 📊 Linux sort Guide
+# Linux sort Guide
 
 Complete beginner-friendly guide to sort on Linux, covering Arch Linux, CachyOS, and other distributions including sorting text, data organization, and file sorting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sort](#understanding-sort)
 2. [sort Basics](#sort-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sort on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding sort
+## Understanding sort
 
 ### What is sort?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to sort on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📊 sort Basics
+## sort Basics
 
 ### Basic Sort
 
@@ -60,7 +60,7 @@ sort file.txt | sponge file.txt
 
 ---
 
-## ⚙️ Sort Options
+## Sort Options
 
 ### Reverse Sort
 
@@ -98,7 +98,7 @@ sort file.txt | uniq
 
 ---
 
-## 🚀 Advanced Sorting
+## Advanced Sorting
 
 ### Sort by Field
 
@@ -126,7 +126,7 @@ sort -t',' -k1,1 -k2,2n file.csv
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### sort Errors
 
@@ -142,13 +142,13 @@ file file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sort usage, text sorting, and data organization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sed and awk Guide](Linux-sed-awk-Guide)** - Text processing
 - **[cut Guide](Linux-cut-Guide)** - Field extraction

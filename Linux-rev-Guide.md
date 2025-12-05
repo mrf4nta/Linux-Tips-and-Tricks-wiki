@@ -1,10 +1,10 @@
-# 🔄 Linux rev Guide
+# Linux rev Guide
 
 Complete beginner-friendly guide to rev on Linux, covering Arch Linux, CachyOS, and other distributions including reversing characters, line reversal, and character order reversal.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [rev Basics](#rev-basics)
 2. [Character Reversal](#character-reversal)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to rev on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🔄 rev Basics
+## rev Basics
 
 ### Reverse Characters
 
@@ -40,7 +40,7 @@ echo "Hello" | rev
 
 ---
 
-## 🔤 Character Reversal
+## Character Reversal
 
 ### Line by Line
 
@@ -64,7 +64,7 @@ rev file.txt
 
 ---
 
-## 📄 Line Reversal
+## Line Reversal
 
 ### All Lines
 
@@ -90,7 +90,7 @@ head -5 file.txt | rev
 
 ---
 
-## 📁 File Processing
+## File Processing
 
 ### Multiple Files
 
@@ -116,7 +116,7 @@ rev file.txt > reversed.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### rev Not Found
 
@@ -132,13 +132,13 @@ which rev
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered rev usage, character reversal, and line reversal for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[tac Guide](Linux-tac-Guide)** - Reverse line order
 - **[cat Guide](Linux-cat-Guide)** - Display files

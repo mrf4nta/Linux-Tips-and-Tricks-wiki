@@ -1,10 +1,10 @@
-# 🔋 CachyOS Power Management Guide
+# CachyOS Power Management Guide
 
 Complete beginner-friendly guide to power management on CachyOS, including laptop battery optimization, CPU frequency scaling, and power saving features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Power Management](#understanding-power-management)
 2. [Laptop Battery Optimization](#laptop-battery-optimization)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to power management on CachyOS, including lapto
 
 ---
 
-## 🎯 Understanding Power Management
+## Understanding Power Management
 
 ### What is Power Management?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to power management on CachyOS, including lapto
 
 ---
 
-## 🔋 Laptop Battery Optimization
+## Laptop Battery Optimization
 
 ### Check Battery Status
 
@@ -117,7 +117,7 @@ sudo tlp start
 
 ---
 
-## ⚡ CPU Frequency Scaling
+## CPU Frequency Scaling
 
 ### CPU Governors
 
@@ -176,7 +176,7 @@ echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governo
 
 ---
 
-## ⚙️ Power Profiles
+## Power Profiles
 
 ### Using power-profiles-daemon
 
@@ -226,7 +226,7 @@ powerprofilesctl set power-saver
 
 ---
 
-## 🔧 Advanced Power Settings
+## Advanced Power Settings
 
 ### CPU Frequency Limits
 
@@ -260,7 +260,7 @@ echo 0 | sudo tee /sys/devices/system/cpu/cpu3/online
 **What this does:**
 - Disables CPU core
 - Reduces power consumption
-- **⚠️ May affect performance**
+- ** May affect performance**
 
 **Re-enable:**
 ```bash
@@ -289,7 +289,7 @@ cat /sys/class/drm/card0/device/power_state
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Battery Not Detected
 
@@ -359,7 +359,7 @@ ps aux --sort=-%cpu | head
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - System optimizations
 - **[CachyOS System Maintenance](CachyOS-System-Maintenance)** - System maintenance
@@ -368,7 +368,7 @@ ps aux --sort=-%cpu | head
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

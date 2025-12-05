@@ -1,10 +1,10 @@
-# 🎲 Linux shuf Guide
+# Linux shuf Guide
 
 Complete beginner-friendly guide to shuf on Linux, covering Arch Linux, CachyOS, and other distributions including random shuffling, random selection, and randomization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [shuf Basics](#shuf-basics)
 2. [Shuffling Lines](#shuffling-lines)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to shuf on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎲 shuf Basics
+## shuf Basics
 
 ### Shuffle Lines
 
@@ -41,7 +41,7 @@ shuf -i 1-10
 
 ---
 
-## 🔀 Shuffling Lines
+## Shuffling Lines
 
 ### File Shuffle
 
@@ -67,7 +67,7 @@ echo -e "line1\nline2\nline3" | shuf
 
 ---
 
-## 🎯 Random Selection
+## Random Selection
 
 ### Select N Lines
 
@@ -93,7 +93,7 @@ shuf -n 1 file.txt
 
 ---
 
-## 📥 Input Sources
+## Input Sources
 
 ### From Range
 
@@ -119,7 +119,7 @@ shuf file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### shuf Not Found
 
@@ -135,13 +135,13 @@ which shuf
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered shuf usage, random shuffling, and random selection for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sort Guide](Linux-sort-Guide)** - Sorting data
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

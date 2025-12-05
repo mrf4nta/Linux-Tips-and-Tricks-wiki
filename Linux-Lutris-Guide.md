@@ -1,10 +1,10 @@
-# 🎮 Linux Lutris Guide
+# Linux Lutris Guide
 
 Complete beginner-friendly guide to Lutris on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and managing games from multiple sources.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [What is Lutris?](#what-is-lutris)
 2. [Lutris Installation](#lutris-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Lutris on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 What is Lutris?
+## What is Lutris?
 
 ### Overview
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to Lutris on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 Lutris Installation
+## Lutris Installation
 
 ### Install Lutris
 
@@ -76,7 +76,7 @@ lutris
 
 ---
 
-## ⚙️ Lutris Configuration
+## Lutris Configuration
 
 ### First Setup
 
@@ -97,7 +97,7 @@ lutris
 
 ---
 
-## 🎮 Installing Games
+## Installing Games
 
 ### From Lutris Website
 
@@ -119,7 +119,7 @@ lutris
 
 ---
 
-## 🍷 Wine Runners
+## Wine Runners
 
 ### Wine-GE
 
@@ -144,7 +144,7 @@ lutris
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Game Not Launching
 
@@ -168,13 +168,13 @@ ls ~/.local/share/lutris/runners/wine/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Lutris installation, configuration, and game management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Gaming Configuration](Linux-Gaming-Configuration)** - Gaming setup
 - **[Wine and Proton](Linux-Wine-Proton-Guide)** - Wine setup

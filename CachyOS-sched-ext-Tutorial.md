@@ -1,10 +1,10 @@
-# ⚡ CachyOS sched-ext Tutorial
+# CachyOS sched-ext Tutorial
 
 Complete beginner-friendly guide to sched-ext (extensible scheduler framework) on CachyOS, including installation, configuration, and custom scheduler usage.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sched-ext](#understanding-sched-ext)
 2. [Installing sched-ext Kernel](#installing-sched-ext-kernel)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sched-ext (extensible scheduler framework) o
 
 ---
 
-## 🎯 Understanding sched-ext
+## Understanding sched-ext
 
 ### What is sched-ext?
 
@@ -46,7 +46,7 @@ Complete beginner-friendly guide to sched-ext (extensible scheduler framework) o
 
 ---
 
-## 📦 Installing sched-ext Kernel
+## Installing sched-ext Kernel
 
 ### Install Kernel
 
@@ -94,7 +94,7 @@ ls /sys/fs/sched_ext/
 
 ---
 
-## 🚀 Using sched-ext
+## Using sched-ext
 
 ### Basic Usage
 
@@ -131,7 +131,7 @@ cat /sys/fs/sched_ext/current
 
 ---
 
-## 🔧 Custom Schedulers
+## Custom Schedulers
 
 ### Creating Custom Schedulers
 
@@ -166,7 +166,7 @@ echo custom-scheduler > /sys/fs/sched_ext/current
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Scheduler Not Loading
 
@@ -214,7 +214,7 @@ echo "" > /sys/fs/sched_ext/current
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - Scheduler overview
 - **[CachyOS Kernel Management](CachyOS-Kernel-Management)** - Kernel management
@@ -222,7 +222,7 @@ echo "" > /sys/fs/sched_ext/current
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

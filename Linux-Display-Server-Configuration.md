@@ -1,10 +1,10 @@
-# 🖥️ Linux Display Server Configuration Guide
+# Linux Display Server Configuration Guide
 
 Complete beginner-friendly guide to display servers on Linux, covering Arch Linux, CachyOS, and other distributions including X11 vs Wayland comparison, switching between them, desktop environment support, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Display Servers](#understanding-display-servers)
 2. [X11 Display Server](#x11-display-server)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to display servers on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Display Servers
+## Understanding Display Servers
 
 ### What is a Display Server?
 
@@ -48,7 +48,7 @@ Applications → Display Server → Graphics Driver → Monitor
 
 ---
 
-## 🖼️ X11 Display Server
+## X11 Display Server
 
 ### What is X11?
 
@@ -100,7 +100,7 @@ sudo vim /etc/X11/xorg.conf
 
 ---
 
-## 🎨 Wayland Display Server
+## Wayland Display Server
 
 ### What is Wayland?
 
@@ -132,7 +132,7 @@ yay -S hyprland
 
 ---
 
-## ⚖️ X11 vs Wayland Comparison
+## X11 vs Wayland Comparison
 
 ### X11 Advantages
 
@@ -166,7 +166,7 @@ yay -S hyprland
 
 ---
 
-## 🔄 Switching Between X11 and Wayland
+## Switching Between X11 and Wayland
 
 ### GNOME
 
@@ -199,7 +199,7 @@ echo $XDG_SESSION_TYPE
 
 ---
 
-## 🖥️ Desktop Environment Support
+## Desktop Environment Support
 
 ### GNOME
 
@@ -229,7 +229,7 @@ echo $XDG_SESSION_TYPE
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Display Not Working
 
@@ -261,13 +261,13 @@ GDK_BACKEND=wayland application
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered display server configuration for Arch Linux, CachyOS, and other distributions, including X11, Wayland, switching between them, and desktop environment support.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Window Managers](Linux-Window-Managers)** - Window managers

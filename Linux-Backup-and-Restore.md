@@ -1,10 +1,10 @@
-# 💾 Linux Backup and Restore Guide
+# Linux Backup and Restore Guide
 
 Complete beginner-friendly guide to backing up and restoring your Linux system, covering Arch Linux, CachyOS, and other distributions including file backups, system backups, automated backups, and restore procedures.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Backups](#understanding-backups)
 2. [What to Backup](#what-to-backup)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to backing up and restoring your Linux system, 
 
 ---
 
-## 🎯 Understanding Backups
+## Understanding Backups
 
 ### What is a Backup?
 
@@ -63,7 +63,7 @@ Complete beginner-friendly guide to backing up and restoring your Linux system, 
 
 ---
 
-## 📁 What to Backup
+## What to Backup
 
 ### Essential Files to Backup
 
@@ -86,7 +86,7 @@ Complete beginner-friendly guide to backing up and restoring your Linux system, 
 
 ---
 
-## 📦 File-Level Backups
+## File-Level Backups
 
 ### rsync
 
@@ -142,7 +142,7 @@ tar -xzf backup-home-20240115.tar.gz -C /restore/path
 
 ---
 
-## ⚙️ System Configuration Backups
+## System Configuration Backups
 
 ### Package Lists
 
@@ -184,7 +184,7 @@ tar -czf config-backup.tar.gz ~/.config
 
 ---
 
-## 💿 Full System Backups
+## Full System Backups
 
 ### Timeshift
 
@@ -256,7 +256,7 @@ sudo btrfs subvolume list /
 
 ---
 
-## 🤖 Automated Backups
+## Automated Backups
 
 ### Cron Job
 
@@ -347,7 +347,7 @@ sudo systemctl start backup.timer
 
 ---
 
-## 🔄 Restoring from Backups
+## Restoring from Backups
 
 ### Restore Files
 
@@ -385,7 +385,7 @@ sudo btrfs subvolume snapshot /mnt/snapshots/snapshot-20240115 /mnt/restored
 
 ---
 
-## 🛠️ Backup Tools
+## Backup Tools
 
 ### GUI Tools
 
@@ -414,7 +414,7 @@ sudo apt install backintime-qt4
 
 ---
 
-## ✅ Best Practices
+## Best Practices
 
 ### Backup Strategy
 
@@ -442,13 +442,13 @@ sudo apt install backintime-qt4
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered backup and restore for Arch Linux, CachyOS, and other distributions, including file backups, system backups, automated backups, and restore procedures.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Recovery](Linux-System-Recovery)** - System recovery
 - **[Btrfs Guide](Linux-BTRFS-Guide)** - Btrfs snapshots

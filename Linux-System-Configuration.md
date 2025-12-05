@@ -1,10 +1,10 @@
-# ⚙️ Linux System Configuration Guide
+# Linux System Configuration Guide
 
 Complete beginner-friendly guide to configuring Linux system settings, covering Arch Linux, CachyOS, and other distributions including systemd, services, user management, system information, time, locale, and hostname.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Systemd Basics](#systemd-basics)
 2. [Service Management](#service-management)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring Linux system settings, covering 
 
 ---
 
-## 🎯 Systemd Basics
+## Systemd Basics
 
 ### What is Systemd?
 
@@ -39,7 +39,7 @@ Complete beginner-friendly guide to configuring Linux system settings, covering 
 
 ---
 
-## 🔧 Service Management
+## Service Management
 
 ### Enable Service
 
@@ -97,7 +97,7 @@ systemctl is-enabled service-name
 
 ---
 
-## 👤 User Management
+## User Management
 
 ### Create User
 
@@ -127,7 +127,7 @@ sudo visudo
 
 ---
 
-## ℹ️ System Information
+## ℹ System Information
 
 ### System Info
 
@@ -196,7 +196,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 
 ---
 
-## 🏷️ Hostname Configuration
+## Hostname Configuration
 
 ### Set Hostname
 
@@ -212,7 +212,7 @@ hostnamectl
 
 ---
 
-## 🔧 System Maintenance
+## System Maintenance
 
 ### System Updates
 
@@ -243,13 +243,13 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered system configuration for Arch Linux, CachyOS, and other distributions, including systemd, services, user management, and system maintenance.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Systemctl Troubleshooting](Systemctl-Troubleshooting)** - Service management
 - **[User and Groups](Linux-User-Groups)** - User management

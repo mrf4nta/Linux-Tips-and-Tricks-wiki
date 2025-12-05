@@ -1,10 +1,10 @@
-# 🔧 Linux dracut Guide
+# Linux dracut Guide
 
 Complete beginner-friendly guide to dracut on Linux, covering Arch Linux, CachyOS, and other distributions including initramfs generation, boot image creation, and initramfs management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding dracut](#understanding-dracut)
 2. [dracut Installation](#dracut-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to dracut on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding dracut
+## Understanding dracut
 
 ### What is dracut?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to dracut on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 dracut Installation
+## dracut Installation
 
 ### Install dracut
 
@@ -55,7 +55,7 @@ sudo apt install dracut
 
 ---
 
-## 🔧 dracut Basics
+## dracut Basics
 
 ### Generate Image
 
@@ -82,7 +82,7 @@ sudo dracut /boot/initramfs-6.1.0.img 6.1.0
 
 ---
 
-## 📦 Generating Images
+## Generating Images
 
 ### Force Regeneration
 
@@ -108,7 +108,7 @@ sudo dracut --verbose
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Modules
 
@@ -134,7 +134,7 @@ sudo dracut --omit "module-name"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### dracut Not Found
 
@@ -150,13 +150,13 @@ sudo pacman -S dracut
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered dracut usage, initramfs generation, and boot image creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Initramfs](Arch-Linux-Initramfs)** - Initramfs guide
 - **[Kernel Management](Linux-Kernel-Management)** - Kernel management

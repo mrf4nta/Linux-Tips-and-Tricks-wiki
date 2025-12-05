@@ -1,10 +1,10 @@
-# 📦 Linux Git Guide
+# Linux Git Guide
 
 Complete beginner-friendly guide to Git on Linux, covering Arch Linux, CachyOS, and other distributions including installation, basic usage, branching, and version control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Git Installation](#git-installation)
 2. [Git Configuration](#git-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Git on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 Git Installation
+## Git Installation
 
 ### Install Git
 
@@ -55,7 +55,7 @@ git config --list
 
 ---
 
-## ⚙️ Git Configuration
+## Git Configuration
 
 ### Initial Setup
 
@@ -86,7 +86,7 @@ git config user.name
 
 ---
 
-## 📝 Basic Git Commands
+## Basic Git Commands
 
 ### Initialize Repository
 
@@ -121,7 +121,7 @@ git log
 
 ---
 
-## 🌿 Branching
+## Branching
 
 ### Create Branch
 
@@ -152,7 +152,7 @@ git merge new-branch
 
 ---
 
-## 🌐 Remote Repositories
+## Remote Repositories
 
 ### Add Remote
 
@@ -180,7 +180,7 @@ git pull origin main
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Git Errors
 
@@ -208,13 +208,13 @@ git reset --hard HEAD
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Git installation, configuration, and basic usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

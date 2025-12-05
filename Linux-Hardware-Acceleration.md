@@ -1,10 +1,10 @@
-# 🚀 Linux Hardware Acceleration Guide
+# Linux Hardware Acceleration Guide
 
 Complete beginner-friendly guide to hardware acceleration on Linux, covering Arch Linux, CachyOS, and other distributions including VAAPI, VDPAU, GPU acceleration for video playback, encoding, and browser acceleration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Hardware Acceleration](#understanding-hardware-acceleration)
 2. [VAAPI Setup](#vaapi-setup)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to hardware acceleration on Linux, covering Arc
 
 ---
 
-## 🎯 Understanding Hardware Acceleration
+## Understanding Hardware Acceleration
 
 ### What is Hardware Acceleration?
 
@@ -59,7 +59,7 @@ Complete beginner-friendly guide to hardware acceleration on Linux, covering Arc
 
 ---
 
-## 🎬 VAAPI Setup
+## VAAPI Setup
 
 ### Install VAAPI
 
@@ -103,7 +103,7 @@ vainfo --display drm --codecs
 
 ---
 
-## 🎮 VDPAU Setup
+## VDPAU Setup
 
 ### Install VDPAU
 
@@ -156,7 +156,7 @@ nvidia-smi --query-gpu=name --format=csv
 
 ---
 
-## 🔴 AMD GPU Acceleration
+## AMD GPU Acceleration
 
 ### AMD VAAPI
 
@@ -174,7 +174,7 @@ vainfo
 
 ---
 
-## 🔵 Intel GPU Acceleration
+## Intel GPU Acceleration
 
 ### Intel VAAPI
 
@@ -192,7 +192,7 @@ vainfo
 
 ---
 
-## 🎬 Video Player Configuration
+## Video Player Configuration
 
 ### MPV
 
@@ -224,7 +224,7 @@ Tools > Preferences > Input/Codecs > Hardware-accelerated decoding
 
 ---
 
-## 🌐 Browser Acceleration
+## Browser Acceleration
 
 ### Chrome/Chromium
 
@@ -246,7 +246,7 @@ Enable: Use recommended performance settings
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Hardware Acceleration Not Working
 
@@ -277,13 +277,13 @@ vdpauinfo
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hardware acceleration for Arch Linux, CachyOS, and other distributions, including VAAPI, VDPAU, GPU acceleration, and video player configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU setup
 - **[Multimedia](Linux-Multimedia)** - Media playback

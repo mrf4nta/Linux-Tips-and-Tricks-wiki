@@ -1,10 +1,10 @@
-# ☕ Linux Java Guide
+# Linux Java Guide
 
 Complete beginner-friendly guide to Java on Linux, covering Arch Linux, CachyOS, and other distributions including installation, JDK setup, and Java development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Java Installation](#java-installation)
 2. [JDK Setup](#jdk-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Java on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 Java Installation
+## Java Installation
 
 ### Install Java
 
@@ -58,7 +58,7 @@ echo $JAVA_HOME
 
 ---
 
-## ⚙️ JDK Setup
+## JDK Setup
 
 ### Set JAVA_HOME
 
@@ -86,7 +86,7 @@ sudo archlinux-java set java-11-openjdk
 
 ---
 
-## 💻 Java Development
+## Java Development
 
 ### Hello World
 
@@ -114,7 +114,7 @@ java Hello
 
 ---
 
-## 🛠️ IDE Setup
+## IDE Setup
 
 ### IntelliJ IDEA
 
@@ -139,7 +139,7 @@ sudo pacman -S eclipse-java
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Java Not Found
 
@@ -168,13 +168,13 @@ sudo archlinux-java set java-17-openjdk
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Java installation, JDK setup, and development for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

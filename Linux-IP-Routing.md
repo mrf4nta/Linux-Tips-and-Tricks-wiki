@@ -1,10 +1,10 @@
-# 🛣️ Linux IP Routing Guide
+# Linux IP Routing Guide
 
 Complete beginner-friendly guide to IP routing on Linux, covering Arch Linux, CachyOS, and other distributions including routing tables, static routes, and network routing configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Routing Tables](#routing-tables)
 2. [Static Routes](#static-routes)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to IP routing on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📊 Routing Tables
+## Routing Tables
 
 ### View Routes
 
@@ -54,7 +54,7 @@ ip route show default
 
 ---
 
-## 🛤️ Static Routes
+## Static Routes
 
 ### Add Route
 
@@ -90,7 +90,7 @@ sudo ip route del default
 
 ---
 
-## ⚙️ Routing Configuration
+## Routing Configuration
 
 ### Persistent Routes
 
@@ -134,7 +134,7 @@ sudo ip route add 192.168.2.0/24 via 192.168.1.1 metric 100
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Routing Issues
 
@@ -168,13 +168,13 @@ ip route show default
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered IP routing for Arch Linux, CachyOS, and other distributions, including routing tables, static routes, and configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools

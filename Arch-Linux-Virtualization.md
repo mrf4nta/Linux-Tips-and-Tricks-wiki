@@ -1,10 +1,10 @@
-# 🖥️ Arch Linux Virtualization Guide
+# Arch Linux Virtualization Guide
 
 Complete beginner-friendly guide to virtualization on Arch Linux, including QEMU/KVM, VirtualBox, Docker, and container management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Virtualization](#understanding-virtualization)
 2. [QEMU/KVM Setup](#qemukvm-setup)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to virtualization on Arch Linux, including QEMU
 
 ---
 
-## 🎯 Understanding Virtualization
+## Understanding Virtualization
 
 ### What is Virtualization?
 
@@ -38,7 +38,7 @@ Complete beginner-friendly guide to virtualization on Arch Linux, including QEMU
 
 ---
 
-## ⚡ QEMU/KVM Setup
+## QEMU/KVM Setup
 
 ### Install QEMU/KVM
 
@@ -107,7 +107,7 @@ virt-install \
 
 ---
 
-## 📦 VirtualBox Setup
+## VirtualBox Setup
 
 ### Install VirtualBox
 
@@ -153,7 +153,7 @@ echo "vboxdrv" | sudo tee -a /etc/modules-load.d/virtualbox.conf
 
 ---
 
-## 🐳 Docker Setup
+## Docker Setup
 
 ### Install Docker
 
@@ -229,7 +229,7 @@ docker-compose up -d
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Podman (Docker Alternative)
 
@@ -257,7 +257,7 @@ sudo lxc-create -n mycontainer -t download
 
 ---
 
-## 🎮 GPU Passthrough
+## GPU Passthrough
 
 ### Prerequisites
 
@@ -313,7 +313,7 @@ virsh edit myvm
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### QEMU/KVM Issues
 
@@ -353,7 +353,7 @@ sudo systemctl restart docker
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -374,7 +374,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup

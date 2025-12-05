@@ -1,10 +1,10 @@
-# 🌐 Linux netstat Guide
+# Linux netstat Guide
 
 Complete beginner-friendly guide to netstat on Linux, covering Arch Linux, CachyOS, and other distributions including network connections, listening ports, and network statistics.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [netstat Installation](#netstat-installation)
 2. [netstat Basics](#netstat-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to netstat on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 netstat Installation
+## netstat Installation
 
 ### Install netstat
 
@@ -53,7 +53,7 @@ netstat --help
 
 ---
 
-## 🔍 netstat Basics
+## netstat Basics
 
 ### List Connections
 
@@ -87,7 +87,7 @@ netstat -lu
 
 ---
 
-## 📊 Viewing Connections
+## Viewing Connections
 
 ### Established Connections
 
@@ -121,7 +121,7 @@ netstat -a
 
 ---
 
-## 📈 Network Statistics
+## Network Statistics
 
 ### Interface Statistics
 
@@ -152,7 +152,7 @@ netstat -rn
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### netstat Not Found
 
@@ -168,13 +168,13 @@ ss -tuln
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered netstat installation, network connection viewing, and statistics for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SS Network Troubleshooting](SS-Network-Troubleshooting)** - Modern ss tool
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools

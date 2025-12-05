@@ -1,10 +1,10 @@
-# 🚀 Linux Nginx Guide
+# Linux Nginx Guide
 
 Complete beginner-friendly guide to Nginx on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and server blocks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Nginx Installation](#nginx-installation)
 2. [Nginx Configuration](#nginx-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Nginx on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 Nginx Installation
+## Nginx Installation
 
 ### Install Nginx
 
@@ -59,7 +59,7 @@ curl http://localhost
 
 ---
 
-## ⚙️ Nginx Configuration
+## Nginx Configuration
 
 ### Main Configuration
 
@@ -88,7 +88,7 @@ http {
 
 ---
 
-## 🌐 Server Blocks
+## Server Blocks
 
 ### Create Server Block
 
@@ -125,7 +125,7 @@ sudo systemctl reload nginx
 
 ---
 
-## 🔄 Reverse Proxy
+## Reverse Proxy
 
 ### Configure Proxy
 
@@ -146,7 +146,7 @@ server {
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Nginx Not Starting
 
@@ -177,13 +177,13 @@ sudo systemctl reload nginx
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Nginx installation, configuration, and server blocks for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Web Servers](Linux-Web-Servers)** - Web server setup
 - **[Networking](Linux-Networking)** - Network setup

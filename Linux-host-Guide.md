@@ -1,10 +1,10 @@
-# 🌐 Linux host Guide
+# Linux host Guide
 
 Complete beginner-friendly guide to host on Linux, covering Arch Linux, CachyOS, and other distributions including DNS lookups, domain information, and network queries.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [host Installation](#host-installation)
 2. [host Basics](#host-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to host on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 host Installation
+## host Installation
 
 ### Install host
 
@@ -39,7 +39,7 @@ sudo dnf install bind-utils
 
 ---
 
-## 🌐 host Basics
+## host Basics
 
 ### Lookup Domain
 
@@ -65,7 +65,7 @@ host -v example.com
 
 ---
 
-## 🔍 DNS Lookups
+## DNS Lookups
 
 ### Query Type
 
@@ -94,7 +94,7 @@ host 8.8.8.8
 
 ---
 
-## 📊 Query Types
+## Query Types
 
 ### All Records
 
@@ -120,7 +120,7 @@ host example.com 8.8.8.8
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### host Not Found
 
@@ -136,13 +136,13 @@ sudo pacman -S bind
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered host usage, DNS lookups, and network queries for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[dig Guide](Linux-dig-Guide)** - Advanced DNS queries
 - **[nslookup Guide](Linux-nslookup-Guide)** - DNS queries

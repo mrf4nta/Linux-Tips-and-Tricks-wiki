@@ -1,10 +1,10 @@
-# ⏱️ Linux timeout Guide
+# ⏱ Linux timeout Guide
 
 Complete beginner-friendly guide to timeout on Linux, covering Arch Linux, CachyOS, and other distributions including limiting command execution time, process timeouts, and command duration control.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding timeout](#understanding-timeout)
 2. [timeout Basics](#timeout-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to timeout on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding timeout
+## Understanding timeout
 
 ### What is timeout?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to timeout on Linux, covering Arch Linux, Cachy
 
 ---
 
-## ⏱️ timeout Basics
+## ⏱ timeout Basics
 
 ### Run with Timeout
 
@@ -89,7 +89,7 @@ timeout -s KILL 10 command
 
 ---
 
-## 📡 Signal Handling
+## Signal Handling
 
 ### Preserve Status
 
@@ -115,7 +115,7 @@ timeout --foreground 10 command
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### timeout Not Found
 
@@ -132,13 +132,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered timeout usage, time limits, and process control for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[watch Guide](Linux-watch-Guide)** - Monitor commands
 - **[Process Management](Linux-Process-Management)** - Process management

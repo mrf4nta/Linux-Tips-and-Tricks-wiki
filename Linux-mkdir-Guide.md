@@ -1,10 +1,10 @@
-# 📁 Linux mkdir Guide
+# Linux mkdir Guide
 
 Complete beginner-friendly guide to mkdir on Linux, covering Arch Linux, CachyOS, and other distributions including directory creation, parent directories, and directory management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [mkdir Basics](#mkdir-basics)
 2. [Creating Directories](#creating-directories)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to mkdir on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📁 mkdir Basics
+## mkdir Basics
 
 ### Create Directory
 
@@ -40,7 +40,7 @@ mkdir dir1 dir2 dir3
 
 ---
 
-## 📂 Creating Directories
+## Creating Directories
 
 ### Single Directory
 
@@ -66,7 +66,7 @@ mkdir -p path/to/nested/dir
 
 ---
 
-## 🌳 Parent Directories
+## Parent Directories
 
 ### Create Parents
 
@@ -92,7 +92,7 @@ mkdir -p existingdir
 
 ---
 
-## 🔐 Permissions
+## Permissions
 
 ### Set Permissions
 
@@ -118,7 +118,7 @@ mkdir mydir
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### mkdir Not Found
 
@@ -134,13 +134,13 @@ which mkdir
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mkdir usage, directory creation, and directory management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rmdir Guide](Linux-rmdir-Guide)** - Remove directories
 - **[cd Guide](Linux-cd-Guide)** - Change directory

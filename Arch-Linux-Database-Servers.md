@@ -1,10 +1,10 @@
-# 🗄️ Arch Linux Database Servers Guide
+# Arch Linux Database Servers Guide
 
 Complete beginner-friendly guide to database servers on Arch Linux, including PostgreSQL, MySQL, MariaDB, MongoDB, and SQLite.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [PostgreSQL](#postgresql)
 2. [MySQL/MariaDB](#mysqlmariadb)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to database servers on Arch Linux, including Po
 
 ---
 
-## 🐘 PostgreSQL
+## PostgreSQL
 
 ### Install PostgreSQL
 
@@ -46,7 +46,7 @@ sudo vim /var/lib/postgres/data/pg_hba.conf
 
 ---
 
-## 🐬 MySQL/MariaDB
+## MySQL/MariaDB
 
 ### Install MariaDB
 
@@ -81,7 +81,7 @@ mariadb -u root -p
 
 ---
 
-## 🍃 MongoDB
+## MongoDB
 
 ### Install MongoDB
 
@@ -110,7 +110,7 @@ mongosh
 
 ---
 
-## 💾 SQLite
+## SQLite
 
 ### Install SQLite
 
@@ -128,7 +128,7 @@ sqlite3 database.db
 
 ---
 
-## 🛠️ Database Tools
+## Database Tools
 
 ### phpPgAdmin
 
@@ -159,13 +159,13 @@ yay -S dbeaver
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered PostgreSQL, MySQL/MariaDB, MongoDB, SQLite, and database tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development
 - **[Arch Linux Web Servers](Arch-Linux-Web-Servers)** - Web servers

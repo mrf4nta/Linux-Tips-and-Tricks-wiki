@@ -1,10 +1,10 @@
-# 🎬 Linux MPV Guide
+# Linux MPV Guide
 
 Complete beginner-friendly guide to MPV on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and advanced playback features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [MPV Installation](#mpv-installation)
 2. [MPV Configuration](#mpv-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to MPV on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 MPV Installation
+## MPV Installation
 
 ### Install MPV
 
@@ -53,7 +53,7 @@ mpv video.mp4
 
 ---
 
-## ⚙️ MPV Configuration
+## MPV Configuration
 
 ### Configuration File
 
@@ -88,7 +88,7 @@ audio-device=auto
 
 ---
 
-## 🎬 Basic Usage
+## Basic Usage
 
 ### Playback Controls
 
@@ -114,7 +114,7 @@ mpv --shuffle /path/to/videos/
 
 ---
 
-## ⚡ Advanced Features
+## Advanced Features
 
 ### Hardware Acceleration
 
@@ -142,7 +142,7 @@ mpv --sub-file=subtitle.srt video.mp4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Playback Issues
 
@@ -167,13 +167,13 @@ mpv --hwdec=auto video.mp4
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered MPV installation, configuration, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Multimedia](Linux-Multimedia)** - Media applications
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration

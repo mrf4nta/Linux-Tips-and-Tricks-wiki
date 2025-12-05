@@ -1,10 +1,10 @@
-# 🎮 Linux Graphics Drivers Guide
+# Linux Graphics Drivers Guide
 
 Complete beginner-friendly guide to installing and configuring graphics drivers on Linux, covering Arch Linux, CachyOS, and other distributions for NVIDIA, AMD, and Intel GPUs, including hybrid graphics setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Detecting Your GPU](#detecting-your-gpu)
 2. [NVIDIA Drivers](#nvidia-drivers)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to installing and configuring graphics drivers 
 
 ---
 
-## 🔍 Detecting Your GPU
+## Detecting Your GPU
 
 ### Identify Graphics Card
 
@@ -125,7 +125,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 🔴 AMD Drivers
+## AMD Drivers
 
 ### Install AMD Drivers
 
@@ -165,7 +165,7 @@ vulkaninfo | grep deviceName
 
 ---
 
-## 🔵 Intel Graphics
+## Intel Graphics
 
 ### Install Intel Drivers
 
@@ -199,7 +199,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 🎮 Hybrid Graphics (Dual GPU)
+## Hybrid Graphics (Dual GPU)
 
 ### Understanding Dual GPU
 
@@ -277,7 +277,7 @@ sudo optimus-manager --switch intel
 
 ---
 
-## 🛠️ CachyOS CHWD Tool
+## CachyOS CHWD Tool
 
 ### What is CHWD?
 
@@ -338,7 +338,7 @@ sudo chwd -h -a
 
 ---
 
-## ✅ Verifying Installation
+## Verifying Installation
 
 ### Check Drivers
 
@@ -378,7 +378,7 @@ vkcube
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Driver Not Loading
 
@@ -418,13 +418,13 @@ sudo intel_gpu_top
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered graphics driver installation for Arch Linux, CachyOS, and other distributions, including NVIDIA, AMD, Intel, hybrid graphics, and CachyOS-specific CHWD tool.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration
 - **[Multiple Monitors](Linux-Multiple-Monitors)** - Multi-monitor setup

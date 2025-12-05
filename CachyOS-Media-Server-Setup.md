@@ -1,10 +1,10 @@
-# 🎬 CachyOS Media Server Setup Guide
+# CachyOS Media Server Setup Guide
 
 Complete beginner-friendly guide to setting up media servers on CachyOS, including Plex, Jellyfin, and other media server solutions.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Media Servers](#understanding-media-servers)
 2. [Jellyfin Setup](#jellyfin-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to setting up media servers on CachyOS, includi
 
 ---
 
-## 🎯 Understanding Media Servers
+## Understanding Media Servers
 
 ### What is a Media Server?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to setting up media servers on CachyOS, includi
 
 ---
 
-## 🎬 Jellyfin Setup
+## Jellyfin Setup
 
 ### What is Jellyfin?
 
@@ -90,7 +90,7 @@ sudo systemctl enable --now jellyfin.service
 
 ---
 
-## 🎬 Plex Setup
+## Plex Setup
 
 ### What is Plex?
 
@@ -145,7 +145,7 @@ sudo systemctl enable --now plexmediaserver.service
 
 ---
 
-## 🎬 Other Media Servers
+## Other Media Servers
 
 ### Kodi
 
@@ -173,7 +173,7 @@ yay -S emby-server
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Media Server Not Starting
 
@@ -225,7 +225,7 @@ sudo chmod -R 755 /path/to/media
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Network Configuration](CachyOS-Network-Configuration)** - Network setup
 - **[CachyOS Security Configuration](CachyOS-Security-Configuration)** - Security settings
@@ -234,7 +234,7 @@ sudo chmod -R 755 /path/to/media
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

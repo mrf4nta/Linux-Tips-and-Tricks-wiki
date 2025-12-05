@@ -1,10 +1,10 @@
-# 🔄 Linux tsort Guide
+# Linux tsort Guide
 
 Complete beginner-friendly guide to tsort on Linux, covering Arch Linux, CachyOS, and other distributions including topological sorting, dependency ordering, and graph sorting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding tsort](#understanding-tsort)
 2. [tsort Basics](#tsort-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tsort on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding tsort
+## Understanding tsort
 
 ### What is tsort?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to tsort on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔄 tsort Basics
+## tsort Basics
 
 ### Sort Dependencies
 
@@ -60,7 +60,7 @@ echo -e "A B\nB C\nC D" | tsort
 
 ---
 
-## 🔗 Dependency Sorting
+## Dependency Sorting
 
 ### Simple Dependencies
 
@@ -86,7 +86,7 @@ echo -e "A B\nA C\nB D\nC D" | tsort
 
 ---
 
-## 📊 Graph Ordering
+## Graph Ordering
 
 ### Directed Graph
 
@@ -112,7 +112,7 @@ echo -e "A B\nB A" | tsort
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tsort Not Found
 
@@ -128,13 +128,13 @@ which tsort
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tsort usage, topological sorting, and dependency ordering for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sort Guide](Linux-sort-Guide)** - General sorting
 - **[Graph Algorithms](Linux-Graph-Algorithms)** - Graph processing

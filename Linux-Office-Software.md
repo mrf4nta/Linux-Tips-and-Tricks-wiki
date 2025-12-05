@@ -1,10 +1,10 @@
-# 📄 Linux Office Software Guide
+# Linux Office Software Guide
 
 Complete beginner-friendly guide to office software on Linux, covering Arch Linux, CachyOS, and other distributions including LibreOffice, document editors, spreadsheet applications, and presentation software.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [LibreOffice](#libreoffice)
 2. [Alternative Office Suites](#alternative-office-suites)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to office software on Linux, covering Arch Linu
 
 ---
 
-## 📝 LibreOffice
+## LibreOffice
 
 ### Install LibreOffice
 
@@ -73,7 +73,7 @@ libreoffice --impress
 
 ---
 
-## 📊 Alternative Office Suites
+## Alternative Office Suites
 
 ### OnlyOffice
 
@@ -101,7 +101,7 @@ wps
 
 ---
 
-## 📄 PDF Tools
+## PDF Tools
 
 ### PDF Readers
 
@@ -132,7 +132,7 @@ sudo pacman -S poppler
 
 ---
 
-## 📝 Document Editors
+## Document Editors
 
 ### Markdown Editors
 
@@ -148,7 +148,7 @@ yay -S marktext
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### LibreOffice Issues
 
@@ -164,13 +164,13 @@ sudo pacman -S libreoffice-fresh
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered office software for Arch Linux, CachyOS, and other distributions, including LibreOffice, alternatives, and PDF tools.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Text Editors](Linux-Text-Editors)** - Text editors
 - **[File Managers](Linux-File-Managers)** - File management

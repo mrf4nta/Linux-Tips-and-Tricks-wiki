@@ -1,10 +1,10 @@
-# 🐳 Arch Linux Container Orchestration Guide
+# Arch Linux Container Orchestration Guide
 
 Complete beginner-friendly guide to container orchestration on Arch Linux, including Kubernetes, Docker Swarm, and container management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Kubernetes Setup](#kubernetes-setup)
 2. [Docker Swarm](#docker-swarm)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to container orchestration on Arch Linux, inclu
 
 ---
 
-## ☸️ Kubernetes Setup
+## Kubernetes Setup
 
 ### Install kubectl
 
@@ -56,7 +56,7 @@ sudo systemctl status k3s
 
 ---
 
-## 🐋 Docker Swarm
+## Docker Swarm
 
 ### Initialize Swarm
 
@@ -90,7 +90,7 @@ docker service scale myservice=3
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Docker Compose
 
@@ -124,7 +124,7 @@ docker-compose up -d
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Container Issues
 
@@ -143,13 +143,13 @@ docker inspect container-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Kubernetes, Docker Swarm, container orchestration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Virtualization](Arch-Linux-Virtualization)** - Virtualization
 - **[Arch Linux Development Environment](Arch-Linux-Development-Environment)** - Development

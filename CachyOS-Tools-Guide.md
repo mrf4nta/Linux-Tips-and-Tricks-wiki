@@ -4,7 +4,7 @@ This guide covers the custom tools provided by CachyOS to help you manage your s
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [CachyOS Hello](#cachyos-hello)
 2. [chwd (CachyOS Hardware Detection)](#chwd-cachyos-hardware-detection)
@@ -16,7 +16,7 @@ This guide covers the custom tools provided by CachyOS to help you manage your s
 
 ---
 
-## 👋 CachyOS Hello
+## CachyOS Hello
 
 ### What is CachyOS Hello?
 
@@ -43,24 +43,24 @@ cachyos-hello
 **CachyOS Hello typically includes:**
 
 1. **System Information**
-   - Hardware details
-   - System configuration
-   - Installed packages
+- Hardware details
+- System configuration
+- Installed packages
 
 2. **Package Installation**
-   - Browse available packages
-   - Install software easily
-   - Category-based browsing
+- Browse available packages
+- Install software easily
+- Category-based browsing
 
 3. **System Tweaks**
-   - Performance optimizations
-   - Configuration options
-   - System adjustments
+- Performance optimizations
+- Configuration options
+- System adjustments
 
 4. **Documentation**
-   - Links to guides
-   - Help resources
-   - Community links
+- Links to guides
+- Help resources
+- Community links
 
 ### Using CachyOS Hello
 
@@ -79,7 +79,7 @@ cachyos-hello
 
 ---
 
-## 🔧 chwd (CachyOS Hardware Detection)
+## chwd (CachyOS Hardware Detection)
 
 ### What is chwd?
 
@@ -325,7 +325,7 @@ chwd --help
 
 ---
 
-## 🔨 cachy-chroot
+## cachy-chroot
 
 ### What is cachy-chroot?
 
@@ -395,7 +395,7 @@ cachy-chroot --help
 
 ### Important Notes
 
-**⚠️ Warning:**
+** Warning:**
 - chroot requires root privileges
 - Be careful - you're working on your actual system
 - Always backup before making changes
@@ -409,7 +409,7 @@ cachy-chroot --help
 
 ---
 
-## 🎨 CachyOS Settings Packages
+## CachyOS Settings Packages
 
 ### What are Settings Packages?
 
@@ -453,7 +453,7 @@ cp -r /etc/skel/. ~/
 
 ---
 
-## 📦 CachyOS Package Installer
+## CachyOS Package Installer
 
 ### What is CachyOS Package Installer?
 
@@ -485,7 +485,7 @@ cp -r /etc/skel/. ~/
 
 ---
 
-## 🐧 Kernel Manager
+## Kernel Manager
 
 ### What is Kernel Manager?
 
@@ -527,7 +527,7 @@ sudo pacman -R linux-cachyos-old-version
 
 ---
 
-## ⚙️ CachyOS Settings Application
+## CachyOS Settings Application
 
 ### What is CachyOS Settings?
 
@@ -566,7 +566,7 @@ cachyos-settings
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[CachyOS Installation Guide](CachyOS-Installation-Guide)** - Installation instructions
@@ -576,7 +576,7 @@ cachyos-settings
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

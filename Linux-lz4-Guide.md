@@ -1,10 +1,10 @@
-# 📦 Linux lz4 Guide
+# Linux lz4 Guide
 
 Complete beginner-friendly guide to lz4 on Linux, covering Arch Linux, CachyOS, and other distributions including fast compression, file compression, and high-speed compression.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lz4](#understanding-lz4)
 2. [lz4 Installation](#lz4-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lz4 on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding lz4
+## Understanding lz4
 
 ### What is lz4?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lz4 on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 lz4 Installation
+## lz4 Installation
 
 ### Install lz4
 
@@ -58,7 +58,7 @@ sudo dnf install lz4
 
 ---
 
-## 🔧 lz4 Basics
+## lz4 Basics
 
 ### Compress File
 
@@ -85,7 +85,7 @@ lz4 -k file.txt
 
 ---
 
-## ⚙️ Compression Options
+## Compression Options
 
 ### Compression Level
 
@@ -115,7 +115,7 @@ unlz4 file.txt.lz4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### lz4 Not Found
 
@@ -131,13 +131,13 @@ sudo pacman -S lz4
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lz4 usage, file compression, and decompression for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[gzip Guide](Linux-gzip-Guide)** - gzip compression
 - **[zstd Guide](Linux-zstd-Guide)** - zstd compression

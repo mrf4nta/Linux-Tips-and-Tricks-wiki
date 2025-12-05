@@ -1,10 +1,10 @@
-# 🔧 CachyOS Cachy Chroot Guide
+# CachyOS Cachy Chroot Guide
 
 Complete beginner-friendly guide to using cachy-chroot on CachyOS for system maintenance, recovery, and advanced operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Chroot](#understanding-chroot)
 2. [What is cachy-chroot?](#what-is-cachy-chroot)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to using cachy-chroot on CachyOS for system mai
 
 ---
 
-## 🎯 Understanding Chroot
+## Understanding Chroot
 
 ### What is Chroot?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to using cachy-chroot on CachyOS for system mai
 
 ---
 
-## 🔧 What is cachy-chroot?
+## What is cachy-chroot?
 
 ### CachyOS Chroot Tool
 
@@ -56,7 +56,7 @@ Complete beginner-friendly guide to using cachy-chroot on CachyOS for system mai
 
 ---
 
-## 📦 Installing cachy-chroot
+## Installing cachy-chroot
 
 ### Installation
 
@@ -77,7 +77,7 @@ sudo pacman -S cachy-chroot
 
 ---
 
-## 🚀 Basic Usage
+## Basic Usage
 
 ### Entering Chroot
 
@@ -118,7 +118,7 @@ exit
 
 ---
 
-## 💡 Common Use Cases
+## Common Use Cases
 
 ### System Repair
 
@@ -182,7 +182,7 @@ exit
 
 ---
 
-## 🔨 Advanced Operations
+## Advanced Operations
 
 ### Custom Chroot Setup
 
@@ -220,7 +220,7 @@ sudo cachy-chroot --network
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Chroot Not Working
 
@@ -268,7 +268,7 @@ sudo chmod 755 /mnt
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Tools Guide](CachyOS-Tools-Guide)** - System tools overview
 - **[CachyOS System Maintenance](CachyOS-System-Maintenance)** - System maintenance
@@ -276,7 +276,7 @@ sudo chmod 755 /mnt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

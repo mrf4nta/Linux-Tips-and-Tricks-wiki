@@ -1,10 +1,10 @@
-# 📦 Linux Node.js Guide
+# Linux Node.js Guide
 
 Complete beginner-friendly guide to Node.js on Linux, covering Arch Linux, CachyOS, and other distributions including installation, npm, and JavaScript development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Node.js Installation](#nodejs-installation)
 2. [npm Package Management](#npm-package-management)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to Node.js on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 Node.js Installation
+## Node.js Installation
 
 ### Install Node.js
 
@@ -51,7 +51,7 @@ npm --version
 
 ---
 
-## 📦 npm Package Management
+## npm Package Management
 
 ### Install Packages
 
@@ -85,7 +85,7 @@ npm update
 
 ---
 
-## 💻 Node.js Development
+## Node.js Development
 
 ### Create Project
 
@@ -116,7 +116,7 @@ npm test
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Node.js Not Found
 
@@ -144,13 +144,13 @@ npm config set prefix '~/.npm-global'
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Node.js installation, npm usage, and development setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

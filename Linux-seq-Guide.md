@@ -1,10 +1,10 @@
-# 🔢 Linux seq Guide
+# Linux seq Guide
 
 Complete beginner-friendly guide to seq on Linux, covering Arch Linux, CachyOS, and other distributions including number sequences, range generation, and loop counters.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [seq Basics](#seq-basics)
 2. [Number Sequences](#number-sequences)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to seq on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🔢 seq Basics
+## seq Basics
 
 ### Generate Sequence
 
@@ -45,7 +45,7 @@ seq 1 5
 
 ---
 
-## 📊 Number Sequences
+## Number Sequences
 
 ### Custom Range
 
@@ -71,7 +71,7 @@ seq 5 1
 
 ---
 
-## 📈 Step Size
+## Step Size
 
 ### Increment
 
@@ -98,7 +98,7 @@ seq 0 0.5 2
 
 ---
 
-## 🎨 Formatting
+## Formatting
 
 ### Separator
 
@@ -126,7 +126,7 @@ seq -f "file%02g.txt" 1 5
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### seq Not Found
 
@@ -142,13 +142,13 @@ which seq
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered seq usage, number sequences, and range generation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[for Loops](Linux-Loops-Guide)** - Loop constructs

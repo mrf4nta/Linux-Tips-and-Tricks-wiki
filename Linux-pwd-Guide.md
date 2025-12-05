@@ -1,10 +1,10 @@
-# 📍 Linux pwd Guide
+# Linux pwd Guide
 
 Complete beginner-friendly guide to pwd on Linux, covering Arch Linux, CachyOS, and other distributions including showing current directory, absolute paths, and directory information.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding pwd](#understanding-pwd)
 2. [pwd Basics](#pwd-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to pwd on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding pwd
+## Understanding pwd
 
 ### What is pwd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to pwd on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📍 pwd Basics
+## pwd Basics
 
 ### Show Current Directory
 
@@ -60,7 +60,7 @@ pwd -L
 
 ---
 
-## 📊 Path Information
+## Path Information
 
 ### In Scripts
 
@@ -85,7 +85,7 @@ cd "$DIR"
 
 ---
 
-## 💡 Practical Examples
+## Practical Examples
 
 ### Navigation Helper
 
@@ -104,7 +104,7 @@ pwd
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### pwd Not Found
 
@@ -121,13 +121,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pwd usage, current directory display, and path information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cd Guide](Linux-cd-Guide)** - Change directory
 - **[ls Guide](Linux-ls-Guide)** - List files

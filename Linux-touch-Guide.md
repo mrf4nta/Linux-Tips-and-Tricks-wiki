@@ -1,10 +1,10 @@
-# 📝 Linux touch Guide
+# Linux touch Guide
 
 Complete beginner-friendly guide to touch on Linux, covering Arch Linux, CachyOS, and other distributions including creating files, updating timestamps, and file management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding touch](#understanding-touch)
 2. [touch Basics](#touch-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to touch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding touch
+## Understanding touch
 
 ### What is touch?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to touch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📝 touch Basics
+## touch Basics
 
 ### Create File
 
@@ -60,7 +60,7 @@ touch existing-file.txt
 
 ---
 
-## 📄 Creating Files
+## Creating Files
 
 ### With Path
 
@@ -112,7 +112,7 @@ touch -r reference.txt file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -128,13 +128,13 @@ sudo touch /path/to/file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered touch usage, file creation, and timestamp management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ls Guide](Linux-ls-Guide)** - List files
 - **[File Management](Linux-Filesystem-Management)** - Filesystem management

@@ -1,10 +1,10 @@
-# 🆔 Linux blkid Guide
+# Linux blkid Guide
 
 Complete beginner-friendly guide to blkid on Linux, covering Arch Linux, CachyOS, and other distributions including block device identification, UUID lookup, and filesystem information.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding blkid](#understanding-blkid)
 2. [blkid Basics](#blkid-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to blkid on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding blkid
+## Understanding blkid
 
 ### What is blkid?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to blkid on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🆔 blkid Basics
+## blkid Basics
 
 ### List All Devices
 
@@ -59,7 +59,7 @@ sudo blkid /dev/sda1
 
 ---
 
-## 📊 Device Information
+## Device Information
 
 ### UUID Only
 
@@ -85,7 +85,7 @@ sudo blkid -s LABEL /dev/sda1
 
 ---
 
-## 🏷️ UUID and Labels
+## UUID and Labels
 
 ### All Fields
 
@@ -112,7 +112,7 @@ sudo blkid -p /dev/sda1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### blkid Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S util-linux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered blkid usage, device identification, and filesystem information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[lsblk Guide](Linux-lsblk-Guide)** - List block devices
 - **[mount Guide](Linux-mount-Guide)** - Mounting devices

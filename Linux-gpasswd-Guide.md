@@ -1,10 +1,10 @@
-# 👥 Linux gpasswd Guide
+# Linux gpasswd Guide
 
 Complete beginner-friendly guide to gpasswd on Linux, covering Arch Linux, CachyOS, and other distributions including group password management, adding/removing members, and group administration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding gpasswd](#understanding-gpasswd)
 2. [Group Passwords](#group-passwords)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to gpasswd on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding gpasswd
+## Understanding gpasswd
 
 ### What is gpasswd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to gpasswd on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🔑 Group Passwords
+## Group Passwords
 
 ### Set Group Password
 
@@ -60,7 +60,7 @@ sudo gpasswd -r groupname
 
 ---
 
-## 👥 Managing Members
+## Managing Members
 
 ### Add Member
 
@@ -97,7 +97,7 @@ sudo gpasswd -M user1,user2,user3 groupname
 
 ---
 
-## 👨‍💼 Group Administration
+## ‍ Group Administration
 
 ### Add Administrator
 
@@ -123,7 +123,7 @@ sudo gpasswd -A "" groupname
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### gpasswd Errors
 
@@ -142,13 +142,13 @@ sudo -l
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered gpasswd usage, group password management, and member administration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[groupadd Guide](Linux-groupadd-Guide)** - Group creation
 - **[User and Groups](Linux-User-Groups)** - User management

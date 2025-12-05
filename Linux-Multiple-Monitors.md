@@ -1,10 +1,10 @@
-# 🖥️ Linux Multiple Monitors Guide
+# Linux Multiple Monitors Guide
 
 Complete beginner-friendly guide to multiple monitor setup on Linux, covering Arch Linux, CachyOS, and other distributions including X11 and Wayland configuration, display arrangement, and multi-monitor troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [X11 Multi-Monitor](#x11-multi-monitor)
 2. [Wayland Multi-Monitor](#wayland-multi-monitor)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to multiple monitor setup on Linux, covering Ar
 
 ---
 
-## 🖼️ X11 Multi-Monitor
+## X11 Multi-Monitor
 
 ### xrandr
 
@@ -56,7 +56,7 @@ arandr
 
 ---
 
-## 🎨 Wayland Multi-Monitor
+## Wayland Multi-Monitor
 
 ### GNOME
 
@@ -95,7 +95,7 @@ systemsettings5
 
 ---
 
-## 📐 Display Arrangement
+## Display Arrangement
 
 ### Set Primary Display
 
@@ -129,7 +129,7 @@ xrandr --output HDMI-1 --rotate left
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Display Not Detected
 
@@ -157,13 +157,13 @@ xrandr
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered multiple monitor setup for Arch Linux, CachyOS, and other distributions, including X11, Wayland, and display arrangement.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - Display servers
 - **[Graphics Drivers](Linux-Graphics-Drivers)** - GPU setup

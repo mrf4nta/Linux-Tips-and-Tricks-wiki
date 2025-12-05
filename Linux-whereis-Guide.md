@@ -1,10 +1,10 @@
-# 🔍 Linux whereis Guide
+# Linux whereis Guide
 
 Complete beginner-friendly guide to whereis on Linux, covering Arch Linux, CachyOS, and other distributions including finding binaries, source files, and manual pages.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding whereis](#understanding-whereis)
 2. [whereis Basics](#whereis-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to whereis on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding whereis
+## Understanding whereis
 
 ### What is whereis?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to whereis on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🔍 whereis Basics
+## whereis Basics
 
 ### Find Command
 
@@ -60,7 +60,7 @@ whereis ls cat grep
 
 ---
 
-## 📁 Finding Files
+## Finding Files
 
 ### Specific Types
 
@@ -86,7 +86,7 @@ whereis -m ls
 
 ---
 
-## 📚 File Types
+## File Types
 
 ### All Types
 
@@ -112,7 +112,7 @@ whereis -s ls
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### whereis Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S util-linux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered whereis usage, file location, and file type finding for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[which Guide](Linux-which-Guide)** - Find commands in PATH
 - **[locate Guide](Linux-locate-Guide)** - Find files by name

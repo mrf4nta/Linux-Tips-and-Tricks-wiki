@@ -646,32 +646,32 @@ find /path -name "*.txt" -exec cmd {} \;  # Execute command
 This guide covered:
 
 1. **Basic Usage:**
-   - Searching directories
-   - Limiting depth
+- Searching directories
+- Limiting depth
 
 2. **Finding by Name:**
-   - Exact names and patterns
-   - Case-insensitive search
+- Exact names and patterns
+- Case-insensitive search
 
 3. **Finding by Type:**
-   - Files, directories, links
+- Files, directories, links
 
 4. **Finding by Size:**
-   - Larger/smaller than, exact size
+- Larger/smaller than, exact size
 
 5. **Finding by Time:**
-   - Modification and access time
-   - Days and minutes
+- Modification and access time
+- Days and minutes
 
 6. **Finding by Permissions:**
-   - Specific permissions
-   - Executable/readable files
+- Specific permissions
+- Executable/readable files
 
 7. **Combining Criteria:**
-   - AND, OR, NOT operators
+- AND, OR, NOT operators
 
 8. **Actions:**
-   - Print, list, execute, delete
+- Print, list, execute, delete
 
 **Next Steps:**
 - Practice with safe searches first

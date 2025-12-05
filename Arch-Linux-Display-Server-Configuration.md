@@ -1,10 +1,10 @@
-# 🖥️ Arch Linux Display Server Configuration Guide
+# Arch Linux Display Server Configuration Guide
 
 Complete beginner-friendly guide to display servers on Arch Linux, including X11 vs Wayland comparison, switching between them, and configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Display Servers](#understanding-display-servers)
 2. [X11 Configuration](#x11-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to display servers on Arch Linux, including X11
 
 ---
 
-## 🎯 Understanding Display Servers
+## Understanding Display Servers
 
 ### X11 vs Wayland
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to display servers on Arch Linux, including X11
 
 ---
 
-## 🖼️ X11 Configuration
+## X11 Configuration
 
 ### Install X11
 
@@ -60,7 +60,7 @@ sudo vim /etc/X11/xorg.conf
 
 ---
 
-## 🎨 Wayland Configuration
+## Wayland Configuration
 
 ### Install Wayland
 
@@ -94,7 +94,7 @@ vim ~/.config/hypr/hyprland.conf
 
 ---
 
-## 🔄 Switching Display Servers
+## Switching Display Servers
 
 ### Switch at Login
 
@@ -117,7 +117,7 @@ loginctl show-session $(loginctl | grep $(whoami) | awk '{print $1}') -p Type
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Display Issues
 
@@ -142,13 +142,13 @@ sudo pacman -S xf86-video-amdgpu
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered X11 and Wayland configuration, switching, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop setup
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup

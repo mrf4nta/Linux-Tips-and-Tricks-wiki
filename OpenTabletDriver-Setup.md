@@ -43,7 +43,7 @@ OpenTabletDriver consists of two main components:
    ```
 
 2. **Using the latest development build** (if you need the newest device configurations)
-   - Download from: [OpenTabletDriver GitHub Releases](https://github.com/OpenTabletDriver/OpenTabletDriver/releases)
+- Download from: [OpenTabletDriver GitHub Releases](https://github.com/OpenTabletDriver/OpenTabletDriver/releases)
 
 ### Enabling the Systemd User Service
 
@@ -171,7 +171,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
    ```bash
    lsmod | grep wacom
    ```
-   If it shows output, the blacklist didn't work. Check the blacklist file:
+If it shows output, the blacklist didn't work. Check the blacklist file:
    ```bash
    cat /etc/modprobe.d/blacklist.conf | grep wacom
    ```
@@ -180,7 +180,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
    ```bash
    systemctl --user status opentabletdriver.service
    ```
-   If it's not running, start it:
+If it's not running, start it:
    ```bash
    systemctl --user start opentabletdriver.service
    ```
@@ -229,16 +229,16 @@ sudo reboot
 **Diagnostic steps:**
 
 1. **Check if the tablet is detected in OTD GUI:**
-   - Launch `opentabletdriver`
-   - Check if your tablet appears in the device list
+- Launch `opentabletdriver`
+- Check if your tablet appears in the device list
 
 2. **Check pressure sensitivity settings:**
-   - In OTD GUI, go to your tablet's settings
-   - Verify pressure sensitivity is enabled and configured
+- In OTD GUI, go to your tablet's settings
+- Verify pressure sensitivity is enabled and configured
 
 3. **Test in applications:**
-   - Some applications require specific APIs (Windows Ink, etc.)
-   - Check application settings for tablet/pen input configuration
+- Some applications require specific APIs (Windows Ink, etc.)
+- Check application settings for tablet/pen input configuration
 
 **Solutions:**
 
@@ -434,13 +434,13 @@ opentabletdriver
 **Diagnostic steps:**
 
 1. **Check OTD GUI pressure settings:**
-   - Launch `opentabletdriver`
-   - Navigate to your tablet's settings
-   - Check pressure sensitivity configuration
+- Launch `opentabletdriver`
+- Navigate to your tablet's settings
+- Check pressure sensitivity configuration
 
 2. **Test in drawing applications:**
-   - Try Krita, GIMP, or Inkscape
-   - Check if pressure works in these applications
+- Try Krita, GIMP, or Inkscape
+- Check if pressure works in these applications
 
 **Solutions:**
 
@@ -456,14 +456,14 @@ opentabletdriver
 **Solutions:**
 
 1. **Configure tablet area in OTD GUI:**
-   - Launch `opentabletdriver`
-   - Go to your tablet's settings
-   - Adjust tablet area mapping
-   - Configure screen mapping if using multiple monitors
+- Launch `opentabletdriver`
+- Go to your tablet's settings
+- Adjust tablet area mapping
+- Configure screen mapping if using multiple monitors
 
 2. **Calibrate tablet:**
-   - Use OTD's calibration tools
-   - Match tablet area to screen area
+- Use OTD's calibration tools
+- Match tablet area to screen area
 
 ### Model-Specific Notes
 
@@ -600,12 +600,12 @@ Kamvas tablets are display tablets that require:
 **Diagnostic:**
 
 1. **Check OTD GUI:**
-   - Launch `opentabletdriver`
-   - Verify pressure sensitivity is configured
+- Launch `opentabletdriver`
+- Verify pressure sensitivity is configured
 
 2. **Test in applications:**
-   - Try Krita, GIMP, or other drawing software
-   - Check application pressure settings
+- Try Krita, GIMP, or other drawing software
+- Check application pressure settings
 
 **Solutions:**
 
@@ -625,8 +625,8 @@ Kamvas tablets are display tablets that require:
    ```
 
 2. **Check if buttons are detected:**
-   - Look for button configuration options in OTD GUI
-   - Some models may need manual button mapping
+- Look for button configuration options in OTD GUI
+- Some models may need manual button mapping
 
 **Solutions:**
 
@@ -1040,8 +1040,8 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
    ```
 
 2. **Check for interference:**
-   - Move tablet away from other USB devices
-   - Try different USB port
+- Move tablet away from other USB devices
+- Try different USB port
 
 **Solutions:**
 
@@ -1150,7 +1150,7 @@ cat /etc/udev/rules.d/*tablet* 2>/dev/null
    # For Wacom:
    lsmod | grep wacom
    ```
-   (Should return nothing if properly blacklisted)
+(Should return nothing if properly blacklisted)
 
 3. Enable and start the OTD service:
    ```bash
@@ -1218,9 +1218,9 @@ cat /etc/udev/rules.d/*tablet* 2>/dev/null
 ### Wayland (GNOME, KDE, Sway, etc.)
 
 On Wayland, OpenTabletDriver handles tablet mapping internally. This means:
-- ✅ Rotation works via OTD settings
-- ✅ Area mapping works via OTD settings
-- ✅ Button binds work via OTD settings
+- Rotation works via OTD settings
+- Area mapping works via OTD settings
+- Button binds work via OTD settings
 
 **Important**: Even on Wayland, you still need to blacklist conflicting kernel modules. Desktop portals or compositors shouldn't interfere if OTD properly owns the device.
 

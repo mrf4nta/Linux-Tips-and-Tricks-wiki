@@ -1,10 +1,10 @@
-# 📋 Arch Linux General Recommendations
+# Arch Linux General Recommendations
 
 Complete beginner-friendly guide to general recommendations for Arch Linux, covering essential post-installation steps, system maintenance, and best practices.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [System Maintenance](#system-maintenance)
 2. [Package Management Best Practices](#package-management-best-practices)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to general recommendations for Arch Linux, cove
 
 ---
 
-## 🔧 System Maintenance
+## System Maintenance
 
 ### Regular Updates
 
@@ -44,7 +44,7 @@ sudo pacman -Sc
 
 ---
 
-## 📦 Package Management Best Practices
+## Package Management Best Practices
 
 ### Use Official Repositories First
 
@@ -71,7 +71,7 @@ sudo pacman -Sc
 
 ---
 
-## 🔄 System Updates
+## System Updates
 
 ### Update Frequency
 
@@ -99,7 +99,7 @@ sudo pacman -Syu
 
 ---
 
-## 💾 Backup Strategy
+## Backup Strategy
 
 ### Regular Backups
 
@@ -124,7 +124,7 @@ sudo pacman -Syu
 
 ---
 
-## 🔒 Security Recommendations
+## Security Recommendations
 
 ### Firewall
 
@@ -152,7 +152,7 @@ sudo systemctl enable --now firewalld
 
 ---
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### System Services
 
@@ -177,7 +177,7 @@ sudo systemctl disable service-name
 
 ---
 
-## 🆘 Troubleshooting Resources
+## Troubleshooting Resources
 
 ### Official Resources
 
@@ -204,13 +204,13 @@ systemctl status
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered general recommendations for maintaining and optimizing your Arch Linux system.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Post-Installation Guide](Arch-Linux-Post-Installation)** - Essential setup
 - **[Package Management](Arch-Linux-Package-Management)** - Package management

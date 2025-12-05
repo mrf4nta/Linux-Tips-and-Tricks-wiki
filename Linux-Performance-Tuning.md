@@ -1,10 +1,10 @@
-# ⚡ Linux Performance Tuning Guide
+# Linux Performance Tuning Guide
 
 Complete beginner-friendly guide to performance tuning on Linux, covering Arch Linux, CachyOS, and other distributions including CPU optimization, memory management, I/O optimization, kernel parameters, and system tweaks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [CPU Optimization](#cpu-optimization)
 2. [Memory Management](#memory-management)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to performance tuning on Linux, covering Arch L
 
 ---
 
-## 🚀 CPU Optimization
+## CPU Optimization
 
 ### CPU Governor
 
@@ -44,7 +44,7 @@ taskset -c 0,1 command
 
 ---
 
-## 💾 Memory Management
+## Memory Management
 
 ### Swappiness
 
@@ -75,7 +75,7 @@ echo "never" | sudo tee /sys/kernel/mm/transparent_hugepage/enabled
 
 ---
 
-## 💿 I/O Optimization
+## I/O Optimization
 
 ### I/O Scheduler
 
@@ -94,7 +94,7 @@ echo noop | sudo tee /sys/block/sda/queue/scheduler
 
 ---
 
-## ⚙️ Kernel Parameters
+## Kernel Parameters
 
 ### Edit Kernel Parameters
 
@@ -119,7 +119,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🔧 System Tweaks
+## System Tweaks
 
 ### sysctl Tweaks
 
@@ -141,7 +141,7 @@ kernel.sched_migration_cost_ns=5000000
 
 ---
 
-## 🚀 CachyOS Performance Benefits
+## CachyOS Performance Benefits
 
 ### BORE Scheduler
 
@@ -169,7 +169,7 @@ kernel.sched_migration_cost_ns=5000000
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Performance Issues
 
@@ -188,13 +188,13 @@ iostat
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered performance tuning for Arch Linux, CachyOS, and other distributions, including CPU, memory, I/O optimization, and CachyOS-specific benefits.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[CachyOS Performance Guide](CachyOS-Performance-Guide)** - CachyOS optimizations
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - CachyOS tweaks

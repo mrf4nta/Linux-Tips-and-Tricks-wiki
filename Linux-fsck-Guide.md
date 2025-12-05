@@ -1,10 +1,10 @@
-# 🔧 Linux fsck Guide
+# Linux fsck Guide
 
 Complete beginner-friendly guide to fsck on Linux, covering Arch Linux, CachyOS, and other distributions including filesystem checking, filesystem repair, and disk maintenance.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding fsck](#understanding-fsck)
 2. [fsck Basics](#fsck-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to fsck on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding fsck
+## Understanding fsck
 
 ### What is fsck?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to fsck on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🔧 fsck Basics
+## fsck Basics
 
 ### Check Filesystem
 
@@ -59,7 +59,7 @@ sudo fsck -a /dev/sda1
 
 ---
 
-## 🔍 Checking Filesystems
+## Checking Filesystems
 
 ### Dry Run
 
@@ -85,7 +85,7 @@ sudo fsck -v /dev/sda1
 
 ---
 
-## 🔧 Repairing Filesystems
+## Repairing Filesystems
 
 ### Force Check
 
@@ -111,7 +111,7 @@ sudo fsck /dev/sda1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Unmount First
 
@@ -127,13 +127,13 @@ sudo fsck /dev/sda1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fsck usage, filesystem checking, and repair for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[mount Guide](Linux-mount-Guide)** - Mounting filesystems
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup

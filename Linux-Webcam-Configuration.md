@@ -1,10 +1,10 @@
-# 📹 Linux Webcam Configuration Guide
+# Linux Webcam Configuration Guide
 
 Complete beginner-friendly guide to webcam configuration on Linux, covering Arch Linux, CachyOS, and other distributions including webcam detection, testing, and webcam applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Webcam Detection](#webcam-detection)
 2. [Testing Webcam](#testing-webcam)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to webcam configuration on Linux, covering Arch
 
 ---
 
-## 🔍 Webcam Detection
+## Webcam Detection
 
 ### Check Webcam
 
@@ -32,7 +32,7 @@ dmesg | grep -i video
 
 ---
 
-## 🧪 Testing Webcam
+## Testing Webcam
 
 ### v4l2
 
@@ -66,7 +66,7 @@ ffmpeg -f v4l2 -i /dev/video0 -t 10 output.mp4
 
 ---
 
-## 📱 Webcam Applications
+## Webcam Applications
 
 ### Cheese
 
@@ -94,7 +94,7 @@ guvcview
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Webcam Not Detected
 
@@ -124,13 +124,13 @@ sudo usermod -aG video username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered webcam configuration for Arch Linux, CachyOS, and other distributions, including detection, testing, and applications.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[Multimedia](Linux-Multimedia)** - Media applications

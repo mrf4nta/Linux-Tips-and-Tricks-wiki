@@ -1,10 +1,10 @@
-# ⌨️ CachyOS Desktop Environment Keybinds Guide
+# ⌨ CachyOS Desktop Environment Keybinds Guide
 
 Complete beginner-friendly guide to keyboard shortcuts and keybinds for desktop environments available on CachyOS.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Keybinds](#understanding-keybinds)
 2. [KDE Plasma Keybinds](#kde-plasma-keybinds)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to keyboard shortcuts and keybinds for desktop 
 
 ---
 
-## 🎯 Understanding Keybinds
+## Understanding Keybinds
 
 ### What are Keybinds?
 
@@ -44,7 +44,7 @@ Complete beginner-friendly guide to keyboard shortcuts and keybinds for desktop 
 
 ---
 
-## 🎨 KDE Plasma Keybinds
+## KDE Plasma Keybinds
 
 ### What is KDE Plasma?
 
@@ -191,7 +191,7 @@ Complete beginner-friendly guide to keyboard shortcuts and keybinds for desktop 
 
 ---
 
-## 🎨 GNOME Keybinds
+## GNOME Keybinds
 
 ### What is GNOME?
 
@@ -342,7 +342,7 @@ dconf-editor
 
 ---
 
-## 🎨 XFCE Keybinds
+## XFCE Keybinds
 
 ### What is XFCE?
 
@@ -459,7 +459,7 @@ dconf-editor
 
 ---
 
-## 🎨 i3 Window Manager Keybinds
+## i3 Window Manager Keybinds
 
 ### What is i3?
 
@@ -499,19 +499,19 @@ dconf-editor
 
 **Super + H/J/K/L**
 - **What it does**: Navigate windows
-  - `H`: Focus left
-  - `J`: Focus down
-  - `K`: Focus up
-  - `L`: Focus right
+- `H`: Focus left
+- `J`: Focus down
+- `K`: Focus up
+- `L`: Focus right
 - **Use case**: Move between windows
 - **Tip**: Vim-style navigation
 
 **Super + Shift + H/J/K/L**
 - **What it does**: Move window
-  - `H`: Move left
-  - `J`: Move down
-  - `K`: Move up
-  - `L`: Move right
+- `H`: Move left
+- `J`: Move down
+- `K`: Move up
+- `L`: Move right
 - **Use case**: Rearrange windows
 - **Tip**: Changes window layout
 
@@ -595,7 +595,7 @@ bindsym $mod+d exec dmenu_run
 
 ---
 
-## 🎨 Wayfire Keybinds
+## Wayfire Keybinds
 
 ### What is Wayfire?
 
@@ -657,7 +657,7 @@ nano ~/.config/wayfire.ini
 
 ---
 
-## 🔧 Customizing Keybinds
+## Customizing Keybinds
 
 ### General Tips
 
@@ -700,7 +700,7 @@ cp ~/.config/i3/config ~/.config/i3/config.backup
 
 ---
 
-## 🔄 Common Keybinds Across DEs
+## Common Keybinds Across DEs
 
 ### Universal Shortcuts
 
@@ -745,7 +745,7 @@ cp ~/.config/i3/config ~/.config/i3/config.backup
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - System overview
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE installation
@@ -756,7 +756,7 @@ cp ~/.config/i3/config ~/.config/i3/config.backup
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

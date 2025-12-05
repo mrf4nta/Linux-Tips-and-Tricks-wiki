@@ -1,10 +1,10 @@
-# 📢 Linux echo Guide
+# Linux echo Guide
 
 Complete beginner-friendly guide to echo on Linux, covering Arch Linux, CachyOS, and other distributions including text output, variable display, and shell scripting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding echo](#understanding-echo)
 2. [echo Basics](#echo-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to echo on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding echo
+## Understanding echo
 
 ### What is echo?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to echo on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📢 echo Basics
+## echo Basics
 
 ### Print Text
 
@@ -61,7 +61,7 @@ echo "$HOME"
 
 ---
 
-## ⚙️ echo Options
+## echo Options
 
 ### No Newline
 
@@ -89,7 +89,7 @@ echo -e "Line 1\nLine 2"
 
 ---
 
-## 💡 Practical Examples
+## Practical Examples
 
 ### In Scripts
 
@@ -116,7 +116,7 @@ echo "[$(date)] Debug message"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### echo Not Found
 
@@ -132,13 +132,13 @@ which echo
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered echo usage, text output, and scripting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting
 - **[printf Guide](Linux-printf-Guide)** - Formatted output

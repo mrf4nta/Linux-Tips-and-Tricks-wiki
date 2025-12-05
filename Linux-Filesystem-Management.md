@@ -1,10 +1,10 @@
-# 💾 Linux Filesystem Management Guide
+# Linux Filesystem Management Guide
 
 Complete beginner-friendly guide to managing filesystems on Linux, covering Arch Linux, CachyOS, and other distributions including ext4, btrfs, xfs, mounting, formatting, and filesystem optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Filesystems](#understanding-filesystems)
 2. [Common Filesystems](#common-filesystems)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to managing filesystems on Linux, covering Arch
 
 ---
 
-## 🎯 Understanding Filesystems
+## Understanding Filesystems
 
 ### What is a Filesystem?
 
@@ -37,7 +37,7 @@ Complete beginner-friendly guide to managing filesystems on Linux, covering Arch
 
 ---
 
-## 📁 Common Filesystems
+## Common Filesystems
 
 ### ext4
 
@@ -88,7 +88,7 @@ Complete beginner-friendly guide to managing filesystems on Linux, covering Arch
 
 ---
 
-## 🔨 Creating Filesystems
+## Creating Filesystems
 
 ### Format as ext4
 
@@ -128,7 +128,7 @@ sudo mkfs.xfs -L "MyData" /dev/sda1
 
 ---
 
-## 📂 Mounting Filesystems
+## Mounting Filesystems
 
 ### Manual Mount
 
@@ -159,7 +159,7 @@ sudo umount /dev/sda1
 
 ---
 
-## 📝 fstab Configuration
+## fstab Configuration
 
 ### Edit fstab
 
@@ -198,7 +198,7 @@ blkid
 
 ---
 
-## 🔧 Filesystem Maintenance
+## Filesystem Maintenance
 
 ### Check Filesystem
 
@@ -246,7 +246,7 @@ sudo btrfs filesystem resize 20G /mnt/data
 
 ---
 
-## ⚡ Filesystem Optimization
+## Filesystem Optimization
 
 ### ext4 Optimization
 
@@ -281,7 +281,7 @@ UUID=xxxx-xxxx  /mnt/data  btrfs  defaults,compress=zstd  0  2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Mount Errors
 
@@ -309,13 +309,13 @@ sudo chmod -R 755 /mnt/data
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered filesystem management for Arch Linux, CachyOS, and other distributions, including ext4, btrfs, xfs, mounting, and optimization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Btrfs Guide](Linux-BTRFS-Guide)** - Btrfs detailed guide
 - **[Disk Utilities](Linux-Disk-Utilities)** - Disk tools

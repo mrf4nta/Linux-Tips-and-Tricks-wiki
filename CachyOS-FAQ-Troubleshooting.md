@@ -4,7 +4,7 @@ This guide answers common questions about CachyOS and provides solutions to freq
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [General Questions](#general-questions)
 2. [Installation Questions](#installation-questions)
@@ -16,7 +16,7 @@ This guide answers common questions about CachyOS and provides solutions to freq
 
 ---
 
-## ❓ General Questions
+## General Questions
 
 ### What is CachyOS?
 
@@ -84,7 +84,7 @@ This guide answers common questions about CachyOS and provides solutions to freq
 
 ---
 
-## 💿 Installation Questions
+## Installation Questions
 
 ### What Are the System Requirements?
 
@@ -158,7 +158,7 @@ This guide answers common questions about CachyOS and provides solutions to freq
 
 ---
 
-## ⚡ Performance Questions
+## Performance Questions
 
 ### How Much Faster is CachyOS?
 
@@ -225,7 +225,7 @@ lscpu
 
 ---
 
-## 🖥️ Hardware Questions
+## Hardware Questions
 
 ### Does CachyOS Support My Graphics Card?
 
@@ -298,7 +298,7 @@ sudo pacman -S nvidia
 
 ---
 
-## 📦 Software Questions
+## Software Questions
 
 ### How Do I Install Software?
 
@@ -311,8 +311,8 @@ pacman -Ss package-name
 **What this command does:**
 - `pacman`: The package manager (no sudo needed for searching)
 - `-Ss`: Search in package database
-  - First `S`: Synchronize/search
-  - Second `s`: Search in all repositories
+- First `S`: Synchronize/search
+- Second `s`: Search in all repositories
 - `package-name`: What you're looking for (e.g., "firefox", "steam", "vlc")
 
 **Example:**
@@ -481,7 +481,7 @@ sudo pacman -Syu
 
 ---
 
-## 🔧 Troubleshooting Common Issues
+## Troubleshooting Common Issues
 
 ### System Won't Boot After Installation
 
@@ -493,21 +493,21 @@ sudo pacman -Syu
 **Solutions:**
 
 1. **Check boot order:**
-   - Verify hard drive is first
-   - Remove USB drive
+- Verify hard drive is first
+- Remove USB drive
 
 2. **Check BIOS/UEFI:**
-   - Enable UEFI boot (if UEFI installation)
-   - Disable Secure Boot (if causing issues)
+- Enable UEFI boot (if UEFI installation)
+- Disable Secure Boot (if causing issues)
 
 3. **Boot from USB and repair:**
-   - Boot from installation USB
-   - Mount your installation
-   - Reinstall bootloader if needed
+- Boot from installation USB
+- Mount your installation
+- Reinstall bootloader if needed
 
 4. **Check partitions:**
-   - Verify partitions exist
-   - Check filesystem integrity
+- Verify partitions exist
+- Check filesystem integrity
 
 **See [CachyOS Installation Guide](CachyOS-Installation-Guide)** troubleshooting section.
 
@@ -521,8 +521,8 @@ sudo pacman -Syu
 **Solutions:**
 
 1. **Boot with safe graphics:**
-   - Select "Boot CachyOS (safe graphics)" from boot menu
-   - Or add `nomodeset` kernel parameter
+- Select "Boot CachyOS (safe graphics)" from boot menu
+- Or add `nomodeset` kernel parameter
 
 2. **Install correct drivers:**
    ```bash
@@ -536,8 +536,8 @@ sudo pacman -Syu
    ```
 
 4. **Try different display:**
-   - Different monitor
-   - Different video port
+- Different monitor
+- Different video port
 
 ### Internet Not Working
 
@@ -606,8 +606,8 @@ sudo pacman -Syu
    ```
 
 4. **Configure audio:**
-   - Use audio settings in desktop environment
-   - Or use `alsamixer` in terminal
+- Use audio settings in desktop environment
+- Or use `alsamixer` in terminal
 
 ### Slow Performance
 
@@ -619,8 +619,8 @@ sudo pacman -Syu
 **Solutions:**
 
 1. **Check CPU optimization:**
-   - Verify you're using correct optimization level
-   - Check CPU supports optimizations
+- Verify you're using correct optimization level
+- Check CPU supports optimizations
 
 2. **Check disk:**
    ```bash
@@ -640,9 +640,9 @@ sudo pacman -Syu
    ```
 
 5. **Check for resource hogs:**
-   - Close unnecessary applications
-   - Check startup programs
-   - Monitor system resources
+- Close unnecessary applications
+- Check startup programs
+- Monitor system resources
 
 ### Package Installation Fails
 
@@ -672,8 +672,8 @@ sudo pacman -Syu
 4. **Check internet connection**
 
 5. **Try different mirror:**
-   - Edit `/etc/pacman.d/mirrorlist`
-   - Or use `reflector` to update mirrors
+- Edit `/etc/pacman.d/mirrorlist`
+- Or use `reflector` to update mirrors
 
 ### Can't Log In
 
@@ -685,13 +685,13 @@ sudo pacman -Syu
 **Solutions:**
 
 1. **Check keyboard layout:**
-   - Verify correct layout
-   - Check Caps Lock
+- Verify correct layout
+- Check Caps Lock
 
 2. **Reset password (advanced):**
-   - Boot from USB
-   - Mount installation
-   - Change password in chroot
+- Boot from USB
+- Mount installation
+- Change password in chroot
 
 3. **Check user account:**
    ```bash
@@ -708,7 +708,7 @@ sudo pacman -Syu
 
 ---
 
-## 💬 Getting Help
+## Getting Help
 
 ### Where Can I Get Help?
 
@@ -749,16 +749,16 @@ Tried: [list what you tried]
 **If you find a bug:**
 1. **Check if it's already reported**
 2. **Gather information:**
-   - System information
-   - Steps to reproduce
-   - Error messages
-   - Logs
+- System information
+- Steps to reproduce
+- Error messages
+- Logs
 3. **Report on GitHub** or forum
 4. **Be patient** - developers are volunteers
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Getting Started Guide](CachyOS-Getting-Started)** - Introduction and overview
 - **[CachyOS Installation Guide](CachyOS-Installation-Guide)** - Installation instructions
@@ -769,7 +769,7 @@ Tried: [list what you tried]
 
 ---
 
-## 📝 Summary
+## Summary
 
 This FAQ covered:
 

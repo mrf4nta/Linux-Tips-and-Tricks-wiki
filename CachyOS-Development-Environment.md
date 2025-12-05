@@ -1,10 +1,10 @@
-# 💻 CachyOS Development Environment Guide
+# CachyOS Development Environment Guide
 
 Complete beginner-friendly guide to setting up development environments on CachyOS, including programming languages, IDEs, build tools, and development workflows.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Development Environments](#understanding-development-environments)
 2. [Programming Languages](#programming-languages)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to setting up development environments on Cachy
 
 ---
 
-## 🎯 Understanding Development Environments
+## Understanding Development Environments
 
 ### What is a Development Environment?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to setting up development environments on Cachy
 
 ---
 
-## 📝 Programming Languages
+## Programming Languages
 
 ### Python
 
@@ -120,7 +120,7 @@ sudo pacman -S go
 
 ---
 
-## 📝 IDEs and Editors
+## IDEs and Editors
 
 ### Visual Studio Code
 
@@ -187,7 +187,7 @@ sudo pacman -S emacs
 
 ---
 
-## 🔨 Build Tools and Compilers
+## Build Tools and Compilers
 
 ### GCC/G++
 
@@ -239,7 +239,7 @@ sudo pacman -S meson
 
 ---
 
-## 📚 Version Control
+## Version Control
 
 ### Git
 
@@ -278,7 +278,7 @@ sudo pacman -S github-cli
 
 ---
 
-## 🛠️ Development Tools
+## Development Tools
 
 ### Debuggers
 
@@ -328,7 +328,7 @@ sudo pacman -S clang
 
 ---
 
-## 🐳 Container Development
+## Container Development
 
 ### Docker
 
@@ -366,7 +366,7 @@ sudo pacman -S podman
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Package Management](CachyOS-Package-Management)** - Package installation
 - **[CachyOS Virtualization Guide](CachyOS-Virtualization-Guide)** - Container setup
@@ -374,7 +374,7 @@ sudo pacman -S podman
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

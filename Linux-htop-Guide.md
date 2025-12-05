@@ -1,10 +1,10 @@
-# 📊 Linux htop Guide
+# Linux htop Guide
 
 Complete beginner-friendly guide to htop on Linux, covering Arch Linux, CachyOS, and other distributions including installation, process monitoring, and system resource tracking.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [htop Installation](#htop-installation)
 2. [htop Interface](#htop-interface)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to htop on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 htop Installation
+## htop Installation
 
 ### Install htop
 
@@ -51,7 +51,7 @@ htop -d 5  # 5 second delay
 
 ---
 
-## 🖥️ htop Interface
+## htop Interface
 
 ### Interface Layout
 
@@ -72,7 +72,7 @@ htop -d 5  # 5 second delay
 
 ---
 
-## ⚙️ htop Usage
+## htop Usage
 
 ### Navigation
 
@@ -96,7 +96,7 @@ htop -d 5  # 5 second delay
 
 ---
 
-## ⚡ Advanced Features
+## Advanced Features
 
 ### Tree View
 
@@ -116,7 +116,7 @@ htop -d 5  # 5 second delay
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### htop Not Starting
 
@@ -143,13 +143,13 @@ reset
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered htop installation, interface, and usage for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring
 - **[Process Management](Linux-Process-Management)** - Process management

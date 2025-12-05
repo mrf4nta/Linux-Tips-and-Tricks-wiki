@@ -1,10 +1,10 @@
-# 🌍 Linux localectl Guide
+# Linux localectl Guide
 
 Complete beginner-friendly guide to localectl on Linux, covering Arch Linux, CachyOS, and other distributions including locale configuration, keyboard layout, and system localization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding localectl](#understanding-localectl)
 2. [localectl Basics](#localectl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to localectl on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding localectl
+## Understanding localectl
 
 ### What is localectl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to localectl on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🌍 localectl Basics
+## localectl Basics
 
 ### View Status
 
@@ -62,7 +62,7 @@ localectl status
 
 ---
 
-## 🌐 Locale Configuration
+## Locale Configuration
 
 ### Set Locale
 
@@ -88,7 +88,7 @@ localectl list-locales
 
 ---
 
-## ⌨️ Keyboard Layout
+## ⌨ Keyboard Layout
 
 ### Set Keymap
 
@@ -114,7 +114,7 @@ localectl list-keymaps
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### localectl Not Found
 
@@ -130,13 +130,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered localectl usage, locale configuration, and keyboard setup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Locale and Language](Linux-Locale-and-Language)** - Locale guide
 - **[Input Devices](Linux-Input-Devices)** - Input device setup

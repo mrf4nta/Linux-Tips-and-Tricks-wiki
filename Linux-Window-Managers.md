@@ -1,10 +1,10 @@
-# ⌨️ Linux Window Managers Guide
+# ⌨ Linux Window Managers Guide
 
 Complete beginner-friendly guide to window managers on Linux, covering Arch Linux, CachyOS, and other distributions including i3, Awesome, bspwm, Sway, Wayfire, Qtile, Hyprland, and more.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Window Managers](#understanding-window-managers)
 2. [i3 Window Manager](#i3-window-manager)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to window managers on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding Window Managers
+## Understanding Window Managers
 
 ### What is a Window Manager?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to window managers on Linux, covering Arch Linu
 
 ---
 
-## 🪟 i3 Window Manager
+## i3 Window Manager
 
 ### Install i3
 
@@ -95,7 +95,7 @@ Super + Shift + R
 
 ---
 
-## 🎨 Awesome Window Manager
+## Awesome Window Manager
 
 ### Install Awesome
 
@@ -124,7 +124,7 @@ vim ~/.config/awesome/rc.lua
 
 ---
 
-## 📦 bspwm
+## bspwm
 
 ### Install bspwm
 
@@ -144,7 +144,7 @@ vim ~/.config/sxhkd/sxhkdrc
 
 ---
 
-## 🌊 Sway (Wayland)
+## Sway (Wayland)
 
 ### Install Sway
 
@@ -164,7 +164,7 @@ vim ~/.config/sway/config
 
 ---
 
-## 🎯 CachyOS-Specific Window Managers
+## CachyOS-Specific Window Managers
 
 ### Wayfire
 
@@ -240,7 +240,7 @@ yay -S hyprland-git
 
 ---
 
-## 🪟 Other Window Managers
+## Other Window Managers
 
 ### Openbox
 
@@ -271,7 +271,7 @@ make && sudo make install
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Window Manager Not Starting
 
@@ -299,13 +299,13 @@ Super + Shift + C
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered window managers for Arch Linux, CachyOS, and other distributions, including i3, Awesome, bspwm, Sway, and CachyOS-specific options like Wayfire, Qtile, and Niri.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop environments
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - X11 vs Wayland

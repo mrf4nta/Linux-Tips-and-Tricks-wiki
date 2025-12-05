@@ -1,10 +1,10 @@
-# 🌐 Linux Web Browsers Guide
+# Linux Web Browsers Guide
 
 Complete beginner-friendly guide to web browsers on Linux, covering Arch Linux, CachyOS, and other distributions including Firefox, Chromium, Chrome, and browser configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Firefox](#firefox)
 2. [Chromium](#chromium)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to web browsers on Linux, covering Arch Linux, 
 
 ---
 
-## 🦊 Firefox
+## Firefox
 
 ### Install Firefox
 
@@ -58,7 +58,7 @@ vim ~/.mozilla/firefox/profile.default/prefs.js
 
 ---
 
-## 🌐 Chromium
+## Chromium
 
 ### Install Chromium
 
@@ -125,7 +125,7 @@ google-chrome-stable
 
 ---
 
-## 🌐 Other Browsers
+## Other Browsers
 
 ### Brave
 
@@ -153,7 +153,7 @@ vivaldi
 
 ---
 
-## ⚙️ Browser Configuration
+## Browser Configuration
 
 ### Hardware Acceleration
 
@@ -169,7 +169,7 @@ chromium --enable-gpu-rasterization
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Browser Not Working
 
@@ -185,13 +185,13 @@ sudo pacman -S firefox
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered web browsers for Arch Linux, CachyOS, and other distributions, including Firefox, Chromium, Chrome, and configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration
 - **[Multimedia](Linux-Multimedia)** - Media playback

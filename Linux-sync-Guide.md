@@ -1,10 +1,10 @@
-# 💾 Linux sync Guide
+# Linux sync Guide
 
 Complete beginner-friendly guide to sync on Linux, covering Arch Linux, CachyOS, and other distributions including flushing buffers, data synchronization, and safe shutdown preparation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding sync](#understanding-sync)
 2. [sync Basics](#sync-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sync on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding sync
+## Understanding sync
 
 ### What is sync?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to sync on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 💾 sync Basics
+## sync Basics
 
 ### Flush Buffers
 
@@ -59,7 +59,7 @@ sync; sync; sync
 
 ---
 
-## 🔄 Buffer Flushing
+## Buffer Flushing
 
 ### Write Cached Data
 
@@ -85,7 +85,7 @@ sync /dev/sda1
 
 ---
 
-## 🔌 Safe Shutdown
+## Safe Shutdown
 
 ### Before Shutdown
 
@@ -113,7 +113,7 @@ sudo umount /mnt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### sync Not Found
 
@@ -129,13 +129,13 @@ which sync
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sync usage, buffer flushing, and data synchronization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[umount Guide](Linux-umount-Guide)** - Unmounting filesystems
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem operations

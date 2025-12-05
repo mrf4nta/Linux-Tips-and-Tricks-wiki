@@ -1,10 +1,10 @@
-# 🔨 Linux Kernel Compilation Guide
+# Linux Kernel Compilation Guide
 
 Complete beginner-friendly guide to kernel compilation on Linux, covering Arch Linux, CachyOS, and other distributions including downloading kernel source, configuring, compiling, and installing custom kernels.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Preparing for Compilation](#preparing-for-compilation)
 2. [Downloading Source](#downloading-source)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to kernel compilation on Linux, covering Arch L
 
 ---
 
-## 🛠️ Preparing for Compilation
+## Preparing for Compilation
 
 ### Install Tools
 
@@ -50,7 +50,7 @@ ls /usr/src/linux-headers-*
 
 ---
 
-## 📥 Downloading Source
+## Downloading Source
 
 ### Get Kernel Source
 
@@ -83,7 +83,7 @@ dnf download --source kernel
 
 ---
 
-## ⚙️ Configuring Kernel
+## Configuring Kernel
 
 ### Kernel Configuration
 
@@ -117,7 +117,7 @@ make olddefconfig
 
 ---
 
-## 🔨 Compiling Kernel
+## Compiling Kernel
 
 ### Build Kernel
 
@@ -144,7 +144,7 @@ sudo make modules_install
 
 ---
 
-## 📦 Installing Kernel
+## Installing Kernel
 
 ### Install Kernel
 
@@ -183,7 +183,7 @@ sudo grub2-mkconfig -o /boot/grub2/grub.cfg
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Compilation Errors
 
@@ -217,13 +217,13 @@ uname -r
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered kernel compilation for Arch Linux, CachyOS, and other distributions, including preparation, source download, configuration, compilation, and installation.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Kernel Management](Linux-Kernel-Management)** - Kernel management
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader

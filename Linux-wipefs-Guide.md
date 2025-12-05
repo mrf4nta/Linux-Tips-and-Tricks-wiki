@@ -1,10 +1,10 @@
-# 🧹 Linux wipefs Guide
+# Linux wipefs Guide
 
 Complete beginner-friendly guide to wipefs on Linux, covering Arch Linux, CachyOS, and other distributions including erasing filesystem signatures, cleaning devices, and partition cleanup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding wipefs](#understanding-wipefs)
 2. [wipefs Basics](#wipefs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to wipefs on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding wipefs
+## Understanding wipefs
 
 ### What is wipefs?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to wipefs on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🧹 wipefs Basics
+## wipefs Basics
 
 ### Show Signatures
 
@@ -59,7 +59,7 @@ sudo wipefs -a /dev/sda1
 
 ---
 
-## 🗑️ Erasing Signatures
+## Erasing Signatures
 
 ### Specific Type
 
@@ -85,7 +85,7 @@ sudo wipefs --backup /dev/sda1
 
 ---
 
-## 🧽 Device Cleanup
+## Device Cleanup
 
 ### All Signatures
 
@@ -111,7 +111,7 @@ sudo wipefs -af /dev/sda1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -127,13 +127,13 @@ sudo wipefs -a /dev/sda1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered wipefs usage, signature erasure, and device cleanup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fdisk Guide](Linux-fdisk-Guide)** - Partitioning
 - **[mkfs Guide](Linux-mkfs-Guide)** - Creating filesystems

@@ -1,10 +1,10 @@
-# 🎨 Arch Linux GNOME Guide
+# Arch Linux GNOME Guide
 
 Complete beginner-friendly guide to GNOME on Arch Linux, including installation, configuration, customization, extensions, and GNOME-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing GNOME](#installing-gnome)
 2. [GNOME Configuration](#gnome-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to GNOME on Arch Linux, including installation,
 
 ---
 
-## 📦 Installing GNOME
+## Installing GNOME
 
 ### Install GNOME
 
@@ -44,7 +44,7 @@ sudo systemctl start gdm
 
 ---
 
-## ⚙️ GNOME Configuration
+## GNOME Configuration
 
 ### GNOME Settings
 
@@ -75,7 +75,7 @@ gsettings set org.gnome.desktop.interface icon-theme 'Papirus'
 
 ---
 
-## 🔌 GNOME Extensions
+## GNOME Extensions
 
 ### Install Extension Manager
 
@@ -109,7 +109,7 @@ gnome-shell-extension-manager
 
 ---
 
-## 🎨 GNOME Customization
+## GNOME Customization
 
 ### GNOME Tweaks
 
@@ -144,7 +144,7 @@ sudo pacman -S papirus-icon-theme
 
 ---
 
-## 📱 GNOME Applications
+## GNOME Applications
 
 ### GNOME Apps
 
@@ -160,7 +160,7 @@ sudo pacman -S gnome-calculator gnome-calendar gnome-weather
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Extensions Not Working
 
@@ -188,13 +188,13 @@ gsettings set org.gnome.desktop.search-providers disable-external true
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered GNOME installation, configuration, extensions, customization, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Desktop Environments](Arch-Linux-Desktop-Environments)** - Desktop environments
 - **[Arch Linux Fonts and Themes](Arch-Linux-Fonts-and-Themes)** - Themes

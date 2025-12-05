@@ -1,10 +1,10 @@
-# 📦 Linux lsmod Guide
+# Linux lsmod Guide
 
 Complete beginner-friendly guide to lsmod on Linux, covering Arch Linux, CachyOS, and other distributions including listing kernel modules, module information, and driver management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding lsmod](#understanding-lsmod)
 2. [lsmod Basics](#lsmod-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to lsmod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding lsmod
+## Understanding lsmod
 
 ### What is lsmod?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to lsmod on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 lsmod Basics
+## lsmod Basics
 
 ### List Modules
 
@@ -58,7 +58,7 @@ lsmod
 
 ---
 
-## 📊 Module Information
+## Module Information
 
 ### Module Details
 
@@ -84,7 +84,7 @@ lsmod | grep module-name
 
 ---
 
-## 🔧 Module Management
+## Module Management
 
 ### Load Module
 
@@ -112,7 +112,7 @@ sudo rmmod module-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Module Not Found
 
@@ -128,13 +128,13 @@ lsmod | grep module-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered lsmod usage, module listing, and driver management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[modinfo Guide](Linux-modinfo-Guide)** - Module information
 - **[modprobe Guide](Linux-modprobe-Guide)** - Module management

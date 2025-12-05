@@ -727,7 +727,7 @@ Shows only active connections with processes.
    ```bash
    ss -tn
    ```
-   Look for high Recv-Q or Send-Q values.
+Look for high Recv-Q or Send-Q values.
 
 ---
 
@@ -797,39 +797,39 @@ sudo ss -tlnp | grep :80   # What's using port 80
 This guide covered:
 
 1. **Basic Commands:**
-   - Getting help and version info
-   - Viewing all connections
-   - Showing listening ports
+- Getting help and version info
+- Viewing all connections
+- Showing listening ports
 
 2. **Protocol Filtering:**
-   - TCP connections
-   - UDP connections
-   - Combined protocols
+- TCP connections
+- UDP connections
+- Combined protocols
 
 3. **Connection State Filtering:**
-   - Established connections
-   - Listening sockets
-   - All states
+- Established connections
+- Listening sockets
+- All states
 
 4. **Port Filtering:**
-   - Source ports
-   - Destination ports
-   - Port ranges
+- Source ports
+- Destination ports
+- Port ranges
 
 5. **Address Filtering:**
-   - Specific IPs
-   - Network ranges
+- Specific IPs
+- Network ranges
 
 6. **Statistics:**
-   - Summary statistics
-   - Extended information
-   - Memory and timer info
+- Summary statistics
+- Extended information
+- Memory and timer info
 
 7. **Troubleshooting Scenarios:**
-   - Port conflicts
-   - Service listening checks
-   - Network monitoring
-   - Security auditing
+- Port conflicts
+- Service listening checks
+- Network monitoring
+- Security auditing
 
 **Next Steps:**
 - Practice with common port numbers (22, 80, 443, 3306, etc.)

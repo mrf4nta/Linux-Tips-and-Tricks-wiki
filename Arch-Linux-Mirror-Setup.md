@@ -1,10 +1,10 @@
-# 🌍 Arch Linux Mirror Setup Guide
+# Arch Linux Mirror Setup Guide
 
 Complete beginner-friendly guide to mirror setup on Arch Linux, including mirror selection, mirror ranking, and mirror synchronization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Using Reflector](#using-reflector)
 2. [Manual Mirror Selection](#manual-mirror-selection)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to mirror setup on Arch Linux, including mirror
 
 ---
 
-## 🔄 Using Reflector
+## Using Reflector
 
 ### Install Reflector
 
@@ -44,7 +44,7 @@ sudo reflector --latest 10 --protocol https --sort rate --save /etc/pacman.d/mir
 
 ---
 
-## 📝 Manual Mirror Selection
+## Manual Mirror Selection
 
 ### Edit Mirrorlist
 
@@ -68,7 +68,7 @@ Server = https://mirror.example.com/archlinux/$repo/os/$arch
 
 ---
 
-## 📊 Mirror Ranking
+## Mirror Ranking
 
 ### Test Mirrors
 
@@ -84,7 +84,7 @@ rankmirrors -n 10 /etc/pacman.d/mirrorlist
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Slow Downloads
 
@@ -100,13 +100,13 @@ sudo pacman -Syu
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mirror setup, Reflector, manual selection, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Repository Configuration](Arch-Linux-Repository-Configuration)** - Repositories
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management

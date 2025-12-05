@@ -1,10 +1,10 @@
-# 🐘 Linux PostgreSQL Guide
+# Linux PostgreSQL Guide
 
 Complete beginner-friendly guide to PostgreSQL on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and database management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [PostgreSQL Installation](#postgresql-installation)
 2. [PostgreSQL Configuration](#postgresql-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to PostgreSQL on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 PostgreSQL Installation
+## PostgreSQL Installation
 
 ### Install PostgreSQL
 
@@ -57,7 +57,7 @@ sudo -u postgres psql
 
 ---
 
-## ⚙️ PostgreSQL Configuration
+## PostgreSQL Configuration
 
 ### Create User
 
@@ -81,7 +81,7 @@ sudo vim /var/lib/postgres/data/pg_hba.conf
 
 ---
 
-## 💾 Database Management
+## Database Management
 
 ### Connect to Database
 
@@ -112,7 +112,7 @@ SELECT * FROM users;
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### PostgreSQL Not Starting
 
@@ -131,13 +131,13 @@ ls -la /var/lib/postgres/data
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered PostgreSQL installation, configuration, and database management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Database Servers](Linux-Database-Servers)** - Database setup
 - **[Development Environment](Linux-Development-Environment)** - Development

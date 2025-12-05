@@ -1,10 +1,10 @@
-# ✍️ Linux Text Editors Guide
+# Linux Text Editors Guide
 
 Complete beginner-friendly guide to text editors on Linux, covering Arch Linux, CachyOS, and other distributions including Vim, Neovim, Emacs, VS Code, and text editor configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Terminal Editors](#terminal-editors)
 2. [GUI Editors](#gui-editors)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to text editors on Linux, covering Arch Linux, 
 
 ---
 
-## ⌨️ Terminal Editors
+## ⌨ Terminal Editors
 
 ### Vim
 
@@ -65,7 +65,7 @@ nano file.txt
 
 ---
 
-## 🖥️ GUI Editors
+## GUI Editors
 
 ### Visual Studio Code
 
@@ -105,7 +105,7 @@ atom
 
 ---
 
-## ⚙️ Editor Configuration
+## Editor Configuration
 
 ### Vim Configuration
 
@@ -127,7 +127,7 @@ vim ~/.config/nvim/init.vim
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Editor Not Working
 
@@ -143,13 +143,13 @@ sudo pacman -S vim
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered text editors for Arch Linux, CachyOS, and other distributions, including terminal and GUI editors.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[Terminal Emulators](Linux-Terminal-Emulators)** - Terminal setup

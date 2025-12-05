@@ -1,10 +1,10 @@
-# 🔊 Arch Linux Audio Configuration Guide
+# Arch Linux Audio Configuration Guide
 
 Complete beginner-friendly guide to configuring audio on Arch Linux, including PulseAudio, PipeWire, ALSA, and audio troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Audio Systems](#understanding-audio-systems)
 2. [PulseAudio Setup](#pulseaudio-setup)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring audio on Arch Linux, including P
 
 ---
 
-## 🎯 Understanding Audio Systems
+## Understanding Audio Systems
 
 ### Audio Stack
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to configuring audio on Arch Linux, including P
 
 ---
 
-## 🔊 PulseAudio Setup
+## PulseAudio Setup
 
 ### Install PulseAudio
 
@@ -99,7 +99,7 @@ set-default-source alsa_input.pci-0000_00_1f.3.analog-stereo
 
 ---
 
-## 🎵 PipeWire Setup
+## PipeWire Setup
 
 ### Install PipeWire
 
@@ -156,7 +156,7 @@ systemctl --user start pipewire pipewire-pulse
 
 ---
 
-## 🎤 ALSA Configuration
+## ALSA Configuration
 
 ### ALSA Basics
 
@@ -213,7 +213,7 @@ ctl.!default {
 
 ---
 
-## 🎧 Audio Device Management
+## Audio Device Management
 
 ### List Audio Devices
 
@@ -260,7 +260,7 @@ pactl move-sink-input input-index sink-name
 
 ---
 
-## 📻 Bluetooth Audio
+## Bluetooth Audio
 
 ### Install Bluetooth
 
@@ -322,7 +322,7 @@ systemctl --user restart pipewire pipewire-pulse
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Sound
 
@@ -405,7 +405,7 @@ aplay test.wav
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -426,7 +426,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Graphics Drivers](Arch-Linux-Graphics-Drivers)** - GPU setup
 - **[Arch Linux Hardware Configuration](Arch-Linux-Hardware-Configuration)** - More hardware

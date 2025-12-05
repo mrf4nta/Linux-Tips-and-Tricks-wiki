@@ -1,10 +1,10 @@
-# 📦 Linux install Guide
+# Linux install Guide
 
 Complete beginner-friendly guide to install on Linux, covering Arch Linux, CachyOS, and other distributions including file installation, copying with permissions, and system file management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [install Basics](#install-basics)
 2. [File Installation](#file-installation)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to install on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 install Basics
+## install Basics
 
 ### Copy File
 
@@ -40,7 +40,7 @@ install -m 755 script.sh /usr/local/bin/
 
 ---
 
-## 📄 File Installation
+## File Installation
 
 ### Install File
 
@@ -66,7 +66,7 @@ install -b file.txt /path/destination/
 
 ---
 
-## 📂 Directory Installation
+## Directory Installation
 
 ### Create Directory
 
@@ -92,7 +92,7 @@ install -d /path/to/tree/
 
 ---
 
-## 🔐 Permissions
+## Permissions
 
 ### Set Mode
 
@@ -119,7 +119,7 @@ install -o user -g group file.txt /path/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### install Not Found
 
@@ -135,13 +135,13 @@ which install
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered install usage, file installation, and system file management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cp Guide](Linux-cp-Guide)** - File copying
 - **[chmod Guide](Linux-chmod-chown-Guide)** - Permissions

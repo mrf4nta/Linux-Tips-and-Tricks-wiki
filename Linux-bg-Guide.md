@@ -1,10 +1,10 @@
-# ⏸️ Linux bg Guide
+# ⏸ Linux bg Guide
 
 Complete beginner-friendly guide to bg on Linux, covering Arch Linux, CachyOS, and other distributions including sending jobs to background, job control, and background process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding bg](#understanding-bg)
 2. [bg Basics](#bg-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to bg on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding bg
+## Understanding bg
 
 ### What is bg?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to bg on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## ⏸️ bg Basics
+## ⏸ bg Basics
 
 ### Send to Background
 
@@ -62,7 +62,7 @@ bg 1
 
 ---
 
-## 🔄 Sending to Background
+## Sending to Background
 
 ### Resume Stopped
 
@@ -88,7 +88,7 @@ command &
 
 ---
 
-## 🔧 Job Control
+## Job Control
 
 ### Job Numbers
 
@@ -104,7 +104,7 @@ bg %-    # Previous job
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Such Job
 
@@ -119,13 +119,13 @@ jobs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bg usage, job control, and background process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fg Guide](Linux-fg-Guide)** - Foreground jobs
 - **[jobs Guide](Linux-jobs-Guide)** - List jobs

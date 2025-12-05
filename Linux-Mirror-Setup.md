@@ -1,4 +1,4 @@
-# 🌍 Linux Mirror Setup Guide
+# Linux Mirror Setup Guide
 
 Complete beginner-friendly guide to mirror setup on Linux, covering Arch Linux, CachyOS, and other distributions including mirror selection, mirror ranking, and mirror synchronization.
 
@@ -6,7 +6,7 @@ Complete beginner-friendly guide to mirror setup on Linux, covering Arch Linux, 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Using Reflector](#using-reflector)
 2. [Manual Mirror Selection](#manual-mirror-selection)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to mirror setup on Linux, covering Arch Linux, 
 
 ---
 
-## 🔄 Using Reflector
+## Using Reflector
 
 ### Install Reflector
 
@@ -55,7 +55,7 @@ sudo reflector --country "United States,Canada" --latest 20 --sort rate --save /
 
 ---
 
-## 📝 Manual Mirror Selection
+## Manual Mirror Selection
 
 ### Edit Mirrorlist
 
@@ -84,7 +84,7 @@ Server = https://mirror.example.com/archlinux/$repo/os/$arch
 
 ---
 
-## 📊 Mirror Ranking
+## Mirror Ranking
 
 ### Test Mirrors
 
@@ -104,7 +104,7 @@ sudo mv /tmp/mirrorlist.ranked /etc/pacman.d/mirrorlist
 
 ---
 
-## 🌐 Other Distributions
+## Other Distributions
 
 ### Debian/Ubuntu
 
@@ -132,7 +132,7 @@ sudo dnf install fastestmirror
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Slow Downloads
 
@@ -160,13 +160,13 @@ curl -I https://mirror.example.com/archlinux/core/os/x86_64/
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mirror setup for Arch Linux, CachyOS, and other distributions, including Reflector, manual selection, and mirror ranking.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Repository Configuration](Linux-Repository-Configuration)** - Repositories
 - **[Package Management](Linux-Package-Management)** - Package management

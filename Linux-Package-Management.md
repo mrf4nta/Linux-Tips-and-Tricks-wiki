@@ -1,10 +1,10 @@
-# 📦 Linux Package Management Guide
+# Linux Package Management Guide
 
 Complete beginner-friendly guide to package management on Linux, covering Arch Linux, CachyOS, and other distributions using pacman, AUR helpers, and package repositories.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Package Management](#understanding-package-management)
 2. [Pacman Basics (Arch/CachyOS)](#pacman-basics-archcachyos)
@@ -19,7 +19,7 @@ Complete beginner-friendly guide to package management on Linux, covering Arch L
 
 ---
 
-## 🎯 Understanding Package Management
+## Understanding Package Management
 
 ### What is Package Management?
 
@@ -39,7 +39,7 @@ Complete beginner-friendly guide to package management on Linux, covering Arch L
 
 ---
 
-## 🔧 Pacman Basics (Arch/CachyOS)
+## Pacman Basics (Arch/CachyOS)
 
 ### What is Pacman?
 
@@ -68,7 +68,7 @@ pacman [options] [package(s)]
 
 ---
 
-## 📥 Installing Packages
+## Installing Packages
 
 ### Install Single Package
 
@@ -114,7 +114,7 @@ sudo pacman -S gnome
 
 ---
 
-## 🗑️ Removing Packages
+## Removing Packages
 
 ### Remove Package
 
@@ -145,7 +145,7 @@ sudo pacman -Rns $(pacman -Qdtq)
 
 ---
 
-## 🔄 Updating System
+## Updating System
 
 ### Update Package Database
 
@@ -175,7 +175,7 @@ pacman -Qu
 
 ---
 
-## 🔍 Searching Packages
+## Searching Packages
 
 ### Search Repositories
 
@@ -200,7 +200,7 @@ pacman -Qs package-name
 
 ---
 
-## 📚 Arch User Repository (AUR)
+## Arch User Repository (AUR)
 
 ### What is AUR?
 
@@ -227,7 +227,7 @@ makepkg -si
 
 ---
 
-## 🛠️ AUR Helpers
+## AUR Helpers
 
 ### yay
 
@@ -282,7 +282,7 @@ paru -Sua
 
 ---
 
-## 📦 Other Distribution Package Managers
+## Other Distribution Package Managers
 
 ### Debian/Ubuntu (apt)
 
@@ -332,7 +332,7 @@ sudo zypper remove package-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Package Conflicts
 
@@ -375,13 +375,13 @@ sudo pacman -Scc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered package management for Arch Linux, CachyOS, and other distributions, including pacman, AUR, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Repository Configuration](Linux-Repository-Configuration)** - Repository setup
 - **[Package Cleaning](Linux-Package-Cleaning)** - Package maintenance

@@ -1,10 +1,10 @@
-# ⌨️ Arch Linux Input Devices Guide
+# ⌨ Arch Linux Input Devices Guide
 
 Complete beginner-friendly guide to input devices on Arch Linux, including keyboard configuration, mouse setup, and input device troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Keyboard Configuration](#keyboard-configuration)
 2. [Mouse Configuration](#mouse-configuration)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to input devices on Arch Linux, including keybo
 
 ---
 
-## ⌨️ Keyboard Configuration
+## ⌨ Keyboard Configuration
 
 ### Set Keyboard Layout
 
@@ -58,7 +58,7 @@ gsettings set org.gnome.settings-daemon.plugins.media-keys custom-keybindings "[
 
 ---
 
-## 🖱️ Mouse Configuration
+## Mouse Configuration
 
 ### Mouse Settings
 
@@ -94,7 +94,7 @@ xinput set-prop "Mouse" "libinput Accel Speed" 0.5
 
 ---
 
-## 🛠️ Input Device Tools
+## Input Device Tools
 
 ### xev
 
@@ -128,7 +128,7 @@ xinput set-prop "Device Name" "Property" value
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Keyboard Not Working
 
@@ -156,13 +156,13 @@ cat /var/log/Xorg.0.log | grep -i mouse
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered keyboard, mouse configuration, input tools, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Locale and Language](Arch-Linux-Locale-and-Language)** - Locale setup
 - **[Arch Linux Touchpad Configuration](Arch-Linux-Touchpad-Configuration)** - Touchpad

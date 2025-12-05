@@ -1,10 +1,10 @@
-# 🔐 Arch Linux SSH Configuration Guide
+# Arch Linux SSH Configuration Guide
 
 Complete beginner-friendly guide to SSH configuration on Arch Linux, including server setup, client configuration, key-based authentication, and security hardening.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing SSH](#installing-ssh)
 2. [SSH Server Configuration](#ssh-server-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to SSH configuration on Arch Linux, including s
 
 ---
 
-## 🔧 Installing SSH
+## Installing SSH
 
 ### Install OpenSSH
 
@@ -35,7 +35,7 @@ systemctl status sshd
 
 ---
 
-## ⚙️ SSH Server Configuration
+## SSH Server Configuration
 
 ### Configure SSH Server
 
@@ -73,7 +73,7 @@ sudo systemctl restart sshd
 
 ---
 
-## 💻 SSH Client Configuration
+## SSH Client Configuration
 
 ### SSH Client Config
 
@@ -102,7 +102,7 @@ ssh myserver
 
 ---
 
-## 🔑 Key-Based Authentication
+## Key-Based Authentication
 
 ### Generate SSH Key
 
@@ -130,7 +130,7 @@ cat ~/.ssh/id_ed25519.pub | ssh user@server "mkdir -p ~/.ssh && cat >> ~/.ssh/au
 
 ---
 
-## 🛡️ SSH Security
+## SSH Security
 
 ### Harden SSH
 
@@ -176,7 +176,7 @@ sudo systemctl start fail2ban
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Refused
 
@@ -202,13 +202,13 @@ chmod 600 ~/.ssh/authorized_keys
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered SSH installation, server/client configuration, key-based auth, and security.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security setup
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup

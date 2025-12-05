@@ -1,10 +1,10 @@
-# 📊 Linux systemd-analyze Guide
+# Linux systemd-analyze Guide
 
 Complete beginner-friendly guide to systemd-analyze on Linux, covering Arch Linux, CachyOS, and other distributions including boot time analysis, system performance, and boot optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd-analyze](#understanding-systemd-analyze)
 2. [systemd-analyze Basics](#systemd-analyze-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd-analyze on Linux, covering Arch Linu
 
 ---
 
-## 🎯 Understanding systemd-analyze
+## Understanding systemd-analyze
 
 ### What is systemd-analyze?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to systemd-analyze on Linux, covering Arch Linu
 
 ---
 
-## 📊 systemd-analyze Basics
+## systemd-analyze Basics
 
 ### Boot Time
 
@@ -59,7 +59,7 @@ systemd-analyze blame
 
 ---
 
-## ⏱️ Boot Time Analysis
+## ⏱ Boot Time Analysis
 
 ### Critical Chain
 
@@ -85,7 +85,7 @@ systemd-analyze time
 
 ---
 
-## 🔍 System Analysis
+## System Analysis
 
 ### Plot Boot
 
@@ -111,7 +111,7 @@ systemd-analyze verify unit.service
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### systemd-analyze Not Found
 
@@ -127,13 +127,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd-analyze usage, boot time analysis, and performance optimization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Configuration](Linux-System-Configuration)** - System setup
 - **[Performance Tuning](Linux-Performance-Tuning)** - Performance optimization

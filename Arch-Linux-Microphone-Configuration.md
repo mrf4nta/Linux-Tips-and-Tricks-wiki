@@ -1,10 +1,10 @@
-# 🎤 Arch Linux Microphone Configuration Guide
+# Arch Linux Microphone Configuration Guide
 
 Complete beginner-friendly guide to microphone configuration on Arch Linux, including microphone setup, testing, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Microphone Detection](#microphone-detection)
 2. [Microphone Setup](#microphone-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to microphone configuration on Arch Linux, incl
 
 ---
 
-## 🔍 Microphone Detection
+## Microphone Detection
 
 ### Check Microphone
 
@@ -32,7 +32,7 @@ cat /proc/asound/cards
 
 ---
 
-## ⚙️ Microphone Setup
+## Microphone Setup
 
 ### PulseAudio
 
@@ -63,7 +63,7 @@ pactl set-default-source source-name
 
 ---
 
-## 🧪 Testing Microphone
+## Testing Microphone
 
 ### Record Audio
 
@@ -97,7 +97,7 @@ audacity
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Microphone Not Working
 
@@ -127,13 +127,13 @@ pactl set-source-volume source-name 100%
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered microphone detection, setup, testing, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup
 - **[Arch Linux Hardware Detection](Arch-Linux-Hardware-Detection)** - Hardware

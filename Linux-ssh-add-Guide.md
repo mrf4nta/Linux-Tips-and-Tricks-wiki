@@ -1,10 +1,10 @@
-# ➕ Linux ssh-add Guide
+# Linux ssh-add Guide
 
 Complete beginner-friendly guide to ssh-add on Linux, covering Arch Linux, CachyOS, and other distributions including adding SSH keys to agent, key management, and passwordless authentication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding ssh-add](#understanding-ssh-add)
 2. [ssh-add Basics](#ssh-add-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ssh-add on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding ssh-add
+## Understanding ssh-add
 
 ### What is ssh-add?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to ssh-add on Linux, covering Arch Linux, Cachy
 
 ---
 
-## ➕ ssh-add Basics
+## ssh-add Basics
 
 ### Add Default Keys
 
@@ -59,7 +59,7 @@ ssh-add -l
 
 ---
 
-## 🔑 Adding Keys
+## Adding Keys
 
 ### Add Specific Key
 
@@ -85,7 +85,7 @@ ssh-add ~/.ssh/*
 
 ---
 
-## 🔧 Key Management
+## Key Management
 
 ### Delete Key
 
@@ -111,7 +111,7 @@ ssh-add -D
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Agent Not Running
 
@@ -127,13 +127,13 @@ ssh-add ~/.ssh/id_ed25519
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ssh-add usage, key management, and passwordless authentication for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ssh-keygen Guide](Linux-ssh-keygen-Guide)** - Generate keys
 - **[ssh-agent Guide](Linux-ssh-agent-Guide)** - Key agent

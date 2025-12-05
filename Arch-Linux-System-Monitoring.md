@@ -1,10 +1,10 @@
-# 📊 Arch Linux System Monitoring Guide
+# Arch Linux System Monitoring Guide
 
 Complete beginner-friendly guide to system monitoring on Arch Linux, including resource monitoring, system health checks, and monitoring tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Resource Monitoring](#resource-monitoring)
 2. [System Health](#system-health)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system monitoring on Arch Linux, including r
 
 ---
 
-## 📈 Resource Monitoring
+## Resource Monitoring
 
 ### CPU Monitoring
 
@@ -62,7 +62,7 @@ du -sh /path
 
 ---
 
-## 🏥 System Health
+## System Health
 
 ### System Information
 
@@ -97,7 +97,7 @@ systemctl status service-name
 
 ---
 
-## 🛠️ Monitoring Tools
+## Monitoring Tools
 
 ### htop
 
@@ -152,7 +152,7 @@ sudo systemctl start netdata
 
 ---
 
-## ⚡ Performance Monitoring
+## Performance Monitoring
 
 ### Monitor Performance
 
@@ -186,7 +186,7 @@ systemd-analyze blame
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### High Resource Usage
 
@@ -217,13 +217,13 @@ iostat -x 1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered resource monitoring, system health, monitoring tools, performance monitoring, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Free & Top Resource Monitoring](Free-Top-Resource-Monitoring)** - Resource monitoring
 - **[Arch Linux Performance Tuning](Arch-Linux-Performance-Tuning)** - Performance

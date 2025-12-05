@@ -1,10 +1,10 @@
-# 💾 Linux LVM Guide
+# Linux LVM Guide
 
 Complete beginner-friendly guide to Logical Volume Management (LVM) on Linux, covering Arch Linux, CachyOS, and other distributions including volume groups, logical volumes, and LVM management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding LVM](#understanding-lvm)
 2. [Creating LVM](#creating-lvm)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Logical Volume Management (LVM) on Linux, co
 
 ---
 
-## 🎯 Understanding LVM
+## Understanding LVM
 
 ### LVM Components
 
@@ -31,7 +31,7 @@ Complete beginner-friendly guide to Logical Volume Management (LVM) on Linux, co
 
 ---
 
-## 🔨 Creating LVM
+## Creating LVM
 
 ### Create Physical Volume
 
@@ -86,7 +86,7 @@ sudo mount /dev/myvg/mylv /mnt/data
 
 ---
 
-## 📊 Managing Volumes
+## Managing Volumes
 
 ### List Volumes
 
@@ -117,7 +117,7 @@ sudo lvremove /dev/myvg/mylv
 
 ---
 
-## 📏 Resizing Volumes
+## Resizing Volumes
 
 ### Resize Logical Volume
 
@@ -143,7 +143,7 @@ sudo lvreduce -L 20G /dev/myvg/mylv
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### LVM Not Working
 
@@ -161,13 +161,13 @@ lsmod | grep dm
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered LVM for Arch Linux, CachyOS, and other distributions, including creation, management, and resizing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup
 - **[RAID](Linux-RAID)** - RAID setup

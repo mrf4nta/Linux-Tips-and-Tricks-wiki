@@ -1,10 +1,10 @@
-# 🔄 Linux partprobe Guide
+# Linux partprobe Guide
 
 Complete beginner-friendly guide to partprobe on Linux, covering Arch Linux, CachyOS, and other distributions including updating partition table, reloading partitions, and partition management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding partprobe](#understanding-partprobe)
 2. [partprobe Basics](#partprobe-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to partprobe on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding partprobe
+## Understanding partprobe
 
 ### What is partprobe?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to partprobe on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🔄 partprobe Basics
+## partprobe Basics
 
 ### Update Partitions
 
@@ -59,7 +59,7 @@ sudo partprobe
 
 ---
 
-## 📊 Updating Partitions
+## Updating Partitions
 
 ### Specific Partition
 
@@ -85,7 +85,7 @@ sudo partprobe -s /dev/sda
 
 ---
 
-## 🔄 Reloading Partitions
+## Reloading Partitions
 
 ### After fdisk
 
@@ -113,7 +113,7 @@ sudo partprobe /dev/sda
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### partprobe Not Found
 
@@ -130,13 +130,13 @@ sudo pacman -S parted
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered partprobe usage, partition updates, and partition management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fdisk Guide](Linux-fdisk-Guide)** - Partitioning
 - **[lsblk Guide](Linux-lsblk-Guide)** - List devices

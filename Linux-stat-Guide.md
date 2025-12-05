@@ -1,10 +1,10 @@
-# 📊 Linux stat Guide
+# Linux stat Guide
 
 Complete beginner-friendly guide to stat on Linux, covering Arch Linux, CachyOS, and other distributions including file statistics, file information, and detailed file metadata.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [stat Basics](#stat-basics)
 2. [File Information](#file-information)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to stat on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📊 stat Basics
+## stat Basics
 
 ### File Statistics
 
@@ -40,7 +40,7 @@ stat directory/
 
 ---
 
-## 📄 File Information
+## File Information
 
 ### Detailed Output
 
@@ -75,7 +75,7 @@ stat -L symlink
 
 ---
 
-## 🎨 Format Options
+## Format Options
 
 ### Custom Format
 
@@ -105,7 +105,7 @@ stat -c "%n %s" file.txt
 
 ---
 
-## 📚 Multiple Files
+## Multiple Files
 
 ### Multiple Files
 
@@ -131,7 +131,7 @@ ls *.txt | xargs stat
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### stat Not Found
 
@@ -147,13 +147,13 @@ which stat
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered stat usage, file statistics, and file information for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[file Guide](Linux-file-Guide)** - File type detection
 - **[ls Guide](Linux-ls-Guide)** - List files

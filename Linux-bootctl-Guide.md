@@ -1,10 +1,10 @@
-# 🚀 Linux bootctl Guide
+# Linux bootctl Guide
 
 Complete beginner-friendly guide to bootctl on Linux, covering Arch Linux, CachyOS, and other distributions including systemd-boot management, bootloader control, and EFI boot management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding bootctl](#understanding-bootctl)
 2. [bootctl Basics](#bootctl-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to bootctl on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding bootctl
+## Understanding bootctl
 
 ### What is bootctl?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to bootctl on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🚀 bootctl Basics
+## bootctl Basics
 
 ### Check Status
 
@@ -59,7 +59,7 @@ sudo bootctl install
 
 ---
 
-## 🔧 Bootloader Management
+## Bootloader Management
 
 ### Update Bootloader
 
@@ -85,7 +85,7 @@ sudo bootctl remove
 
 ---
 
-## 💾 EFI Management
+## EFI Management
 
 ### List Entries
 
@@ -111,7 +111,7 @@ sudo bootctl set-default "entry-name"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### bootctl Not Found
 
@@ -127,13 +127,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered bootctl usage, systemd-boot management, and EFI boot control for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader guide
 - **[UEFI and Secure Boot](Arch-Linux-UEFI-Secure-Boot)** - UEFI guide

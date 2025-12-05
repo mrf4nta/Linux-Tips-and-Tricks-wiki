@@ -1,10 +1,10 @@
-# 🔍 Linux nmap Guide
+# Linux nmap Guide
 
 Complete beginner-friendly guide to nmap on Linux, covering Arch Linux, CachyOS, and other distributions including network scanning, port scanning, and security auditing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [nmap Installation](#nmap-installation)
 2. [nmap Basics](#nmap-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to nmap on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 nmap Installation
+## nmap Installation
 
 ### Install nmap
 
@@ -52,7 +52,7 @@ nmap --help
 
 ---
 
-## 🔍 nmap Basics
+## nmap Basics
 
 ### Basic Scan
 
@@ -80,7 +80,7 @@ nmap 192.168.1.0/24
 
 ---
 
-## 🔌 Port Scanning
+## Port Scanning
 
 ### Common Ports
 
@@ -120,7 +120,7 @@ nmap -p 20-100 192.168.1.1
 
 ---
 
-## 🌐 Network Scanning
+## Network Scanning
 
 ### Service Detection
 
@@ -148,7 +148,7 @@ sudo nmap -O 192.168.1.1
 
 ---
 
-## ⚡ Advanced Scanning
+## Advanced Scanning
 
 ### Stealth Scan
 
@@ -175,7 +175,7 @@ sudo nmap -A 192.168.1.1
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Errors
 
@@ -191,13 +191,13 @@ nmap -sT 192.168.1.1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered nmap installation, network scanning, and port scanning for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

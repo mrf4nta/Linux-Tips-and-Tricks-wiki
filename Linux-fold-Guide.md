@@ -1,10 +1,10 @@
-# 📄 Linux fold Guide
+# Linux fold Guide
 
 Complete beginner-friendly guide to fold on Linux, covering Arch Linux, CachyOS, and other distributions including line wrapping, text folding, and width limiting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [fold Basics](#fold-basics)
 2. [Line Wrapping](#line-wrapping)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to fold on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📄 fold Basics
+## fold Basics
 
 ### Wrap Lines
 
@@ -40,7 +40,7 @@ fold -w 60 file.txt
 
 ---
 
-## 📏 Line Wrapping
+## Line Wrapping
 
 ### Default Width
 
@@ -66,7 +66,7 @@ fold -w 40 file.txt
 
 ---
 
-## 📐 Width Control
+## Width Control
 
 ### Wide Lines
 
@@ -92,7 +92,7 @@ fold -w 1000 file.txt
 
 ---
 
-## 🔤 Byte vs Character
+## Byte vs Character
 
 ### Byte Count
 
@@ -118,7 +118,7 @@ fold -w 80 file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### fold Not Found
 
@@ -134,13 +134,13 @@ which fold
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fold usage, line wrapping, and text folding for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fmt Guide](Linux-fmt-Guide)** - Text formatting
 - **[Text Processing](Linux-Text-Processing)** - Text manipulation

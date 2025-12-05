@@ -1,10 +1,10 @@
-# 🔖 Linux alias Guide
+# Linux alias Guide
 
 Complete beginner-friendly guide to alias on Linux, covering Arch Linux, CachyOS, and other distributions including creating aliases, command shortcuts, and shell customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding alias](#understanding-alias)
 2. [alias Basics](#alias-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to alias on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding alias
+## Understanding alias
 
 ### What is alias?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to alias on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔖 alias Basics
+## alias Basics
 
 ### Create Alias
 
@@ -61,7 +61,7 @@ alias ll
 
 ---
 
-## ✏️ Creating Aliases
+## Creating Aliases
 
 ### Common Aliases
 
@@ -94,7 +94,7 @@ alias update='sudo pacman -Syu'
 
 ---
 
-## 💾 Persistent Aliases
+## Persistent Aliases
 
 ### Shell Configuration
 
@@ -133,7 +133,7 @@ source ~/.bashrc
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Alias Not Working
 
@@ -152,13 +152,13 @@ source ~/.bashrc
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered alias usage, command shortcuts, and shell customization for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Shell Configuration](Linux-Shell-Configuration)** - Shell setup
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting

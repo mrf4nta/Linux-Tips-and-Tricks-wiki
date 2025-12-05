@@ -4,7 +4,7 @@ Complete beginner-friendly guide to time synchronization on CachyOS, including N
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Time Synchronization](#understanding-time-synchronization)
 2. [Timezone Configuration](#timezone-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to time synchronization on CachyOS, including N
 
 ---
 
-## 🎯 Understanding Time Synchronization
+## Understanding Time Synchronization
 
 ### What is Time Synchronization?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to time synchronization on CachyOS, including N
 
 ---
 
-## 🌍 Timezone Configuration
+## Timezone Configuration
 
 ### Set Timezone
 
@@ -70,7 +70,7 @@ timedatectl
 
 ---
 
-## ⏱️ NTP Setup
+## ⏱ NTP Setup
 
 ### What is NTP?
 
@@ -209,7 +209,7 @@ sudo systemctl restart systemd-timesyncd.service
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Time Not Syncing
 
@@ -289,7 +289,7 @@ sudo systemctl restart systemd-timesyncd.service
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS System Maintenance](CachyOS-System-Maintenance)** - System maintenance
 - **[CachyOS Network Configuration](CachyOS-Network-Configuration)** - Network setup
@@ -297,7 +297,7 @@ sudo systemctl restart systemd-timesyncd.service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

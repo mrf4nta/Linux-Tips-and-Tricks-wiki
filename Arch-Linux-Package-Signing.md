@@ -1,10 +1,10 @@
-# 🔐 Arch Linux Package Signing Guide
+# Arch Linux Package Signing Guide
 
 Complete beginner-friendly guide to package signing on Arch Linux, including GPG keys, package verification, and signing configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Package Signing](#understanding-package-signing)
 2. [GPG Key Setup](#gpg-key-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to package signing on Arch Linux, including GPG
 
 ---
 
-## 🎯 Understanding Package Signing
+## Understanding Package Signing
 
 ### What is Package Signing?
 
@@ -27,7 +27,7 @@ Complete beginner-friendly guide to package signing on Arch Linux, including GPG
 
 ---
 
-## 🔑 GPG Key Setup
+## GPG Key Setup
 
 ### Initialize GPG
 
@@ -56,7 +56,7 @@ sudo pacman-key --populate archlinux
 
 ---
 
-## ✅ Package Verification
+## Package Verification
 
 ### Verify Packages
 
@@ -84,7 +84,7 @@ sudo pacman-key --refresh-keys
 
 ---
 
-## ✍️ Signing Packages
+## Signing Packages
 
 ### Sign Package
 
@@ -109,7 +109,7 @@ makepkg --sign
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Key Errors
 
@@ -125,13 +125,13 @@ sudo pacman -Syu archlinux-keyring
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered package signing, GPG keys, verification, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

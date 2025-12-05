@@ -1,10 +1,10 @@
-# 📁 CachyOS File Sharing Guide
+# CachyOS File Sharing Guide
 
 Complete beginner-friendly guide to file sharing on CachyOS, including Samba (Windows file sharing), NFS, and network file sharing setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding File Sharing](#understanding-file-sharing)
 2. [Samba Setup](#samba-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to file sharing on CachyOS, including Samba (Wi
 
 ---
 
-## 🎯 Understanding File Sharing
+## Understanding File Sharing
 
 ### What is File Sharing?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to file sharing on CachyOS, including Samba (Wi
 
 ---
 
-## 📂 Samba Setup
+## Samba Setup
 
 ### What is Samba?
 
@@ -113,7 +113,7 @@ sudo systemctl restart smb.service nmb.service
 
 ---
 
-## 📂 NFS Setup
+## NFS Setup
 
 ### What is NFS?
 
@@ -177,7 +177,7 @@ sudo exportfs -ra
 
 ---
 
-## 🔗 Accessing Shared Files
+## Accessing Shared Files
 
 ### Accessing Samba Shares
 
@@ -237,7 +237,7 @@ server:/path/to/share /mnt nfs defaults 0 0
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Samba Not Working
 
@@ -296,7 +296,7 @@ sudo exportfs -v
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Network Configuration](CachyOS-Network-Configuration)** - Network setup
 - **[CachyOS Security Configuration](CachyOS-Security-Configuration)** - Security settings
@@ -305,7 +305,7 @@ sudo exportfs -v
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

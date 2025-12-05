@@ -1,10 +1,10 @@
-# 🌐 Arch Linux Web Servers Guide
+# Arch Linux Web Servers Guide
 
 Complete beginner-friendly guide to web servers on Arch Linux, including Apache, Nginx, and web server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Apache](#apache)
 2. [Nginx](#nginx)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to web servers on Arch Linux, including Apache,
 
 ---
 
-## 🦅 Apache
+## Apache
 
 ### Install Apache
 
@@ -57,7 +57,7 @@ curl http://localhost
 
 ---
 
-## 🚀 Nginx
+## Nginx
 
 ### Install Nginx
 
@@ -101,7 +101,7 @@ curl http://localhost
 
 ---
 
-## ⚙️ Web Server Configuration
+## Web Server Configuration
 
 ### Virtual Hosts
 
@@ -139,7 +139,7 @@ sudo certbot --nginx
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Server Not Starting
 
@@ -169,13 +169,13 @@ ss -tlnp | grep :443
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Apache, Nginx, web server configuration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Networking](Arch-Linux-Networking)** - Network setup
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# 📊 Linux iperf3 Guide
+# Linux iperf3 Guide
 
 Complete beginner-friendly guide to iperf3 on Linux, covering Arch Linux, CachyOS, and other distributions including network performance testing, bandwidth measurement, and network diagnostics.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [iperf3 Installation](#iperf3-installation)
 2. [iperf3 Basics](#iperf3-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to iperf3 on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 iperf3 Installation
+## iperf3 Installation
 
 ### Install iperf3
 
@@ -52,7 +52,7 @@ iperf3 --help
 
 ---
 
-## 🖥️ iperf3 Basics
+## iperf3 Basics
 
 ### Server Mode
 
@@ -80,7 +80,7 @@ iperf3 -c server-ip -p 5201
 
 ---
 
-## 📡 Server Mode
+## Server Mode
 
 ### Basic Server
 
@@ -111,7 +111,7 @@ iperf3 -s -1
 
 ---
 
-## 💻 Client Mode
+## Client Mode
 
 ### Basic Client
 
@@ -145,7 +145,7 @@ iperf3 -c server-ip -u
 
 ---
 
-## 📊 Performance Testing
+## Performance Testing
 
 ### Bandwidth Test
 
@@ -173,7 +173,7 @@ iperf3 -c server-ip --bidir
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Errors
 
@@ -192,13 +192,13 @@ systemctl status iperf3
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered iperf3 installation, network testing, and performance measurement for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Network Utilities](Linux-Network-Utilities)** - Network tools
 - **[Networking](Linux-Networking)** - Network setup

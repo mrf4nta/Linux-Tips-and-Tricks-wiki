@@ -1,10 +1,10 @@
-# 📜 Linux last Guide
+# Linux last Guide
 
 Complete beginner-friendly guide to last on Linux, covering Arch Linux, CachyOS, and other distributions including login history, system reboots, and user activity logs.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding last](#understanding-last)
 2. [last Basics](#last-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to last on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding last
+## Understanding last
 
 ### What is last?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to last on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📜 last Basics
+## last Basics
 
 ### View History
 
@@ -65,7 +65,7 @@ last root
 
 ---
 
-## 📅 Login History
+## Login History
 
 ### Recent Logins
 
@@ -93,7 +93,7 @@ last -t 2024-01-31
 
 ---
 
-## 🔄 System Reboots
+## System Reboots
 
 ### Reboot History
 
@@ -120,7 +120,7 @@ last -F reboot
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### last Not Found
 
@@ -149,13 +149,13 @@ ls -la /var/run/utmp
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered last usage, login history, and system reboot tracking for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[who Guide](Linux-who-Guide)** - Current users
 - **[w Guide](Linux-w-Guide)** - User activity

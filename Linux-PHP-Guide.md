@@ -1,10 +1,10 @@
-# 🐘 Linux PHP Guide
+# Linux PHP Guide
 
 Complete beginner-friendly guide to PHP on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and web development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [PHP Installation](#php-installation)
 2. [PHP Configuration](#php-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to PHP on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📦 PHP Installation
+## PHP Installation
 
 ### Install PHP
 
@@ -57,7 +57,7 @@ php -m
 
 ---
 
-## ⚙️ PHP Configuration
+## PHP Configuration
 
 ### PHP.ini
 
@@ -87,7 +87,7 @@ echo "<?php phpinfo(); ?>" | php
 
 ---
 
-## 🦅 PHP with Apache
+## PHP with Apache
 
 ### Configure Apache
 
@@ -113,7 +113,7 @@ sudo systemctl restart httpd
 
 ---
 
-## 🚀 PHP with Nginx
+## PHP with Nginx
 
 ### Configure PHP-FPM
 
@@ -136,7 +136,7 @@ location ~ \.php$ {
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### PHP Not Working
 
@@ -153,13 +153,13 @@ sudo nginx -t
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered PHP installation, configuration, and web server integration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Web Servers](Linux-Web-Servers)** - Web server setup
 - **[Apache Guide](Linux-Apache-Guide)** - Apache setup

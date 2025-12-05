@@ -1,10 +1,10 @@
-# 🖥️ Linux Remote Desktop Guide
+# Linux Remote Desktop Guide
 
 Complete beginner-friendly guide to remote desktop on Linux, covering Arch Linux, CachyOS, and other distributions including VNC, RDP, SSH X11 forwarding, and remote access setup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Remote Desktop](#understanding-remote-desktop)
 2. [VNC Setup](#vnc-setup)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to remote desktop on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding Remote Desktop
+## Understanding Remote Desktop
 
 ### What is Remote Desktop?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to remote desktop on Linux, covering Arch Linux
 
 ---
 
-## 🖼️ VNC Setup
+## VNC Setup
 
 ### Install VNC
 
@@ -94,7 +94,7 @@ vncviewer server:5901
 
 ---
 
-## 🖥️ RDP Setup
+## RDP Setup
 
 ### Install RDP
 
@@ -145,7 +145,7 @@ sudo pacman -S freerdp
 
 ---
 
-## 🔐 SSH X11 Forwarding
+## SSH X11 Forwarding
 
 ### Enable X11 Forwarding
 
@@ -186,7 +186,7 @@ xclock
 
 ---
 
-## 🖥️ NoMachine
+## NoMachine
 
 ### Install NoMachine
 
@@ -205,7 +205,7 @@ yay -S nomachine
 
 ---
 
-## 🔒 Remote Access Security
+## Remote Access Security
 
 ### Firewall Configuration
 
@@ -233,7 +233,7 @@ ssh -L 5901:localhost:5901 user@server
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### VNC Not Connecting
 
@@ -261,13 +261,13 @@ journalctl -u xrdp
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered remote desktop for Arch Linux, CachyOS, and other distributions, including VNC, RDP, SSH X11 forwarding, and security.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup
 - **[Screen Sharing](Linux-Screen-Sharing)** - Screen sharing

@@ -1,10 +1,10 @@
-# 📁 Linux basename and dirname Guide
+# Linux basename and dirname Guide
 
 Complete beginner-friendly guide to basename and dirname on Linux, covering Arch Linux, CachyOS, and other distributions including path manipulation, filename extraction, and directory path extraction.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [basename Basics](#basename-basics)
 2. [dirname Basics](#dirname-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to basename and dirname on Linux, covering Arch
 
 ---
 
-## 📁 basename Basics
+## basename Basics
 
 ### Extract Filename
 
@@ -40,7 +40,7 @@ basename /path/to/file.txt .txt
 
 ---
 
-## 📂 dirname Basics
+## dirname Basics
 
 ### Extract Directory
 
@@ -66,7 +66,7 @@ dirname /path/to/dir/
 
 ---
 
-## 🔧 Path Manipulation
+## Path Manipulation
 
 ### Combined Usage
 
@@ -95,7 +95,7 @@ basename file.txt .txt
 
 ---
 
-## 📜 Script Usage
+## Script Usage
 
 ### Path Processing
 
@@ -118,7 +118,7 @@ echo "Base name: $BASE"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Commands Not Found
 
@@ -135,13 +135,13 @@ which dirname
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered basename and dirname usage, path manipulation, and filename extraction for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[readlink Guide](Linux-readlink-Guide)** - Symbolic link resolution
 - **[realpath Guide](Linux-realpath-Guide)** - Absolute path resolution

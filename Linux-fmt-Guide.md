@@ -1,10 +1,10 @@
-# 📝 Linux fmt Guide
+# Linux fmt Guide
 
 Complete beginner-friendly guide to fmt on Linux, covering Arch Linux, CachyOS, and other distributions including text formatting, line wrapping, and paragraph formatting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [fmt Basics](#fmt-basics)
 2. [Text Formatting](#text-formatting)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to fmt on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📝 fmt Basics
+## fmt Basics
 
 ### Format Text
 
@@ -40,7 +40,7 @@ echo "Long line of text here" | fmt
 
 ---
 
-## 📏 Text Formatting
+## Text Formatting
 
 ### Default Width
 
@@ -66,7 +66,7 @@ fmt -w 60 file.txt
 
 ---
 
-## 📐 Line Width
+## Line Width
 
 ### Narrow Format
 
@@ -92,7 +92,7 @@ fmt -w 100 file.txt
 
 ---
 
-## 📄 Paragraph Formatting
+## Paragraph Formatting
 
 ### Preserve Paragraphs
 
@@ -118,7 +118,7 @@ fmt -u file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### fmt Not Found
 
@@ -134,13 +134,13 @@ which fmt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered fmt usage, text formatting, and line wrapping for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fold Guide](Linux-fold-Guide)** - Line wrapping
 - **[Text Processing](Linux-Text-Processing)** - Text manipulation

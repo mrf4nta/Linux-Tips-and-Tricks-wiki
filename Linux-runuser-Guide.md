@@ -1,10 +1,10 @@
-# 👤 Linux runuser Guide
+# Linux runuser Guide
 
 Complete beginner-friendly guide to runuser on Linux, covering Arch Linux, CachyOS, and other distributions including running commands as different users, user switching, and privilege management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [runuser Basics](#runuser-basics)
 2. [Running as User](#running-as-user)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to runuser on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 👤 runuser Basics
+## runuser Basics
 
 ### Run as User
 
@@ -41,7 +41,7 @@ runuser -u username command
 
 ---
 
-## 🚀 Running as User
+## Running as User
 
 ### Execute Command
 
@@ -67,7 +67,7 @@ runuser -l username -c 'echo $HOME'
 
 ---
 
-## 🔄 User Switching
+## User Switching
 
 ### Switch User
 
@@ -93,7 +93,7 @@ runuser -u username
 
 ---
 
-## 🌍 Environment
+## Environment
 
 ### Preserve Environment
 
@@ -119,7 +119,7 @@ runuser -u username -c 'HOME=/custom command'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### runuser Not Found
 
@@ -135,13 +135,13 @@ which runuser
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered runuser usage, user switching, and privilege management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[su Guide](Linux-su-Guide)** - Switch user
 - **[sudo Guide](Linux-sudo-Guide)** - Execute as another user

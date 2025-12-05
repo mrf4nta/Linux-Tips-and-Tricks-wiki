@@ -1,10 +1,10 @@
-# 🛣️ Linux route Guide
+# Linux route Guide
 
 Complete beginner-friendly guide to route on Linux, covering Arch Linux, CachyOS, and other distributions including routing table management, static routes, and network routing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding route](#understanding-route)
 2. [route Basics](#route-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to route on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding route
+## Understanding route
 
 ### What is route?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to route on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🛣️ route Basics
+## route Basics
 
 ### View Routes
 
@@ -56,7 +56,7 @@ route
 
 ---
 
-## 📊 Viewing Routes
+## Viewing Routes
 
 ### Numeric Output
 
@@ -82,7 +82,7 @@ route -n | grep eth0
 
 ---
 
-## ➕ Adding Routes
+## Adding Routes
 
 ### Add Route
 
@@ -108,7 +108,7 @@ sudo route del -net 192.168.2.0/24
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### route Not Found
 
@@ -125,13 +125,13 @@ sudo pacman -S net-tools
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered route usage, routing table management, and network routing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[ip Guide](IP-Network-Interface)** - Modern routing tool
 - **[IP Routing](Linux-IP-Routing)** - Routing guide

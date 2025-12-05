@@ -1,10 +1,10 @@
-# 🔧 Linux patch Guide
+# Linux patch Guide
 
 Complete beginner-friendly guide to patch on Linux, covering Arch Linux, CachyOS, and other distributions including applying patches, creating patches, and patch management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding patch](#understanding-patch)
 2. [patch Basics](#patch-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to patch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding patch
+## Understanding patch
 
 ### What is patch?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to patch on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔧 patch Basics
+## patch Basics
 
 ### Apply Patch
 
@@ -60,7 +60,7 @@ patch --dry-run file.txt < patch.diff
 
 ---
 
-## 📥 Applying Patches
+## Applying Patches
 
 ### From File
 
@@ -86,7 +86,7 @@ patch -p1 < patch.diff
 
 ---
 
-## 📤 Creating Patches
+## Creating Patches
 
 ### Generate Patch
 
@@ -112,7 +112,7 @@ diff -ur old/ new/ > patch.diff
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### patch Errors
 
@@ -131,13 +131,13 @@ ls -l file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered patch usage, applying patches, and patch management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[diff Guide](Linux-diff-Guide)** - Creating patches
 - **[Git Guide](Linux-Git-Guide)** - Version control

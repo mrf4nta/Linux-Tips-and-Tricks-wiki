@@ -1,10 +1,10 @@
-# 📋 Linux paste Guide
+# Linux paste Guide
 
 Complete beginner-friendly guide to paste on Linux, covering Arch Linux, CachyOS, and other distributions including merging lines, combining files, and text manipulation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding paste](#understanding-paste)
 2. [paste Basics](#paste-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to paste on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding paste
+## Understanding paste
 
 ### What is paste?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to paste on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📋 paste Basics
+## paste Basics
 
 ### Merge Files
 
@@ -59,7 +59,7 @@ paste -d',' file1.txt file2.txt
 
 ---
 
-## 📄 Merging Lines
+## Merging Lines
 
 ### Multiple Files
 
@@ -85,7 +85,7 @@ paste -s file1.txt
 
 ---
 
-## 🔗 Combining Files
+## Combining Files
 
 ### With Delimiter
 
@@ -112,7 +112,7 @@ echo "line1" | paste - file2.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### paste Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered paste usage, line merging, and file combination for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[cut Guide](Linux-cut-Guide)** - Field extraction
 - **[join Guide](Linux-join-Guide)** - File joining

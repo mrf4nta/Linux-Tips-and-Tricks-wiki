@@ -1,10 +1,10 @@
-# 🔥 Linux Firewall Configuration Guide
+# Linux Firewall Configuration Guide
 
 Complete beginner-friendly guide to firewalls on Linux, covering Arch Linux, CachyOS, and other distributions including UFW, firewalld, and iptables configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Firewalls](#understanding-firewalls)
 2. [UFW Setup](#ufw-setup)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to firewalls on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding Firewalls
+## Understanding Firewalls
 
 ### What is a Firewall?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to firewalls on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🛡️ UFW Setup
+## UFW Setup
 
 ### Install UFW
 
@@ -94,7 +94,7 @@ sudo ufw allow ssh
 
 ---
 
-## 🔥 firewalld Setup
+## firewalld Setup
 
 ### Install firewalld
 
@@ -133,7 +133,7 @@ sudo firewall-cmd --reload
 
 ---
 
-## 🔧 iptables Basics
+## iptables Basics
 
 ### Understanding iptables
 
@@ -161,7 +161,7 @@ sudo iptables -P INPUT DROP
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Firewall Blocking Connections
 
@@ -192,13 +192,13 @@ telnet hostname 22
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered firewall configuration using UFW, firewalld, and iptables for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Security Configuration](Linux-Security-Configuration)** - Security setup
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

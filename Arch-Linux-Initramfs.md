@@ -1,10 +1,10 @@
-# 🔄 Arch Linux Initramfs Guide
+# Arch Linux Initramfs Guide
 
 Complete beginner-friendly guide to initramfs on Arch Linux, including configuration, regeneration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Initramfs](#understanding-initramfs)
 2. [Configuring Initramfs](#configuring-initramfs)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to initramfs on Arch Linux, including configura
 
 ---
 
-## 🎯 Understanding Initramfs
+## Understanding Initramfs
 
 ### What is Initramfs?
 
@@ -26,7 +26,7 @@ Complete beginner-friendly guide to initramfs on Arch Linux, including configura
 
 ---
 
-## ⚙️ Configuring Initramfs
+## Configuring Initramfs
 
 ### mkinitcpio Configuration
 
@@ -59,7 +59,7 @@ HOOKS=(base udev ... lvm2 ... filesystems)
 
 ---
 
-## 🔄 Regenerating Initramfs
+## Regenerating Initramfs
 
 ### Regenerate
 
@@ -83,7 +83,7 @@ sudo mkinitcpio -p linux
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Boot Issues
 
@@ -108,13 +108,13 @@ sudo mkinitcpio -P -v
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered initramfs configuration, regeneration, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Kernel
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader

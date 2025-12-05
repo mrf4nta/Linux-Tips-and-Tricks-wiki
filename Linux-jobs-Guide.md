@@ -1,10 +1,10 @@
-# 💼 Linux jobs Guide
+# Linux jobs Guide
 
 Complete beginner-friendly guide to jobs on Linux, covering Arch Linux, CachyOS, and other distributions including job control, background processes, and process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding jobs](#understanding-jobs)
 2. [jobs Basics](#jobs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to jobs on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding jobs
+## Understanding jobs
 
 ### What is jobs?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to jobs on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 💼 jobs Basics
+## jobs Basics
 
 ### List Jobs
 
@@ -58,7 +58,7 @@ jobs
 
 ---
 
-## 🔧 Job Control
+## Job Control
 
 ### Bring to Foreground
 
@@ -90,7 +90,7 @@ bg 1
 
 ---
 
-## 🔄 Background Jobs
+## Background Jobs
 
 ### Start Background Job
 
@@ -116,7 +116,7 @@ jobs -l
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Jobs
 
@@ -131,13 +131,13 @@ jobs
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered jobs usage, job control, and background process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fg Guide](Linux-fg-Guide)** - Foreground jobs
 - **[bg Guide](Linux-bg-Guide)** - Background jobs

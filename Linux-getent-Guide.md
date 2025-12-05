@@ -1,10 +1,10 @@
-# 🔍 Linux getent Guide
+# Linux getent Guide
 
 Complete beginner-friendly guide to getent on Linux, covering Arch Linux, CachyOS, and other distributions including database lookups, user information, and system database queries.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [getent Basics](#getent-basics)
 2. [User Database](#user-database)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to getent on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔍 getent Basics
+## getent Basics
 
 ### Query Database
 
@@ -40,7 +40,7 @@ getent passwd
 
 ---
 
-## 👥 User Database
+## User Database
 
 ### User Information
 
@@ -73,7 +73,7 @@ getent passwd 1000
 
 ---
 
-## 👨‍👩‍👧‍👦 Group Database
+## ‍‍‍ Group Database
 
 ### Group Information
 
@@ -99,7 +99,7 @@ getent group users
 
 ---
 
-## 🌐 Host Database
+## Host Database
 
 ### Host Lookup
 
@@ -125,7 +125,7 @@ getent services http
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### getent Not Found
 
@@ -141,13 +141,13 @@ which getent
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered getent usage, database lookups, and system database queries for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[id Guide](Linux-id-Guide)** - User and group IDs
 - **[User and Groups](Linux-User-Groups)** - User management

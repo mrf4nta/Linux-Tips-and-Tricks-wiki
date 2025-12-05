@@ -1,10 +1,10 @@
-# 🔬 Linux Scientific Computing Guide
+# Linux Scientific Computing Guide
 
 Complete beginner-friendly guide to scientific computing on Linux, covering Arch Linux, CachyOS, and other distributions including Python scientific libraries, R, MATLAB alternatives, and data analysis tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Python Scientific Libraries](#python-scientific-libraries)
 2. [R Statistical Computing](#r-statistical-computing)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to scientific computing on Linux, covering Arch
 
 ---
 
-## 🐍 Python Scientific Libraries
+## Python Scientific Libraries
 
 ### NumPy
 
@@ -66,7 +66,7 @@ sudo pacman -S python-pandas
 
 ---
 
-## 📊 R Statistical Computing
+## R Statistical Computing
 
 ### Install R
 
@@ -106,7 +106,7 @@ rstudio
 
 ---
 
-## 🧮 MATLAB Alternatives
+## MATLAB Alternatives
 
 ### Octave
 
@@ -131,7 +131,7 @@ yay -S scilab-bin
 
 ---
 
-## 📈 Data Analysis Tools
+## Data Analysis Tools
 
 ### Jupyter
 
@@ -159,7 +159,7 @@ spyder
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Library Import Errors
 
@@ -175,13 +175,13 @@ pip install --upgrade numpy
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered scientific computing tools for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Python Guide](Linux-Python-Guide)** - Python setup
 - **[Development Environment](Linux-Development-Environment)** - Development

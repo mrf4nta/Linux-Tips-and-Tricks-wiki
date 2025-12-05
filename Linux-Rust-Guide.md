@@ -1,10 +1,10 @@
-# 🦀 Linux Rust Guide
+# Linux Rust Guide
 
 Complete beginner-friendly guide to Rust programming language on Linux, covering Arch Linux, CachyOS, and other distributions including installation, Cargo, and development.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Rust Installation](#rust-installation)
 2. [Cargo Package Manager](#cargo-package-manager)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to Rust programming language on Linux, covering
 
 ---
 
-## 📦 Rust Installation
+## Rust Installation
 
 ### Install Rust
 
@@ -49,7 +49,7 @@ cargo --version
 
 ---
 
-## 📦 Cargo Package Manager
+## Cargo Package Manager
 
 ### Create Project
 
@@ -83,7 +83,7 @@ cargo build --release
 
 ---
 
-## 💻 Rust Development
+## Rust Development
 
 ### Hello World
 
@@ -107,7 +107,7 @@ serde = "1.0"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Rust Not Found
 
@@ -136,13 +136,13 @@ rustc --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Rust installation, Cargo usage, and development for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Development Environment](Linux-Development-Environment)** - Development setup
 - **[VS Code Guide](Linux-VS-Code-Guide)** - VS Code setup

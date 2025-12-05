@@ -1,10 +1,10 @@
-# 🖥️ Linux tmux Guide
+# Linux tmux Guide
 
 Complete beginner-friendly guide to tmux on Linux, covering Arch Linux, CachyOS, and other distributions including terminal multiplexing, session management, and window panes.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [tmux Installation](#tmux-installation)
 2. [tmux Basics](#tmux-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to tmux on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📦 tmux Installation
+## tmux Installation
 
 ### Install tmux
 
@@ -39,7 +39,7 @@ sudo dnf install tmux
 
 ---
 
-## 🖥️ tmux Basics
+## tmux Basics
 
 ### Start tmux
 
@@ -65,7 +65,7 @@ tmux
 
 ---
 
-## 🔄 Session Management
+## Session Management
 
 ### List Sessions
 
@@ -94,7 +94,7 @@ tmux a
 
 ---
 
-## 🪟 Window and Pane Management
+## Window and Pane Management
 
 ### Create Window
 
@@ -119,7 +119,7 @@ tmux a
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### tmux Not Found
 
@@ -135,13 +135,13 @@ sudo pacman -S tmux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered tmux usage, terminal multiplexing, and session management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[screen Guide](Linux-screen-Guide)** - Alternative multiplexer
 - **[tmux and screen Guide](Linux-tmux-screen-Guide)** - Combined guide

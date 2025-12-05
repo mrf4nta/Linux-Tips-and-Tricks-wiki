@@ -1,10 +1,10 @@
-# 📧 Linux Mail Servers Guide
+# Linux Mail Servers Guide
 
 Complete beginner-friendly guide to mail servers on Linux, covering Arch Linux, CachyOS, and other distributions including Postfix, Dovecot, and mail server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Postfix Setup](#postfix-setup)
 2. [Dovecot Setup](#dovecot-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to mail servers on Linux, covering Arch Linux, 
 
 ---
 
-## 📮 Postfix Setup
+## Postfix Setup
 
 ### Install Postfix
 
@@ -60,7 +60,7 @@ mydestination = $myhostname, localhost.$mydomain, $mydomain
 
 ---
 
-## 📥 Dovecot Setup
+## Dovecot Setup
 
 ### Install Dovecot
 
@@ -97,7 +97,7 @@ sudo vim /etc/dovecot/dovecot.conf
 
 ---
 
-## ⚙️ Mail Server Configuration
+## Mail Server Configuration
 
 ### Test Mail Server
 
@@ -110,7 +110,7 @@ echo "Test" | mail -s "Test Subject" user@example.com
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Mail Not Sending
 
@@ -126,13 +126,13 @@ journalctl -u dovecot
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered mail servers for Arch Linux, CachyOS, and other distributions, including Postfix and Dovecot.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

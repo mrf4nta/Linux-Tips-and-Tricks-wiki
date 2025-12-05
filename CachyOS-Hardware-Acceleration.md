@@ -1,10 +1,10 @@
-# 🚀 CachyOS Hardware Acceleration Guide
+# CachyOS Hardware Acceleration Guide
 
 Complete beginner-friendly guide to hardware acceleration on CachyOS, including VAAPI, VDPAU, and GPU acceleration for video playback and encoding.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Hardware Acceleration](#understanding-hardware-acceleration)
 2. [VAAPI (Video Acceleration API)](#vaapi-video-acceleration-api)
@@ -18,7 +18,7 @@ Complete beginner-friendly guide to hardware acceleration on CachyOS, including 
 
 ---
 
-## 🎯 Understanding Hardware Acceleration
+## Understanding Hardware Acceleration
 
 ### What is Hardware Acceleration?
 
@@ -73,7 +73,7 @@ Complete beginner-friendly guide to hardware acceleration on CachyOS, including 
 
 ---
 
-## 🎬 VAAPI (Video Acceleration API)
+## VAAPI (Video Acceleration API)
 
 ### What is VAAPI?
 
@@ -152,7 +152,7 @@ vainfo: Supported profile and entrypoints
 ```
 
 **What this tells you:**
-- VAAPI is working ✅
+- VAAPI is working 
 - Driver is loaded correctly
 - Supported codecs are listed
 - Hardware acceleration is available
@@ -182,7 +182,7 @@ source ~/.bashrc
 
 ---
 
-## 🎬 VDPAU (Video Decode and Presentation API)
+## VDPAU (Video Decode and Presentation API)
 
 ### What is VDPAU?
 
@@ -248,7 +248,7 @@ MPEG2_MAIN                       ---  8192  8192  8192
 ```
 
 **What this tells you:**
-- VDPAU is working ✅
+- VDPAU is working 
 - NVIDIA driver is loaded
 - Supported codecs are listed
 - Hardware acceleration is available
@@ -276,7 +276,7 @@ source ~/.bashrc
 
 ---
 
-## 🎮 NVIDIA GPU Acceleration
+## NVIDIA GPU Acceleration
 
 ### NVIDIA Hardware Acceleration
 
@@ -343,7 +343,7 @@ nvidia-smi --query-gpu=encoder.stats.sessionCount --format=csv
 
 ---
 
-## 🎮 AMD GPU Acceleration
+## AMD GPU Acceleration
 
 ### AMD Hardware Acceleration
 
@@ -390,7 +390,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 🎮 Intel GPU Acceleration
+## Intel GPU Acceleration
 
 ### Intel Hardware Acceleration
 
@@ -443,7 +443,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 🌐 Browser Hardware Acceleration
+## Browser Hardware Acceleration
 
 ### Enabling Browser Acceleration
 
@@ -493,7 +493,7 @@ glxinfo | grep "OpenGL renderer"
 
 ---
 
-## 🎥 Video Player Configuration
+## Video Player Configuration
 
 ### VLC Media Player
 
@@ -503,9 +503,9 @@ glxinfo | grep "OpenGL renderer"
 3. Click **Show All** (bottom left)
 4. Go to **Input/Codecs** → **Hardware-accelerated decoding**
 5. Select your GPU:
-   - **VAAPI** for Intel/AMD
-   - **VDPAU** for NVIDIA
-   - **Automatic** (let VLC choose)
+- **VAAPI** for Intel/AMD
+- **VDPAU** for NVIDIA
+- **Automatic** (let VLC choose)
 
 **Verify acceleration:**
 1. Play a video
@@ -563,7 +563,7 @@ ffplay -hwaccel nvdec video.mp4
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Hardware Acceleration Not Working
 
@@ -628,7 +628,7 @@ echo $VDPAU_DRIVER
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - Driver installation
 - **[CachyOS Dual GPU Setup](CachyOS-Dual-GPU-Setup)** - Multiple GPU configuration
@@ -638,7 +638,7 @@ echo $VDPAU_DRIVER
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

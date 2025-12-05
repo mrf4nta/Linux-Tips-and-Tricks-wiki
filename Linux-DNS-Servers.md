@@ -1,10 +1,10 @@
-# 🌐 Linux DNS Servers Guide
+# Linux DNS Servers Guide
 
 Complete beginner-friendly guide to DNS servers on Linux, covering Arch Linux, CachyOS, and other distributions including Bind, dnsmasq, and DNS server configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Bind Setup](#bind-setup)
 2. [dnsmasq Setup](#dnsmasq-setup)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to DNS servers on Linux, covering Arch Linux, C
 
 ---
 
-## 🔧 Bind Setup
+## Bind Setup
 
 ### Install Bind
 
@@ -50,7 +50,7 @@ sudo vim /etc/named.conf
 
 ---
 
-## 🚀 dnsmasq Setup
+## dnsmasq Setup
 
 ### Install dnsmasq
 
@@ -95,7 +95,7 @@ listen-address=127.0.0.1
 
 ---
 
-## ⚙️ DNS Configuration
+## DNS Configuration
 
 ### Test DNS
 
@@ -111,7 +111,7 @@ nslookup example.com localhost
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### DNS Not Working
 
@@ -127,13 +127,13 @@ journalctl -u dnsmasq
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered DNS servers for Arch Linux, CachyOS, and other distributions, including Bind and dnsmasq.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

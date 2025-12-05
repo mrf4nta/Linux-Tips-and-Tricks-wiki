@@ -4,7 +4,7 @@ Complete beginner-friendly guide to time synchronization on Linux, covering Arch
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Time Synchronization](#understanding-time-synchronization)
 2. [Timezone Configuration](#timezone-configuration)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to time synchronization on Linux, covering Arch
 
 ---
 
-## 🎯 Understanding Time Synchronization
+## Understanding Time Synchronization
 
 ### What is Time Synchronization?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to time synchronization on Linux, covering Arch
 
 ---
 
-## 🌍 Timezone Configuration
+## Timezone Configuration
 
 ### Set Timezone
 
@@ -65,7 +65,7 @@ timedatectl
 
 ---
 
-## ⏱️ systemd-timesyncd
+## ⏱ systemd-timesyncd
 
 ### Enable timesyncd
 
@@ -105,7 +105,7 @@ sudo systemctl restart systemd-timesyncd
 
 ---
 
-## 🌐 NTP Configuration
+## NTP Configuration
 
 ### Install NTP
 
@@ -161,7 +161,7 @@ sudo systemctl restart ntpd
 
 ---
 
-## 🕐 Hardware Clock
+## Hardware Clock
 
 ### Check Hardware Clock
 
@@ -198,7 +198,7 @@ sudo hwclock --set --date "2024-01-15 10:00:00"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Time Not Syncing
 
@@ -226,13 +226,13 @@ sudo timedatectl set-timezone Your/Timezone
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered time synchronization for Arch Linux, CachyOS, and other distributions, including timezone configuration, systemd-timesyncd, NTP, and hardware clock.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Locale and Language](Linux-Locale-and-Language)** - Locale setup
 - **[System Configuration](Linux-System-Configuration)** - System setup

@@ -1,10 +1,10 @@
-# ✂️ Linux cut Guide
+# Linux cut Guide
 
 Complete beginner-friendly guide to cut on Linux, covering Arch Linux, CachyOS, and other distributions including text extraction, field selection, and data processing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding cut](#understanding-cut)
 2. [cut Basics](#cut-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to cut on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 🎯 Understanding cut
+## Understanding cut
 
 ### What is cut?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to cut on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## ✂️ cut Basics
+## cut Basics
 
 ### Extract Columns
 
@@ -60,7 +60,7 @@ cut -d',' -f1 file.csv
 
 ---
 
-## 📊 Field Selection
+## Field Selection
 
 ### Single Field
 
@@ -98,7 +98,7 @@ cut -d',' -f1-5 file.csv
 
 ---
 
-## 🔧 Delimiter Options
+## Delimiter Options
 
 ### Common Delimiters
 
@@ -120,7 +120,7 @@ cut -d' ' -f1 file.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### cut Errors
 
@@ -136,13 +136,13 @@ awk -F',' '{print NF}' file.csv
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered cut usage, field extraction, and text processing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sed and awk Guide](Linux-sed-awk-Guide)** - Text processing
 - **[Grep Command Guide](Grep-Command-Guide)** - Text searching

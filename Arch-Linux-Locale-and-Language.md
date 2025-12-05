@@ -1,10 +1,10 @@
-# 🌍 Arch Linux Locale and Language Guide
+# Arch Linux Locale and Language Guide
 
 Complete beginner-friendly guide to configuring locales and languages on Arch Linux, including language settings, input methods, and keyboard layouts.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Locale Configuration](#locale-configuration)
 2. [Language Settings](#language-settings)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to configuring locales and languages on Arch Li
 
 ---
 
-## 🌐 Locale Configuration
+## Locale Configuration
 
 ### Generate Locale
 
@@ -53,7 +53,7 @@ echo "LANG=en_US.UTF-8" >> ~/.bashrc
 
 ---
 
-## 🗣️ Language Settings
+## Language Settings
 
 ### Desktop Language
 
@@ -72,7 +72,7 @@ gsettings set org.gnome.system.locale region 'en_US.UTF-8'
 
 ---
 
-## ⌨️ Input Methods
+## ⌨ Input Methods
 
 ### Install Input Methods
 
@@ -103,7 +103,7 @@ ibus-setup
 
 ---
 
-## ⌨️ Keyboard Layouts
+## ⌨ Keyboard Layouts
 
 ### Set Keyboard Layout
 
@@ -139,7 +139,7 @@ EndSection
 
 ---
 
-## 🕐 Time Zone
+## Time Zone
 
 ### Set Time Zone
 
@@ -158,13 +158,13 @@ timedatectl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered locale, language, input methods, keyboard layouts, and timezone configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

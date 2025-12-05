@@ -1,10 +1,10 @@
-# 📝 Linux Neovim Guide
+# Linux Neovim Guide
 
 Complete beginner-friendly guide to Neovim on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, plugins, and modern Vim features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Neovim Installation](#neovim-installation)
 2. [Neovim Basics](#neovim-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Neovim on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 Neovim Installation
+## Neovim Installation
 
 ### Install Neovim
 
@@ -54,7 +54,7 @@ vim filename.txt
 
 ---
 
-## ✏️ Neovim Basics
+## Neovim Basics
 
 ### Vim Compatibility
 
@@ -70,7 +70,7 @@ vim filename.txt
 
 ---
 
-## ⚙️ Neovim Configuration
+## Neovim Configuration
 
 ### Configuration File
 
@@ -108,7 +108,7 @@ set mouse=a
 
 ---
 
-## 🔌 Plugins
+## Plugins
 
 ### Plugin Managers
 
@@ -135,7 +135,7 @@ call plug#end()
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Neovim Not Starting
 
@@ -152,13 +152,13 @@ sudo pacman -S neovim
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Neovim installation, configuration, and plugins for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Vim Guide](Linux-Vim-Guide)** - Vim basics
 - **[Text Editors](Linux-Text-Editors)** - Text editors

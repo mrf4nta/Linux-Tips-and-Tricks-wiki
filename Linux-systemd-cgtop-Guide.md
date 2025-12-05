@@ -1,10 +1,10 @@
-# 📊 Linux systemd-cgtop Guide
+# Linux systemd-cgtop Guide
 
 Complete beginner-friendly guide to systemd-cgtop on Linux, covering Arch Linux, CachyOS, and other distributions including control group monitoring, resource usage, and system resource tracking.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd-cgtop](#understanding-systemd-cgtop)
 2. [systemd-cgtop Basics](#systemd-cgtop-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd-cgtop on Linux, covering Arch Linux,
 
 ---
 
-## 🎯 Understanding systemd-cgtop
+## Understanding systemd-cgtop
 
 ### What is systemd-cgtop?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to systemd-cgtop on Linux, covering Arch Linux,
 
 ---
 
-## 📊 systemd-cgtop Basics
+## systemd-cgtop Basics
 
 ### Start Monitoring
 
@@ -57,7 +57,7 @@ systemd-cgtop
 
 ---
 
-## 📈 Resource Monitoring
+## Resource Monitoring
 
 ### Sort Options
 
@@ -83,7 +83,7 @@ systemd-cgtop -d 2
 
 ---
 
-## 🔍 Control Groups
+## Control Groups
 
 ### Filter by Path
 
@@ -109,7 +109,7 @@ systemd-cgtop --raw
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### systemd-cgtop Not Found
 
@@ -125,13 +125,13 @@ systemctl --version
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd-cgtop usage, control group monitoring, and resource tracking for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[htop Guide](Linux-htop-Guide)** - Process monitoring
 - **[System Monitoring](Linux-System-Monitoring)** - System monitoring

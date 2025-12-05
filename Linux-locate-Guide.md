@@ -1,10 +1,10 @@
-# 🔍 Linux locate Guide
+# Linux locate Guide
 
 Complete beginner-friendly guide to locate on Linux, covering Arch Linux, CachyOS, and other distributions including finding files by name, updating database, and fast file searching.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding locate](#understanding-locate)
 2. [locate Installation](#locate-installation)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to locate on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding locate
+## Understanding locate
 
 ### What is locate?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to locate on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 📦 locate Installation
+## locate Installation
 
 ### Install locate
 
@@ -64,7 +64,7 @@ sudo updatedb
 
 ---
 
-## 🔍 locate Basics
+## locate Basics
 
 ### Find File
 
@@ -90,7 +90,7 @@ locate "*.txt"
 
 ---
 
-## ⚙️ Search Options
+## Search Options
 
 ### Case Insensitive
 
@@ -116,7 +116,7 @@ locate -l 10 filename
 
 ---
 
-## 🗄️ Database Management
+## Database Management
 
 ### Update Database
 
@@ -143,7 +143,7 @@ locate -S
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### File Not Found
 
@@ -160,13 +160,13 @@ locate filename
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered locate usage, file searching, and database management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[find Guide](Find-Command-Guide)** - Advanced file searching
 - **[which Guide](Linux-which-Guide)** - Find commands

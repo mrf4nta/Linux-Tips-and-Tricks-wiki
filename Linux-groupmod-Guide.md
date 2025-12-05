@@ -1,10 +1,10 @@
-# 👥 Linux groupmod Guide
+# Linux groupmod Guide
 
 Complete beginner-friendly guide to groupmod on Linux, covering Arch Linux, CachyOS, and other distributions including modifying groups, changing group properties, and group management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding groupmod](#understanding-groupmod)
 2. [Modifying Groups](#modifying-groups)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to groupmod on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding groupmod
+## Understanding groupmod
 
 ### What is groupmod?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to groupmod on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🔧 Modifying Groups
+## Modifying Groups
 
 ### Change Group Name
 
@@ -61,7 +61,7 @@ sudo find / -gid old-gid -exec chgrp groupname {} \;
 
 ---
 
-## ⚙️ Group Properties
+## Group Properties
 
 ### Verify Changes
 
@@ -77,7 +77,7 @@ getent group groupname | cut -d: -f4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### groupmod Errors
 
@@ -93,13 +93,13 @@ getent group | grep "1001"
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered groupmod usage, group modification, and management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[groupadd Guide](Linux-groupadd-Guide)** - Group creation
 - **[User and Groups](Linux-User-Groups)** - User management

@@ -1,10 +1,10 @@
-# 🔊 CachyOS Audio Configuration Guide
+# CachyOS Audio Configuration Guide
 
 Complete beginner-friendly guide to audio configuration on CachyOS, including PulseAudio, PipeWire, ALSA, and troubleshooting audio issues.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Audio](#understanding-linux-audio)
 2. [PulseAudio Configuration](#pulseaudio-configuration)
@@ -16,26 +16,26 @@ Complete beginner-friendly guide to audio configuration on CachyOS, including Pu
 
 ---
 
-## 🎯 Understanding Linux Audio
+## Understanding Linux Audio
 
 ### Linux Audio Stack
 
 **Linux audio** uses multiple layers:
 
 1. **ALSA (Advanced Linux Sound Architecture)**
-   - **What it is**: Low-level audio driver
-   - **What it does**: Direct communication with sound hardware
-   - **Level**: Kernel level (closest to hardware)
+- **What it is**: Low-level audio driver
+- **What it does**: Direct communication with sound hardware
+- **Level**: Kernel level (closest to hardware)
 
 2. **PulseAudio or PipeWire**
-   - **What it is**: Sound server (audio manager)
-   - **What it does**: Manages audio streams, mixing, routing
-   - **Level**: User level (application interface)
+- **What it is**: Sound server (audio manager)
+- **What it does**: Manages audio streams, mixing, routing
+- **Level**: User level (application interface)
 
 3. **Applications**
-   - **What it is**: Programs you use (browser, music player, etc.)
-   - **What it does**: Produces audio
-   - **Level**: Application level
+- **What it is**: Programs you use (browser, music player, etc.)
+- **What it does**: Produces audio
+- **Level**: Application level
 
 **How it works:**
 ```
@@ -73,7 +73,7 @@ Application → PulseAudio/PipeWire → ALSA → Hardware
 
 ---
 
-## 🔊 PulseAudio Configuration
+## PulseAudio Configuration
 
 ### What is PulseAudio?
 
@@ -271,7 +271,7 @@ pulseaudio --start
 
 ---
 
-## 🎵 PipeWire Configuration
+## PipeWire Configuration
 
 ### What is PipeWire?
 
@@ -381,7 +381,7 @@ systemctl --user restart pipewire pipewire-pulse
 
 ---
 
-## 🎤 ALSA Configuration
+## ALSA Configuration
 
 ### What is ALSA?
 
@@ -482,7 +482,7 @@ sudo nano /etc/asound.conf
 
 ---
 
-## 🎧 Audio Device Management
+## Audio Device Management
 
 ### Switching Audio Devices
 
@@ -556,7 +556,7 @@ pactl move-sink-input input-id sink-name
 
 ---
 
-## 🔍 Troubleshooting Audio Issues
+## Troubleshooting Audio Issues
 
 ### No Sound
 
@@ -691,7 +691,7 @@ aplay test.wav
 
 ---
 
-## ⚙️ Advanced Configuration
+## Advanced Configuration
 
 ### Network Audio
 
@@ -742,7 +742,7 @@ jack_control start
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
 - **Arch Linux Wiki - PulseAudio**: https://wiki.archlinux.org/title/PulseAudio
@@ -751,7 +751,7 @@ jack_control start
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

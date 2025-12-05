@@ -1,10 +1,10 @@
-# 🧮 Linux expr Guide
+# Linux expr Guide
 
 Complete beginner-friendly guide to expr on Linux, covering Arch Linux, CachyOS, and other distributions including arithmetic operations, string operations, and expression evaluation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [expr Basics](#expr-basics)
 2. [Arithmetic Operations](#arithmetic-operations)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to expr on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🧮 expr Basics
+## expr Basics
 
 ### Arithmetic
 
@@ -41,7 +41,7 @@ expr 5+3      # Wrong (no spaces)
 
 ---
 
-## ➕ Arithmetic Operations
+## Arithmetic Operations
 
 ### Basic Math
 
@@ -66,7 +66,7 @@ expr 10 % 3
 
 ---
 
-## 📝 String Operations
+## String Operations
 
 ### String Length
 
@@ -93,7 +93,7 @@ expr substr "Hello World" 1 5
 
 ---
 
-## 🔍 Pattern Matching
+## Pattern Matching
 
 ### Match Pattern
 
@@ -121,7 +121,7 @@ expr "Hello World" : "\(.*\) World"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### expr Not Found
 
@@ -137,13 +137,13 @@ which expr
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered expr usage, arithmetic, string operations, and expression evaluation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[bc Guide](Linux-bc-Guide)** - Calculator

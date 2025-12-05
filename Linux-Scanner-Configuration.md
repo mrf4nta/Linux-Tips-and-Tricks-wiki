@@ -1,10 +1,10 @@
-# 📷 Linux Scanner Configuration Guide
+# Linux Scanner Configuration Guide
 
 Complete beginner-friendly guide to scanner configuration on Linux, covering Arch Linux, CachyOS, and other distributions including SANE setup, scanner drivers, and scanning applications.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Installing SANE](#installing-sane)
 2. [Scanner Drivers](#scanner-drivers)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to scanner configuration on Linux, covering Arc
 
 ---
 
-## 🔧 Installing SANE
+## Installing SANE
 
 ### Install SANE
 
@@ -53,7 +53,7 @@ scanimage > test.pnm
 
 ---
 
-## 📦 Scanner Drivers
+## Scanner Drivers
 
 ### Install Drivers
 
@@ -78,7 +78,7 @@ sudo vim /etc/sane.d/dll.conf
 
 ---
 
-## 📱 Scanning Applications
+## Scanning Applications
 
 ### Simple Scan
 
@@ -106,7 +106,7 @@ xsane
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Scanner Not Detected
 
@@ -136,13 +136,13 @@ sudo usermod -aG scanner username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered scanner configuration for Arch Linux, CachyOS, and other distributions, including SANE setup, drivers, and scanning applications.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Hardware Detection](Linux-Hardware-Detection)** - Hardware setup
 - **[Printer Configuration](Linux-Printer-Configuration)** - Printer setup

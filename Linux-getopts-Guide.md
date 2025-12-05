@@ -1,10 +1,10 @@
-# ⚙️ Linux getopts Guide
+# Linux getopts Guide
 
 Complete beginner-friendly guide to getopts on Linux, covering Arch Linux, CachyOS, and other distributions including built-in option parsing, shell option handling, and script argument parsing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [getopts Basics](#getopts-basics)
 2. [Option Parsing](#option-parsing)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to getopts on Linux, covering Arch Linux, Cachy
 
 ---
 
-## ⚙️ getopts Basics
+## getopts Basics
 
 ### Parse Options
 
@@ -46,7 +46,7 @@ done
 
 ---
 
-## 🔧 Option Parsing
+## Option Parsing
 
 ### Simple Options
 
@@ -80,7 +80,7 @@ done
 
 ---
 
-## 📝 Options with Arguments
+## Options with Arguments
 
 ### Required Arguments
 
@@ -116,7 +116,7 @@ done
 
 ---
 
-## ⚠️ Error Handling
+## Error Handling
 
 ### Invalid Options
 
@@ -142,7 +142,7 @@ done
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### getopts Not Found
 
@@ -158,13 +158,13 @@ which bash
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered getopts usage, built-in option parsing, and script argument handling for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[getopt Guide](Linux-getopt-Guide)** - External option parser
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics

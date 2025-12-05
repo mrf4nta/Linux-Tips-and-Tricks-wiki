@@ -1,10 +1,10 @@
-# 🗑️ Linux userdel Guide
+# Linux userdel Guide
 
 Complete beginner-friendly guide to userdel on Linux, covering Arch Linux, CachyOS, and other distributions including deleting users, removing user accounts, and cleanup.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding userdel](#understanding-userdel)
 2. [Deleting Users](#deleting-users)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to userdel on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding userdel
+## Understanding userdel
 
 ### What is userdel?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to userdel on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🗑️ Deleting Users
+## Deleting Users
 
 ### Basic Deletion
 
@@ -60,7 +60,7 @@ sudo userdel -r username
 
 ---
 
-## 🧹 Removing Home Directories
+## Removing Home Directories
 
 ### Force Removal
 
@@ -90,7 +90,7 @@ sudo rm -rf /var/mail/username
 
 ---
 
-## 🧽 User Cleanup
+## User Cleanup
 
 ### Check Before Delete
 
@@ -121,7 +121,7 @@ sudo killall -u username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Delete User
 
@@ -140,13 +140,13 @@ sudo userdel -r -f username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered userdel usage, user deletion, and cleanup for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[useradd Guide](Linux-useradd-Guide)** - User creation
 - **[usermod Guide](Linux-usermod-Guide)** - User modification

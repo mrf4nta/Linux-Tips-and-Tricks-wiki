@@ -1,10 +1,10 @@
-# 📂 Linux sftp Guide
+# Linux sftp Guide
 
 Complete beginner-friendly guide to sftp on Linux, covering Arch Linux, CachyOS, and other distributions including secure file transfer protocol, interactive file operations, and remote file management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [sftp Basics](#sftp-basics)
 2. [Interactive Mode](#interactive-mode)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sftp on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 📂 sftp Basics
+## sftp Basics
 
 ### Connect to Server
 
@@ -40,7 +40,7 @@ sftp -P 2222 user@server
 
 ---
 
-## 💻 Interactive Mode
+## Interactive Mode
 
 ### Basic Commands
 
@@ -70,7 +70,7 @@ sftp -P 2222 user@server
 
 ---
 
-## 📋 sftp Commands
+## sftp Commands
 
 ### Download Files
 
@@ -96,7 +96,7 @@ sftp -P 2222 user@server
 
 ---
 
-## 📜 Batch Mode
+## Batch Mode
 
 ### Batch File
 
@@ -115,7 +115,7 @@ sftp -b batch.txt user@server
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Failed
 
@@ -139,13 +139,13 @@ ls -la /path/to/directory
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sftp usage, secure file transfer, and remote file management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[scp Guide](Linux-scp-Guide)** - Simple file copying
 - **[rsync Guide](Linux-rsync-Guide)** - Advanced synchronization

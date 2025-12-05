@@ -1,10 +1,10 @@
-# 🔗 Linux readlink Guide
+# Linux readlink Guide
 
 Complete beginner-friendly guide to readlink on Linux, covering Arch Linux, CachyOS, and other distributions including symbolic link resolution, link target reading, and path resolution.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [readlink Basics](#readlink-basics)
 2. [Reading Links](#reading-links)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to readlink on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🔗 readlink Basics
+## readlink Basics
 
 ### Read Link Target
 
@@ -40,7 +40,7 @@ readlink -f symlink
 
 ---
 
-## 📖 Reading Links
+## Reading Links
 
 ### Simple Link
 
@@ -66,7 +66,7 @@ readlink symlink
 
 ---
 
-## 🛤️ Canonical Paths
+## Canonical Paths
 
 ### Follow All Links
 
@@ -92,7 +92,7 @@ readlink -f /path/to/link
 
 ---
 
-## 🔗 Multiple Links
+## Multiple Links
 
 ### Chain Resolution
 
@@ -118,7 +118,7 @@ readlink symlink
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### readlink Not Found
 
@@ -134,13 +134,13 @@ which readlink
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered readlink usage, symbolic link resolution, and path resolution for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[realpath Guide](Linux-realpath-Guide)** - Absolute path resolution
 - **[ln Guide](Linux-ln-Guide)** - Create links

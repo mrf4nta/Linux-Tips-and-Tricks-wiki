@@ -1,10 +1,10 @@
-# 📊 Linux wc Guide
+# Linux wc Guide
 
 Complete beginner-friendly guide to wc on Linux, covering Arch Linux, CachyOS, and other distributions including counting lines, words, characters, and file statistics.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding wc](#understanding-wc)
 2. [wc Basics](#wc-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to wc on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding wc
+## Understanding wc
 
 ### What is wc?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to wc on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 📊 wc Basics
+## wc Basics
 
 ### Count Everything
 
@@ -59,7 +59,7 @@ wc file1.txt file2.txt
 
 ---
 
-## 🔢 Counting Options
+## Counting Options
 
 ### Count Lines
 
@@ -108,7 +108,7 @@ wc -c file.txt
 
 ---
 
-## 💡 Practical Examples
+## Practical Examples
 
 ### Count Files
 
@@ -134,7 +134,7 @@ find . -name "*.py" -exec wc -l {} +
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### wc Not Found
 
@@ -151,13 +151,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered wc usage, counting options, and file statistics for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sort Guide](Linux-sort-Guide)** - Text sorting
 - **[cut Guide](Linux-cut-Guide)** - Field extraction

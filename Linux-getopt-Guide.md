@@ -1,10 +1,10 @@
-# ⚙️ Linux getopt Guide
+# Linux getopt Guide
 
 Complete beginner-friendly guide to getopt on Linux, covering Arch Linux, CachyOS, and other distributions including command-line option parsing, argument parsing, and script option handling.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [getopt Basics](#getopt-basics)
 2. [Option Parsing](#option-parsing)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to getopt on Linux, covering Arch Linux, CachyO
 
 ---
 
-## ⚙️ getopt Basics
+## getopt Basics
 
 ### Parse Options
 
@@ -41,7 +41,7 @@ getopt -o "hv" -- "$@"
 
 ---
 
-## 🔧 Option Parsing
+## Option Parsing
 
 ### With Arguments
 
@@ -67,7 +67,7 @@ getopt -o "abc:d" -- "$@"
 
 ---
 
-## 📋 Long Options
+## Long Options
 
 ### Long Format
 
@@ -93,7 +93,7 @@ getopt -o "hv" -l "help,verbose" -- "$@"
 
 ---
 
-## 📜 Script Usage
+## Script Usage
 
 ### In Scripts
 
@@ -124,7 +124,7 @@ done
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### getopt Not Found
 
@@ -140,13 +140,13 @@ which getopt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered getopt usage, option parsing, and command-line argument handling for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[getopts Guide](Linux-getopts-Guide)** - Built-in option parsing

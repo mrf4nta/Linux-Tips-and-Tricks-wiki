@@ -1,10 +1,10 @@
-# 👆 Linux Touchpad Configuration Guide
+# Linux Touchpad Configuration Guide
 
 Complete beginner-friendly guide to configuring touchpads on Linux, covering Arch Linux, CachyOS, and other distributions including gestures, sensitivity, multi-touch settings, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Touchpads](#understanding-touchpads)
 2. [Touchpad Detection](#touchpad-detection)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to configuring touchpads on Linux, covering Arc
 
 ---
 
-## 🎯 Understanding Touchpads
+## Understanding Touchpads
 
 ### What is a Touchpad?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to configuring touchpads on Linux, covering Arc
 
 ---
 
-## 🔍 Touchpad Detection
+## Touchpad Detection
 
 ### Identify Touchpad
 
@@ -54,7 +54,7 @@ cat /proc/bus/input/devices | grep -i touchpad
 
 ---
 
-## ⚙️ libinput Configuration
+## libinput Configuration
 
 ### Install libinput
 
@@ -111,7 +111,7 @@ xinput set-prop "Touchpad Name" "libinput Natural Scrolling Enabled" 1
 
 ---
 
-## 🖥️ Desktop Environment Settings
+## Desktop Environment Settings
 
 ### GNOME Touchpad Settings
 
@@ -144,7 +144,7 @@ gsettings set org.gnome.desktop.peripherals.touchpad natural-scroll true
 
 ---
 
-## 👆 Gestures
+## Gestures
 
 ### libinput-gestures
 
@@ -192,7 +192,7 @@ vim ~/.config/fusuma/config.yml
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Touchpad Not Working
 
@@ -231,13 +231,13 @@ xinput set-prop "Touchpad" "libinput Accel Speed" 0.5
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered touchpad configuration for Arch Linux, CachyOS, and other distributions, including libinput, desktop environment settings, gestures, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Input Devices](Linux-Input-Devices)** - Keyboard and mouse
 - **[Laptop Configuration](Linux-Laptop-Configuration)** - Laptop setup

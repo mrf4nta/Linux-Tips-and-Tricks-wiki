@@ -1,10 +1,10 @@
-# 💾 Arch Linux Btrfs Guide
+# Arch Linux Btrfs Guide
 
 Complete beginner-friendly guide to Btrfs on Arch Linux, including installation, subvolumes, snapshots, compression, and Btrfs management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Btrfs](#understanding-btrfs)
 2. [Creating Btrfs](#creating-btrfs)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Btrfs on Arch Linux, including installation,
 
 ---
 
-## 🎯 Understanding Btrfs
+## Understanding Btrfs
 
 ### What is Btrfs?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to Btrfs on Arch Linux, including installation,
 
 ---
 
-## 🔨 Creating Btrfs
+## Creating Btrfs
 
 ### Format Btrfs
 
@@ -58,7 +58,7 @@ sudo mount -o compress=zstd /dev/sda1 /mnt/data
 
 ---
 
-## 📂 Subvolumes
+## Subvolumes
 
 ### Create Subvolume
 
@@ -86,7 +86,7 @@ sudo mount -o subvol=subvol1 /dev/sda1 /mnt/subvol1
 
 ---
 
-## 📸 Snapshots
+## Snapshots
 
 ### Create Snapshot
 
@@ -114,7 +114,7 @@ sudo btrfs subvolume snapshot /mnt/data/snapshot-20240115 /mnt/data/restored
 
 ---
 
-## 🗜️ Compression
+## Compression
 
 ### Enable Compression
 
@@ -138,7 +138,7 @@ UUID=xxxx-xxxx /mnt/data btrfs defaults,compress=zstd 0 2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Btrfs Errors
 
@@ -166,13 +166,13 @@ sudo btrfs filesystem usage /mnt/data
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Btrfs creation, subvolumes, snapshots, compression, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Filesystem Management](Arch-Linux-Filesystem-Management)** - Filesystems
 - **[Arch Linux Backup and Restore](Arch-Linux-Backup-and-Restore)** - Backups

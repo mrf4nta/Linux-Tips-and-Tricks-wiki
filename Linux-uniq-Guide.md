@@ -1,10 +1,10 @@
-# 🔄 Linux uniq Guide
+# Linux uniq Guide
 
 Complete beginner-friendly guide to uniq on Linux, covering Arch Linux, CachyOS, and other distributions including removing duplicates, finding unique lines, and data deduplication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding uniq](#understanding-uniq)
 2. [uniq Basics](#uniq-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to uniq on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🎯 Understanding uniq
+## Understanding uniq
 
 ### What is uniq?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to uniq on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## 🔄 uniq Basics
+## uniq Basics
 
 ### Remove Duplicates
 
@@ -58,7 +58,7 @@ uniq file.txt > unique.txt
 
 ---
 
-## 📊 Duplicate Removal
+## Duplicate Removal
 
 ### Show Only Duplicates
 
@@ -84,7 +84,7 @@ sort file.txt | uniq -u
 
 ---
 
-## 🔢 Counting Duplicates
+## Counting Duplicates
 
 ### Count Occurrences
 
@@ -110,7 +110,7 @@ sort file.txt | uniq -c | sort -rn
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### uniq Not Working
 
@@ -126,13 +126,13 @@ sort -u file.txt
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered uniq usage, duplicate removal, and data deduplication for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sort Guide](Linux-sort-Guide)** - Text sorting
 - **[sed and awk Guide](Linux-sed-awk-Guide)** - Text processing

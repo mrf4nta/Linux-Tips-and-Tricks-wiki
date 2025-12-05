@@ -4,7 +4,7 @@ Complete beginner-friendly guide to systemd timers on Linux, covering Arch Linux
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding systemd Timers](#understanding-systemd-timers)
 2. [Creating Timers](#creating-timers)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to systemd timers on Linux, covering Arch Linux
 
 ---
 
-## 🎯 Understanding systemd Timers
+## Understanding systemd Timers
 
 ### What are systemd Timers?
 
@@ -32,7 +32,7 @@ Complete beginner-friendly guide to systemd timers on Linux, covering Arch Linux
 
 ---
 
-## 📝 Creating Timers
+## Creating Timers
 
 ### Create Service
 
@@ -79,7 +79,7 @@ WantedBy=timers.target
 
 ---
 
-## ⚙️ Timer Configuration
+## Timer Configuration
 
 ### Calendar Format
 
@@ -104,7 +104,7 @@ OnStartupSec=10min
 
 ---
 
-## 🔧 Timer Management
+## Timer Management
 
 ### Enable Timer
 
@@ -135,7 +135,7 @@ systemctl list-timers --active
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Timer Not Running
 
@@ -166,13 +166,13 @@ systemctl cat my-task.service
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered systemd timers, creating scheduled tasks, and timer management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[systemd Advanced](Linux-Systemd-Advanced)** - Advanced systemd
 - **[System Configuration](Linux-System-Configuration)** - System setup

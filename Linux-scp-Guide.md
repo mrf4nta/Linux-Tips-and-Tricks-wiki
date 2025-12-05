@@ -1,10 +1,10 @@
-# 📁 Linux scp Guide
+# Linux scp Guide
 
 Complete beginner-friendly guide to scp on Linux, covering Arch Linux, CachyOS, and other distributions including secure file copying, remote file transfer, and SSH-based file operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [scp Basics](#scp-basics)
 2. [Copying Files](#copying-files)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to scp on Linux, covering Arch Linux, CachyOS, 
 
 ---
 
-## 📁 scp Basics
+## scp Basics
 
 ### Copy File to Server
 
@@ -40,7 +40,7 @@ scp user@server:/path/to/file.txt .
 
 ---
 
-## 📤 Copying Files
+## Copying Files
 
 ### With Custom Port
 
@@ -66,7 +66,7 @@ scp -p file.txt user@server:/path/
 
 ---
 
-## 📂 Copying Directories
+## Copying Directories
 
 ### Recursive Copy
 
@@ -92,7 +92,7 @@ scp -v file.txt user@server:/path/
 
 ---
 
-## 🚀 Advanced Usage
+## Advanced Usage
 
 ### Compression
 
@@ -118,7 +118,7 @@ scp -i ~/.ssh/id_ed25519 file.txt user@server:/path/
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Denied
 
@@ -144,13 +144,13 @@ ping server
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered scp usage, secure file copying, and remote file transfer for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[rsync Guide](Linux-rsync-Guide)** - Advanced file synchronization
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

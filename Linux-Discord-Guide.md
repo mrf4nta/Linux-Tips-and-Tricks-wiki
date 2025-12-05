@@ -1,10 +1,10 @@
-# 💬 Linux Discord Guide
+# Linux Discord Guide
 
 Complete beginner-friendly guide to Discord on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, and troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Discord Installation](#discord-installation)
 2. [Discord Configuration](#discord-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Discord on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 Discord Installation
+## Discord Installation
 
 ### Install Discord
 
@@ -57,7 +57,7 @@ discord
 
 ---
 
-## ⚙️ Discord Configuration
+## Discord Configuration
 
 ### Account Setup
 
@@ -78,7 +78,7 @@ discord
 
 ---
 
-## 🎤 Audio/Video Setup
+## Audio/Video Setup
 
 ### Audio Settings
 
@@ -99,7 +99,7 @@ discord
 
 ---
 
-## 📺 Screen Sharing
+## Screen Sharing
 
 ### Share Screen
 
@@ -119,7 +119,7 @@ sudo pacman -S xdg-desktop-portal xdg-desktop-portal-gnome
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Audio Not Working
 
@@ -148,13 +148,13 @@ sudo pacman -S xdg-desktop-portal-gnome  # For GNOME
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Discord installation, configuration, and troubleshooting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Audio Configuration](Linux-Audio-Configuration)** - Audio setup
 - **[Screen Sharing](Linux-Screen-Sharing)** - Screen sharing

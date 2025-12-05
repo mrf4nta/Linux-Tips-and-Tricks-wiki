@@ -1,10 +1,10 @@
-# 🔢 Linux factor Guide
+# Linux factor Guide
 
 Complete beginner-friendly guide to factor on Linux, covering Arch Linux, CachyOS, and other distributions including prime factorization, number decomposition, and mathematical operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [factor Basics](#factor-basics)
 2. [Prime Factorization](#prime-factorization)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to factor on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔢 factor Basics
+## factor Basics
 
 ### Factor Number
 
@@ -40,7 +40,7 @@ factor 7
 
 ---
 
-## 🔍 Prime Factorization
+## Prime Factorization
 
 ### Factorization
 
@@ -67,7 +67,7 @@ factor 100
 
 ---
 
-## 📊 Multiple Numbers
+## Multiple Numbers
 
 ### Multiple Inputs
 
@@ -98,7 +98,7 @@ factor < numbers.txt
 
 ---
 
-## 🔢 Large Numbers
+## Large Numbers
 
 ### Large Input
 
@@ -122,7 +122,7 @@ factor 1234567890
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### factor Not Found
 
@@ -138,13 +138,13 @@ which factor
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered factor usage, prime factorization, and number decomposition for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[bc Guide](Linux-bc-Guide)** - Calculator
 - **[expr Guide](Linux-expr-Guide)** - Expression evaluation

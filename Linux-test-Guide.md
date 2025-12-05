@@ -1,10 +1,10 @@
-# ✅ Linux test Guide
+# Linux test Guide
 
 Complete beginner-friendly guide to test on Linux, covering Arch Linux, CachyOS, and other distributions including conditional testing, file checks, and script logic.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [test Basics](#test-basics)
 2. [File Tests](#file-tests)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to test on Linux, covering Arch Linux, CachyOS,
 
 ---
 
-## ✅ test Basics
+## test Basics
 
 ### File Exists
 
@@ -40,7 +40,7 @@ test -f file.txt && echo "File exists"
 
 ---
 
-## 📄 File Tests
+## File Tests
 
 ### File Types
 
@@ -74,7 +74,7 @@ test -x file.txt
 
 ---
 
-## 📝 String Tests
+## String Tests
 
 ### String Comparison
 
@@ -96,7 +96,7 @@ test -n "$string"
 
 ---
 
-## 🔢 Numeric Tests
+## Numeric Tests
 
 ### Number Comparison
 
@@ -118,7 +118,7 @@ test 3 -lt 5
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### test Not Found
 
@@ -134,13 +134,13 @@ which test
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered test usage, conditional testing, and script logic for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[Conditional Statements](Linux-Conditionals-Guide)** - If/else statements

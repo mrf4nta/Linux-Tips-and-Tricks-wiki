@@ -1,10 +1,10 @@
-# 💾 CachyOS Filesystem Management Guide
+# CachyOS Filesystem Management Guide
 
 Complete beginner-friendly guide to filesystem management on CachyOS, including ext4, btrfs, xfs, mounting, formatting, and filesystem optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Filesystems](#understanding-filesystems)
 2. [Common Filesystems](#common-filesystems)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to filesystem management on CachyOS, including 
 
 ---
 
-## 🎯 Understanding Filesystems
+## Understanding Filesystems
 
 ### What is a Filesystem?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to filesystem management on CachyOS, including 
 
 ---
 
-## 📁 Common Filesystems
+## Common Filesystems
 
 ### ext4
 
@@ -99,7 +99,7 @@ Complete beginner-friendly guide to filesystem management on CachyOS, including 
 
 ---
 
-## 🔨 Formatting Disks
+## Formatting Disks
 
 ### Check Disk
 
@@ -133,7 +133,7 @@ sudo mkfs.ext4 /dev/sda1
 **What this does:**
 - Formats partition as ext4
 - Creates ext4 filesystem
-- **⚠️ Erases all data!**
+- ** Erases all data!**
 
 **With label:**
 ```bash
@@ -155,7 +155,7 @@ sudo mkfs.btrfs /dev/sda1
 **What this does:**
 - Formats partition as btrfs
 - Creates btrfs filesystem
-- **⚠️ Erases all data!**
+- ** Erases all data!**
 
 **With compression:**
 ```bash
@@ -177,11 +177,11 @@ sudo mkfs.xfs /dev/sda1
 **What this does:**
 - Formats partition as xfs
 - Creates xfs filesystem
-- **⚠️ Erases all data!**
+- ** Erases all data!**
 
 ---
 
-## 📂 Mounting Filesystems
+## Mounting Filesystems
 
 ### Manual Mounting
 
@@ -203,7 +203,7 @@ sudo umount /mnt
 **What this does:**
 - Unmounts filesystem
 - Safely removes mount
-- **⚠️ Don't unmount while in use**
+- ** Don't unmount while in use**
 
 ### Permanent Mounting
 
@@ -246,7 +246,7 @@ sudo mount -a
 
 ---
 
-## 🔧 Filesystem Maintenance
+## Filesystem Maintenance
 
 ### Check Filesystem
 
@@ -258,7 +258,7 @@ sudo fsck.ext4 /dev/sda1
 **What this does:**
 - Checks filesystem integrity
 - Finds and fixes errors
-- **⚠️ Unmount first!**
+- ** Unmount first!**
 
 **Check btrfs:**
 ```bash
@@ -268,7 +268,7 @@ sudo btrfs check /dev/sda1
 **What this does:**
 - Checks btrfs filesystem
 - Verifies integrity
-- **⚠️ Read-only check**
+- ** Read-only check**
 
 **Check xfs:**
 ```bash
@@ -278,7 +278,7 @@ sudo xfs_repair /dev/sda1
 **What this does:**
 - Checks and repairs xfs
 - Fixes filesystem issues
-- **⚠️ Unmount first!**
+- ** Unmount first!**
 
 ### Filesystem Information
 
@@ -304,7 +304,7 @@ df -i
 
 ---
 
-## ⚡ Filesystem Optimization
+## Filesystem Optimization
 
 ### ext4 Optimization
 
@@ -349,7 +349,7 @@ UUID=xxxx /mnt btrfs defaults,compress=zstd 0 0
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Filesystem Errors
 
@@ -361,7 +361,7 @@ sudo fsck.ext4 -f /dev/sda1
 **What this does:**
 - Forces filesystem check
 - Finds and fixes errors
-- **⚠️ Unmount first!**
+- ** Unmount first!**
 
 **Auto-repair:**
 ```bash
@@ -371,7 +371,7 @@ sudo fsck.ext4 -y /dev/sda1
 **What this does:**
 - Auto-answers yes
 - Automatically repairs
-- **⚠️ Use carefully**
+- ** Use carefully**
 
 ### Mount Errors
 
@@ -419,7 +419,7 @@ du -h --max-depth=1 / | sort -hr
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Automount Disks Guide](Automount-Disks-Guide)** - Automatic mounting
 - **[CachyOS System Maintenance](CachyOS-System-Maintenance)** - System maintenance
@@ -427,7 +427,7 @@ du -h --max-depth=1 / | sort -hr
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

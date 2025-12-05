@@ -1,10 +1,10 @@
-# 🖥️ CachyOS Display Server Configuration Guide
+# CachyOS Display Server Configuration Guide
 
 Complete beginner-friendly guide to display servers on CachyOS, including X11 vs Wayland, switching between them, and configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Display Servers](#understanding-display-servers)
 2. [X11 Display Server](#x11-display-server)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to display servers on CachyOS, including X11 vs
 
 ---
 
-## 🎯 Understanding Display Servers
+## Understanding Display Servers
 
 ### What is a Display Server?
 
@@ -54,7 +54,7 @@ Applications → Display Server → Graphics Driver → Monitor
 
 ---
 
-## 🖼️ X11 Display Server
+## X11 Display Server
 
 ### What is X11?
 
@@ -135,7 +135,7 @@ x11
 
 ---
 
-## 🚀 Wayland Display Server
+## Wayland Display Server
 
 ### What is Wayland?
 
@@ -226,7 +226,7 @@ wayland
 
 ---
 
-## ⚖️ X11 vs Wayland Comparison
+## X11 vs Wayland Comparison
 
 ### Feature Comparison
 
@@ -280,7 +280,7 @@ wayland
 
 ---
 
-## 🔄 Switching Between X11 and Wayland
+## Switching Between X11 and Wayland
 
 ### Checking Current Display Server
 
@@ -308,7 +308,7 @@ loginctl show-session $(loginctl | grep $(whoami) | awk '{print $1}') -p Type
 
 **GNOME:**
 1. Click your username
-2. Click gear icon (⚙️)
+2. Click gear icon ()
 3. Select "GNOME" (Wayland) or "GNOME on Xorg" (X11)
 
 **KDE Plasma:**
@@ -364,7 +364,7 @@ sudo systemctl restart gdm
 sudo systemctl restart sddm
 ```
 
-**⚠️ Warning**: This affects login screen - be careful!
+** Warning**: This affects login screen - be careful!
 
 ### Switching in Running Session
 
@@ -382,7 +382,7 @@ sudo systemctl restart sddm
 
 ---
 
-## 🎨 Desktop Environment Support
+## Desktop Environment Support
 
 ### GNOME
 
@@ -451,7 +451,7 @@ sudo systemctl restart sddm
 
 ---
 
-## 🔍 Troubleshooting Display Issues
+## Troubleshooting Display Issues
 
 ### Display Not Working
 
@@ -539,7 +539,7 @@ GDK_BACKEND=x11 application-name
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Post-Installation Guide](CachyOS-Post-Installation)** - System setup
 - **[Switching Desktop Environments](Switching-Desktop-Environments)** - DE configuration
@@ -549,7 +549,7 @@ GDK_BACKEND=x11 application-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

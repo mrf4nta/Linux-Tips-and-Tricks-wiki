@@ -1,10 +1,10 @@
-# 🐚 Arch Linux Shell Configuration Guide
+# Arch Linux Shell Configuration Guide
 
 Complete beginner-friendly guide to shell configuration on Arch Linux, including Bash, Zsh, Fish, and shell customization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Bash Configuration](#bash-configuration)
 2. [Zsh Configuration](#zsh-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to shell configuration on Arch Linux, including
 
 ---
 
-## 🐚 Bash Configuration
+## Bash Configuration
 
 ### Install Bash
 
@@ -57,7 +57,7 @@ HISTFILESIZE=2000
 
 ---
 
-## 🐟 Zsh Configuration
+## Zsh Configuration
 
 ### Install Zsh
 
@@ -97,7 +97,7 @@ plugins=(git docker kubectl)
 
 ---
 
-## 🐠 Fish Configuration
+## Fish Configuration
 
 ### Install Fish
 
@@ -123,7 +123,7 @@ vim ~/.config/fish/config.fish
 
 ---
 
-## 🎨 Shell Customization
+## Shell Customization
 
 ### Prompt Customization
 
@@ -155,7 +155,7 @@ alias orphans='sudo pacman -Rns $(pacman -Qdtq)'
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Shell Not Changing
 
@@ -173,13 +173,13 @@ chsh -s /bin/zsh
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Bash, Zsh, Fish configuration, and shell customization.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Terminal Emulators](Arch-Linux-Terminal-Emulators)** - Terminals
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

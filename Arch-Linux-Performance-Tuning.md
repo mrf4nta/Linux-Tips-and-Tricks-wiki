@@ -1,10 +1,10 @@
-# ⚡ Arch Linux Performance Tuning Guide
+# Arch Linux Performance Tuning Guide
 
 Complete beginner-friendly guide to performance tuning on Arch Linux, including CPU optimization, memory management, I/O optimization, and system tweaks.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [CPU Optimization](#cpu-optimization)
 2. [Memory Management](#memory-management)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to performance tuning on Arch Linux, including 
 
 ---
 
-## 🚀 CPU Optimization
+## CPU Optimization
 
 ### CPU Governor
 
@@ -42,7 +42,7 @@ taskset -c 0,1 command
 
 ---
 
-## 💾 Memory Management
+## Memory Management
 
 ### Swappiness
 
@@ -70,7 +70,7 @@ echo never | sudo tee /sys/kernel/mm/transparent_hugepage/enabled
 
 ---
 
-## 💿 I/O Optimization
+## I/O Optimization
 
 ### I/O Scheduler
 
@@ -101,7 +101,7 @@ sudo vim /etc/fstab
 
 ---
 
-## ⚙️ Kernel Parameters
+## Kernel Parameters
 
 ### Edit GRUB
 
@@ -126,7 +126,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## 🔧 System Tweaks
+## System Tweaks
 
 ### Disable Services
 
@@ -154,13 +154,13 @@ systemd-analyze blame
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered CPU, memory, I/O optimization, kernel parameters, and system tweaks.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Kernel

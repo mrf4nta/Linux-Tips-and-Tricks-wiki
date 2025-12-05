@@ -1,10 +1,10 @@
-# 📂 Linux dirname Guide
+# Linux dirname Guide
 
 Complete beginner-friendly guide to dirname on Linux, covering Arch Linux, CachyOS, and other distributions including extracting directory paths, path manipulation, and directory operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding dirname](#understanding-dirname)
 2. [dirname Basics](#dirname-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to dirname on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding dirname
+## Understanding dirname
 
 ### What is dirname?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to dirname on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📂 dirname Basics
+## dirname Basics
 
 ### Extract Directory
 
@@ -59,7 +59,7 @@ dirname /path/to/file1.txt /path/to/file2.txt
 
 ---
 
-## 📁 Extracting Directories
+## Extracting Directories
 
 ### From Variable
 
@@ -85,7 +85,7 @@ find . -name "*.txt" | xargs -I {} dirname {}
 
 ---
 
-## 🔧 Path Manipulation
+## Path Manipulation
 
 ### Combine with basename
 
@@ -102,7 +102,7 @@ echo "Filename: $NAME"
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### dirname Not Found
 
@@ -119,13 +119,13 @@ sudo pacman -S coreutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered dirname usage, directory extraction, and path manipulation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[basename Guide](Linux-basename-Guide)** - Extract filename
 - **[realpath Guide](Linux-realpath-Guide)** - Resolve paths

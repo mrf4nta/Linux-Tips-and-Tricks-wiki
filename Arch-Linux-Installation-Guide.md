@@ -1,10 +1,10 @@
-# 📦 Arch Linux Installation Guide
+# Arch Linux Installation Guide
 
 Complete beginner-friendly step-by-step guide for installing Arch Linux, including partitioning, base system installation, and bootloader configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Pre-Installation Checklist](#pre-installation-checklist)
 2. [Booting the Installation Media](#booting-the-installation-media)
@@ -22,7 +22,7 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 
 ---
 
-## ✅ Pre-Installation Checklist
+## Pre-Installation Checklist
 
 ### What You Need
 
@@ -40,28 +40,28 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 **Two ways to install Arch Linux:**
 
 1. **Archinstall (Recommended for beginners)**
-   - Interactive installer (Archinstall 3.0.12 in November 2025 ISO)
-   - Guided setup process
-   - Easier for new users
+- Interactive installer (Archinstall 3.0.12 in November 2025 ISO)
+- Guided setup process
+- Easier for new users
 
 2. **Manual Installation (This guide)**
-   - Full control over installation
-   - Learn how Arch works
-   - More customization
+- Full control over installation
+- Learn how Arch works
+- More customization
 
 ### Important Notes
 
 **Read before proceeding:**
 
-- ⚠️ **This will erase your disk** (unless dual-booting)
-- ⚠️ **Backup everything important**
-- ⚠️ **Have ArchWiki open**: https://wiki.archlinux.org/title/Installation_guide
-- ⚠️ **Take your time** - don't rush
-- 📅 **2025 Update**: November 2025 ISO includes Linux 6.17 kernel and Archinstall 3.0.12
+- **This will erase your disk** (unless dual-booting)
+- **Backup everything important**
+- **Have ArchWiki open**: https://wiki.archlinux.org/title/Installation_guide
+- **Take your time** - don't rush
+- **2025 Update**: November 2025 ISO includes Linux 6.17 kernel and Archinstall 3.0.12
 
 ---
 
-## 🚀 Booting the Installation Media
+## Booting the Installation Media
 
 ### Boot from USB
 
@@ -70,8 +70,8 @@ Complete beginner-friendly step-by-step guide for installing Arch Linux, includi
 1. **Insert USB drive** with Arch Linux ISO
 2. **Power on computer**
 3. **Access boot menu**
-   - Press `F12`, `F8`, `F10`, or `Esc` (varies by manufacturer)
-   - Or set USB as first boot in BIOS/UEFI
+- Press `F12`, `F8`, `F10`, or `Esc` (varies by manufacturer)
+- Or set USB as first boot in BIOS/UEFI
 4. **Select USB drive** from boot menu
 5. **Wait for boot** - You'll see Arch Linux boot messages
 
@@ -118,7 +118,7 @@ root@archiso ~ #
 
 ---
 
-## 🔍 Verifying Boot Mode
+## Verifying Boot Mode
 
 ### Check Boot Mode
 
@@ -139,7 +139,7 @@ ls /sys/firmware/efi
 
 ---
 
-## 🌐 Connecting to the Internet
+## Connecting to the Internet
 
 ### Check Connection
 
@@ -233,7 +233,7 @@ System clock synchronized: yes
 
 ---
 
-## 💾 Partitioning the Disk
+## Partitioning the Disk
 
 ### Identify Disks
 
@@ -311,7 +311,7 @@ Command (m for help): w    # Write changes and exit
 - `EF00`: EFI System partition type
 - `w`: Writes changes to disk
 
-**⚠️ Warning**: This will erase all data on the disk!
+** Warning**: This will erase all data on the disk!
 
 ### Using cfdisk (Easier)
 
@@ -329,7 +329,7 @@ cfdisk /dev/sda
 
 ---
 
-## 📝 Formatting Partitions
+## Formatting Partitions
 
 ### Format EFI Partition (UEFI)
 
@@ -397,7 +397,7 @@ swapon /mnt/swapfile
 
 ---
 
-## 📂 Mounting the Filesystems
+## Mounting the Filesystems
 
 ### Mount Root Partition
 
@@ -439,7 +439,7 @@ sda      8:0    0 500G  0 disk
 
 ---
 
-## 📦 Installing Essential Packages
+## Installing Essential Packages
 
 ### Install Base System
 
@@ -481,7 +481,7 @@ pacstrap /mnt grub                # For BIOS
 
 ---
 
-## ⚙️ Configuring the System
+## Configuring the System
 
 ### Generate fstab
 
@@ -596,7 +596,7 @@ passwd
 # Enter password twice
 ```
 
-**⚠️ Important**: Remember this password!
+** Important**: Remember this password!
 
 ### Create User Account
 
@@ -643,7 +643,7 @@ pacman -S man-db man-pages texinfo
 
 ---
 
-## 🚀 Installing Bootloader
+## Installing Bootloader
 
 ### GRUB (Recommended)
 
@@ -693,7 +693,7 @@ bootctl --path=/boot/efi install
 
 ---
 
-## 🔄 Rebooting
+## Rebooting
 
 ### Exit and Reboot
 
@@ -714,7 +714,7 @@ reboot
 
 ---
 
-## 🎉 Post-Installation
+## Post-Installation
 
 ### First Boot
 
@@ -747,7 +747,7 @@ reboot
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -769,7 +769,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Post-Installation](Arch-Linux-Post-Installation)** - Essential steps after installation
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Using pacman and AUR

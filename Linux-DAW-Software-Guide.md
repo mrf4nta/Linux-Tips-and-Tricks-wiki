@@ -1,10 +1,10 @@
-# 🎼 Linux DAW Software Guide
+# Linux DAW Software Guide
 
 Complete beginner-friendly guide to Digital Audio Workstations (DAWs) on Linux, covering Arch Linux, CachyOS, and other distributions including Ardour, Reaper, LMMS, and audio production.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding DAWs](#understanding-daws)
 2. [Ardour](#ardour)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Digital Audio Workstations (DAWs) on Linux, 
 
 ---
 
-## 🎯 Understanding DAWs
+## Understanding DAWs
 
 ### What is a DAW?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to Digital Audio Workstations (DAWs) on Linux, 
 
 ---
 
-## 🎚️ Ardour
+## Ardour
 
 ### Install Ardour
 
@@ -73,7 +73,7 @@ sudo dnf install ardour
 
 ---
 
-## 🎵 Reaper
+## Reaper
 
 ### Install Reaper
 
@@ -103,7 +103,7 @@ yay -S reaper-bin
 
 ---
 
-## 🎹 LMMS
+## LMMS
 
 ### Install LMMS
 
@@ -137,7 +137,7 @@ sudo dnf install lmms
 
 ---
 
-## 🎼 Other DAWs
+## Other DAWs
 
 ### Qtractor
 
@@ -168,7 +168,7 @@ sudo pacman -S muse
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Audio Not Working
 
@@ -194,13 +194,13 @@ qjackctl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered DAW software installation and configuration for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[JACK Audio](Linux-JACK-Audio-Guide)** - JACK setup
 - **[MIDI Configuration](Linux-MIDI-Configuration)** - MIDI setup

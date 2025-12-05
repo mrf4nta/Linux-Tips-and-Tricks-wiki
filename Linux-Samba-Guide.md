@@ -1,10 +1,10 @@
-# 📁 Linux Samba Guide
+# Linux Samba Guide
 
 Complete beginner-friendly guide to Samba on Linux, covering Arch Linux, CachyOS, and other distributions including installation, file sharing, and Windows compatibility.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Samba Installation](#samba-installation)
 2. [Samba Configuration](#samba-configuration)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Samba on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 📦 Samba Installation
+## Samba Installation
 
 ### Install Samba
 
@@ -56,7 +56,7 @@ smbclient --version
 
 ---
 
-## ⚙️ Samba Configuration
+## Samba Configuration
 
 ### Edit Config
 
@@ -86,7 +86,7 @@ valid users = username
 
 ---
 
-## 📂 Share Directories
+## Share Directories
 
 ### Create Share
 
@@ -121,7 +121,7 @@ chown user:user /home/user/share
 
 ---
 
-## 🔐 Access Shares
+## Access Shares
 
 ### Create Samba User
 
@@ -146,7 +146,7 @@ sudo smbpasswd -e username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Samba Not Working
 
@@ -178,13 +178,13 @@ chown user:user /path/to/share
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Samba installation, configuration, and file sharing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[File Sharing](Linux-File-Sharing)** - File sharing setup
 - **[Networking](Linux-Networking)** - Network setup

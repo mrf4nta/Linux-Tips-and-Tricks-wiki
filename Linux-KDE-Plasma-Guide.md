@@ -1,10 +1,10 @@
-# 💎 Linux KDE Plasma Guide
+# Linux KDE Plasma Guide
 
 Complete beginner-friendly guide to KDE Plasma on Linux, covering Arch Linux, CachyOS, and other distributions including installation, configuration, customization, and KDE-specific features.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding KDE Plasma](#understanding-kde-plasma)
 2. [Installing KDE Plasma](#installing-kde-plasma)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to KDE Plasma on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding KDE Plasma
+## Understanding KDE Plasma
 
 ### What is KDE Plasma?
 
@@ -36,7 +36,7 @@ Complete beginner-friendly guide to KDE Plasma on Linux, covering Arch Linux, Ca
 
 ---
 
-## 📦 Installing KDE Plasma
+## Installing KDE Plasma
 
 ### Install KDE
 
@@ -84,7 +84,7 @@ sudo systemctl enable --now sddm.service
 
 ---
 
-## ⚙️ KDE Configuration
+## KDE Configuration
 
 ### System Settings
 
@@ -109,7 +109,7 @@ vim ~/.config/plasma-org.kde.plasma.desktop-appletsrc
 
 ---
 
-## 🎨 KDE Customization
+## KDE Customization
 
 ### Themes
 
@@ -143,7 +143,7 @@ yay -S tela-icon-theme
 
 ---
 
-## 🎯 CachyOS KDE Settings
+## CachyOS KDE Settings
 
 ### CachyOS Settings Package
 
@@ -163,7 +163,7 @@ sudo pacman -S plasma-meta cachyos-kde-settings
 
 ---
 
-## 📱 KDE Applications
+## KDE Applications
 
 ### KDE Apps
 
@@ -179,7 +179,7 @@ sudo pacman -S dolphin konsole kate
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### KDE Not Starting
 
@@ -204,13 +204,13 @@ journalctl --user -u plasma
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered KDE Plasma for Arch Linux, CachyOS, and other distributions, including installation, configuration, customization, and CachyOS-specific settings.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Desktop Environments](Linux-Desktop-Environments)** - Desktop setup
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - X11 vs Wayland

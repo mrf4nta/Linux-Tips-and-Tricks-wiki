@@ -1,10 +1,10 @@
-# 🖥️ Arch Linux Desktop Environments Guide
+# Arch Linux Desktop Environments Guide
 
 Complete beginner-friendly guide to installing and configuring desktop environments on Arch Linux, including GNOME, KDE Plasma, XFCE, and window managers.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Desktop Environments](#understanding-desktop-environments)
 2. [GNOME](#gnome)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to installing and configuring desktop environme
 
 ---
 
-## 🎯 Understanding Desktop Environments
+## Understanding Desktop Environments
 
 ### What is a Desktop Environment?
 
@@ -40,7 +40,7 @@ Complete beginner-friendly guide to installing and configuring desktop environme
 
 ---
 
-## 🎨 GNOME
+## GNOME
 
 ### Install GNOME
 
@@ -109,7 +109,7 @@ gnome-control-center
 
 ---
 
-## 💎 KDE Plasma
+## KDE Plasma
 
 ### Install KDE Plasma
 
@@ -174,7 +174,7 @@ sudo pacman -S kvantum-qt5
 
 ---
 
-## 🪟 XFCE
+## XFCE
 
 ### Install XFCE
 
@@ -227,7 +227,7 @@ xfce4-settings-manager
 
 ---
 
-## ⌨️ Window Managers
+## ⌨ Window Managers
 
 ### i3 Window Manager
 
@@ -292,7 +292,7 @@ sudo pacman -S sway
 
 ---
 
-## 🖼️ Display Managers
+## Display Managers
 
 ### What is a Display Manager?
 
@@ -345,7 +345,7 @@ sudo vim /etc/lightdm/lightdm.conf
 
 ---
 
-## 🔄 Switching Desktop Environments
+## Switching Desktop Environments
 
 ### Multiple DEs
 
@@ -375,11 +375,11 @@ sudo pacman -Rns plasma kde-applications
 sudo pacman -Rns xfce4 xfce4-goodies
 ```
 
-**⚠️ Be careful** - may remove shared dependencies.
+** Be careful** - may remove shared dependencies.
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -400,7 +400,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Post-Installation](Arch-Linux-Post-Installation)** - Post-install steps
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

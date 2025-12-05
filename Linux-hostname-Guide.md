@@ -1,10 +1,10 @@
-# 🖥️ Linux hostname Guide
+# Linux hostname Guide
 
 Complete beginner-friendly guide to hostname on Linux, covering Arch Linux, CachyOS, and other distributions including setting hostname, viewing hostname, and system identification.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding hostname](#understanding-hostname)
 2. [hostname Basics](#hostname-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to hostname on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🎯 Understanding hostname
+## Understanding hostname
 
 ### What is hostname?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to hostname on Linux, covering Arch Linux, Cach
 
 ---
 
-## 🖥️ hostname Basics
+## hostname Basics
 
 ### View Hostname
 
@@ -59,7 +59,7 @@ hostname -f
 
 ---
 
-## ✏️ Setting Hostname
+## Setting Hostname
 
 ### Set Hostname
 
@@ -86,7 +86,7 @@ sudo hostnamectl set-hostname new-hostname
 
 ---
 
-## 💾 Persistent Hostname
+## Persistent Hostname
 
 ### Using hostnamectl
 
@@ -112,7 +112,7 @@ echo "new-hostname" | sudo tee /etc/hostname
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### hostname Not Found
 
@@ -129,13 +129,13 @@ sudo pacman -S inetutils
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered hostname usage, hostname management, and system identification for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[hostnamectl Guide](Linux-hostnamectl-Guide)** - Modern hostname tool
 - **[System Configuration](Linux-System-Configuration)** - System setup

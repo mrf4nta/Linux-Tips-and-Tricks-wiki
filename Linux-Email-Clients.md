@@ -1,10 +1,10 @@
-# 📧 Linux Email Clients Guide
+# Linux Email Clients Guide
 
 Complete beginner-friendly guide to email clients on Linux, covering Arch Linux, CachyOS, and other distributions including Thunderbird, Evolution, Mutt, and email client configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [GUI Email Clients](#gui-email-clients)
 2. [Terminal Email Clients](#terminal-email-clients)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to email clients on Linux, covering Arch Linux,
 
 ---
 
-## 🖥️ GUI Email Clients
+## GUI Email Clients
 
 ### Thunderbird
 
@@ -65,7 +65,7 @@ geary
 
 ---
 
-## ⌨️ Terminal Email Clients
+## ⌨ Terminal Email Clients
 
 ### Mutt
 
@@ -93,7 +93,7 @@ alpine
 
 ---
 
-## ⚙️ Email Configuration
+## Email Configuration
 
 ### IMAP Setup
 
@@ -117,7 +117,7 @@ Security: SSL/TLS
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Email Not Working
 
@@ -133,13 +133,13 @@ telnet imap.example.com 993
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered email clients for Arch Linux, CachyOS, and other distributions, including GUI and terminal clients.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Networking](Linux-Networking)** - Network setup
 - **[Security Configuration](Linux-Security-Configuration)** - Security

@@ -1,10 +1,10 @@
-# 😴 Linux sleep Guide
+# Linux sleep Guide
 
 Complete beginner-friendly guide to sleep on Linux, covering Arch Linux, CachyOS, and other distributions including delays, script pauses, and timing operations.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [sleep Basics](#sleep-basics)
 2. [Delays](#delays)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to sleep on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 😴 sleep Basics
+## sleep Basics
 
 ### Simple Delay
 
@@ -40,7 +40,7 @@ echo "Done!"
 
 ---
 
-## ⏱️ Delays
+## ⏱ Delays
 
 ### Seconds
 
@@ -66,7 +66,7 @@ sleep 2m
 
 ---
 
-## 📜 Script Usage
+## Script Usage
 
 ### Loop Delay
 
@@ -94,7 +94,7 @@ done
 
 ---
 
-## 🔢 Multiple Delays
+## Multiple Delays
 
 ### Sum Delays
 
@@ -120,7 +120,7 @@ sleep 1h 30m 15s
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### sleep Not Found
 
@@ -136,13 +136,13 @@ which sleep
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered sleep usage, delays, and script timing for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Bash Scripting Guide](Linux-Bash-Scripting-Guide)** - Scripting basics
 - **[time Guide](Linux-time-Guide)** - Command timing

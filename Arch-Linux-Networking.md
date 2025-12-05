@@ -1,10 +1,10 @@
-# 🌐 Arch Linux Networking Guide
+# Arch Linux Networking Guide
 
 Complete beginner-friendly guide to configuring networking on Arch Linux, including NetworkManager, static IP, wireless, and network troubleshooting.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [NetworkManager Setup](#networkmanager-setup)
 2. [Wired Connection](#wired-connection)
@@ -16,7 +16,7 @@ Complete beginner-friendly guide to configuring networking on Arch Linux, includ
 
 ---
 
-## 🔧 NetworkManager Setup
+## NetworkManager Setup
 
 ### Install NetworkManager
 
@@ -60,7 +60,7 @@ nmcli device status
 
 ---
 
-## 🔌 Wired Connection
+## Wired Connection
 
 ### Automatic Connection
 
@@ -100,7 +100,7 @@ nm-connection-editor
 
 ---
 
-## 📶 Wireless Connection
+## Wireless Connection
 
 ### Connect via CLI
 
@@ -143,7 +143,7 @@ nmtui
 
 ---
 
-## 🔒 Static IP Configuration
+## Static IP Configuration
 
 ### Configure Static IP
 
@@ -186,7 +186,7 @@ nm-connection-editor
 
 ---
 
-## 🔐 VPN Configuration
+## VPN Configuration
 
 ### OpenVPN
 
@@ -252,7 +252,7 @@ sudo systemctl enable wg-quick@wg0
 
 ---
 
-## 🌍 DNS Configuration
+## DNS Configuration
 
 ### Configure DNS
 
@@ -300,7 +300,7 @@ DNS=8.8.8.8 8.8.4.4
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Internet Connection
 
@@ -365,7 +365,7 @@ sudo systemd-resolve --flush-caches
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -386,7 +386,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Security Configuration](Arch-Linux-Security-Configuration)** - Security setup
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

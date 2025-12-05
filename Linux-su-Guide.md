@@ -1,10 +1,10 @@
-# 👤 Linux su Guide
+# Linux su Guide
 
 Complete beginner-friendly guide to su on Linux, covering Arch Linux, CachyOS, and other distributions including switching users, becoming root, and user switching.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding su](#understanding-su)
 2. [su Basics](#su-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to su on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 🎯 Understanding su
+## Understanding su
 
 ### What is su?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to su on Linux, covering Arch Linux, CachyOS, a
 
 ---
 
-## 👤 su Basics
+## su Basics
 
 ### Become Root
 
@@ -64,7 +64,7 @@ exit
 
 ---
 
-## 🔄 Switching Users
+## Switching Users
 
 ### With Environment
 
@@ -93,7 +93,7 @@ su username
 
 ---
 
-## 🔀 su vs sudo
+## su vs sudo
 
 ### When to Use su
 
@@ -111,7 +111,7 @@ su username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Authentication Failed
 
@@ -142,13 +142,13 @@ grep wheel /etc/group
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered su usage, user switching, and when to use su vs sudo for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[sudo Guide](Linux-sudo-Guide)** - sudo usage
 - **[User and Groups](Linux-User-Groups)** - User management

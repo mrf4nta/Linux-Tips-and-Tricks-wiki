@@ -1,10 +1,10 @@
-# 🚀 Arch Linux Getting Started Guide
+# Arch Linux Getting Started Guide
 
 Complete beginner-friendly introduction to Arch Linux, including what it is, why choose it, system requirements, and pre-installation preparation.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [What is Arch Linux?](#what-is-arch-linux)
 2. [Why Choose Arch Linux?](#why-choose-arch-linux)
@@ -16,7 +16,7 @@ Complete beginner-friendly introduction to Arch Linux, including what it is, why
 
 ---
 
-## 🎯 What is Arch Linux?
+## What is Arch Linux?
 
 ### Definition
 
@@ -41,36 +41,36 @@ Complete beginner-friendly introduction to Arch Linux, including what it is, why
 
 ---
 
-## 💡 Why Choose Arch Linux?
+## Why Choose Arch Linux?
 
 ### Advantages
 
 **Why Arch Linux is popular:**
 
 1. **Full control**
-   - Configure everything yourself
-   - No unnecessary software
-   - Customize to your needs
+- Configure everything yourself
+- No unnecessary software
+- Customize to your needs
 
 2. **Latest software**
-   - Rolling release model
-   - Always up-to-date packages
-   - Access to newest features
+- Rolling release model
+- Always up-to-date packages
+- Access to newest features
 
 3. **Learning opportunity**
-   - Understand Linux deeply
-   - Learn system administration
-   - Build expertise
+- Understand Linux deeply
+- Learn system administration
+- Build expertise
 
 4. **Performance**
-   - Minimal overhead
-   - Only install what you need
-   - Optimize for your hardware
+- Minimal overhead
+- Only install what you need
+- Optimize for your hardware
 
 5. **Documentation**
-   - Comprehensive ArchWiki
-   - Community support
-   - Extensive guides
+- Comprehensive ArchWiki
+- Community support
+- Extensive guides
 
 ### Considerations
 
@@ -84,7 +84,7 @@ Complete beginner-friendly introduction to Arch Linux, including what it is, why
 
 ---
 
-## 💻 System Requirements
+## System Requirements
 
 ### Minimum Requirements
 
@@ -131,59 +131,59 @@ df -h
 
 ---
 
-## 🔧 Pre-Installation Preparation
+## Pre-Installation Preparation
 
 ### Backup Your Data
 
 **Before installing Arch Linux:**
 
 1. **Backup important files**
-   - Documents, photos, videos
-   - Configuration files
-   - Application data
+- Documents, photos, videos
+- Configuration files
+- Application data
 
 2. **Create recovery media**
-   - Windows recovery USB (if dual-booting)
-   - System restore points
-   - Bootable rescue media
+- Windows recovery USB (if dual-booting)
+- System restore points
+- Bootable rescue media
 
 3. **Document current setup**
-   - Network settings
-   - Hardware specifications
-   - Software licenses
+- Network settings
+- Hardware specifications
+- Software licenses
 
 ### Prepare Installation Media
 
 **What you need:**
 
 1. **USB drive** (4 GB minimum, 8 GB recommended)
-   - Will be formatted (backup data first)
-   - USB 2.0 or 3.0
+- Will be formatted (backup data first)
+- USB 2.0 or 3.0
 
 2. **ISO image** (download from archlinux.org)
-   - Latest stable release
-   - Verify checksums
+- Latest stable release
+- Verify checksums
 
 3. **Bootable media tool**
-   - `dd` (Linux/Mac)
-   - `Rufus` (Windows)
-   - `Etcher` (cross-platform)
+- `dd` (Linux/Mac)
+- `Rufus` (Windows)
+- `Etcher` (cross-platform)
 
 ### Check UEFI/BIOS Settings
 
 **Important settings:**
 
 1. **Boot mode**
-   - UEFI (recommended for modern systems)
-   - Legacy BIOS (older systems)
+- UEFI (recommended for modern systems)
+- Legacy BIOS (older systems)
 
 2. **Secure Boot**
-   - May need to disable for installation
-   - Can enable after installation
+- May need to disable for installation
+- Can enable after installation
 
 3. **Boot order**
-   - Set USB as first boot device
-   - Or use boot menu (F12, F8, etc.)
+- Set USB as first boot device
+- Or use boot menu (F12, F8, etc.)
 
 **How to check:**
 
@@ -199,7 +199,7 @@ efivar -l
 
 ---
 
-## 📥 Downloading Arch Linux
+## Downloading Arch Linux
 
 ### Official Download
 
@@ -237,7 +237,7 @@ sha256sum -c archlinux-YYYY.MM.DD-x86_64.iso.sha256
 
 ---
 
-## 💾 Creating Bootable Media
+## Creating Bootable Media
 
 ### Using dd (Linux/Mac)
 
@@ -259,13 +259,13 @@ sudo dd if=archlinux-YYYY.MM.DD-x86_64.iso of=/dev/sdX bs=4M status=progress ofl
 - `lsblk`: Lists block devices (shows USB)
 - `umount`: Unmounts USB partition
 - `dd`: Copies ISO to USB
-  - `if=`: Input file (ISO)
-  - `of=`: Output file (USB device)
-  - `bs=4M`: Block size (4 MB)
-  - `status=progress`: Show progress
-  - `oflag=sync`: Sync writes
+- `if=`: Input file (ISO)
+- `of=`: Output file (USB device)
+- `bs=4M`: Block size (4 MB)
+- `status=progress`: Show progress
+- `oflag=sync`: Sync writes
 
-**⚠️ Warning**: Replace `/dev/sdX` with your actual USB device. Using wrong device will erase your hard drive!
+** Warning**: Replace `/dev/sdX` with your actual USB device. Using wrong device will erase your hard drive!
 
 ### Using Rufus (Windows)
 
@@ -292,39 +292,39 @@ sudo dd if=archlinux-YYYY.MM.DD-x86_64.iso of=/dev/sdX bs=4M status=progress ofl
 
 ---
 
-## 📚 Understanding the Installation Process
+## Understanding the Installation Process
 
 ### Installation Overview
 
 **What happens during installation:**
 
 1. **Boot from USB**
-   - Boot into Arch Linux live environment
-   - Command-line interface
+- Boot into Arch Linux live environment
+- Command-line interface
 
 2. **Partition disk**
-   - Create partitions (EFI, root, swap)
-   - Format partitions
-   - Mount partitions
+- Create partitions (EFI, root, swap)
+- Format partitions
+- Mount partitions
 
 3. **Install base system**
-   - Install base packages
-   - Install kernel
-   - Install bootloader
+- Install base packages
+- Install kernel
+- Install bootloader
 
 4. **Configure system**
-   - Set timezone
-   - Set locale
-   - Set hostname
-   - Create user account
+- Set timezone
+- Set locale
+- Set hostname
+- Create user account
 
 5. **Install bootloader**
-   - GRUB or systemd-boot
-   - Configure boot entries
+- GRUB or systemd-boot
+- Configure boot entries
 
 6. **Reboot**
-   - Boot into installed system
-   - Complete post-installation
+- Boot into installed system
+- Complete post-installation
 
 ### What You'll Learn
 
@@ -339,7 +339,7 @@ sudo dd if=archlinux-YYYY.MM.DD-x86_64.iso of=/dev/sdX bs=4M status=progress ofl
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -360,7 +360,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Step-by-step installation instructions
 - **[Arch Linux Post-Installation](Arch-Linux-Post-Installation)** - Essential steps after installation

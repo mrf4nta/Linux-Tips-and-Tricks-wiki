@@ -1,10 +1,10 @@
-# 🎯 Linux pkill Guide
+# Linux pkill Guide
 
 Complete beginner-friendly guide to pkill on Linux, covering Arch Linux, CachyOS, and other distributions including killing processes by name, pattern matching, and process management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding pkill](#understanding-pkill)
 2. [pkill Basics](#pkill-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to pkill on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding pkill
+## Understanding pkill
 
 ### What is pkill?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to pkill on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 pkill Basics
+## pkill Basics
 
 ### Kill by Name
 
@@ -59,7 +59,7 @@ pkill -f "pattern"
 
 ---
 
-## 🔍 Pattern Matching
+## Pattern Matching
 
 ### Exact Match
 
@@ -85,7 +85,7 @@ pkill -i process-name
 
 ---
 
-## 📡 Signal Options
+## Signal Options
 
 ### Send Signal
 
@@ -114,7 +114,7 @@ pkill -l process-name
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Processes Found
 
@@ -130,13 +130,13 @@ ps aux | grep process-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pkill usage, pattern matching, and process management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[kill Guide](Linux-kill-Guide)** - Kill by PID
 - **[killall Guide](Linux-killall-Guide)** - Kill all processes

@@ -1,10 +1,10 @@
-# 🔄 Linux expand Guide
+# Linux expand Guide
 
 Complete beginner-friendly guide to expand on Linux, covering Arch Linux, CachyOS, and other distributions including converting tabs to spaces, text formatting, and whitespace conversion.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [expand Basics](#expand-basics)
 2. [Tab to Space Conversion](#tab-to-space-conversion)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to expand on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔄 expand Basics
+## expand Basics
 
 ### Convert Tabs
 
@@ -40,7 +40,7 @@ expand file.txt
 
 ---
 
-## 🔢 Tab to Space Conversion
+## Tab to Space Conversion
 
 ### Custom Width
 
@@ -66,7 +66,7 @@ expand -t 4,8,12 file.txt
 
 ---
 
-## 📏 Tab Stops
+## Tab Stops
 
 ### Single Width
 
@@ -92,7 +92,7 @@ expand -t 4,8,12 file.txt
 
 ---
 
-## 📄 File Processing
+## File Processing
 
 ### In Place
 
@@ -120,7 +120,7 @@ expand -t 4 file.txt > output.txt
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### expand Not Found
 
@@ -136,13 +136,13 @@ which expand
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered expand usage, tab-to-space conversion, and text formatting for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[unexpand Guide](Linux-unexpand-Guide)** - Convert spaces to tabs
 - **[sed Guide](Linux-sed-awk-Guide)** - Text processing

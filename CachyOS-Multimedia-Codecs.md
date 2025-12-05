@@ -1,10 +1,10 @@
-# 🎬 CachyOS Multimedia Codecs Guide
+# CachyOS Multimedia Codecs Guide
 
 Complete beginner-friendly guide to installing and configuring multimedia codecs on CachyOS for video and audio playback.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Codecs](#understanding-codecs)
 2. [Installing Codecs](#installing-codecs)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to installing and configuring multimedia codecs
 
 ---
 
-## 🎯 Understanding Codecs
+## Understanding Codecs
 
 ### What are Codecs?
 
@@ -34,7 +34,7 @@ Complete beginner-friendly guide to installing and configuring multimedia codecs
 
 ---
 
-## 📦 Installing Codecs
+## Installing Codecs
 
 ### Install All Codecs
 
@@ -74,7 +74,7 @@ yay -S lib32-gst-plugins-base lib32-gst-plugins-good lib32-gst-plugins-bad lib32
 
 ---
 
-## 🎥 Video Codecs
+## Video Codecs
 
 ### H.264/AVC
 
@@ -124,7 +124,7 @@ sudo pacman -S dav1d
 
 ---
 
-## 🎵 Audio Codecs
+## Audio Codecs
 
 ### MP3
 
@@ -181,7 +181,7 @@ sudo pacman -S opus
 
 ---
 
-## 🌐 Browser Codecs
+## Browser Codecs
 
 ### Firefox Codecs
 
@@ -213,7 +213,7 @@ sudo pacman -S chromium-codecs-ffmpeg-extra
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Video Won't Play
 
@@ -276,7 +276,7 @@ sudo pacman -S chromium-codecs-ffmpeg-extra
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[CachyOS Hardware Acceleration](CachyOS-Hardware-Acceleration)** - GPU acceleration
 - **[CachyOS Audio Configuration](CachyOS-Audio-Configuration)** - Audio setup
@@ -284,7 +284,7 @@ sudo pacman -S chromium-codecs-ffmpeg-extra
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 

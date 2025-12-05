@@ -1,10 +1,10 @@
-# 🔑 Linux ssh-keygen Guide
+# Linux ssh-keygen Guide
 
 Complete beginner-friendly guide to ssh-keygen on Linux, covering Arch Linux, CachyOS, and other distributions including SSH key generation, key pair creation, and secure authentication.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [ssh-keygen Basics](#ssh-keygen-basics)
 2. [Generating Keys](#generating-keys)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to ssh-keygen on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🔑 ssh-keygen Basics
+## ssh-keygen Basics
 
 ### Generate Key
 
@@ -40,7 +40,7 @@ ssh-keygen -t ed25519 -C "your_email@example.com"
 
 ---
 
-## 🔐 Generating Keys
+## Generating Keys
 
 ### RSA Key
 
@@ -67,7 +67,7 @@ ssh-keygen -t ed25519
 
 ---
 
-## 🔑 Key Types
+## Key Types
 
 ### Key File Location
 
@@ -92,7 +92,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/my_key
 
 ---
 
-## 🔧 Key Management
+## Key Management
 
 ### View Public Key
 
@@ -119,7 +119,7 @@ cat ~/.ssh/id_ed25519.pub | ssh user@server "mkdir -p ~/.ssh && cat >> ~/.ssh/au
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Errors
 
@@ -134,13 +134,13 @@ chmod 644 ~/.ssh/id_ed25519.pub
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered ssh-keygen usage, SSH key generation, and key management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup
 - **[ssh-agent Guide](Linux-ssh-agent-Guide)** - Key agent

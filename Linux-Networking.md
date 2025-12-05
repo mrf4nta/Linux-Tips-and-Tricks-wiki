@@ -1,10 +1,10 @@
-# 🌐 Linux Networking Guide
+# Linux Networking Guide
 
 Complete beginner-friendly guide to networking on Linux, covering Arch Linux, CachyOS, and other distributions including NetworkManager, wired/wireless connections, static IP, VPN, and DNS configuration.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Linux Networking](#understanding-linux-networking)
 2. [NetworkManager Setup](#networkmanager-setup)
@@ -17,29 +17,29 @@ Complete beginner-friendly guide to networking on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🎯 Understanding Linux Networking
+## Understanding Linux Networking
 
 ### Network Components
 
 **Linux networking** uses several components:
 
 1. **Network Interface**: Physical or virtual network connection
-   - **Ethernet**: Wired connection (eth0, enp0s3, etc.)
-   - **Wi-Fi**: Wireless connection (wlan0, wlp2s0, etc.)
-   - **Virtual**: VPN, bridge, etc.
+- **Ethernet**: Wired connection (eth0, enp0s3, etc.)
+- **Wi-Fi**: Wireless connection (wlan0, wlp2s0, etc.)
+- **Virtual**: VPN, bridge, etc.
 
 2. **NetworkManager**: Network management service
-   - **What it does**: Manages network connections
-   - **GUI**: Provides graphical network settings
-   - **CLI**: Command-line tools (nmcli)
+- **What it does**: Manages network connections
+- **GUI**: Provides graphical network settings
+- **CLI**: Command-line tools (nmcli)
 
 3. **IP Address**: Network identifier
-   - **IPv4**: Traditional IP addresses (192.168.1.1)
-   - **IPv6**: Modern IP addresses (2001:db8::1)
+- **IPv4**: Traditional IP addresses (192.168.1.1)
+- **IPv6**: Modern IP addresses (2001:db8::1)
 
 4. **DNS**: Domain Name System
-   - **What it does**: Converts domain names to IP addresses
-   - **Example**: google.com → 142.250.191.14
+- **What it does**: Converts domain names to IP addresses
+- **Example**: google.com → 142.250.191.14
 
 ### Network Configuration Methods
 
@@ -51,7 +51,7 @@ Complete beginner-friendly guide to networking on Linux, covering Arch Linux, Ca
 
 ---
 
-## 🔧 NetworkManager Setup
+## NetworkManager Setup
 
 ### Install NetworkManager
 
@@ -108,7 +108,7 @@ nmcli device status
 
 ---
 
-## 🔌 Wired Connection
+## Wired Connection
 
 ### Automatic Connection
 
@@ -148,7 +148,7 @@ nm-connection-editor
 
 ---
 
-## 📶 Wireless Connection
+## Wireless Connection
 
 ### Connect to Wi-Fi
 
@@ -186,7 +186,7 @@ lsmod | grep -i wifi
 
 ---
 
-## 🔧 Static IP Configuration
+## Static IP Configuration
 
 ### Set Static IP
 
@@ -215,7 +215,7 @@ activate
 
 ---
 
-## 🔐 VPN Configuration
+## VPN Configuration
 
 ### OpenVPN
 
@@ -286,7 +286,7 @@ sudo pacman -S networkmanager-wireguard
 
 ---
 
-## 🌍 DNS Configuration
+## DNS Configuration
 
 ### Set DNS Servers
 
@@ -330,7 +330,7 @@ sudo systemctl enable systemd-resolved
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### No Internet Connection
 
@@ -376,13 +376,13 @@ sudo systemd-resolve --flush-caches
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered networking for Arch Linux, CachyOS, and other distributions, including NetworkManager, wired/wireless, static IP, VPN, and DNS configuration.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Network Utilities](Linux-Network-Utilities)** - Network troubleshooting tools
 - **[SSH Configuration](Linux-SSH-Configuration)** - SSH setup

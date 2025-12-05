@@ -1,10 +1,10 @@
-# 💾 Linux Btrfs Guide
+# Linux Btrfs Guide
 
 Complete beginner-friendly guide to Btrfs on Linux, covering Arch Linux, CachyOS, and other distributions including installation, subvolumes, snapshots, compression, and Btrfs management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Btrfs](#understanding-btrfs)
 2. [Creating Btrfs](#creating-btrfs)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Btrfs on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🎯 Understanding Btrfs
+## Understanding Btrfs
 
 ### What is Btrfs?
 
@@ -35,7 +35,7 @@ Complete beginner-friendly guide to Btrfs on Linux, covering Arch Linux, CachyOS
 
 ---
 
-## 🔨 Creating Btrfs
+## Creating Btrfs
 
 ### Format Btrfs
 
@@ -63,7 +63,7 @@ sudo mount -o compress=zstd /dev/sda1 /mnt/data
 
 ---
 
-## 📂 Subvolumes
+## Subvolumes
 
 ### Create Subvolume
 
@@ -91,7 +91,7 @@ sudo mount -o subvol=subvol1 /dev/sda1 /mnt/subvol1
 
 ---
 
-## 📸 Snapshots
+## Snapshots
 
 ### Create Snapshot
 
@@ -109,7 +109,7 @@ sudo btrfs subvolume list /
 
 ---
 
-## 🗜️ Compression
+## Compression
 
 ### Enable Compression
 
@@ -125,7 +125,7 @@ UUID=xxxx-xxxx  /mnt/data  btrfs  defaults,compress=zstd  0  2
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Btrfs Issues
 
@@ -141,13 +141,13 @@ sudo btrfs scrub start /mnt/data
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Btrfs for Arch Linux, CachyOS, and other distributions, including creation, subvolumes, snapshots, and compression.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Snapshots](Linux-Snapshots)** - Snapshot guide
 - **[Filesystem Management](Linux-Filesystem-Management)** - Filesystem setup

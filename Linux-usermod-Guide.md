@@ -1,10 +1,10 @@
-# 👤 Linux usermod Guide
+# Linux usermod Guide
 
 Complete beginner-friendly guide to usermod on Linux, covering Arch Linux, CachyOS, and other distributions including modifying users, changing user properties, and user account management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding usermod](#understanding-usermod)
 2. [Modifying Users](#modifying-users)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to usermod on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🎯 Understanding usermod
+## Understanding usermod
 
 ### What is usermod?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to usermod on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 🔧 Modifying Users
+## Modifying Users
 
 ### Change Shell
 
@@ -60,7 +60,7 @@ sudo usermod -d /new/home/username -m username
 
 ---
 
-## ⚙️ User Properties
+## User Properties
 
 ### Change UID
 
@@ -88,7 +88,7 @@ sudo usermod -g 1001 username
 
 ---
 
-## 👥 Group Management
+## Group Management
 
 ### Add to Groups
 
@@ -115,7 +115,7 @@ sudo usermod -G group1,group2 username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### usermod Errors
 
@@ -134,13 +134,13 @@ ls -la /home/username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered usermod usage, user modification, and account management for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[useradd Guide](Linux-useradd-Guide)** - User creation
 - **[User and Groups](Linux-User-Groups)** - User management

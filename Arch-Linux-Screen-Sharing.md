@@ -1,10 +1,10 @@
-# 📺 Arch Linux Screen Sharing Guide
+# Arch Linux Screen Sharing Guide
 
 Complete beginner-friendly guide to screen sharing on Arch Linux, including Wayland screen sharing, X11 screen sharing, and application screen sharing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Wayland Screen Sharing](#wayland-screen-sharing)
 2. [X11 Screen Sharing](#x11-screen-sharing)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to screen sharing on Arch Linux, including Wayl
 
 ---
 
-## 🎨 Wayland Screen Sharing
+## Wayland Screen Sharing
 
 ### Install PipeWire
 
@@ -39,7 +39,7 @@ systemctl --user start pipewire pipewire-pulse
 
 ---
 
-## 🖼️ X11 Screen Sharing
+## X11 Screen Sharing
 
 ### Install Tools
 
@@ -67,7 +67,7 @@ x11vnc -display :0 -auth guess -passwd password
 
 ---
 
-## 📱 Application Sharing
+## Application Sharing
 
 ### OBS Studio
 
@@ -95,7 +95,7 @@ yay -S teams
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Screen Sharing Not Working
 
@@ -117,13 +117,13 @@ systemctl --user status xdg-desktop-portal
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Wayland, X11, and application screen sharing.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Remote Desktop](Arch-Linux-Remote-Desktop)** - Remote access
 - **[Arch Linux Audio Configuration](Arch-Linux-Audio-Configuration)** - Audio setup

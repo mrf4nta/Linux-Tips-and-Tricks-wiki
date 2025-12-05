@@ -1,10 +1,10 @@
-# ✏️ Linux Inkscape Guide
+# Linux Inkscape Guide
 
 Complete beginner-friendly guide to Inkscape on Linux, covering Arch Linux, CachyOS, and other distributions including installation, vector graphics creation, and SVG editing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Inkscape Installation](#inkscape-installation)
 2. [Inkscape Basics](#inkscape-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to Inkscape on Linux, covering Arch Linux, Cach
 
 ---
 
-## 📦 Inkscape Installation
+## Inkscape Installation
 
 ### Install Inkscape
 
@@ -50,7 +50,7 @@ inkscape
 
 ---
 
-## 🎨 Inkscape Basics
+## Inkscape Basics
 
 ### Interface
 
@@ -71,7 +71,7 @@ inkscape
 
 ---
 
-## ✏️ Vector Graphics
+## Vector Graphics
 
 ### Draw Shapes
 
@@ -91,7 +91,7 @@ inkscape
 
 ---
 
-## ⚡ Advanced Features
+## Advanced Features
 
 ### Layers
 
@@ -112,7 +112,7 @@ inkscape
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Inkscape Not Starting
 
@@ -136,13 +136,13 @@ inkscape --verbose
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Inkscape installation, basic usage, and vector graphics creation for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Image Editing](Linux-Image-Editing)** - Image editing tools
 - **[Multimedia](Linux-Multimedia)** - Media applications

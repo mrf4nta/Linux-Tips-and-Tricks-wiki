@@ -1,10 +1,10 @@
-# 🌐 Arch Linux Network Utilities Guide
+# Arch Linux Network Utilities Guide
 
 Complete beginner-friendly guide to network utilities on Arch Linux, including network testing, network analysis, and network troubleshooting tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Network Testing](#network-testing)
 2. [Network Analysis](#network-analysis)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to network utilities on Arch Linux, including n
 
 ---
 
-## 🧪 Network Testing
+## Network Testing
 
 ### ping
 
@@ -47,7 +47,7 @@ tracepath google.com
 
 ---
 
-## 🔍 Network Analysis
+## Network Analysis
 
 ### netstat
 
@@ -96,7 +96,7 @@ nmap 192.168.1.0/24
 
 ---
 
-## 🛠️ Network Tools
+## Network Tools
 
 ### wireshark
 
@@ -142,7 +142,7 @@ iperf3 -c server-ip
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Connection Issues
 
@@ -176,13 +176,13 @@ ping -c 100 server
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered network testing, analysis, tools, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[SS Network Troubleshooting](SS-Network-Troubleshooting)** - More on ss
 - **[Ping & Traceroute Network Testing](Ping-Traceroute-Network-Testing)** - Network testing

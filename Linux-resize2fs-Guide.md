@@ -1,10 +1,10 @@
-# 📏 Linux resize2fs Guide
+# Linux resize2fs Guide
 
 Complete beginner-friendly guide to resize2fs on Linux, covering Arch Linux, CachyOS, and other distributions including resizing ext filesystems, expanding partitions, and filesystem expansion.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding resize2fs](#understanding-resize2fs)
 2. [resize2fs Basics](#resize2fs-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to resize2fs on Linux, covering Arch Linux, Cac
 
 ---
 
-## 🎯 Understanding resize2fs
+## Understanding resize2fs
 
 ### What is resize2fs?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to resize2fs on Linux, covering Arch Linux, Cac
 
 ---
 
-## 📏 resize2fs Basics
+## resize2fs Basics
 
 ### Expand to Full Size
 
@@ -56,7 +56,7 @@ sudo resize2fs /dev/sda1 10G
 
 ---
 
-## 📈 Expanding Filesystems
+## Expanding Filesystems
 
 ### After Partition Expansion
 
@@ -83,7 +83,7 @@ sudo resize2fs /dev/sda1
 
 ---
 
-## 📉 Shrinking Filesystems
+## Shrinking Filesystems
 
 ### Shrink Filesystem
 
@@ -111,7 +111,7 @@ sudo resize2fs /dev/sda1 5G
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Resize
 
@@ -126,13 +126,13 @@ sudo blkid /dev/sda1
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered resize2fs usage, filesystem resizing, and expansion for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[fdisk Guide](Linux-fdisk-Guide)** - Partitioning
 - **[tune2fs Guide](Linux-tune2fs-Guide)** - Filesystem tuning

@@ -65,10 +65,10 @@ journalctl
 
 **What you'll see:**
 - Each log entry shows:
-  - **Timestamp:** When the event occurred
-  - **Hostname:** Your computer's name
-  - **Service/Component:** What generated the log (e.g., systemd, kernel, a service name)
-  - **Message:** The actual log message
+- **Timestamp:** When the event occurred
+- **Hostname:** Your computer's name
+- **Service/Component:** What generated the log (e.g., systemd, kernel, a service name)
+- **Message:** The actual log message
 
 **Example output:**
 ```
@@ -1478,50 +1478,50 @@ Shows how many error-level log entries exist.
 This comprehensive guide covered:
 
 1. **Basic Commands:**
-   - Getting help with `--help`
-   - Viewing all logs
-   - Viewing logs in reverse order
-   - Viewing last N entries
-   - Following logs in real time
+- Getting help with `--help`
+- Viewing all logs
+- Viewing logs in reverse order
+- Viewing last N entries
+- Following logs in real time
 
 2. **Filtering Logs:**
-   - By service (`-u`)
-   - By priority level (`-p`)
-   - By kernel messages (`-k`)
-   - By time (`--since`, `--until`)
+- By service (`-u`)
+- By priority level (`-p`)
+- By kernel messages (`-k`)
+- By time (`--since`, `--until`)
 
 3. **Advanced Filtering:**
-   - By user (`_UID`)
-   - By executable path
-   - By process ID (`_PID`)
-   - By systemd unit type
-   - By log fields (`_HOSTNAME`, `_SYSTEMD_UNIT`, `_COMM`, etc.)
+- By user (`_UID`)
+- By executable path
+- By process ID (`_PID`)
+- By systemd unit type
+- By log fields (`_HOSTNAME`, `_SYSTEMD_UNIT`, `_COMM`, etc.)
 
 4. **Boot Troubleshooting:**
-   - Current boot logs (`-b`)
-   - Previous boot logs (`-b -1`)
-   - Listing all boots (`--list-boots`)
+- Current boot logs (`-b`)
+- Previous boot logs (`-b -1`)
+- Listing all boots (`--list-boots`)
 
 5. **Maintenance:**
-   - Checking disk usage (`--disk-usage`)
-   - Cleaning by age (`--vacuum-time`)
-   - Limiting by size (`--vacuum-size`)
+- Checking disk usage (`--disk-usage`)
+- Cleaning by age (`--vacuum-time`)
+- Limiting by size (`--vacuum-size`)
 
 6. **Advanced Topics:**
-   - Understanding log entry structure
-   - Using grep with journalctl for text searching
-   - Remote log viewing
-   - Understanding systemd unit states from logs
-   - Configuring journald.conf
-   - Interpreting common error messages
-   - Performance tips for large logs
+- Understanding log entry structure
+- Using grep with journalctl for text searching
+- Remote log viewing
+- Understanding systemd unit states from logs
+- Configuring journald.conf
+- Interpreting common error messages
+- Performance tips for large logs
 
 7. **Practical Applications:**
-   - Combining filters for precise log viewing
-   - 10 common troubleshooting scenarios with solutions
-   - Saving and exporting logs
-   - Searching techniques
-   - Additional useful commands
+- Combining filters for precise log viewing
+- 10 common troubleshooting scenarios with solutions
+- Saving and exporting logs
+- Searching techniques
+- Additional useful commands
 
 **Key Takeaways:**
 - `journalctl` is your primary tool for viewing system logs

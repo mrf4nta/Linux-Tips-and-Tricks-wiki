@@ -1,10 +1,10 @@
-# 🔨 Arch Linux Kernel Compilation Guide
+# Arch Linux Kernel Compilation Guide
 
 Complete beginner-friendly guide to kernel compilation on Arch Linux, including downloading kernel source, configuring, compiling, and installing custom kernels.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Preparing for Compilation](#preparing-for-compilation)
 2. [Downloading Source](#downloading-source)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to kernel compilation on Arch Linux, including 
 
 ---
 
-## 🛠️ Preparing for Compilation
+## Preparing for Compilation
 
 ### Install Tools
 
@@ -30,7 +30,7 @@ sudo pacman -S linux-headers
 
 ---
 
-## 📥 Downloading Source
+## Downloading Source
 
 ### Get Kernel Source
 
@@ -49,7 +49,7 @@ cd linux-6.1
 
 ---
 
-## ⚙️ Configuring Kernel
+## Configuring Kernel
 
 ### Kernel Configuration
 
@@ -74,7 +74,7 @@ make olddefconfig
 
 ---
 
-## 🔨 Compiling Kernel
+## Compiling Kernel
 
 ### Build Kernel
 
@@ -96,7 +96,7 @@ sudo make modules_install
 
 ---
 
-## 📦 Installing Kernel
+## Installing Kernel
 
 ### Install Kernel
 
@@ -115,13 +115,13 @@ sudo cp arch/x86/boot/bzImage /boot/EFI/arch/vmlinuz-linux-custom
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered kernel compilation preparation, source download, configuration, compilation, and installation.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Kernel Management](Arch-Linux-Kernel-Management)** - Kernel management
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader

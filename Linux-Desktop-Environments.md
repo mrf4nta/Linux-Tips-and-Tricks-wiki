@@ -1,10 +1,10 @@
-# 🖥️ Linux Desktop Environments Guide
+# Linux Desktop Environments Guide
 
 Complete beginner-friendly guide to installing and configuring desktop environments on Linux, covering Arch Linux, CachyOS, and other distributions including GNOME, KDE Plasma, XFCE, and more.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Desktop Environments](#understanding-desktop-environments)
 2. [GNOME](#gnome)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to installing and configuring desktop environme
 
 ---
 
-## 🎯 Understanding Desktop Environments
+## Understanding Desktop Environments
 
 ### What is a Desktop Environment?
 
@@ -42,7 +42,7 @@ Complete beginner-friendly guide to installing and configuring desktop environme
 
 ---
 
-## 🎨 GNOME
+## GNOME
 
 ### Install GNOME
 
@@ -112,7 +112,7 @@ gnome-tweaks
 
 ---
 
-## 💎 KDE Plasma
+## KDE Plasma
 
 ### Install KDE Plasma
 
@@ -162,7 +162,7 @@ systemsettings5
 
 ---
 
-## 🪟 XFCE
+## XFCE
 
 ### Install XFCE
 
@@ -203,7 +203,7 @@ sudo systemctl start lightdm
 
 ---
 
-## 🎭 Other Desktop Environments
+## Other Desktop Environments
 
 ### Cinnamon
 
@@ -243,7 +243,7 @@ sudo apt install lxde
 
 ---
 
-## 🎯 CachyOS Settings Packages
+## CachyOS Settings Packages
 
 ### What are CachyOS Settings Packages?
 
@@ -282,7 +282,7 @@ sudo pacman -S i3 cachyos-i3wm-settings
 
 ---
 
-## 🖥️ Display Managers
+## Display Managers
 
 ### What is a Display Manager?
 
@@ -314,7 +314,7 @@ sudo systemctl start sddm
 
 ---
 
-## 🔄 Switching Desktop Environments
+## Switching Desktop Environments
 
 ### Multiple DEs Installed
 
@@ -339,13 +339,13 @@ sudo pacman -Rns plasma kde-applications
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered desktop environments for Arch Linux, CachyOS, and other distributions, including installation, configuration, and CachyOS-specific settings packages.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Window Managers](Linux-Window-Managers)** - Window managers guide
 - **[Display Server Configuration](Linux-Display-Server-Configuration)** - X11 vs Wayland

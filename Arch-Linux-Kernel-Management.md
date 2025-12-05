@@ -1,10 +1,10 @@
-# ⚙️ Arch Linux Kernel Management Guide
+# Arch Linux Kernel Management Guide
 
 Complete beginner-friendly guide to managing kernels on Arch Linux, including installation, removal, switching, and custom kernels.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Kernels](#understanding-kernels)
 2. [Available Kernels](#available-kernels)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to managing kernels on Arch Linux, including in
 
 ---
 
-## 🎯 Understanding Kernels
+## Understanding Kernels
 
 ### What is a Kernel?
 
@@ -53,7 +53,7 @@ Complete beginner-friendly guide to managing kernels on Arch Linux, including in
 
 ---
 
-## 📦 Available Kernels
+## Available Kernels
 
 ### Official Kernels
 
@@ -85,7 +85,7 @@ linux-firmware 20231215.1b8c0c0-1
 
 ---
 
-## 📥 Installing Kernels
+## Installing Kernels
 
 ### Install Stable Kernel
 
@@ -163,7 +163,7 @@ sudo pacman -S linux-zen linux-zen-headers
 
 ---
 
-## 🗑️ Removing Kernels
+## Removing Kernels
 
 ### Remove Kernel
 
@@ -177,7 +177,7 @@ sudo pacman -R linux
 sudo pacman -R linux linux-headers
 ```
 
-**⚠️ Warning**: Don't remove the kernel you're currently using!
+** Warning**: Don't remove the kernel you're currently using!
 
 ### Check Running Kernel
 
@@ -207,7 +207,7 @@ sudo pacman -R old-kernel-name
 
 ---
 
-## 🔄 Switching Kernels
+## Switching Kernels
 
 ### GRUB Boot Menu
 
@@ -254,7 +254,7 @@ initrd /initramfs-linux-lts.img
 
 ---
 
-## ⚙️ Kernel Parameters
+## Kernel Parameters
 
 ### What are Kernel Parameters?
 
@@ -311,7 +311,7 @@ options root=UUID=xxxx-xxxx-xxxx rw quiet splash
 
 ---
 
-## 🔨 Custom Kernels
+## Custom Kernels
 
 ### Why Custom Kernel?
 
@@ -371,11 +371,11 @@ sudo make modules_install
 sudo make install
 ```
 
-**⚠️ Advanced**: Only for experienced users!
+** Advanced**: Only for experienced users!
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Kernel Panic
 
@@ -424,7 +424,7 @@ sudo mkinitcpio -p linux
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
@@ -446,7 +446,7 @@ This guide covered:
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Bootloader Configuration](Arch-Linux-Bootloader-Configuration)** - Bootloader setup
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

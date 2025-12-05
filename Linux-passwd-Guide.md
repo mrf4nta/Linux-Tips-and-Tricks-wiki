@@ -1,10 +1,10 @@
-# 🔑 Linux passwd Guide
+# Linux passwd Guide
 
 Complete beginner-friendly guide to passwd on Linux, covering Arch Linux, CachyOS, and other distributions including changing passwords, password policies, and user password management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding passwd](#understanding-passwd)
 2. [Changing Passwords](#changing-passwords)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to passwd on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding passwd
+## Understanding passwd
 
 ### What is passwd?
 
@@ -33,7 +33,7 @@ Complete beginner-friendly guide to passwd on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔑 Changing Passwords
+## Changing Passwords
 
 ### Change Your Password
 
@@ -64,7 +64,7 @@ passwd username
 
 ---
 
-## 🔒 Password Policies
+## Password Policies
 
 ### Password Requirements
 
@@ -89,7 +89,7 @@ passwd -S username
 
 ---
 
-## 👥 User Password Management
+## User Password Management
 
 ### Lock Account
 
@@ -116,7 +116,7 @@ sudo passwd -e username
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Password Not Working
 
@@ -146,13 +146,13 @@ passwd -S username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered passwd usage, password management, and policies for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[User and Groups](Linux-User-Groups)** - User management
 - **[PAM Guide](Linux-PAM-Guide)** - Authentication

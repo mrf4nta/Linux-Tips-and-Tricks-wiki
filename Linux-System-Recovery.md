@@ -1,10 +1,10 @@
-# 🔧 Linux System Recovery Guide
+# Linux System Recovery Guide
 
 Complete beginner-friendly guide to system recovery on Linux, covering Arch Linux, CachyOS, and other distributions including chroot, boot repair, recovery procedures, and data recovery.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Chroot into System](#chroot-into-system)
 2. [Boot Repair](#boot-repair)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to system recovery on Linux, covering Arch Linu
 
 ---
 
-## 🔄 Chroot into System
+## Chroot into System
 
 ### Boot from Live USB
 
@@ -55,7 +55,7 @@ chroot /mnt /bin/bash
 
 ---
 
-## 🔨 Boot Repair
+## Boot Repair
 
 ### Reinstall Bootloader
 
@@ -99,7 +99,7 @@ mkinitcpio -P
 
 ---
 
-## 🔄 Recovery Procedures
+## Recovery Procedures
 
 ### Fix Broken Packages
 
@@ -130,7 +130,7 @@ rsync -av /mnt/backup/home/ /mnt/home/
 
 ---
 
-## 💾 Data Recovery
+## Data Recovery
 
 ### TestDisk
 
@@ -158,7 +158,7 @@ sudo photorec
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Cannot Chroot
 
@@ -176,13 +176,13 @@ mount --bind /sys /mnt/sys
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered system recovery for Arch Linux, CachyOS, and other distributions, including chroot, boot repair, and data recovery.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Backup and Restore](Linux-Backup-and-Restore)** - Backup setup
 - **[Bootloader Configuration](Linux-Bootloader-Configuration)** - Bootloader setup

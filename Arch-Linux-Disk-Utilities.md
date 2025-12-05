@@ -1,10 +1,10 @@
-# 💿 Arch Linux Disk Utilities Guide
+# Arch Linux Disk Utilities Guide
 
 Complete beginner-friendly guide to disk utilities on Arch Linux, including disk partitioning, formatting, disk health checks, and disk management tools.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Partitioning Tools](#partitioning-tools)
 2. [Formatting Tools](#formatting-tools)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to disk utilities on Arch Linux, including disk
 
 ---
 
-## 🔧 Partitioning Tools
+## Partitioning Tools
 
 ### fdisk
 
@@ -71,7 +71,7 @@ sudo gparted
 
 ---
 
-## 📝 Formatting Tools
+## Formatting Tools
 
 ### mkfs
 
@@ -93,7 +93,7 @@ sudo mkfs.fat -F32 /dev/sda1
 
 ---
 
-## 🏥 Disk Health
+## Disk Health
 
 ### SMART Tools
 
@@ -127,7 +127,7 @@ sudo badblocks -v /dev/sda
 
 ---
 
-## 📦 Disk Cloning
+## Disk Cloning
 
 ### dd
 
@@ -153,7 +153,7 @@ sudo dd if=/dev/sda of=backup.img bs=4M status=progress
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Disk Errors
 
@@ -181,13 +181,13 @@ sudo partprobe /dev/sda
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered partitioning, formatting, disk health, cloning, and troubleshooting.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Filesystem Management](Arch-Linux-Filesystem-Management)** - Filesystems
 - **[Arch Linux Installation Guide](Arch-Linux-Installation-Guide)** - Installation

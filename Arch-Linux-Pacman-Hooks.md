@@ -1,10 +1,10 @@
-# 🪝 Arch Linux Pacman Hooks Guide
+# Arch Linux Pacman Hooks Guide
 
 Complete beginner-friendly guide to pacman hooks on Arch Linux, including creating hooks, hook types, and common hook examples.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Hooks](#understanding-hooks)
 2. [Creating Hooks](#creating-hooks)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to pacman hooks on Arch Linux, including creati
 
 ---
 
-## 🎯 Understanding Hooks
+## Understanding Hooks
 
 ### What are Hooks?
 
@@ -29,7 +29,7 @@ Complete beginner-friendly guide to pacman hooks on Arch Linux, including creati
 
 ---
 
-## 🔨 Creating Hooks
+## Creating Hooks
 
 ### Hook Location
 
@@ -61,7 +61,7 @@ Exec = /path/to/script
 
 ---
 
-## 📝 Hook Examples
+## Hook Examples
 
 ### Update GRUB
 
@@ -97,7 +97,7 @@ Exec = /usr/bin/mkinitcpio -P
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Hook Not Running
 
@@ -113,13 +113,13 @@ sudo pacman -Syu
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered pacman hooks, creation, and examples.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Arch Linux Package Management](Arch-Linux-Package-Management)** - Package management
 - **[Arch Linux System Configuration](Arch-Linux-System-Configuration)** - System setup

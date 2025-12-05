@@ -1,10 +1,10 @@
-# 🎮 Linux Game Controllers Guide
+# Linux Game Controllers Guide
 
 Complete beginner-friendly guide to game controllers on Linux, covering Arch Linux, CachyOS, and other distributions including Xbox, PlayStation, and generic controllers.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Xbox Controllers](#xbox-controllers)
 2. [PlayStation Controllers](#playstation-controllers)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to game controllers on Linux, covering Arch Lin
 
 ---
 
-## 🎮 Xbox Controllers
+## Xbox Controllers
 
 ### Xbox One/Series Controllers
 
@@ -59,7 +59,7 @@ sudo pacman -S xpad
 
 ---
 
-## 🎮 PlayStation Controllers
+## PlayStation Controllers
 
 ### PlayStation 4/5 Controllers
 
@@ -92,7 +92,7 @@ sudo pacman -S ds4drv
 
 ---
 
-## 🎮 Generic Controllers
+## Generic Controllers
 
 ### USB Controllers
 
@@ -121,7 +121,7 @@ jstest-gtk
 
 ---
 
-## ⚙️ Controller Configuration
+## Controller Configuration
 
 ### Steam Controller Support
 
@@ -145,7 +145,7 @@ sudo pacman -S antimicrox
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Controller Not Detected
 
@@ -175,13 +175,13 @@ sudo usermod -aG input username
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered game controller setup for Xbox, PlayStation, and generic controllers on Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Gaming Configuration](Linux-Gaming-Configuration)** - Gaming setup
 - **[Steam Guide](Linux-Steam-Guide)** - Steam setup

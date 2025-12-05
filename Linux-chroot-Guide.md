@@ -1,10 +1,10 @@
-# 🔒 Linux chroot Guide
+# Linux chroot Guide
 
 Complete beginner-friendly guide to chroot on Linux, covering Arch Linux, CachyOS, and other distributions including changing root directory, system recovery, and isolated environments.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding chroot](#understanding-chroot)
 2. [chroot Basics](#chroot-basics)
@@ -14,7 +14,7 @@ Complete beginner-friendly guide to chroot on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🎯 Understanding chroot
+## Understanding chroot
 
 ### What is chroot?
 
@@ -30,7 +30,7 @@ Complete beginner-friendly guide to chroot on Linux, covering Arch Linux, CachyO
 
 ---
 
-## 🔒 chroot Basics
+## chroot Basics
 
 ### Change Root
 
@@ -60,7 +60,7 @@ sudo chroot /path/to/newroot
 
 ---
 
-## 🔧 System Recovery
+## System Recovery
 
 ### Recovery chroot
 
@@ -82,7 +82,7 @@ sudo chroot /mnt
 
 ---
 
-## 🏠 Isolated Environments
+## Isolated Environments
 
 ### Create Environment
 
@@ -98,7 +98,7 @@ sudo chroot /chroot/ubuntu /bin/bash
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### chroot Not Found
 
@@ -114,13 +114,13 @@ which chroot
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered chroot usage, system recovery, and isolated environments for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[System Recovery](Linux-System-Recovery)** - Recovery guide
 - **[mount Guide](Linux-mount-Guide)** - Mounting filesystems

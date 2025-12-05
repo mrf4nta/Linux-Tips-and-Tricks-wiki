@@ -1,10 +1,10 @@
-# 🐳 Linux Container Orchestration Guide
+# Linux Container Orchestration Guide
 
 Complete beginner-friendly guide to container orchestration on Linux, covering Arch Linux, CachyOS, and other distributions including Kubernetes, Docker Swarm, and container management.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Kubernetes Setup](#kubernetes-setup)
 2. [Docker Swarm](#docker-swarm)
@@ -13,7 +13,7 @@ Complete beginner-friendly guide to container orchestration on Linux, covering A
 
 ---
 
-## ☸️ Kubernetes Setup
+## Kubernetes Setup
 
 ### Install kubectl
 
@@ -72,7 +72,7 @@ sudo cat /etc/rancher/k3s/k3s.yaml
 
 ---
 
-## 🐋 Docker Swarm
+## Docker Swarm
 
 ### Initialize Swarm
 
@@ -122,7 +122,7 @@ docker service rm myservice
 
 ---
 
-## 📦 Container Management
+## Container Management
 
 ### Docker Compose
 
@@ -176,7 +176,7 @@ docker-compose logs
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Container Issues
 
@@ -216,13 +216,13 @@ kubectl logs pod-name
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered container orchestration for Arch Linux, CachyOS, and other distributions, including Kubernetes, Docker Swarm, and container management.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Virtualization](Linux-Virtualization)** - Virtualization
 - **[Development Environment](Linux-Development-Environment)** - Development

@@ -1,10 +1,10 @@
-# 🎬 Linux Blender Guide
+# Linux Blender Guide
 
 Complete beginner-friendly guide to Blender on Linux, covering Arch Linux, CachyOS, and other distributions including installation, 3D modeling, animation, and video editing.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Blender Installation](#blender-installation)
 2. [Blender Basics](#blender-basics)
@@ -15,7 +15,7 @@ Complete beginner-friendly guide to Blender on Linux, covering Arch Linux, Cachy
 
 ---
 
-## 📦 Blender Installation
+## Blender Installation
 
 ### Install Blender
 
@@ -54,7 +54,7 @@ blender
 
 ---
 
-## 🎨 Blender Basics
+## Blender Basics
 
 ### Interface
 
@@ -76,7 +76,7 @@ blender
 
 ---
 
-## 🎭 3D Modeling
+## 3D Modeling
 
 ### Basic Objects
 
@@ -96,7 +96,7 @@ blender
 
 ---
 
-## 🎬 Animation
+## Animation
 
 ### Keyframes
 
@@ -118,7 +118,7 @@ blender
 
 ---
 
-## 🎥 Rendering
+## Rendering
 
 ### Render Settings
 
@@ -139,7 +139,7 @@ blender
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Blender Not Starting
 
@@ -166,13 +166,13 @@ glxinfo | grep "OpenGL renderer"  # AMD/Intel
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered Blender installation, 3D modeling, animation, and rendering for Arch Linux, CachyOS, and other distributions.
 
 ---
 
-## 🔗 Next Steps
+## Next Steps
 
 - **[Video Editing](Linux-Video-Editing-Guide)** - Video editing
 - **[Hardware Acceleration](Linux-Hardware-Acceleration)** - GPU acceleration

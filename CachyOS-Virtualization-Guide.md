@@ -1,10 +1,10 @@
-# 🖥️ CachyOS Virtualization Guide
+# CachyOS Virtualization Guide
 
 Complete beginner-friendly guide to virtualization on CachyOS, including QEMU/KVM, virt-manager, containers, and virtualization optimization.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [Understanding Virtualization](#understanding-virtualization)
 2. [QEMU/KVM Setup](#qemukvm-setup)
@@ -17,7 +17,7 @@ Complete beginner-friendly guide to virtualization on CachyOS, including QEMU/KV
 
 ---
 
-## 🎯 Understanding Virtualization
+## Understanding Virtualization
 
 ### What is Virtualization?
 
@@ -52,7 +52,7 @@ Complete beginner-friendly guide to virtualization on CachyOS, including QEMU/KV
 
 ---
 
-## ⚙️ QEMU/KVM Setup
+## QEMU/KVM Setup
 
 ### What is QEMU/KVM?
 
@@ -139,7 +139,7 @@ sudo usermod -aG libvirt $USER
 
 ---
 
-## 🖥️ virt-manager Configuration
+## virt-manager Configuration
 
 ### What is virt-manager?
 
@@ -176,21 +176,21 @@ virt-manager
 
 ---
 
-## 🚀 Creating Virtual Machines
+## Creating Virtual Machines
 
 ### Using virt-manager Wizard
 
 **Create new VM:**
 1. Click "Create New Virtual Machine"
 2. Choose installation method:
-   - **Local install media**: ISO file
-   - **Network install**: Network installation
-   - **Import existing disk**: Use existing disk
+- **Local install media**: ISO file
+- **Network install**: Network installation
+- **Import existing disk**: Use existing disk
 3. Select ISO file or installation source
 4. Configure resources:
-   - **RAM**: Memory allocation
-   - **CPU**: CPU cores
-   - **Disk**: Storage size
+- **RAM**: Memory allocation
+- **CPU**: CPU cores
+- **Disk**: Storage size
 5. Name VM and finish
 
 ### VM Configuration
@@ -229,7 +229,7 @@ virt-manager
 
 ---
 
-## 🎮 GPU Passthrough
+## GPU Passthrough
 
 ### What is GPU Passthrough?
 
@@ -307,7 +307,7 @@ lspci | grep -i vga
 
 ---
 
-## 📦 Container Virtualization
+## Container Virtualization
 
 ### What are Containers?
 
@@ -374,7 +374,7 @@ podman run hello-world
 
 ---
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### VM Performance
 
@@ -412,7 +412,7 @@ podman run hello-world
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### VM Won't Start
 
@@ -478,7 +478,7 @@ htop
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - **[Virt-manager Installation Guide](Virt-manager-Arch-Linux)** - Detailed virt-manager setup
 - **[CachyOS System Tweaks](CachyOS-System-Tweaks)** - Performance optimizations
@@ -487,7 +487,7 @@ htop
 
 ---
 
-## 📝 Summary
+## Summary
 
 This guide covered:
 
