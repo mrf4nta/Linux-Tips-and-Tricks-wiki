@@ -1036,3 +1036,5 @@ This comprehensive guide covered fixing the immediate wake-up sleep issue on Gig
 
 *This guide covers Arch Linux, CachyOS, Ubuntu, Debian, Fedora, and other Linux distributions. The fix has been tested and verified for 2025. For distribution-specific details, refer to your distribution's documentation.*
 
+
+

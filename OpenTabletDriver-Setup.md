@@ -4,7 +4,7 @@ This comprehensive guide will help you set up OpenTabletDriver (OTD) on Linux, c
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 1. [General Setup (All Tablets)](#general-setup-all-tablets)
 2. [Wacom Tablets](#wacom-tablets)
@@ -20,7 +20,7 @@ This comprehensive guide will help you set up OpenTabletDriver (OTD) on Linux, c
 
 ---
 
-## 🚀 General Setup (All Tablets)
+## General Setup (All Tablets)
 
 ### Installing OpenTabletDriver
 
@@ -95,7 +95,7 @@ Then unplug and replug your tablet.
 
 ---
 
-## 🎨 Wacom Tablets
+## Wacom Tablets
 
 ### Overview
 
@@ -283,7 +283,7 @@ sudo reboot
 
 ---
 
-## ✏️ XP-Pen Tablets
+## XP-Pen Tablets
 
 ### Overview
 
@@ -474,7 +474,7 @@ opentabletdriver
 
 ---
 
-## 🎨 Huion Tablets
+## Huion Tablets
 
 ### Overview
 
@@ -670,7 +670,7 @@ Kamvas tablets are display tablets that require:
 
 ---
 
-## 🎨 Gaomon Tablets
+## Gaomon Tablets
 
 ### Overview
 
@@ -795,7 +795,7 @@ The M8 16k pressure variant has higher pressure sensitivity and may need specifi
 
 ---
 
-## 🎨 VEIKK Tablets
+## VEIKK Tablets
 
 ### Overview
 
@@ -894,7 +894,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ---
 
-## 🎨 Parblo Tablets
+## Parblo Tablets
 
 ### Overview
 
@@ -964,7 +964,7 @@ Follow the same troubleshooting steps as other UC-Logic tablets (XP-Pen, Huion, 
 
 ---
 
-## 🎨 UGEE Tablets
+## UGEE Tablets
 
 ### Overview
 
@@ -1052,7 +1052,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ---
 
-## 🎨 Other Tablet Brands
+## Other Tablet Brands
 
 ### XenceLabs, XENX, Waltop, 10moons, KENTING
 
@@ -1093,7 +1093,7 @@ Follow the same troubleshooting steps as other UC-Logic tablets. Main issues are
 
 ---
 
-## 🔧 General Troubleshooting
+## General Troubleshooting
 
 ### Diagnostic Commands
 
@@ -1213,7 +1213,7 @@ cat /etc/udev/rules.d/*tablet* 2>/dev/null
 
 ---
 
-## 🖥️ Wayland vs X11 Considerations
+## Wayland vs X11 Considerations
 
 ### Wayland (GNOME, KDE, Sway, etc.)
 
@@ -1232,7 +1232,7 @@ On X11, behavior is similar to Wayland. If you need libinput overrides, OTD conf
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [OpenTabletDriver Official Website](https://opentabletdriver.net/)
 - [OpenTabletDriver GitHub Repository](https://github.com/OpenTabletDriver/OpenTabletDriver)
@@ -1244,7 +1244,7 @@ On X11, behavior is similar to Wayland. If you need libinput overrides, OTD conf
 
 ---
 
-## 💡 Getting Help
+## Getting Help
 
 ### Information to Provide When Asking for Help
 
