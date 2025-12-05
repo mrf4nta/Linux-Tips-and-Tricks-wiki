@@ -1,5 +1,51 @@
 # Grep Command Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is grep?](#pencil-what-is-grep)
+2. [:zap: Basic Commands](#zap-basic-commands)
+   - [Search in a File](#search-in-a-file)
+   - [Search in Multiple Files](#search-in-multiple-files)
+   - [Search in All Files (Recursive)](#search-in-all-files-(recursive))
+   - [Case-Insensitive Search](#case-insensitive-search)
+7. [:mag: Output Options](#mag-output-options)
+   - [Show Line Numbers](#show-line-numbers)
+   - [Show Filename with Matches](#show-filename-with-matches)
+   - [Suppress Filename (Only Show Matches)](#suppress-filename-(only-show-matches))
+   - [Show Only Filenames (No Match Text)](#show-only-filenames-(no-match-text))
+   - [Invert Match (Show Non-Matching Lines)](#invert-match-(show-non-matching-lines))
+13. [:mag_right: Context Options](#mag_right-context-options)
+   - [Show Lines Before Match](#show-lines-before-match)
+   - [Show Lines After Match](#show-lines-after-match)
+   - [Show Lines Before and After](#show-lines-before-and-after)
+17. [:chart_with_upwards_trend: Advanced Options](#chart_with_upwards_trend-advanced-options)
+   - [Count Matches](#count-matches)
+   - [Match Whole Words Only](#match-whole-words-only)
+   - [Match Whole Lines Only](#match-whole-lines-only)
+   - [Limit Number of Matches](#limit-number-of-matches)
+22. [:link: Using Grep with Pipes](#link-using-grep-with-pipes)
+   - [Filter Command Output](#filter-command-output)
+   - [Combine with Other Commands](#combine-with-other-commands)
+25. [:bulb: Common Troubleshooting Scenarios](#bulb-common-troubleshooting-scenarios)
+   - [Scenario 1: Find Errors in Log File](#scenario-1-find-errors-in-log-file)
+   - [Scenario 2: Search Multiple Files](#scenario-2-search-multiple-files)
+   - [Scenario 3: Filter Out Comments](#scenario-3-filter-out-comments)
+   - [Scenario 4: Find IP Addresses](#scenario-4-find-ip-addresses)
+   - [Scenario 5: Count Occurrences](#scenario-5-count-occurrences)
+   - [Scenario 6: Find Files Containing Pattern](#scenario-6-find-files-containing-pattern)
+   - [Scenario 7: Search with Context](#scenario-7-search-with-context)
+33. [:keyboard: Quick Reference](#keyboard-quick-reference)
+   - [Basic Commands](#basic-commands)
+   - [Output Options](#output-options)
+   - [Context Options](#context-options)
+   - [Advanced Options](#advanced-options)
+   - [With Pipes](#with-pipes)
+39. [:warning: Important Tips](#warning-important-tips)
+40. [Summary](#summary)
+
+---
+
+
 ## :pencil: What is grep?
 
 - `grep` (Global Regular Expression Print) searches for text patterns in files

@@ -1,5 +1,28 @@
 # LSOF (List Open Files) Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is lsof?](#pencil-what-is-lsof)
+2. [:zap: Basic Commands](#zap-basic-commands)
+   - [List All Open Files](#list-all-open-files)
+   - [Find Process Using a File](#find-process-using-a-file)
+   - [Find Process Using a Directory](#find-process-using-a-directory)
+   - [Show Files Opened by Process](#show-files-opened-by-process)
+   - [Show Files Opened by Process Name](#show-files-opened-by-process-name)
+   - [Find Process Using a Port](#find-process-using-a-port)
+   - [Show Network Connections](#show-network-connections)
+   - [Show TCP Connections Only](#show-tcp-connections-only)
+   - [Show Listening Ports](#show-listening-ports)
+12. [:bulb: Common Troubleshooting](#bulb-common-troubleshooting)
+   - [Find What's Using a Port](#find-whats-using-a-port)
+   - [Find What's Using a File](#find-whats-using-a-file)
+   - [Find All Files for a User](#find-all-files-for-a-user)
+   - [Find Process Preventing Unmount](#find-process-preventing-unmount)
+17. [:keyboard: Quick Reference](#keyboard-quick-reference)
+
+---
+
+
 ## :pencil: What is lsof?
 
 - `lsof` (List Open Files) shows which processes have files open

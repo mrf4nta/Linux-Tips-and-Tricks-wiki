@@ -1,5 +1,45 @@
 # DF & DU Disk Space Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What are df and du?](#pencil-what-are-df-and-du)
+2. [:zap: DF (Disk Free) Commands](#zap-df-(disk-free)-commands)
+   - [Show All Filesystems](#show-all-filesystems)
+   - [Show Human-Readable Format](#show-human-readable-format)
+   - [Show Filesystem Types](#show-filesystem-types)
+   - [Show Inode Usage](#show-inode-usage)
+   - [Show Specific Filesystem](#show-specific-filesystem)
+   - [Exclude Filesystem Types](#exclude-filesystem-types)
+9. [:desktop: DU (Disk Usage) Commands](#desktop-du-(disk-usage)-commands)
+   - [Show Directory Size](#show-directory-size)
+   - [Show Human-Readable Format](#show-human-readable-format)
+   - [Show Summary (Total Only)](#show-summary-(total-only))
+   - [Show Directory Sizes at Specific Depth](#show-directory-sizes-at-specific-depth)
+   - [Show Sizes of All Items in Directory](#show-sizes-of-all-items-in-directory)
+   - [Sort by Size](#sort-by-size)
+   - [Find Largest Directories](#find-largest-directories)
+   - [Exclude Specific Directories](#exclude-specific-directories)
+18. [:bulb: Common Troubleshooting Scenarios](#bulb-common-troubleshooting-scenarios)
+   - [Scenario 1: Disk is Full](#scenario-1-disk-is-full)
+   - [Scenario 2: Find What's Using Space](#scenario-2-find-whats-using-space)
+   - [Scenario 3: Inode Exhaustion](#scenario-3-inode-exhaustion)
+   - [Scenario 4: Check Specific Directory Size](#scenario-4-check-specific-directory-size)
+   - [Scenario 5: Find Large Files](#scenario-5-find-large-files)
+   - [Scenario 6: Monitor Disk Usage Over Time](#scenario-6-monitor-disk-usage-over-time)
+   - [Scenario 7: Check Multiple Directories](#scenario-7-check-multiple-directories)
+26. [:keyboard: Quick Reference](#keyboard-quick-reference)
+   - [DF Commands](#df-commands)
+   - [DU Commands](#du-commands)
+   - [Finding Large Items](#finding-large-items)
+30. [:warning: Important Notes](#warning-important-notes)
+   - [Permission Denied Errors](#permission-denied-errors)
+   - [Virtual Filesystems](#virtual-filesystems)
+   - [Symbolic Links](#symbolic-links)
+34. [Summary](#summary)
+
+---
+
+
 ## :pencil: What are df and du?
 
 - `df` (Disk Free) shows filesystem disk space usage

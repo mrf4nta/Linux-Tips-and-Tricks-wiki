@@ -1,5 +1,34 @@
 # Secure Boot for CachyOS with Limine Loader
 
+## Table of Contents
+
+1. [Introduction](#introduction)
+   - [What is Secure Boot?](#what-is-secure-boot)
+   - [What you'll need:](#what-youll-need)
+4. [Installation Steps](#installation-steps)
+   - [Step 1: Install sbctl](#step-1-install-sbctl)
+   - [Step 2: Reboot into Firmware Setup](#step-2-reboot-into-firmware-setup)
+   - [Step 3: Configure Secure Boot in Firmware](#step-3-configure-secure-boot-in-firmware)
+   - [Step 4: Verify Setup Mode](#step-4-verify-setup-mode)
+   - [Step 5: Create Secure Boot Keys](#step-5-create-secure-boot-keys)
+   - [Step 6: Enroll Keys with Microsoft Keys](#step-6-enroll-keys-with-microsoft-keys)
+   - [Step 7: Verify Key Enrollment](#step-7-verify-key-enrollment)
+   - [Step 8: Backup Secure Boot Variables (Important!)](#step-8-backup-secure-boot-variables-(important))
+   - [Step 9: Sign Limine Bootloader](#step-9-sign-limine-bootloader)
+   - [Step 10: Sign Kernel Images](#step-10-sign-kernel-images)
+   - [Step 11: Enable Secure Boot](#step-11-enable-secure-boot)
+   - [Step 12: Verify Secure Boot is Working](#step-12-verify-secure-boot-is-working)
+17. [Troubleshooting](#troubleshooting)
+   - [Issue: "Setup Mode: Disabled" when trying to create keys](#issue-setup-mode-disabled-when-trying-to-create-keys)
+   - [Issue: System won't boot after enabling Secure Boot](#issue-system-wont-boot-after-enabling-secure-boot)
+   - [Issue: Kernel updates break Secure Boot](#issue-kernel-updates-break-secure-boot)
+   - [Issue: Can't boot Windows after enabling Secure Boot](#issue-cant-boot-windows-after-enabling-secure-boot)
+22. [Additional Resources](#additional-resources)
+23. [Summary](#summary)
+
+---
+
+
 ## Introduction
 
 This guide will help you set up Secure Boot on CachyOS using `sbctl` (Secure Boot Control Tool) with the Limine bootloader. This guide is specifically tailored for CachyOS users who want to enable Secure Boot for enhanced system security while using Limine as their bootloader.

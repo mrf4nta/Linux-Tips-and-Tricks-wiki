@@ -1,5 +1,50 @@
 # Virt-manager Installation Guide
 
+## Table of Contents
+
+1. [Introduction](#introduction)
+   - [What is virt-manager?](#what-is-virt-manager)
+   - [What you'll need:](#what-youll-need)
+4. [Installation by Distribution](#installation-by-distribution)
+   - [Fedora Installation (Also works for Fedora-based distributions like Nobara)](#fedora-installation-(also-works-for-fedora-based-distributions-like-nobara))
+   - [Arch Linux Installation (Also works for Arch-based distributions like CachyOS)](#arch-linux-installation-(also-works-for-arch-based-distributions-like-cachyos))
+   - [Step 2: Enable and Start libvirtd Service](#step-2-enable-and-start-libvirtd-service)
+   - [Step 3: Start and Enable iptables Service](#step-3-start-and-enable-iptables-service)
+   - [Step 4: Restart libvirtd Service](#step-4-restart-libvirtd-service)
+   - [PikaOS 4 Installation](#pikaos-4-installation)
+   - [Debian Installation](#debian-installation)
+12. [Verification](#verification)
+   - [Step 1: Check Service Status](#step-1-check-service-status)
+   - [Step 2: Launch virt-manager](#step-2-launch-virt-manager)
+15. [Advanced Configuration: GPU Acceleration (NVIDIA)](#advanced-configuration-gpu-acceleration-(nvidia))
+   - [Step 1: Enable XML Edit Support](#step-1-enable-xml-edit-support)
+   - [Step 2: Configure the Video Device](#step-2-configure-the-video-device)
+   - [Step 3: Remove the Spice Graphics Server](#step-3-remove-the-spice-graphics-server)
+   - [Step 4: Add EGL Headless Graphics Device](#step-4-add-egl-headless-graphics-device)
+   - [Step 5: Add Default Spice Display](#step-5-add-default-spice-display)
+   - [Step 6: Verify Configuration](#step-6-verify-configuration)
+22. [Advanced Configuration: NVMe Passthrough](#advanced-configuration-nvme-passthrough)
+   - [What is NVMe Passthrough?](#what-is-nvme-passthrough)
+   - [Prerequisites](#prerequisites)
+   - [Step 1: Identify Your NVMe Device](#step-1-identify-your-nvme-device)
+   - [Step 2: Configure Kernel Parameters](#step-2-configure-kernel-parameters)
+   - [Step 3: Configure Your Bootloader](#step-3-configure-your-bootloader)
+   - [Step 4: Reboot and Verify](#step-4-reboot-and-verify)
+   - [Step 5: Attach NVMe in Virt-Manager](#step-5-attach-nvme-in-virt-manager)
+   - [Step 6: Verify Inside the VM](#step-6-verify-inside-the-vm)
+   - [NVMe Passthrough Troubleshooting](#nvme-passthrough-troubleshooting)
+32. [Troubleshooting](#troubleshooting)
+   - [Issue: "Unable to connect to libvirt"](#issue-unable-to-connect-to-libvirt)
+   - [Issue: Virtual machines can't connect to the network](#issue-virtual-machines-cant-connect-to-the-network)
+   - [Issue: "Permission denied" errors](#issue-permission-denied-errors)
+   - [Issue: Services won't start](#issue-services-wont-start)
+37. [Quick Reference: All Commands in Order](#quick-reference-all-commands-in-order)
+38. [Additional Resources](#additional-resources)
+39. [Summary](#summary)
+
+---
+
+
 ## Introduction
 
 This guide will help you install and configure virt-manager on Fedora (and Fedora-based distributions like Nobara), Arch Linux (and Arch-based distributions like [CachyOS](https://www.cachyos.org/)), [Debian](https://www.debian.org/), and [PikaOS](https://wiki.pika-os.com/en/home). Virt-manager (Virtual Machine Manager) is a graphical application for managing virtual machines using libvirt. It provides an easy-to-use interface for creating, configuring, and managing virtual machines.

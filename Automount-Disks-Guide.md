@@ -1,5 +1,36 @@
 # Automount Disks Guide for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is Automounting?](#pencil-what-is-automounting)
+2. [:warning: The Problem](#warning-the-problem)
+3. [:zap: Solution: Using GNOME Disk Utility (Recommended for Beginners)](#zap-solution-using-gnome-disk-utility-(recommended-for-beginners))
+   - [Step 1: Install GNOME Disk Utility](#step-1-install-gnome-disk-utility)
+   - [Step 2: Launch GNOME Disk Utility](#step-2-launch-gnome-disk-utility)
+   - [Step 3: Select the Volume to Mount](#step-3-select-the-volume-to-mount)
+   - [Step 4: Access Additional Partition Options](#step-4-access-additional-partition-options)
+   - [Step 5: Edit Mount Options](#step-5-edit-mount-options)
+   - [Step 6: Configure Automount Settings](#step-6-configure-automount-settings)
+   - [Step 7: Verify and Test](#step-7-verify-and-test)
+11. [:warning: Important Notes](#warning-important-notes)
+   - [Steam and Other Applications](#steam-and-other-applications)
+   - [Understanding UUIDs](#understanding-uuids)
+14. [:mag: Advanced Method: Manual fstab Editing](#mag-advanced-method-manual-fstab-editing)
+   - [Understanding /etc/fstab](#understanding-etcfstab)
+   - [Finding Your Drive's UUID](#finding-your-drives-uuid)
+   - [Creating a Mount Point](#creating-a-mount-point)
+   - [Editing /etc/fstab](#editing-etcfstab)
+19. [:broom: Troubleshooting](#broom-troubleshooting)
+   - [Drive Doesn't Mount at Boot](#drive-doesnt-mount-at-boot)
+   - [Permission Denied Errors](#permission-denied-errors)
+   - [Drive Mounts But Doesn't Appear in Applications](#drive-mounts-but-doesnt-appear-in-applications)
+   - [System Won't Boot After Editing fstab](#system-wont-boot-after-editing-fstab)
+24. [Summary](#summary)
+25. [References](#references)
+
+---
+
+
 ## :pencil: What is Automounting?
 
 **Automounting** means that your additional hard drives, SSDs, or USB drives will automatically be mounted (made accessible) when your system starts up. Without automounting configured, you would need to manually mount these drives every time you boot your computer or plug them in.

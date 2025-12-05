@@ -1,5 +1,57 @@
 # PS (Process Status) Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is ps?](#pencil-what-is-ps)
+2. [:zap: Basic Commands](#zap-basic-commands)
+   - [Getting Help](#getting-help)
+   - [Check Version](#check-version)
+5. [:mag: Viewing Processes](#mag-viewing-processes)
+   - [List All Processes (Standard Format)](#list-all-processes-(standard-format))
+   - [List All Processes (Unix Format)](#list-all-processes-(unix-format))
+   - [List All Processes (Simple Format)](#list-all-processes-(simple-format))
+9. [:desktop: Finding Specific Processes](#desktop-finding-specific-processes)
+   - [Find Process by Name](#find-process-by-name)
+   - [Find Process by PID](#find-process-by-pid)
+   - [Find Processes by User](#find-processes-by-user)
+   - [Find Process by Command](#find-process-by-command)
+14. [:family: Process Trees](#family-process-trees)
+   - [Show Process Tree](#show-process-tree)
+   - [Show Process Tree for Specific Process](#show-process-tree-for-specific-process)
+17. [:chart_with_upwards_trend: Sorting Processes](#chart_with_upwards_trend-sorting-processes)
+   - [Sort by CPU Usage](#sort-by-cpu-usage)
+   - [Sort by Memory Usage](#sort-by-memory-usage)
+   - [Sort by PID](#sort-by-pid)
+   - [Sort by Start Time](#sort-by-start-time)
+22. [:wrench: Custom Output Formats](#wrench-custom-output-formats)
+   - [Custom Columns](#custom-columns)
+   - [Show Full Command Line](#show-full-command-line)
+25. [:bulb: Common Troubleshooting Scenarios](#bulb-common-troubleshooting-scenarios)
+   - [Scenario 1: High CPU Usage](#scenario-1-high-cpu-usage)
+   - [Scenario 2: High Memory Usage](#scenario-2-high-memory-usage)
+   - [Scenario 3: Find Process Using Port](#scenario-3-find-process-using-port)
+   - [Scenario 4: Process Won't Die](#scenario-4-process-wont-die)
+   - [Scenario 5: Find All Processes for a User](#scenario-5-find-all-processes-for-a-user)
+   - [Scenario 6: Monitor Process Over Time](#scenario-6-monitor-process-over-time)
+   - [Scenario 7: Find Process by Partial Name](#scenario-7-find-process-by-partial-name)
+   - [Scenario 8: Process Tree for Troubleshooting](#scenario-8-process-tree-for-troubleshooting)
+34. [:keyboard: Quick Reference](#keyboard-quick-reference)
+   - [Basic Commands](#basic-commands)
+   - [Finding Processes](#finding-processes)
+   - [Process Trees](#process-trees)
+   - [Sorting](#sorting)
+   - [Top Processes](#top-processes)
+   - [Custom Output](#custom-output)
+41. [:link: Related Commands](#link-related-commands)
+   - [pgrep - Find Process by Name](#pgrep-find-process-by-name)
+   - [pkill - Kill Process by Name](#pkill-kill-process-by-name)
+   - [kill - Kill Process by PID](#kill-kill-process-by-pid)
+   - [top / htop - Interactive Process Monitor](#top-htop-interactive-process-monitor)
+46. [Summary](#summary)
+
+---
+
+
 ## :pencil: What is ps?
 
 - `ps` (Process Status) displays information about running processes

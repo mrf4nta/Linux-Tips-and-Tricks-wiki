@@ -1,5 +1,28 @@
 # IP Network Interface Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is ip?](#pencil-what-is-ip)
+2. [:zap: Basic Commands](#zap-basic-commands)
+   - [Show All Network Interfaces](#show-all-network-interfaces)
+   - [Show Specific Interface](#show-specific-interface)
+   - [Show Link Information](#show-link-information)
+   - [Show Routing Table](#show-routing-table)
+7. [:wrench: Interface Management](#wrench-interface-management)
+   - [Bring Interface Up](#bring-interface-up)
+   - [Bring Interface Down](#bring-interface-down)
+   - [Add IP Address to Interface](#add-ip-address-to-interface)
+   - [Remove IP Address from Interface](#remove-ip-address-from-interface)
+12. [:bulb: Common Troubleshooting](#bulb-common-troubleshooting)
+   - [Check Interface Status](#check-interface-status)
+   - [Verify IP Address](#verify-ip-address)
+   - [Check Default Gateway](#check-default-gateway)
+   - [Test Connectivity](#test-connectivity)
+17. [:keyboard: Quick Reference](#keyboard-quick-reference)
+
+---
+
+
 ## :pencil: What is ip?
 
 - `ip` is the modern replacement for older network commands like `ifconfig`, `route`, and `arp`

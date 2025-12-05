@@ -1,5 +1,30 @@
 # DMESG Kernel Messages Troubleshooting for Beginners
 
+## Table of Contents
+
+1. [:pencil: What is dmesg?](#pencil-what-is-dmesg)
+2. [:zap: Basic Commands](#zap-basic-commands)
+   - [Show All Kernel Messages](#show-all-kernel-messages)
+   - [Show Human-Readable Timestamps](#show-human-readable-timestamps)
+   - [Show Only Errors](#show-only-errors)
+   - [Show Only Warnings and Above](#show-only-warnings-and-above)
+   - [Show Last N Lines](#show-last-n-lines)
+   - [Clear Kernel Buffer](#clear-kernel-buffer)
+9. [:mag: Filtering Messages](#mag-filtering-messages)
+   - [Search for Specific Text](#search-for-specific-text)
+   - [Show Messages Since Boot](#show-messages-since-boot)
+12. [:bulb: Common Troubleshooting](#bulb-common-troubleshooting)
+   - [Check Hardware Detection](#check-hardware-detection)
+   - [Find Driver Issues](#find-driver-issues)
+   - [Check for Errors](#check-for-errors)
+   - [View Boot Messages](#view-boot-messages)
+17. [:link: Related Commands](#link-related-commands)
+   - [journalctl for Kernel Messages](#journalctl-for-kernel-messages)
+19. [:keyboard: Quick Reference](#keyboard-quick-reference)
+
+---
+
+
 ## :pencil: What is dmesg?
 
 - `dmesg` displays kernel ring buffer messages

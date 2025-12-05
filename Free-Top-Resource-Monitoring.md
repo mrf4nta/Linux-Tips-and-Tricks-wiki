@@ -1,5 +1,35 @@
 # Free & Top System Resource Monitoring for Beginners
 
+## Table of Contents
+
+1. [:pencil: What are free and top?](#pencil-what-are-free-and-top)
+2. [:zap: FREE Commands](#zap-free-commands)
+   - [Show Memory Usage](#show-memory-usage)
+   - [Show Human-Readable Format](#show-human-readable-format)
+   - [Show Memory in Megabytes](#show-memory-in-megabytes)
+   - [Show Continuous Updates](#show-continuous-updates)
+7. [:desktop: TOP Commands](#desktop-top-commands)
+   - [Start Top](#start-top)
+   - [Top Output Explained](#top-output-explained)
+   - [Top Interactive Commands](#top-interactive-commands)
+   - [Run Top in Batch Mode](#run-top-in-batch-mode)
+   - [Show Specific Number of Processes](#show-specific-number-of-processes)
+13. [:bulb: Common Troubleshooting](#bulb-common-troubleshooting)
+   - [Check Memory Usage](#check-memory-usage)
+   - [Find High CPU Processes](#find-high-cpu-processes)
+   - [Find High Memory Processes](#find-high-memory-processes)
+   - [Monitor Memory Continuously](#monitor-memory-continuously)
+   - [Check System Load](#check-system-load)
+19. [:link: Alternative: htop](#link-alternative-htop)
+20. [:keyboard: Quick Reference](#keyboard-quick-reference)
+   - [Free Commands](#free-commands)
+   - [Top Commands](#top-commands)
+   - [Top Interactive Keys](#top-interactive-keys)
+24. [Summary](#summary)
+
+---
+
+
 ## :pencil: What are free and top?
 
 - `free` shows memory (RAM) usage information

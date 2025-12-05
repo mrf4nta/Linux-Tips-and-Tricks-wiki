@@ -1,5 +1,30 @@
 # Welcome to the Linux-Tips-and-Tricks Wiki!
 
+## Table of Contents
+
+1. [Available Guides](#available-guides)
+   - [Installation & Setup](#installation-setup)
+   - [Distribution-Specific Guides](#distribution-specific-guides)
+   - [Package Management](#package-management)
+   - [System Configuration](#system-configuration)
+   - [Hardware Configuration](#hardware-configuration)
+   - [Desktop Environments & Window Managers](#desktop-environments-window-managers)
+   - [Networking & Security](#networking-security)
+   - [Applications & Software](#applications-software)
+   - [System Management](#system-management)
+   - [Storage & Advanced](#storage-advanced)
+   - [Server Topics](#server-topics)
+   - [Advanced Topics](#advanced-topics)
+   - [System Troubleshooting & Monitoring](#system-troubleshooting-monitoring)
+   - [Terminal & Scripting](#terminal-scripting)
+   - [System Utilities](#system-utilities)
+   - [User & Group Management](#user-group-management)
+   - [Text Processing & File Utilities](#text-processing-file-utilities)
+   - [File Operations](#file-operations)
+
+---
+
+
 This wiki contains helpful guides, tips, and tricks for using Linux. All guides are written for beginners and include detailed explanations and full examples. Guides are organized by topic and work across multiple distributions (Arch Linux, CachyOS, Fedora, Debian, Ubuntu, and more).
 
 ## Available Guides

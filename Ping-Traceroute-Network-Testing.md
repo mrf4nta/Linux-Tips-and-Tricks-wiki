@@ -1,5 +1,37 @@
 # Ping & Traceroute Network Testing for Beginners
 
+## Table of Contents
+
+1. [:pencil: What are ping and traceroute?](#pencil-what-are-ping-and-traceroute)
+2. [:zap: PING Commands](#zap-ping-commands)
+   - [Basic Ping](#basic-ping)
+   - [Ping Specific Number of Packets](#ping-specific-number-of-packets)
+   - [Ping with Timestamp](#ping-with-timestamp)
+   - [Ping Localhost (Test Local Network Stack)](#ping-localhost-(test-local-network-stack))
+   - [Ping with Interval](#ping-with-interval)
+   - [Ping with Timeout](#ping-with-timeout)
+9. [:mag: TRACEROUTE Commands](#mag-traceroute-commands)
+   - [Basic Traceroute](#basic-traceroute)
+   - [Limit Maximum Hops](#limit-maximum-hops)
+   - [Traceroute with ICMP](#traceroute-with-icmp)
+   - [Traceroute with TCP](#traceroute-with-tcp)
+14. [:bulb: Common Troubleshooting Scenarios](#bulb-common-troubleshooting-scenarios)
+   - [Scenario 1: Test Internet Connectivity](#scenario-1-test-internet-connectivity)
+   - [Scenario 2: Check Network Latency](#scenario-2-check-network-latency)
+   - [Scenario 3: Find Network Bottleneck](#scenario-3-find-network-bottleneck)
+   - [Scenario 4: Test DNS Resolution](#scenario-4-test-dns-resolution)
+   - [Scenario 5: Check Packet Loss](#scenario-5-check-packet-loss)
+   - [Scenario 6: Test Specific Port](#scenario-6-test-specific-port)
+21. [:keyboard: Quick Reference](#keyboard-quick-reference)
+   - [Ping Commands](#ping-commands)
+   - [Traceroute Commands](#traceroute-commands)
+   - [Common Destinations](#common-destinations)
+25. [:warning: Important Notes](#warning-important-notes)
+26. [Summary](#summary)
+
+---
+
+
 ## :pencil: What are ping and traceroute?
 
 - `ping` tests network connectivity by sending ICMP packets
