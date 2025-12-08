@@ -9,6 +9,9 @@
    - [Fedora 43: Python Configuration (Additional Step)](#fedora-43-python-configuration-additional-step)
    - [CachyOS](#cachyos)
    - [Arch Linux (AMD GPU)](#arch-linux-amd-gpu)
+   - [Ubuntu](#ubuntu)
+   - [Linux Mint](#linux-mint)
+   - [openSUSE](#opensuse)
    - [PikaOS 4](#pikaos-4)
 4. [Downloading DaVinci Resolve](#downloading-davinci-resolve)
 5. [Alternative Installation Method](#alternative-installation-method)
@@ -305,10 +308,13 @@ Arch Linux is a lightweight, flexible Linux distribution that gives you full con
 Open your terminal and run the following command to install all necessary packages:
 
 ```bash
-sudo pacman -S rocm-opencl-runtime apr apr-util zlib libxcrypt-compat curl glu
+sudo pacman -S rocm-core comgr hsa-rocr rocm-opencl-runtime apr apr-util zlib libxcrypt-compat curl glu
 ```
 
 **What each package does:**
+- `rocm-core`: ROCm core runtime libraries - required base package for ROCm functionality
+- `comgr`: Code Object Manager for ROCm - handles code object management for GPU computing
+- `hsa-rocr`: HSA Runtime for ROCm - provides the runtime environment for heterogeneous system architecture
 - `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
 - `apr`: Apache Portable Runtime library - provides system-level functions that Resolve needs
 - `apr-util`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
@@ -316,6 +322,8 @@ sudo pacman -S rocm-opencl-runtime apr apr-util zlib libxcrypt-compat curl glu
 - `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
 - `curl`: Client-side URL transfer library - enables network functionality and downloading features in Resolve (includes development files)
 - `glu`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
+
+**Note:** The `rocm-core`, `comgr`, and `hsa-rocr` packages are dependencies of `rocm-opencl-runtime`. If you encounter dependency errors, make sure these packages are installed first, or install them together as shown above.
 
 **What this does:**
 This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Arch Linux with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
@@ -460,32 +468,188 @@ resolve
 - **Solution:** Make sure the installation completed successfully. Try launching from the application menu instead.
 
 **Issue: OpenCL/GPU not detected**
-- **Solution:** Verify that `rocm-opencl` is installed: `pacman -Q rocm-opencl`
+- **Solution:** Verify that `rocm-opencl-runtime` is installed: `pacman -Q rocm-opencl-runtime`
 - Make sure your AMD GPU drivers are installed: `pacman -Q xf86-video-amdgpu` or `pacman -Q mesa`
+
+**Issue: Dependency errors when installing rocm-opencl-runtime**
+- **Solution:** If you see errors about missing `comgr`, `hsa-rocr`, or `rocm-core` dependencies, install them explicitly:
+  ```bash
+  sudo pacman -S rocm-core comgr hsa-rocr rocm-opencl-runtime
+  ```
+- If packages are not found, ensure your system is up to date: `sudo pacman -Syu`
+- Some ROCm packages may be in the `extra` or `multilib` repositories - verify they are enabled in `/etc/pacman.conf`
 
 **Issue: Libraries not found errors**
 - **Solution:** Verify that the post-installation library move was completed: `ls /opt/resolve/libs/disabled-libraries`
 
 ---
 
-### PikaOS 4
+### Ubuntu
 
-**Step 1: Install FUSE Library**
+**Understanding Ubuntu and AMD GPU Requirements:**
 
-PikaOS uses the `apt` package manager (like Ubuntu and Debian):
+Ubuntu is a popular, user-friendly Linux distribution based on Debian. If you're using an AMD graphics card (GPU), DaVinci Resolve needs specific OpenCL libraries to utilize your GPU's processing power for video rendering and effects.
+
+**What is OpenCL?**
+- **OpenCL** (Open Computing Language) is a framework for writing programs that execute across different computing platforms (like CPUs and GPUs)
+- DaVinci Resolve uses OpenCL to accelerate video processing on AMD GPUs
+- Without the proper OpenCL libraries, Resolve may run slowly or not utilize your GPU at all
+
+**Step 1: Install Required Dependencies**
+
+Open your terminal and run the following command to install all necessary packages:
 
 ```bash
-sudo apt install libfuse2
+sudo apt-get install rocm-opencl-runtime libapr1 libaprutil1 zlib1g libxcrypt1 libcurl4 libcurl4-openssl-dev libglu1-mesa
 ```
 
+**What each package does:**
+- `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
+- `libapr1`: Apache Portable Runtime library - provides system-level functions that Resolve needs
+- `libaprutil1`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `zlib1g`: Data compression library - required for various file operations and data processing in Resolve
+- `libxcrypt1`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+- `libcurl4`: Client-side URL transfer library - enables network functionality and downloading features in Resolve
+- `libcurl4-openssl-dev`: Development files for libcurl - provides headers and libraries needed for building and running applications that use libcurl
+- `libglu1-mesa`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
+
 **What this does:**
-- `apt` is the Advanced Package Tool, the package manager for Debian-based systems
-- `install` tells apt to install the specified package
-- `libfuse2` is the FUSE library version 2
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Ubuntu with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
 
 **Step 2: Enter your password when prompted**
 
-Type your password when asked.
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Step 3: Follow the Installation Steps**
+
+After installing dependencies, proceed with downloading and installing DaVinci Resolve following the steps in the [Downloading DaVinci Resolve](#downloading-davinci-resolve) and [Alternative Installation Method](#alternative-installation-method) sections.
+
+---
+
+### Linux Mint
+
+**Understanding Linux Mint and AMD GPU Requirements:**
+
+Linux Mint is a user-friendly Linux distribution based on Ubuntu. If you're using an AMD graphics card (GPU), DaVinci Resolve needs specific OpenCL libraries to utilize your GPU's processing power for video rendering and effects.
+
+**What is OpenCL?**
+- **OpenCL** (Open Computing Language) is a framework for writing programs that execute across different computing platforms (like CPUs and GPUs)
+- DaVinci Resolve uses OpenCL to accelerate video processing on AMD GPUs
+- Without the proper OpenCL libraries, Resolve may run slowly or not utilize your GPU at all
+
+**Step 1: Install Required Dependencies**
+
+Open your terminal and run the following command to install all necessary packages:
+
+```bash
+sudo apt-get install rocm-opencl-runtime libapr1 libaprutil1 zlib1g libxcrypt1 libcurl4 libcurl4-openssl-dev libglu1-mesa
+```
+
+**What each package does:**
+- `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
+- `libapr1`: Apache Portable Runtime library - provides system-level functions that Resolve needs
+- `libaprutil1`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `zlib1g`: Data compression library - required for various file operations and data processing in Resolve
+- `libxcrypt1`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+- `libcurl4`: Client-side URL transfer library - enables network functionality and downloading features in Resolve
+- `libcurl4-openssl-dev`: Development files for libcurl - provides headers and libraries needed for building and running applications that use libcurl
+- `libglu1-mesa`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
+
+**What this does:**
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Linux Mint with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
+
+**Step 2: Enter your password when prompted**
+
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Step 3: Follow the Installation Steps**
+
+After installing dependencies, proceed with downloading and installing DaVinci Resolve following the steps in the [Downloading DaVinci Resolve](#downloading-davinci-resolve) and [Alternative Installation Method](#alternative-installation-method) sections.
+
+---
+
+### openSUSE
+
+**Understanding openSUSE and AMD GPU Requirements:**
+
+openSUSE is a stable, community-driven Linux distribution. If you're using an AMD graphics card (GPU), DaVinci Resolve needs specific OpenCL libraries to utilize your GPU's processing power for video rendering and effects.
+
+**What is OpenCL?**
+- **OpenCL** (Open Computing Language) is a framework for writing programs that execute across different computing platforms (like CPUs and GPUs)
+- DaVinci Resolve uses OpenCL to accelerate video processing on AMD GPUs
+- Without the proper OpenCL libraries, Resolve may run slowly or not utilize your GPU at all
+
+**Step 1: Install Required Dependencies**
+
+Open your terminal and run the following command to install all necessary packages:
+
+```bash
+sudo zypper install rocm-opencl-runtime libapr1 libapr-util1 zlib libxcrypt-compat libcurl4 libcurl-devel Mesa-libGLU
+```
+
+**What each package does:**
+- `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
+- `libapr1`: Apache Portable Runtime library - provides system-level functions that Resolve needs
+- `libapr-util1`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `zlib`: Data compression library - required for various file operations and data processing in Resolve
+- `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+- `libcurl4`: Client-side URL transfer library - enables network functionality and downloading features in Resolve
+- `libcurl-devel`: Development files for libcurl - provides headers and libraries needed for building and running applications that use libcurl
+- `Mesa-libGLU`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
+
+**What this does:**
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on openSUSE with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
+
+**Step 2: Enter your password when prompted**
+
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Step 3: Follow the Installation Steps**
+
+After installing dependencies, proceed with downloading and installing DaVinci Resolve following the steps in the [Downloading DaVinci Resolve](#downloading-davinci-resolve) and [Alternative Installation Method](#alternative-installation-method) sections.
+
+---
+
+### PikaOS 4
+
+**Understanding PikaOS and AMD GPU Requirements:**
+
+PikaOS is a Linux distribution based on Ubuntu. If you're using an AMD graphics card (GPU), DaVinci Resolve needs specific OpenCL libraries to utilize your GPU's processing power for video rendering and effects.
+
+**What is OpenCL?**
+- **OpenCL** (Open Computing Language) is a framework for writing programs that execute across different computing platforms (like CPUs and GPUs)
+- DaVinci Resolve uses OpenCL to accelerate video processing on AMD GPUs
+- Without the proper OpenCL libraries, Resolve may run slowly or not utilize your GPU at all
+
+**Step 1: Install Required Dependencies**
+
+PikaOS uses the `apt` package manager (like Ubuntu and Debian). Open your terminal and run the following command to install all necessary packages:
+
+```bash
+sudo apt-get install rocm-opencl-runtime libapr1 libaprutil1 zlib1g libxcrypt1 libcurl4 libcurl4-openssl-dev libglu1-mesa libfuse2
+```
+
+**What each package does:**
+- `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
+- `libapr1`: Apache Portable Runtime library - provides system-level functions that Resolve needs
+- `libaprutil1`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
+- `zlib1g`: Data compression library - required for various file operations and data processing in Resolve
+- `libxcrypt1`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
+- `libcurl4`: Client-side URL transfer library - enables network functionality and downloading features in Resolve
+- `libcurl4-openssl-dev`: Development files for libcurl - provides headers and libraries needed for building and running applications that use libcurl
+- `libglu1-mesa`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
+- `libfuse2`: Filesystem in Userspace library version 2 - needed for mounting and file operations
+
+**What this does:**
+This installs all the libraries and drivers needed for DaVinci Resolve to work properly on PikaOS with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
+
+**Step 2: Enter your password when prompted**
+
+The `sudo` command requires administrator privileges. You'll be asked to enter your user password. Note that when you type your password, nothing will appear on screen (this is normal for security reasons).
+
+**Step 3: Follow the Installation Steps**
+
+After installing dependencies, proceed with downloading and installing DaVinci Resolve following the steps in the [Downloading DaVinci Resolve](#downloading-davinci-resolve) and [Alternative Installation Method](#alternative-installation-method) sections.
 
 ---
 
