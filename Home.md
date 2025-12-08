@@ -56,6 +56,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Linux Package Management](Linux-Package-Management) - Complete guide to package management on Linux (Arch, CachyOS, Debian, Fedora, etc.)
 - [Arch Linux Pacman Configuration](Arch-Linux-Pacman-Configuration) - Complete guide to configuring pacman.conf (Updated for Pacman 7.1, 2025)
 - [Arch Linux Pacman Tips & Troubleshooting](Arch-Linux-Pacman-Tips-Troubleshooting) - Tips, tricks, and troubleshooting for pacman
+- [Arch Linux Reflector Guide](Arch-Linux-Reflector-Guide) - Complete guide to Reflector for ranking and updating Arch Linux mirrors
 - [Repository Configuration](Linux-Repository-Configuration) - Guide to configuring package repositories
 - [Package Cleaning](Linux-Package-Cleaning) - Guide to cleaning packages and cache
 - [Arch Build System](Arch-Linux-Arch-Build-System) - Guide to building packages from source (Arch-based)
