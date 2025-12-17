@@ -304,7 +304,7 @@ CachyOS is an Arch Linux-based distribution optimized for performance. If you're
 CachyOS uses the same package manager as Arch Linux (`pacman`). Open your terminal and run the following command to install all necessary packages:
 
 ```bash
-sudo pacman -S rocm-core comgr hsa-rocr rocm-opencl-runtime apr apr-util zlib libxcrypt-compat curl glu fuse2
+sudo pacman -S zlib libxcrypt-compat curl glu fuse2
 ```
 
 **What each package does:**
@@ -349,7 +349,7 @@ Arch Linux is a lightweight, flexible Linux distribution that gives you full con
 Open your terminal and run the following command to install all necessary packages:
 
 ```bash
-sudo pacman -S rocm-core comgr hsa-rocr rocm-opencl-runtime apr apr-util zlib libxcrypt-compat curl glu
+sudo pacman -S rocm-opencl-runtime apr apr-util
 ```
 
 **What each package does:**
