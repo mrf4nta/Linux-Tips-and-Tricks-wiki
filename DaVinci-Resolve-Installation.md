@@ -308,12 +308,6 @@ sudo pacman -S zlib libxcrypt-compat curl glu fuse2
 ```
 
 **What each package does:**
-- `rocm-core`: ROCm core runtime libraries - required base package for ROCm functionality
-- `comgr`: Code Object Manager for ROCm - handles code object management for GPU computing
-- `hsa-rocr`: HSA Runtime for ROCm - provides the runtime environment for heterogeneous system architecture
-- `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
-- `apr`: Apache Portable Runtime library - provides system-level functions that Resolve needs
-- `apr-util`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
 - `zlib`: Data compression library - required for various file operations and data processing in Resolve
 - `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
 - `curl`: Client-side URL transfer library - enables network functionality and downloading features in Resolve (includes development files)
@@ -353,18 +347,10 @@ sudo pacman -S rocm-opencl-runtime apr apr-util
 ```
 
 **What each package does:**
-- `rocm-core`: ROCm core runtime libraries - required base package for ROCm functionality
-- `comgr`: Code Object Manager for ROCm - handles code object management for GPU computing
-- `hsa-rocr`: HSA Runtime for ROCm - provides the runtime environment for heterogeneous system architecture
 - `rocm-opencl-runtime`: ROCm OpenCL implementation for AMD GPUs - this allows Resolve to use your AMD graphics card for hardware acceleration and GPU computing
 - `apr`: Apache Portable Runtime library - provides system-level functions that Resolve needs
 - `apr-util`: Apache Portable Runtime utilities - additional utilities and functions for the APR library
-- `zlib`: Data compression library - required for various file operations and data processing in Resolve
-- `libxcrypt-compat`: Compatibility library for older password encryption methods - ensures Resolve can work with your system's security libraries
-- `curl`: Client-side URL transfer library - enables network functionality and downloading features in Resolve (includes development files)
-- `glu`: Mesa OpenGL Utility library - provides OpenGL utility functions needed for graphics rendering and display operations
 
-**Note:** The `rocm-core`, `comgr`, and `hsa-rocr` packages are dependencies of `rocm-opencl-runtime`. If you encounter dependency errors, make sure these packages are installed first, or install them together as shown above.
 
 **What this does:**
 This installs all the libraries and drivers needed for DaVinci Resolve to work properly on Arch Linux with an AMD GPU. The ROCm OpenCL package is particularly important as it enables GPU acceleration for video processing, rendering, and effects. The other libraries provide essential system functions, networking capabilities, compression, and graphics utilities that Resolve requires to function correctly.
