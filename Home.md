@@ -427,6 +427,9 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [getopts Guide](Linux-getopts-Guide) - Built-in option parsing and shell option handling
 - [ulimit Guide](Linux-ulimit-Guide) - Resource limits and system constraints
 - [umask Guide](Linux-umask-Guide) - File permission masks and default permissions
+- [Linux User and Group Management](Linux-User-and-Group-Management#the-super-user-root)
+- [Linux User and Group Command Reference](Linux-User-and-Group-Command-Reference)
+- [Mastering the Man Pages: Your Built‐In Linux Help System](Mastering-the-Man-Pages:-Your-Built‐In-Linux-Help-System)
 
 ---
 
