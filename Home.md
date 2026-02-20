@@ -429,7 +429,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [umask Guide](Linux-umask-Guide) - File permission masks and default permissions
 - [Linux User and Group Management](Linux-User-and-Group-Management#the-super-user-root)
 - [Linux User and Group Command Reference](Linux-User-and-Group-Command-Reference)
-- [Mastering the Man Pages: Your Built‐In Linux Help System](Mastering-the-Man-Pages:-Your-Built‐In-Linux-Help-System)
+- [Mastering the Man Pages: Your Built‐In Linux Help System](https://github.com/ryzendew/Linux-Tips-and-Tricks/wiki/Mastering-the-Man-Pages:-Your-Built%E2%80%90In-Linux-Help-System)
 
 ---
 
