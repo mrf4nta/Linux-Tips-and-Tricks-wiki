@@ -29,6 +29,25 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 
 ## Available Guides
 
+### JavaScript Programming
+
+**Complete Beginner to Advanced Series:**
+- [JavaScript Beginner Guide - Part 1](JavaScript-Beginner-Guide) - Introduction, variables, data types, operators
+- [JavaScript Beginner Guide - Part 2](JavaScript-Beginner-Part2) - Control flow, loops, functions
+- [JavaScript Beginner Guide - Part 3](JavaScript-Beginner-Part3) - Arrays and objects
+- [JavaScript Syntax Elements](JavaScript-Syntax-Elements) - Keywords, identifiers, operators, punctuation explained
+- [JavaScript Intermediate Guide](JavaScript-Intermediate-Guide) - ES6+, async, DOM, functional programming
+- [JavaScript Advanced Guide](JavaScript-Advanced-Guide) - OOP, prototypes, closures, design patterns
+- [JavaScript Math Guide](JavaScript-Math-Guide) - Math operations, number methods, statistics
+- [JavaScript DOM Manipulation](JavaScript-DOM-Manipulation) - Complete DOM guide with examples
+- [JavaScript Async Programming](JavaScript-Async-Programming) - Promises, async/await, Fetch API
+- [JavaScript Error Handling](JavaScript-Error-Handling) - Try/catch, debugging, best practices
+- [JavaScript Regular Expressions](JavaScript-Regular-Expressions) - Pattern matching, validation
+- [JavaScript Date and Time](JavaScript-Date-Time) - Date objects, formatting, time zones
+- [JavaScript Storage APIs](JavaScript-Storage-APIs) - localStorage, sessionStorage, IndexedDB, cookies
+- [JavaScript Web APIs](JavaScript-Web-APIs) - Navigator, Geolocation, Workers, Notifications
+- [JavaScript Complete Reference](JavaScript-Complete-Reference) - Quick reference for all JavaScript features
+
 ### Installation & Setup
 - [DaVinci Resolve Installation on Linux](DaVinci-Resolve-Installation) - Complete guide for installing DaVinci Resolve on various Linux distributions
 - [Virt-manager Installation Guide](Virt-manager-Arch-Linux) - Step-by-step guide for installing and configuring virt-manager on Linux
