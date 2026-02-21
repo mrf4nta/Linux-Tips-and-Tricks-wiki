@@ -333,6 +333,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [expr Guide](Linux-expr-Guide) - Arithmetic and string operations
 - [bc Guide](Linux-bc-Guide) - Calculator and mathematical operations
 - [zsh Guide](Linux-zsh-Guide) - zsh shell with Oh My Zsh
+- [Quickshell Beginners Guide](Quickshell-Beginners-guide) - Beginner guide to Quickshell scripting
 - [Fish Guide](Linux-Fish-Guide) - Fish shell setup and configuration
 
 ### System Utilities
@@ -393,7 +394,6 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [mktemp Guide](Linux-mktemp-Guide) - Temporary file creation
 - [tempfile Guide](Linux-tempfile-Guide) - Temporary file management
 - [chroot Guide](Linux-chroot-Guide) - Changing root directory and system recovery
-- [rmdir Guide](Linux-rmdir-Guide) - Removing empty directories
 - [rm Guide](Linux-rm-Guide) - Removing files and directories
 - [cp Guide](Linux-cp-Guide) - Copying files and directories
 - [mv Guide](Linux-mv-Guide) - Moving and renaming files
@@ -431,9 +431,6 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [tac Guide](Linux-tac-Guide) - Reverse file output and line reversal
 - [rev Guide](Linux-rev-Guide) - Reverse characters and character order
 - [tsort Guide](Linux-tsort-Guide) - Topological sorting and dependency ordering
-- [printf Guide](Linux-printf-Guide) - Formatted output and string formatting
-- [readlink Guide](Linux-readlink-Guide) - Symbolic link resolution and link target reading
-- [realpath Guide](Linux-realpath-Guide) - Absolute path resolution and canonical paths
 - [pathchk Guide](Linux-pathchk-Guide) - Path validation and filename checking
 - [mknod Guide](Linux-mknod-Guide) - Device node creation and special files
 - [mkfifo Guide](Linux-mkfifo-Guide) - Named pipe creation and FIFO creation
@@ -446,9 +443,9 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [getopts Guide](Linux-getopts-Guide) - Built-in option parsing and shell option handling
 - [ulimit Guide](Linux-ulimit-Guide) - Resource limits and system constraints
 - [umask Guide](Linux-umask-Guide) - File permission masks and default permissions
-- [Linux User and Group Management](Linux-User-and-Group-Management#the-super-user-root)
-- [Linux User and Group Command Reference](Linux-User-and-Group-Command-Reference)
-- [Mastering the Man Pages: Your Built‐In Linux Help System](https://github.com/ryzendew/Linux-Tips-and-Tricks/wiki/Mastering-the-Man-Pages:-Your-Built%E2%80%90In-Linux-Help-System)
+- [Linux User and Group Management](Linux-User-and-Group-Management#the-super-user-root) - Guide to user and group management concepts
+- [Linux User and Group Command Reference](Linux-User-and-Group-Command-Reference) - Complete command reference for user and group operations
+- [Mastering the Man Pages Guide](Mastering-the-Man-Pages:-Your-Built%E2%80%90In-Linux-Help-System) - Complete guide to using man pages for Linux help
 
 ---
 
